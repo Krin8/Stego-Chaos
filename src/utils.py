@@ -26,9 +26,9 @@ def prep_for_plot(img, rescale=True, resize=None):
     else:
         img = img.unsqueeze(0)
 
-    plot_img = unnorm(img).squeeze(0).cpu().permute(1, 2, 0)
+    plot_img = unnorm(img.squeeze(0)).cpu().permute(1, 2, 0)
     if rescale:
-        plot_img = (plot_img - plot_img.min()) / (plot_img.max() - plot_img.min())
+        plot_img = (plot_img - plot_img.min()) / (plot_img.max() - plot_img.min()).clamp_min(1e-8)
     return plot_img
 
 
@@ -203,7 +203,7 @@ def get_transform(res, is_label, crop_type):
                           cropper,
                           ToTargetTensor()])
     else:
-        return T.Compose([T.Resize(res, Image.NEAREST),
+        return T.Compose([T.Resize(res, T.InterpolationMode.BILINEAR),
                           cropper,
                           T.ToTensor(),
                           normalize])
@@ -255,18 +255,12 @@ class UnsupervisedMetrics(Metric):
                 .reshape(self.n_classes, self.n_classes + self.extra_clusters).t().to(self.stats.device)
 
     def map_clusters(self, clusters):
-        if self.extra_clusters == 0:
-            return torch.tensor(self.assignments[1])[clusters]
-        else:
-            missing = sorted(list(set(range(self.n_classes + self.extra_clusters)) - set(self.assignments[0])))
-            cluster_to_class = self.assignments[1]
-            for missing_entry in missing:
-                if missing_entry == cluster_to_class.shape[0]:
-                    cluster_to_class = np.append(cluster_to_class, 0)
-                else:
-                    cluster_to_class = np.insert(cluster_to_class, missing_entry + 1, 0)
-            cluster_to_class = torch.tensor(cluster_to_class)
-            return cluster_to_class[clusters]
+        rows, cols = self.assignments
+        lookup = torch.zeros(self.n_classes + self.extra_clusters,
+                             dtype=torch.long, device=clusters.device)
+        lookup[torch.as_tensor(rows, device=clusters.device).reshape(-1)] = \
+            torch.as_tensor(cols, device=clusters.device).reshape(-1)
+        return lookup[clusters]
 
     def compute(self):
         if self.compute_hungarian:
@@ -275,13 +269,12 @@ class UnsupervisedMetrics(Metric):
             if self.extra_clusters == 0:
                 self.histogram = self.stats[np.argsort(self.assignments[1]), :]
             if self.extra_clusters > 0:
-                self.assignments_t = linear_sum_assignment(self.stats.detach().cpu().t(), maximize=True)
-                histogram = self.stats[self.assignments_t[1], :]
-                missing = list(set(range(self.n_classes + self.extra_clusters)) - set(self.assignments[0]))
-                new_row = self.stats[missing, :].sum(0, keepdim=True)
-                histogram = torch.cat([histogram, new_row], axis=0)
-                new_col = torch.zeros(self.n_classes + 1, 1, device=histogram.device)
-                self.histogram = torch.cat([histogram, new_col], axis=1)
+                # Evaluation-only many-to-one majority map; ties/unused clusters -> class0.
+                lookup = self.stats.argmax(dim=1)
+                self.assignments = (torch.arange(len(lookup), device=lookup.device), lookup)
+                self.histogram = torch.zeros(self.n_classes, self.n_classes,
+                                             dtype=self.stats.dtype, device=self.stats.device)
+                self.histogram.index_add_(0, lookup, self.stats)
         else:
             self.assignments = (torch.arange(self.n_classes).unsqueeze(1),
                                 torch.arange(self.n_classes).unsqueeze(1))
@@ -292,6 +285,7 @@ class UnsupervisedMetrics(Metric):
         fn = torch.sum(self.histogram, dim=1) - tp
 
         iou = tp / (tp + fp + fn)
+        iou = iou[:self.n_classes]
         prc = tp / (tp + fn)
         
         hist_sum = torch.sum(self.histogram)
@@ -302,6 +296,11 @@ class UnsupervisedMetrics(Metric):
 
         metric_dict = {self.prefix + "mIoU": miou,
                        self.prefix + "Accuracy": opc.item() if isinstance(opc, torch.Tensor) else opc}
+        if self.n_classes > 1:
+            liver_union = tp[1] + fp[1] + fn[1]
+            liver_denom = 2 * tp[1] + fp[1] + fn[1]
+            metric_dict[self.prefix + "liver_IoU"] = (tp[1] / liver_union.clamp_min(1)).item()
+            metric_dict[self.prefix + "liver_Dice"] = (2 * tp[1] / liver_denom.clamp_min(1)).item()
         return {k: 100 * v for k, v in metric_dict.items()}
 
 

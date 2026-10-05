@@ -16,3 +16,27 @@ src/runs/
 archive/
 *.npz
 src/BiomedCLIP*/
+audit/**/*.npy
+audit/**/*.ckpt
+audit/**/*.wandb
+audit/**/mpl/
+audit/**/*.lock
+experiments/**/*.npy
+experiments/**/*.pt
+experiments/**/predictions/
+experiments/**/metrics/
+experiments/**/*.log
+experiments/**/*.json
+
+# Local datasets, environments and generated model artifacts
+Dataset/
+.venv*/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+**/.cache/
+**/mpl/
+**/torchinductor*/

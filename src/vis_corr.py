@@ -76,43 +76,14 @@ class SimpleNamespace:
 
 
 def make_cfg():
-    """Mirror the config from train_config.yaml."""
-    return SimpleNamespace(
-        pytorch_data_dir="/Users/navneetbavineni/STEGO",
-        dataset_name="chaos",
-        chaos_modality="CT",
-        chaos_n_classes=2,
-        use_preprocessed_data=False,
-        res=320,
-        loader_crop_type="center",
-        # Model params
-        arch="biomedclip",
-        model_type="vit_base",
-        projection_type="nonlinear",
-        dim=70,
-        dropout=False,
-        continuous=True,
-        dino_patch_size=16,
-        dino_feat_type="feat",
-        pretrained_weights=None,
-        use_text_prompts=False,
-        shallow_layer_n=7,
-        # Correspondence params (from config)
-        pointwise=True,
-        feature_samples=11,   # smaller for visualization clarity
-        pos_intra_shift=0.18,
-        pos_inter_shift=0.12,
-        neg_inter_shift=0.46,
-        use_salience=False,
-        zero_clamp=True,
-        stabalize=False,
-        # Data params
-        num_neighbors=7,
-        crop_type="five",
-        crop_ratio=0.75,
-        batch_size=1,
-        num_workers=0,
-    )
+    """Load config from train_config.yaml."""
+    from omegaconf import OmegaConf
+    cfg = OmegaConf.load("configs/train_config.yaml")
+    
+    # Override for cleaner visualization output
+    cfg.feature_samples = 11
+    
+    return cfg
 
 
 def get_transform(res, is_label, crop_type):
@@ -136,9 +107,9 @@ def get_transform(res, is_label, crop_type):
                           cropper,
                           ToTargetTensorLocal()])
     else:
-        normalize_t = T.Normalize([0.485, 0.456, 0.406],
-                                  [0.229, 0.224, 0.225])
-        return T.Compose([T.Resize(res, Image.NEAREST),
+        normalize_t = T.Normalize([0.48145466, 0.4578275, 0.40821073],
+                                  [0.26862954, 0.26130258, 0.27577711])
+        return T.Compose([T.Resize(res, T.InterpolationMode.BILINEAR),
                           cropper,
                           T.ToTensor(),
                           normalize_t])
@@ -152,6 +123,7 @@ def find_sample_indices(dataset):
       3) knn_idx            – different patient, same modality
     Also return a negative (random permutation) index.
     """
+    import random
     inner = dataset.dataset  # the CHAOS dataset
 
     # Pick a slice roughly in the middle of a patient so organ is visible
@@ -168,23 +140,29 @@ def find_sample_indices(dataset):
     if len(pids) < 2:
         raise RuntimeError("Need at least 2 patients with ≥5 slices each")
 
-    pid_a, pid_b = pids[0], pids[1]
+    # Randomly select Patient A and Patient B
+    pid_a, pid_b = random.sample(pids, 2)
 
-    # Anchor = middle slice of patient A
+    # Anchor = random slice from middle 50% of Patient A
     slices_a = good_patients[pid_a]
-    anchor_idx = slices_a[len(slices_a) // 2]
+    q1 = len(slices_a) // 4
+    q3 = q1 * 3
+    a_idx = random.randint(q1, q3 - 2) # ensure room for +2
+    anchor_idx = slices_a[a_idx]
 
-    # Self = different slice, same patient (nearby slice)
-    self_idx = slices_a[len(slices_a) // 2 + 2]  # 2 slices away
+    # Self = different slice, same patient (2 slices away)
+    self_idx = slices_a[a_idx + 2] 
 
-    # KNN = middle slice of patient B (different patient, same modality)
+    # KNN = random slice from middle 50% of Patient B (different patient, same modality)
     slices_b = good_patients[pid_b]
-    knn_idx = slices_b[len(slices_b) // 2]
+    b_idx = random.randint(len(slices_b) // 4, (len(slices_b) // 4) * 3)
+    knn_idx = slices_b[b_idx]
 
-    # Negative = a distant patient
-    neg_pid = pids[-1] if len(pids) > 2 else pids[1]
-    slices_neg = good_patients.get(neg_pid, good_patients[pid_b])
-    neg_idx = slices_neg[0]  # first slice — maximally different
+    # Negative = a distant random patient (different from A and B if possible)
+    remaining_pids = [p for p in pids if p not in (pid_a, pid_b)]
+    neg_pid = random.choice(remaining_pids) if remaining_pids else pid_b
+    slices_neg = good_patients[neg_pid]
+    neg_idx = random.choice(slices_neg)
 
     return anchor_idx, self_idx, knn_idx, neg_idx, pid_a, pid_b, neg_pid
 
@@ -295,39 +273,95 @@ def main():
     print(f"   Feature map size: {feat_h}×{feat_w}  "
           f"(from {cfg.res}×{cfg.res} input, patch_size=16)")
 
-    # Pick query position: center of the feature map
-    query_h, query_w = feat_h // 2, feat_w // 2
+    # ── 5. Compute correlations for 25 points ───────────────────────
+    num_points = 25
+    print(f"\n[5/5] Computing feature correlations for {num_points} points...")
+    
+    import random
+    anchor_mask = anchor_pack[1].unsqueeze(0).unsqueeze(0).to(torch.float32)
+    anchor_mask_feat = F.interpolate(anchor_mask, size=(feat_h, feat_w), mode='nearest').squeeze()
+    
+    query_points = []
+    
+    # Initialize aggregators
+    self_corr_map_agg = np.zeros((feat_h, feat_w))
+    knn_corr_map_agg = np.zeros((feat_h, feat_w))
+    neg_corr_map_agg = np.zeros((feat_h, feat_w))
+    self_self_map_agg = np.zeros((feat_h, feat_w))
+    
+    code_self_corr_agg = np.zeros((feat_h, feat_w))
+    code_knn_corr_agg = np.zeros((feat_h, feat_w))
+    code_neg_corr_agg = np.zeros((feat_h, feat_w))
+    
+    self_best_pixels = []
+    knn_best_pixels = []
+    neg_best_pixels = []
+
+    patch_size = 16
+
+    for i in range(num_points):
+        # 100% chance to pick from the salient (non-zero) region for visualization
+        if cfg.use_salience:
+            nonzeros = torch.nonzero(anchor_mask_feat)
+            if len(nonzeros) > 0:
+                idx = torch.randint(len(nonzeros), size=(1,)).item()
+                query_h, query_w = nonzeros[idx][0].item(), nonzeros[idx][1].item()
+            else:
+                query_h, query_w = random.randint(0, feat_h - 1), random.randint(0, feat_w - 1)
+        else:
+            query_h, query_w = random.randint(0, feat_h - 1), random.randint(0, feat_w - 1)
+            
+        query_points.append((query_h, query_w))
+        
+        sc_map = compute_correlation_map(feats_anchor, feats_self, query_h, query_w)
+        kc_map = compute_correlation_map(feats_anchor, feats_knn, query_h, query_w)
+        nc_map = compute_correlation_map(feats_anchor, feats_neg, query_h, query_w)
+        
+        def get_best_px(cmap):
+            idx = np.unravel_index(np.argmax(cmap), cmap.shape)
+            return idx[1] * patch_size + patch_size // 2, idx[0] * patch_size + patch_size // 2
+            
+        self_best_pixels.append(get_best_px(sc_map))
+        knn_best_pixels.append(get_best_px(kc_map))
+        neg_best_pixels.append(get_best_px(nc_map))
+        
+        self_corr_map_agg += sc_map
+        knn_corr_map_agg += kc_map
+        neg_corr_map_agg += nc_map
+        self_self_map_agg += compute_correlation_map(feats_anchor, feats_anchor, query_h, query_w)
+        
+        code_self_corr_agg += compute_correlation_map(code_anchor, code_self, query_h, query_w)
+        code_knn_corr_agg += compute_correlation_map(code_anchor, code_knn, query_h, query_w)
+        code_neg_corr_agg += compute_correlation_map(code_anchor, code_neg, query_h, query_w)
+
+    # Average them
+    self_corr_map = self_corr_map_agg / num_points
+    knn_corr_map = knn_corr_map_agg / num_points
+    neg_corr_map = neg_corr_map_agg / num_points
+    self_self_map = self_self_map_agg / num_points
+    
+    code_self_corr = code_self_corr_agg / num_points
+    code_knn_corr = code_knn_corr_agg / num_points
+    code_neg_corr = code_neg_corr_agg / num_points
+
     # Map back to pixel coordinates for visualization
     patch_size = 16
-    query_pixel_y = query_h * patch_size + patch_size // 2
-    query_pixel_x = query_w * patch_size + patch_size // 2
+    query_pixels = [(qw * patch_size + patch_size // 2, qh * patch_size + patch_size // 2) for qh, qw in query_points]
 
-    # ── 5. Compute correlations ──────────────────────────────────────
-    print("\n[5/5] Computing feature correlations...")
-
-    # Self-correspondence: anchor ↔ self (same patient, different slice)
-    self_corr_map = compute_correlation_map(
-        feats_anchor, feats_self, query_h, query_w)
-
-    # KNN correspondence: anchor ↔ knn (different patient, same modality)
-    knn_corr_map = compute_correlation_map(
-        feats_anchor, feats_knn, query_h, query_w)
-
-    # Negative: anchor ↔ neg (random permutation — should be low similarity)
-    neg_corr_map = compute_correlation_map(
-        feats_anchor, feats_neg, query_h, query_w)
-
-    # Also compute anchor self-self for reference
-    self_self_map = compute_correlation_map(
-        feats_anchor, feats_anchor, query_h, query_w)
-
-    # Code-space correlations (what the loss actually optimizes)
-    code_self_corr = compute_correlation_map(
-        code_anchor, code_self, query_h, query_w)
-    code_knn_corr = compute_correlation_map(
-        code_anchor, code_knn, query_h, query_w)
-    code_neg_corr = compute_correlation_map(
-        code_anchor, code_neg, query_h, query_w)
+    def count_hits(target_markers, label_tensor):
+        lbl = label_tensor.numpy()
+        if len(lbl.shape) > 2:
+            lbl = lbl.squeeze()
+        hits = 0
+        for px, py in target_markers:
+            if py < lbl.shape[0] and px < lbl.shape[1]:
+                if lbl[py, px] > 0:
+                    hits += 1
+        return hits
+        
+    self_hits = count_hits(self_best_pixels, self_pack[1])
+    knn_hits = count_hits(knn_best_pixels, knn_pack[1])
+    neg_hits = count_hits(neg_best_pixels, neg_pack[1])
 
     # ══════════════════════════════════════════════════════════════════
     #  VISUALIZATION
@@ -336,20 +370,20 @@ def main():
 
     label_cmap = create_chaos_colormap()
 
-    def show_img(ax, img_tensor, title, query_marker=False):
+    def show_img(ax, img_tensor, title, query_marker=False, target_markers=None):
         """Display a normalized image tensor."""
         plot = prep_for_plot(img_tensor)
         ax.imshow(plot)
         ax.set_title(title, fontsize=9, fontweight='bold')
         if query_marker:
-            ax.plot(query_pixel_x, query_pixel_y, 'r+', markersize=15, markeredgewidth=2)
-            rect = plt.Rectangle(
-                (query_pixel_x - patch_size // 2, query_pixel_y - patch_size // 2),
-                patch_size, patch_size, linewidth=2, edgecolor='red', facecolor='none')
-            ax.add_patch(rect)
+            for qpx, qpy in query_pixels:
+                ax.plot(qpx, qpy, 'r+', markersize=8, markeredgewidth=2)
+        if target_markers is not None:
+            for tpx, tpy in target_markers:
+                ax.plot(tpx, tpy, 'g+', markersize=8, markeredgewidth=2)
         ax.axis('off')
 
-    def show_label(ax, label_tensor, title):
+    def show_label(ax, label_tensor, title, target_markers=None, marker_color='b+'):
         """Display a label map using the CHAOS colormap."""
         lbl = label_tensor.numpy()
         lbl_vis = np.zeros((*lbl.shape, 3), dtype=np.uint8)
@@ -357,6 +391,9 @@ def main():
             lbl_vis[lbl == c] = label_cmap[c]
         ax.imshow(lbl_vis)
         ax.set_title(title, fontsize=9, fontweight='bold')
+        if target_markers is not None:
+            for tpx, tpy in target_markers:
+                ax.plot(tpx, tpy, marker_color, markersize=8, markeredgewidth=2)
         ax.axis('off')
 
     def show_corr(ax, corr_map, title, vmin=None, vmax=None):
@@ -379,7 +416,7 @@ def main():
     global_vmax = np.percentile(all_corr, 98)
 
     fig = plt.figure(figsize=(24, 20))
-    fig.suptitle("Accurate Correspondence Visualization\n"
+    fig.suptitle("Sampled-pair correspondence (not cached kNN)\n"
                  "(Using BiomedCLIP 768-d Features, Exactly as in Training)",
                  fontsize=14, fontweight='bold', y=0.98)
 
@@ -394,16 +431,16 @@ def main():
     show_label(ax, anchor_pack[1], f"Anchor Label\n(Patient {pid_a})")
 
     ax = fig.add_subplot(gs[0, 2])
-    show_img(ax, self_pack[0], f"Self-Pair Image\n(Patient {pid_a}, diff slice)")
+    show_img(ax, self_pack[0], f"Same-patient slice Image\n(Patient {pid_a}, diff slice)")
 
     ax = fig.add_subplot(gs[0, 3])
-    show_label(ax, self_pack[1], f"Self-Pair Label\n(Patient {pid_a})")
+    show_label(ax, self_pack[1], f"Same-patient slice Label\n(Patient {pid_a})", target_markers=self_best_pixels, marker_color='b+')
 
     ax = fig.add_subplot(gs[0, 4])
-    show_img(ax, knn_pack[0], f"KNN-Pair Image\n(Patient {pid_b})")
+    show_img(ax, knn_pack[0], f"Random other-patient slice Image\n(Patient {pid_b})")
 
     ax = fig.add_subplot(gs[0, 5])
-    show_label(ax, knn_pack[1], f"KNN-Pair Label\n(Patient {pid_b})")
+    show_label(ax, knn_pack[1], f"Random other-patient slice Label\n(Patient {pid_b})", target_markers=knn_best_pixels, marker_color='b+')
 
     # ── ROW 2: Self-Correspondence (same patient, diff slice) ────────
     # Title for the row
@@ -411,26 +448,19 @@ def main():
     show_img(ax, anchor_pack[0], "Anchor\n(query patch marked)", query_marker=True)
 
     ax = fig.add_subplot(gs[1, 1])
-    show_img(ax, self_pack[0], f"Self-Pair\n(same patient {pid_a})")
-    # Mark the best-match position
+    show_img(ax, self_pack[0], f"Same-patient slice\n(same patient {pid_a})", target_markers=self_best_pixels)
+    # Get the best match for the aggregate map for stats
     best_h, best_w = find_best_match(self_corr_map)
-    best_py = best_h * patch_size + patch_size // 2
-    best_px = best_w * patch_size + patch_size // 2
-    ax.plot(best_px, best_py, 'g+', markersize=15, markeredgewidth=2)
-    rect = plt.Rectangle(
-        (best_px - patch_size // 2, best_py - patch_size // 2),
-        patch_size, patch_size, linewidth=2, edgecolor='lime', facecolor='none')
-    ax.add_patch(rect)
 
     ax = fig.add_subplot(gs[1, 2])
     im = show_corr(ax, self_corr_map,
-                   "Self-Corr: Backbone Features\n(anchor query → self-pair)",
+                   "Same-patient slice: Backbone Features\n(anchor query → self-pair)",
                    global_vmin, global_vmax)
     plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
 
     ax = fig.add_subplot(gs[1, 3])
     im = show_corr(ax, code_self_corr,
-                   "Self-Corr: Projected Code\n(what loss optimizes)",
+                   "Same-patient slice: Projected Code\n(what loss optimizes)",
                    None, None)
     plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
 
@@ -452,6 +482,7 @@ def main():
         f"Backbone corr max:  {self_corr_map.max():.3f}\n"
         f"Code corr mean:     {code_self_corr.mean():.3f}\n"
         f"Best match at:      ({best_h}, {best_w})\n"
+        f"GT Organ Hits:      {self_hits} / {num_points}\n"
         f"\nUsed in training as:\n"
         f"  pos_intra_loss (shift={cfg.pos_intra_shift})\n"
         f"  pos_inter_loss (shift={cfg.pos_inter_shift})\n"
@@ -466,25 +497,18 @@ def main():
     show_img(ax, anchor_pack[0], "Anchor\n(query patch marked)", query_marker=True)
 
     ax = fig.add_subplot(gs[2, 1])
-    show_img(ax, knn_pack[0], f"KNN-Pair\n(patient {pid_b}, same modality)")
+    show_img(ax, knn_pack[0], f"Random other-patient slice\n(patient {pid_b}, same modality)", target_markers=knn_best_pixels)
     best_h_k, best_w_k = find_best_match(knn_corr_map)
-    best_py_k = best_h_k * patch_size + patch_size // 2
-    best_px_k = best_w_k * patch_size + patch_size // 2
-    ax.plot(best_px_k, best_py_k, 'g+', markersize=15, markeredgewidth=2)
-    rect = plt.Rectangle(
-        (best_px_k - patch_size // 2, best_py_k - patch_size // 2),
-        patch_size, patch_size, linewidth=2, edgecolor='lime', facecolor='none')
-    ax.add_patch(rect)
 
     ax = fig.add_subplot(gs[2, 2])
     im = show_corr(ax, knn_corr_map,
-                   "KNN-Corr: Backbone Features\n(anchor query → KNN-pair)",
+                   "Random other-patient slice: Backbone Features\n(anchor query → KNN-pair)",
                    global_vmin, global_vmax)
     plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
 
     ax = fig.add_subplot(gs[2, 3])
     im = show_corr(ax, code_knn_corr,
-                   "KNN-Corr: Projected Code\n(what loss optimizes)",
+                   "Random other-patient slice: Projected Code\n(what loss optimizes)",
                    None, None)
     plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
 
@@ -506,6 +530,7 @@ def main():
         f"Backbone corr max:  {knn_corr_map.max():.3f}\n"
         f"Code corr mean:     {code_knn_corr.mean():.3f}\n"
         f"Best match at:      ({best_h_k}, {best_w_k})\n"
+        f"GT Organ Hits:      {knn_hits} / {num_points}\n"
         f"\nNegative corr mean: {neg_corr_map.mean():.3f}\n"
         f"  (neg_inter shift={cfg.neg_inter_shift})\n"
         f"  Weight: neg={0.1}"
@@ -648,25 +673,25 @@ def main():
 
     # ── Also save a compact version with just the key comparisons ────
     fig2, axes = plt.subplots(2, 4, figsize=(20, 10))
-    fig2.suptitle("Correspondence Comparison: Self vs KNN vs Negative\n"
+    fig2.suptitle("Same-patient vs random other-patient vs negative slices\n"
                   "(BiomedCLIP backbone features, query = red cross)",
                   fontsize=13, fontweight='bold')
 
     # Row 1: Self-correspondence
     show_img(axes[0, 0], anchor_pack[0], f"Anchor (Patient {pid_a})", query_marker=True)
-    show_img(axes[0, 1], self_pack[0], f"Self: Same Patient {pid_a}\n(different slice)")
+    show_img(axes[0, 1], self_pack[0], f"Self: Same Patient {pid_a}\n(different slice)", target_markers=self_best_pixels)
     im = show_corr(axes[0, 2], self_corr_map, "Feature Correlation\n(Anchor → Self)",
                    global_vmin, global_vmax)
     plt.colorbar(im, ax=axes[0, 2], fraction=0.046, pad=0.04)
-    show_label(axes[0, 3], self_pack[1], f"Self-Pair Ground Truth")
+    show_label(axes[0, 3], self_pack[1], f"Same-patient slice Ground Truth\n(Hits: {self_hits} | Misses: {num_points - self_hits})", target_markers=self_best_pixels, marker_color='b+')
 
     # Row 2: KNN-correspondence
     show_img(axes[1, 0], anchor_pack[0], f"Anchor (Patient {pid_a})", query_marker=True)
-    show_img(axes[1, 1], knn_pack[0], f"KNN: Patient {pid_b}\n(same modality)")
+    show_img(axes[1, 1], knn_pack[0], f"KNN: Patient {pid_b}\n(same modality)", target_markers=knn_best_pixels)
     im = show_corr(axes[1, 2], knn_corr_map, "Feature Correlation\n(Anchor → KNN)",
                    global_vmin, global_vmax)
     plt.colorbar(im, ax=axes[1, 2], fraction=0.046, pad=0.04)
-    show_label(axes[1, 3], knn_pack[1], f"KNN-Pair Ground Truth")
+    show_label(axes[1, 3], knn_pack[1], f"Random other-patient slice Ground Truth\n(Hits: {knn_hits} | Misses: {num_points - knn_hits})", target_markers=knn_best_pixels, marker_color='b+')
 
     axes[0, 0].set_ylabel("SELF\n(same patient,\ndiff slice)", fontsize=11,
                           fontweight='bold', color='blue')

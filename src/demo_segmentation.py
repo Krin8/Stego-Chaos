@@ -1,3 +1,4 @@
+from chaos_preprocessing import get_chaos_transform, dicom_modality, read_image
 import os
 
 import numpy as np
@@ -62,45 +63,20 @@ class DicomImageFolder(Dataset):
         for entry in sorted(os.listdir(path)):
             full = join(path, entry)
             if os.path.isdir(full):
-                self._discover(full)
+                if entry != "OutPhase":
+                    self._discover(full)
             elif entry.lower().endswith(".dcm"):
-                self.dicom_paths.append(full)
+                if "OutPhase" not in full.split(os.sep):
+                    dicom_modality(full)  # reject unidentified MRI sequences
+                    self.dicom_paths.append(full)
 
     @staticmethod
     def _load_dicom_as_pil(dcm_path):
-        dcm = pydicom.dcmread(dcm_path)
-        arr = dcm.pixel_array.astype(np.float32)
-        if hasattr(dcm, 'RescaleSlope') and hasattr(dcm, 'RescaleIntercept'):
-            arr = arr * float(dcm.RescaleSlope) + float(dcm.RescaleIntercept)
-        is_ct = hasattr(dcm, 'Modality') and dcm.Modality == 'CT'
-        if is_ct:
-            wc, ww = 50, 400
-            lo, hi = wc - ww / 2, wc + ww / 2
-        else:
-            lo, hi = np.percentile(arr, (1, 99))
-        arr = np.clip(arr, lo, hi)
-        arr = (arr - lo) / (hi - lo) if hi > lo else np.zeros_like(arr)
-        arr = (arr * 255).astype(np.uint8)
-        img = Image.fromarray(arr, mode="L")
-        img = ImageOps.equalize(img)
-        return img.convert("RGB")
+        return Image.fromarray(read_image(dcm_path, dicom_modality(dcm_path)))
 
     def __getitem__(self, index):
         dcm_path = self.dicom_paths[index]
-        
-        # Determine modality before pixel reading
-        dcm = pydicom.dcmread(dcm_path, stop_before_pixels=True)
-        is_ct = hasattr(dcm, 'Modality') and dcm.Modality == 'CT'
-        
-        if is_ct:
-            image, _ = CHAOS._preprocess_ct_slice(dcm_path, None, self.transform, None, "CT")
-        else:
-            image = self._load_dicom_as_pil(dcm_path)
-            seed = np.random.randint(2147483647)
-            random.seed(seed)
-            torch.manual_seed(seed)
-            image = self.transform(image)
-            
+        image = self.transform(read_image(dcm_path, dicom_modality(dcm_path)))
         name = os.path.relpath(dcm_path, self.root).replace(os.sep, "_")
         return image, name
 
@@ -152,8 +128,8 @@ def get_cluster_assignments(model, cfg, device):
             dataset_name=model.cfg.dataset_name,
             crop_type=None,
             image_set=image_set,
-            transform=get_transform(model.cfg.res, False, None),
-            target_transform=get_transform(model.cfg.res, True, None),
+            transform=get_chaos_transform(model.cfg.res, False, "center"),
+            target_transform=get_chaos_transform(model.cfg.res, True, "center"),
             mask=True,
             cfg=model.cfg,
         )
@@ -222,7 +198,7 @@ def apply_cluster_mapping(model, cluster_pred_np, lut, n_classes):
         safe   = np.clip(cluster_pred_np, 0, len(lut) - 1)
         mapped = lut[safe]
     else:
-        mapped = np.zeros_like(cluster_pred_np)
+        raise RuntimeError("No validated cluster-to-label mapping; prediction labels are undefined")
 
 
 
@@ -246,7 +222,7 @@ def my_app(cfg: DictConfig) -> None:
 
     dataset = DicomImageFolder(
         root=cfg.image_dir,
-        transform=get_transform(cfg.res, False, None),
+        transform=get_chaos_transform(cfg.res, False, "center"),
     )
 
     loader = DataLoader(

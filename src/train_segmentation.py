@@ -1,6 +1,13 @@
+from unlabeled_training import ImagesOnlyDataset
+from validation_visuals import fixed_validation_indices, plot_fixed_slices
+from collapse_monitor import CollapseMonitor, CollapseStopper
+from chaos_preprocessing import get_chaos_transform
 import matplotlib
 matplotlib.use('Agg')
 import os
+import logging
+logging.getLogger("pydicom").setLevel(logging.CRITICAL)
+logging.getLogger("pydicom.pixels.decoders.base").setLevel(logging.CRITICAL)
 
 from scipy.optimize import linear_sum_assignment
 from torch.optim.lr_scheduler import LambdaLR
@@ -36,6 +43,10 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
         self.validation_step_outputs = []
         self.cfg = cfg
         self.n_classes = n_classes
+        self.collapse_stopper = CollapseStopper(
+            getattr(cfg, "collapse_cosine_threshold", .99),
+            getattr(cfg, "collapse_std_threshold", .01), 3)
+        self.validation_history = []
 
         if getattr(cfg, "use_text_prompts", False):
             dim = 512
@@ -79,8 +90,8 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
 
         # Cluster probes take dim+2 to include (x,y) spatial coordinates
         self.spatial_weight = getattr(cfg, 'spatial_weight', 5.0)
-        self.train_cluster_probe = ClusterLookup(dim + 2, n_classes)
-        self.cluster_probe = ClusterLookup(dim + 2, n_classes + cfg.extra_clusters)
+        self.train_cluster_probe = ClusterLookup(dim, n_classes)
+        self.cluster_probe = ClusterLookup(dim, n_classes + cfg.extra_clusters)
         
         if self.text_embeddings is not None:
             self.train_cluster_probe.init_from(self.text_embeddings)
@@ -156,7 +167,7 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
 
         # Unpack the CombinedLoader batches
         main_batch = batch["main"]
-        neg_batch = batch["neg"]
+        neg_batch = batch.get("neg", main_batch)
 
         with torch.no_grad():
             ind = main_batch["ind"]
@@ -172,7 +183,10 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
         feats, code = self.net(img)
         if self.cfg.correspondence_weight > 0:
             feats_pos, code_pos = self.net(img_pos)
-            neg_feats, neg_code = self.net(neg_img)
+            if "neg" in batch:
+                neg_feats, neg_code = self.net(neg_img)
+            else:
+                neg_feats, neg_code = feats, code
         log_args = dict(sync_dist=False, rank_zero_only=True)
 
         if self.cfg.use_true_labels:
@@ -265,25 +279,27 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
             self.log('loss/text_align', text_align_loss, **log_args)
             loss += getattr(self.cfg, "text_align_weight", 0.3) * text_align_loss
 
-        flat_label = label.reshape(-1)
-        mask = (flat_label >= 0) & (flat_label < self.n_classes)
-
         detached_code = torch.clone(code.detach())
 
         linear_logits = self.linear_probe(detached_code)
         linear_logits = F.interpolate(linear_logits, label.shape[-2:], mode='bilinear', align_corners=False)
         linear_logits = linear_logits.permute(0, 2, 3, 1).reshape(-1, self.n_classes)
-        linear_loss = self.linear_probe_loss_fn(linear_logits[mask], flat_label[mask]).mean()
-        loss += linear_loss
-        self.log('loss/linear', linear_loss, **log_args)
+        if getattr(self.cfg, "train_linear_probe", False):
+            flat_label = label.reshape(-1)
+            mask = (flat_label >= 0) & (flat_label < self.n_classes)
+            linear_loss = (self.linear_probe_loss_fn(linear_logits[mask], flat_label[mask]).mean()
+                           if mask.any() else linear_logits.sum() * 0)
+        else:
+            linear_loss = linear_logits.sum() * 0  # Keep optimizer-step accounting without fitting labels.
+        self.log('loss/linear_probe', linear_loss, **log_args)
 
-        code_with_pos = self._add_spatial_coords(code)
-        cluster_loss, cluster_probs = self.cluster_probe(code_with_pos, alpha=2.0)
-        loss += 2.0 * cluster_loss
+        cluster_loss, cluster_probs = self.cluster_probe(detached_code, None)
+        loss += cluster_loss
         self.log('loss/cluster', cluster_loss, **log_args)
         self.log('loss/total', loss, **log_args)
 
         self.manual_backward(loss)
+        self.manual_backward(linear_loss)  # Isolated supervised diagnostic, excluded from loss/total.
         net_optim.step()
         cluster_probe_optim.step()
         linear_probe_optim.step()
@@ -313,6 +329,14 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
         }
         self.logger.log_hyperparams(self.cfg, tb_metrics)
 
+    def on_validation_epoch_start(self):
+        self.collapse_monitor = CollapseMonitor(self.n_classes + self.cfg.extra_clusters)
+        loader = self.trainer.val_dataloaders
+        if isinstance(loader, (list, tuple)):
+            loader = loader[0]
+        records = loader.dataset.dataset.records
+        self.fixed_validation_records = {i: records[i] for i in fixed_validation_indices(records)}
+
     def validation_step(self, batch, batch_idx):
         img = batch["img"]
         label = batch["label"]
@@ -320,15 +344,16 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
 
         with torch.no_grad():
             feats, code = self.net(img)
+            native_code = code
             code = F.interpolate(code, label.shape[-2:], mode='bilinear', align_corners=False)
 
             linear_preds = self.linear_probe(code)
             linear_preds = linear_preds.argmax(1)
             self.linear_metrics.update(linear_preds, label)
 
-            code_with_pos = self._add_spatial_coords(code)
-            cluster_loss, cluster_preds = self.cluster_probe(code_with_pos, alpha=2.0)
+            cluster_loss, cluster_preds = self.cluster_probe(code, None)
             cluster_preds = cluster_preds.argmax(1)
+            self.collapse_monitor.update(native_code, cluster_preds)
 
             # ── Cluster Probe Debugging ──────────────────────────────────
             if batch_idx == 0 and (self.current_epoch % 5 == 0 or self.current_epoch <= 2):
@@ -398,11 +423,12 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
 
             self.cluster_metrics.update(cluster_preds, label)
 
-            self.validation_step_outputs.append({
-                'img': img[:self.cfg.n_images].detach().cpu(),
-                'linear_preds': linear_preds[:self.cfg.n_images].detach().cpu(),
-                "cluster_preds": cluster_preds[:self.cfg.n_images].detach().cpu(),
-                "label": label[:self.cfg.n_images].detach().cpu()})
+            for offset, index in enumerate(batch["ind"].tolist()):
+                if index in self.fixed_validation_records:
+                    self.validation_step_outputs.append(dict(
+                        ind=index, sample_id=self.fixed_validation_records[index]["stem"],
+                        img=img[offset].detach().cpu(), label=label[offset].detach().cpu(),
+                        cluster_preds=cluster_preds[offset].detach().cpu()))
 
     def on_validation_epoch_end(self) -> None:
         with torch.no_grad():
@@ -411,30 +437,45 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
                 **self.cluster_metrics.compute(),
             }
 
+            stats = self.collapse_monitor.compute()
+            monitor_metrics = {"monitor/code_std": stats["code_std"],
+                               "monitor/cross_image_cosine": stats["cross_image_cosine"],
+                               "monitor/cluster_entropy": stats["cluster_entropy"]}
+            monitor_metrics.update({f"monitor/cluster_usage_{i}": v
+                                    for i, v in enumerate(stats["cluster_usage"])})
+            self.log_dict(monitor_metrics)
+            if not self.trainer.sanity_checking:
+                stop = self.collapse_stopper.check(stats)
+                if getattr(self.cfg, "collapse_early_stop", False) and stop:
+                    self.trainer.should_stop = True
+                import json
+                from pathlib import Path
+                record = dict(stats, batches=int(self.global_step // 3),
+                              optimizer_steps=int(self.global_step),
+                              consecutive_bad_checks=self.collapse_stopper.bad_checks,
+                              early_stopped=bool(getattr(self.cfg, "collapse_early_stop", False) and stop),
+                              metrics=tb_metrics,
+                              fixed_samples=[v["stem"] for v in self.fixed_validation_records.values()],
+                              fixed_overlay_path=str(Path(self.logger.log_dir) /
+                                  f"fixed_slices_batch_{int(self.global_step // 3):06d}.png"),
+                              cluster_to_class=self.cluster_metrics.map_clusters(
+                                  torch.arange(self.n_classes + self.cfg.extra_clusters,
+                                               device=self.cluster_metrics.stats.device)).tolist())
+                self.validation_history.append(record)
+                if self.trainer.is_global_zero:
+                    with (Path(self.logger.log_dir) / "validation_diagnostics.jsonl").open("a") as handle:
+                        handle.write(json.dumps(record) + "\n")
+
             if self.trainer.is_global_zero and not self.cfg.submitting_to_aml:
-                import random
-                output_num = random.randint(0, len(self.validation_step_outputs) - 1)
-                output = {k: v.detach().cpu() for k, v in self.validation_step_outputs[output_num].items()}
-
-                n_actual = output["img"].shape[0]
-                fig, ax = plt.subplots(4, n_actual, figsize=(n_actual * 3, 4 * 3))
-                
-                # Handle edge case where n_actual is 1 (ax is 1D array)
-                if n_actual == 1:
-                    ax = ax.reshape(4, 1)
-
-                for i in range(n_actual):
-                    ax[0, i].imshow(prep_for_plot(output["img"][i]))
-                    ax[1, i].imshow(self.label_cmap[output["label"][i]])
-                    ax[2, i].imshow(self.label_cmap[output["linear_preds"][i]])
-                    ax[3, i].imshow(self.label_cmap[self.cluster_metrics.map_clusters(output["cluster_preds"][i])])
-                ax[0, 0].set_ylabel("Image", fontsize=16)
-                ax[1, 0].set_ylabel("Label", fontsize=16)
-                ax[2, 0].set_ylabel("Linear Probe", fontsize=16)
-                ax[3, 0].set_ylabel("Cluster Probe", fontsize=16)
-                remove_axes(ax)
-                plt.tight_layout()
-                add_plot([l.experiment for l in self.loggers], "plot_labels", self.global_step)
+                if len(self.validation_step_outputs) == 4:
+                    fig = plot_fixed_slices(self.validation_step_outputs,
+                        self.cluster_metrics.map_clusters(torch.arange(
+                            self.n_classes + self.cfg.extra_clusters,
+                            device=self.cluster_metrics.stats.device)))
+                    from pathlib import Path
+                    fig.savefig(Path(self.logger.log_dir) /
+                                f"fixed_slices_batch_{int(self.global_step // 3):06d}.png")
+                    add_plot([l.experiment for l in self.loggers], "plot_labels", self.global_step)
 
                 if self.cfg.has_labels:
                     fig = plt.figure(figsize=(13, 10))
@@ -548,6 +589,12 @@ class LitUnsupervisedSegmenter(pl.LightningModule):
 
 @hydra.main(config_path="configs", config_name="train_config.yaml")
 def my_app(cfg: DictConfig) -> None:
+    import logging
+    logging.getLogger("pydicom").setLevel(logging.CRITICAL)
+    logging.getLogger("pydicom.pixels.decoders.base").setLevel(logging.CRITICAL)
+    logging.getLogger("pydicom.pixels").setLevel(logging.CRITICAL)
+    logging.getLogger("pydicom.filereader").setLevel(logging.CRITICAL)
+    logging.getLogger("pydicom.valuerep").setLevel(logging.CRITICAL)
     OmegaConf.set_struct(cfg, False)
     print(OmegaConf.to_yaml(cfg))
     pytorch_data_dir = cfg.pytorch_data_dir
@@ -563,7 +610,7 @@ def my_app(cfg: DictConfig) -> None:
     os.makedirs(log_dir, exist_ok=True)
     os.makedirs(checkpoint_dir, exist_ok=True)
 
-    seed_everything(seed=0)
+    seed_everything(seed=cfg.seed)
 
     print(data_dir)
     print(cfg.output_root)
@@ -586,8 +633,8 @@ def my_app(cfg: DictConfig) -> None:
         dataset_name=cfg.dataset_name,
         crop_type=cfg.crop_type,
         image_set="train",
-        transform=get_transform(cfg.res, False, cfg.loader_crop_type),
-        target_transform=get_transform(cfg.res, True, cfg.loader_crop_type),
+        transform=get_chaos_transform(cfg.res, False, cfg.loader_crop_type),
+        target_transform=get_chaos_transform(cfg.res, True, cfg.loader_crop_type),
         cfg=cfg,
         aug_geometric_transform=geometric_transforms,
         aug_photometric_transform=photometric_transforms,
@@ -597,8 +644,13 @@ def my_app(cfg: DictConfig) -> None:
         pos_labels=True
     )
 
+    if not getattr(cfg, "train_linear_probe", False):
+        if cfg.use_true_labels or cfg.use_salience or cfg.use_text_prompts:
+            raise ValueError("Images-only baseline prohibits label/salience/text objectives")
+        train_dataset.dataset = ImagesOnlyDataset(train_dataset.dataset)
+
     if cfg.dataset_name == "chaos":
-        val_loader_crop = None
+        val_loader_crop = "center"
     else:
         val_loader_crop = "center"
 
@@ -607,22 +659,18 @@ def my_app(cfg: DictConfig) -> None:
     dataset_name=cfg.dataset_name,
     crop_type=None,
     image_set="val",
-    transform=get_transform(cfg.res, False, val_loader_crop),
-    target_transform=get_transform(cfg.res, True, val_loader_crop),
+    transform=get_chaos_transform(cfg.res, False, val_loader_crop),
+    target_transform=get_chaos_transform(cfg.res, True, val_loader_crop),
     mask=True,
     cfg=cfg,
     )
 
     train_loader = DataLoader(train_dataset, cfg.batch_size, shuffle=True, num_workers=cfg.num_workers, pin_memory=False)
 
-    neg_dataset = NegativeImageDataset(
-        root_dir="/Users/navneetbavineni/Downloads/Paired MRI (T1, T2) and CT Scans Dataset",
-        transform=get_transform(cfg.res, False, cfg.loader_crop_type)
-    )
-    # Use drop_last=True so that we don't crash if the batch sizes don't perfectly align
-    neg_loader = DataLoader(neg_dataset, cfg.batch_size, shuffle=True, num_workers=cfg.num_workers, drop_last=True, pin_memory=False)
+    from data import NegativeImageDataset
+    neg_dataset = NegativeImageDataset("Dataset/LungCT_Negatives", transform=get_chaos_transform(cfg.res, False, val_loader_crop))
+    neg_loader = DataLoader(neg_dataset, cfg.batch_size, shuffle=True, num_workers=cfg.num_workers, pin_memory=False, drop_last=True)
 
-    # PyTorch Lightning natively handles dicts of dataloaders for multiple dataloaders
     combined_train_loader = {"main": train_loader, "neg": neg_loader}
 
     if cfg.submitting_to_aml:
@@ -660,7 +708,7 @@ def my_app(cfg: DictConfig) -> None:
     trainer = Trainer(
         log_every_n_steps=cfg.scalar_log_freq,
         logger=[tb_logger, wandb_logger],
-        max_steps=cfg.max_steps,
+        max_steps=3 * cfg.max_steps,
         callbacks=[
             ModelCheckpoint(
                 dirpath=join(checkpoint_dir, name),

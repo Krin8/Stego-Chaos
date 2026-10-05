@@ -1,0 +1,33 @@
+{
+  "train_patients": 16,
+  "val_patients": 4,
+  "train_slices": 1869,
+  "val_slices": 472,
+  "all_sources_parse": true,
+  "synthetic_checkpoint_replay_exact": true,
+  "generalized_distance_matches_sklearn": true,
+  "mask_reads": 0,
+  "training_updates": 0,
+  "baseline_seal_sha256": "ceb1f5e236980247444416469c03c86339348d4e73e51c2208de39f2d430416b",
+  "baseline_unchanged": true,
+  "git_status": "?? audit/dino/\n?? audit/dino2/\n?? audit/final_pipeline/\n?? audit/improve/\n?? audit/improve2/\n?? audit/naming/\n?? experiments/\n",
+  "source_sha256": {
+    "sanity.py": "8136d97ad5e3ce8edf591377cf91783a16297eb3fc1fb220e08792edaec842e5",
+    "integration_checks.py": "734cf68b18d86e51903ead3c1a29bd9352bb43dac527d7f08a1c234d3d1d0336",
+    "runtime.py": "551e9e0c7901f70f7c1129221e27f3eb32b0824fcf6a0e1dbb6564c2d29e2e0b",
+    "model.py": "b6987f060e4c9bbd4bf7c57537e0ac7b18317c568bf6668a1591094d2583f5b6",
+    "stages.py": "74e023b8968397828055717bca59d44c64607df76cd68f5feba808be888e7904",
+    "seal_predictions.py": "6201503425d060d3ec5767f0dd2b937235c181ba4c21822f7d655df78fa4acc5",
+    "correspondence.py": "398c2f3558708f12efa8acb8160a2ba71d201757aa5031c235423e8548c76af2",
+    "train.py": "dca305c9295c4670b6afddf16fb9e85c708b1255f3d1ac529ae04be78f63809e",
+    "evaluate.py": "799f0ad61aee86a8504d493c2a2b161c83417d92dd2f87ea1eb192e76cea8c34",
+    "run_suite.py": "f9af7b6c1cd9f25f91ffc1e4758136e1cc8fbf0900ab8b48afe9e5fb5054313e",
+    "report.py": "4655ef78f15460467a6c047631707fe03e87e528af972fafdb701ef975120475",
+    "preflight.py": "bde550e49e69b5af77988b74702f17cc083b8c43312e8c2a08d4b3478f120501"
+  },
+  "pending": [
+    "Training budget",
+    "Token-only vs approved image branch",
+    "Suspended training process resolution"
+  ]
+}

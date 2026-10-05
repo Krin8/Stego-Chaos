@@ -1,0 +1,117 @@
+{
+  "producer": "sanity.py",
+  "baseline_manifest_sha256": "ceb1f5e236980247444416469c03c86339348d4e73e51c2208de39f2d430416b",
+  "baseline_token_max_abs_error": 0.0,
+  "view_geometry_max_error": 8.940696716308594e-08,
+  "synthetic_aligned_loss": 0.016504859551787376,
+  "synthetic_misaligned_loss": 6.207312107086182,
+  "two_view_backbone_seconds": 0.21872933299164288,
+  "checks": [
+    {
+      "arm": "A",
+      "input": [
+        1,
+        3,
+        448,
+        448
+      ],
+      "tokens": [
+        1,
+        768,
+        28,
+        28
+      ],
+      "trace": {
+        "projection": [
+          1,
+          32,
+          28,
+          28
+        ],
+        "output": [
+          1,
+          32,
+          28,
+          28
+        ]
+      },
+      "loss": 4.5336198806762695,
+      "gradient_abs_sum": 4.374235454481095,
+      "backbone_trainable": 0,
+      "new_trainable": 104000,
+      "optimizer_only_new": true,
+      "backbone_zero_gradients": true,
+      "deterministic": true,
+      "seconds": 0.03874808398541063,
+      "positive_cosine": 0.9999791979789734,
+      "negative_count": 92.25,
+      "sampled_locations": 96
+    },
+    {
+      "arm": "B",
+      "input": [
+        1,
+        3,
+        448,
+        448
+      ],
+      "tokens": [
+        1,
+        768,
+        28,
+        28
+      ],
+      "trace": {
+        "projection": [
+          1,
+          32,
+          28,
+          28
+        ],
+        "56": [
+          1,
+          16,
+          56,
+          56
+        ],
+        "112": [
+          1,
+          16,
+          112,
+          112
+        ],
+        "224": [
+          1,
+          16,
+          224,
+          224
+        ],
+        "448": [
+          1,
+          16,
+          448,
+          448
+        ],
+        "output": [
+          1,
+          32,
+          448,
+          448
+        ]
+      },
+      "loss": 5.369351863861084,
+      "gradient_abs_sum": 420.9385407567024,
+      "backbone_trainable": 0,
+      "new_trainable": 111408,
+      "optimizer_only_new": true,
+      "backbone_zero_gradients": true,
+      "deterministic": true,
+      "seconds": 0.2423672080039978,
+      "positive_cosine": 0.5714382529258728,
+      "negative_count": 92.25,
+      "sampled_locations": 96
+    }
+  ],
+  "optimizer_steps": 0,
+  "label_files_read": 0
+}

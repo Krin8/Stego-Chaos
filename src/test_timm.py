@@ -1,5 +1,5 @@
 """
-Visualize Self and KNN Correspondence for Medical Image Segmentation
+RGB pixel cosine demonstration; no backbone features are extracted
 
 This script demonstrates how self-correspondence and KNN correspondence work
 in the context of unsupervised medical image segmentation using the CHAOS dataset.
@@ -224,7 +224,7 @@ def main():
     
     plt.subplot(3, 4, 7)
     plt.imshow(self_sim_map, cmap='hot')
-    plt.title("Self-Correspondence Map\n(Similarity to query patch)")
+    plt.title("RGB pixel cosine map\n(Similarity to query pixels)")
     plt.colorbar(fraction=0.046, pad=0.04)
     plt.axis('off')
     
@@ -267,7 +267,7 @@ def main():
     for idx, (patch, pos, sim) in enumerate(zip(knn_patches, knn_positions, knn_sims)):
         plt.subplot(1, 3, idx+1)
         plt.imshow(patch)
-        plt.title(f"KNN Match {idx+1}\nPos: {pos}, Sim: {sim:.3f}")
+        plt.title(f"RGB pixel cosine match {idx+1}\nPos: {pos}, Sim: {sim:.3f}")
         plt.axis('off')
     
     plt.tight_layout()

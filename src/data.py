@@ -9,6 +9,11 @@ from PIL import Image
 import pydicom
 from torch.utils.data import DataLoader, Dataset
 from tqdm import tqdm
+from chaos_splits import load_splits, patient_split
+from chaos_preprocessing import (plan_dataset, read_image, dicom_modality, ChaosTransform,
+                                 preprocessing_contract, digest)
+from pathlib import Path
+import json
 
 
 # ---------------------------------------------------------------------------
@@ -107,11 +112,14 @@ class CHAOS(Dataset):
 
         self.modality         = modality
         self.image_set        = image_set
+        if not isinstance(transform, ChaosTransform) or not isinstance(target_transform, ChaosTransform):
+            raise ValueError("CHAOS v2 requires the shared image and mask transforms")
         self.transform        = transform
         self.target_transform = target_transform
         self.n_classes        = n_classes
         self.root             = root
         self.use_preprocessed_data = use_preprocessed_data
+        self.split_manifest = load_splits()
 
         # Root of the actual CHAOS train data (verified path)
         self.train_root = join(root, "archive", "CHAOS_Train_Sets", "Train_Sets")
@@ -123,89 +131,23 @@ class CHAOS(Dataset):
         else:
             self._collect_samples()
 
-            # Patient-level 80/20 split — all slices of a patient stay together
-            # so there is no cross-patient leakage between train and val.
+            # Frozen patient assignment, independent of discovered slice counts.
             if image_set != "all":
-                all_patients = sorted(set(s[3] for s in self.samples))
-                n_val = max(1, int(0.2 * len(all_patients)))
-                val_patients = set(all_patients[-n_val:])
-                if image_set == "val":
-                    self.samples = [s for s in self.samples if s[3] in val_patients]
-                else:
-                    self.samples = [s for s in self.samples if s[3] not in val_patients]
+                keep = [i for i, s in enumerate(self.samples)
+                        if patient_split(self.split_manifest, s[2], s[3]) == image_set]
+                self.samples = [self.samples[i] for i in keep]
+                self.records = [self.records[i] for i in keep]
+        self.sample_ids = [r["sample_id"] for r in self.records]
 
     # ------------------------------------------------------------------
     # Sample collection — exact paths from screenshots
     # ------------------------------------------------------------------
 
     def _collect_samples(self):
-        mods_wanted = self.MODALITIES if self.modality == "all" \
-                      else (self.modality,)
-
-        if "CT" in mods_wanted:
-            ct_root = join(self.train_root, "CT")
-            if os.path.isdir(ct_root):
-                for pid in sorted(os.listdir(ct_root),
-                                  key=lambda x: int(x) if x.isdigit() else 0):
-                    self._add_ct(join(ct_root, pid), pid)
-
-        for seq in ("T1DUAL", "T2SPIR"):
-            if seq in mods_wanted:
-                mr_root = join(self.train_root, "MR")
-                if os.path.isdir(mr_root):
-                    for pid in sorted(os.listdir(mr_root),
-                                      key=lambda x: int(x) if x.isdigit() else 0):
-                        self._add_mri(join(mr_root, pid), pid, seq)
-
-    def _add_ct(self, patient_path: str, patient_id: str):
-        """
-        CT/<pid>/DICOM_anon/*.dcm  paired with  CT/<pid>/Ground/liver_GT_NNN.png
-        Ground/ contains PNGs directly — no nested subfolder.
-        """
-        dicom_dir  = join(patient_path, "DICOM_anon")
-        ground_dir = join(patient_path, "Ground")
-
-        if not os.path.isdir(dicom_dir):
-            return
-
-        dcm_files  = sorted(f for f in os.listdir(dicom_dir)
-                             if f.lower().endswith(".dcm"))
-        mask_files = sorted(f for f in os.listdir(ground_dir)
-                             if f.lower().endswith(".png")) \
-                     if os.path.isdir(ground_dir) else []
-
-        for i, dcm in enumerate(dcm_files):
-            mask_path = join(ground_dir, mask_files[i]) \
-                        if i < len(mask_files) else None
-            self.samples.append((join(dicom_dir, dcm), mask_path, "CT", patient_id))
-
-    def _add_mri(self, patient_path: str, patient_id: str, seq: str):
-        """
-        MR/<pid>/T1DUAL/DICOM_anon/InPhase/*.dcm  ↔  MR/<pid>/T1DUAL/Ground/*.png
-        MR/<pid>/T2SPIR/DICOM_anon/*.dcm           ↔  MR/<pid>/T2SPIR/Ground/*.png
-        Ground/ contains PNGs directly — no nested patient subfolder.
-        """
-        seq_path = join(patient_path, seq)
-        if not os.path.isdir(seq_path):
-            return
-
-        dicom_dir = join(seq_path, "DICOM_anon", "InPhase") \
-                    if seq == "T1DUAL" else join(seq_path, "DICOM_anon")
-        ground_dir = join(seq_path, "Ground")
-
-        if not os.path.isdir(dicom_dir):
-            return
-
-        dcm_files  = sorted(f for f in os.listdir(dicom_dir)
-                             if f.lower().endswith(".dcm"))
-        mask_files = sorted(f for f in os.listdir(ground_dir)
-                             if f.lower().endswith(".png")) \
-                     if os.path.isdir(ground_dir) else []
-
-        for i, dcm in enumerate(dcm_files):
-            mask_path = join(ground_dir, mask_files[i]) \
-                        if i < len(mask_files) else None
-            self.samples.append((join(dicom_dir, dcm), mask_path, seq, patient_id))
+        mods = self.MODALITIES if self.modality == "all" else (self.modality,)
+        self.records = plan_dataset(self.train_root, mods, self.split_manifest)
+        self.samples = [(join(self.train_root, r["dicom"]), join(self.train_root, r["mask"]),
+                         r["modality"], r["patient_id"]) for r in self.records]
 
     # ------------------------------------------------------------------
     # DICOM → 8-bit RGB PIL Image
@@ -213,130 +155,15 @@ class CHAOS(Dataset):
 
     @staticmethod
     def _load_dicom_as_pil(dcm_path: str) -> Image.Image:
-        dcm = pydicom.dcmread(dcm_path)
-        arr = dcm.pixel_array.astype(np.float32)
-        
-        # Rescale to Hounsfield Units (HU) if metadata exists
-        intercept = getattr(dcm, 'RescaleIntercept', 0)
-        slope = getattr(dcm, 'RescaleSlope', 1)
-        arr = arr * slope + intercept
-
-        # Standard Abdominal Window (Level = 40, Width = 400)
-        # This highlights the liver, kidneys, and spleen while ignoring bone/air
-        W_level = 40
-        W_width = 400
-        lower_bound = W_level - (W_width / 2)
-        upper_bound = W_level + (W_width / 2)
-        
-        # Clip and normalize based on the fixed window
-        arr = np.clip(arr, lower_bound, upper_bound)
-        arr = (arr - lower_bound) / (upper_bound - lower_bound)
-        
-        arr = (arr * 255).astype(np.uint8)
-        return Image.fromarray(arr).convert("RGB")
+        return Image.fromarray(read_image(dcm_path, dicom_modality(dcm_path)))
 
     @staticmethod
-    def _preprocess_ct_slice(dcm_path: str, mask_path: str, transform, target_transform, modality: str) -> tuple:
-        import SimpleITK as sitk
-        import cv2
-
-        # 1. LOAD (Internal PNG Conversion)
-        sitk_img = sitk.ReadImage(dcm_path)
-        img_array = sitk.GetArrayFromImage(sitk_img).astype(np.float32)
-        hu_data = img_array[0]  # Shape: (H, W)
-
-        # 2. RESAMPLE (Standardize to 1.0mm)
-        original_spacing = sitk_img.GetSpacing()
-        new_size_x = int(round(sitk_img.GetSize()[0] * (original_spacing[0] / 1.0)))
-        new_size_y = int(round(sitk_img.GetSize()[1] * (original_spacing[1] / 1.0)))
-        resampled_img = cv2.resize(hu_data, (new_size_x, new_size_y), interpolation=cv2.INTER_LINEAR)
-
-        has_mask = mask_path is not None and os.path.exists(mask_path)
-        if has_mask:
-            # Load and map mask first using static method _load_mask
-            mask_pil = CHAOS._load_mask(mask_path, modality)
-            mask_raw = np.array(mask_pil)
-            resampled_mask = cv2.resize(mask_raw, (new_size_x, new_size_y), interpolation=cv2.INTER_NEAREST)
-        else:
-            resampled_mask = None
-
-        # 3. CROP (Body Mask ROI)
-        mask_for_crop = (resampled_img > -500).astype(np.uint8)
-        coords = cv2.findNonZero(mask_for_crop)
-        if coords is not None:
-            x, y, w, h = cv2.boundingRect(coords)
-            cropped_img = resampled_img[y:y+h, x:x+w]
-            if has_mask:
-                cropped_mask = resampled_mask[y:y+h, x:x+w]
-        else:
-            cropped_img = resampled_img
-            if has_mask:
-                cropped_mask = resampled_mask
-
-        # 4. WINDOW (Soft Tissue [-150, 250])
-        windowed = np.clip(cropped_img, -150, 250)
-
-        # 5. NORMALIZE (0 to 1)
-        normalized = (windowed - (-150)) / (250 - (-150))
-        normalized = np.clip(normalized, 0, 1)
-
-        # 6. SPATIAL STANDARDIZATION (Padding)
-        h, w = normalized.shape
-        max_dim = max(h, w)
-        pad_h = (max_dim - h) // 2
-        pad_w = (max_dim - w) // 2
-
-        padded_img = np.pad(
-            normalized,
-            ((pad_h, max_dim - h - pad_h), (pad_w, max_dim - w - pad_w)),
-            mode='constant',
-            constant_values=0
-        )
-
-        if has_mask:
-            padded_mask = np.pad(
-                cropped_mask,
-                ((pad_h, max_dim - h - pad_h), (pad_w, max_dim - w - pad_w)),
-                mode='constant',
-                constant_values=0
-            )
-        else:
-            padded_mask = None
-
-        # 7. RESIZE to target_res dynamically extracted from transform
-        target_res = 224
-        from torchvision.transforms import Resize
-        if hasattr(transform, "transforms"):
-            for t in transform.transforms:
-                if isinstance(t, Resize):
-                    target_res = t.size
-                    if isinstance(target_res, (list, tuple)):
-                        target_res = target_res[0]
-                    break
-
-        final_img_2d = cv2.resize(padded_img, (target_res, target_res), interpolation=cv2.INTER_AREA)
-        if has_mask:
-            final_mask_2d = cv2.resize(padded_mask, (target_res, target_res), interpolation=cv2.INTER_NEAREST)
-        else:
-            final_mask_2d = None
-
-        # Convert image back to PIL (0-255 uint8)
-        final_img_8bit = (final_img_2d * 255).astype(np.uint8)
-        img_pil = Image.fromarray(final_img_8bit).convert("RGB")
-
-        seed = np.random.randint(2147483647)
-        random.seed(seed); torch.manual_seed(seed)
-        img_tensor = transform(img_pil)
-
-        if has_mask:
-            mask_pil = Image.fromarray(final_mask_2d, mode="L")
-            random.seed(seed); torch.manual_seed(seed)
-            label_tensor = target_transform(mask_pil).squeeze(0).long()
-            label_tensor[label_tensor == 255] = -1
-        else:
-            label_tensor = torch.full((target_res, target_res), -1, dtype=torch.long)
-
-        return img_tensor, label_tensor
+    def _preprocess_ct_slice(dcm_path, mask_path, transform, target_transform, modality):
+        image = transform(read_image(dcm_path, modality))
+        label = (target_transform(CHAOS._load_mask(mask_path, modality)).squeeze(0).long()
+                 if mask_path is not None else torch.full(image.shape[1:], -1, dtype=torch.long))
+        label[label == 255] = -1
+        return image, label
 
     # ------------------------------------------------------------------
     # Ground PNG → uint8 class-index PIL Image (mode "L")
@@ -354,41 +181,38 @@ class CHAOS(Dataset):
         return Image.fromarray(label, mode="L")
 
     def _collect_preprocessed_samples(self):
-        parent_dir = os.path.dirname(os.path.abspath(self.root))
-        preprocessed_root = join(parent_dir, "preprocessed")
-        if not os.path.isdir(preprocessed_root):
-            preprocessed_root = join(self.root, "preprocessed")
-            
-        if self.image_set == "all":
-            splits = ["train", "val"]
-        else:
-            splits = [self.image_set]
-            
-        mods_wanted = self.MODALITIES if self.modality == "all" else (self.modality,)
-        
-        for split in splits:
-            split_dir = join(preprocessed_root, split)
-            img_dir = join(split_dir, "images")
-            label_dir = join(split_dir, "labels")
-            
-            if not os.path.isdir(img_dir):
+        preprocessed_root = Path(self.root) / "preprocessed_v2"
+        manifest_path = preprocessed_root / "manifest.json"
+        if not manifest_path.is_file():
+            raise FileNotFoundError(f"Generate approved derivatives first: {manifest_path}")
+        manifest = json.loads(manifest_path.read_text())
+        if (manifest.get("schema_version") != 2 or
+                manifest.get("preprocessing") != preprocessing_contract() or
+                manifest.get("split_manifest_sha256") != digest(self.split_manifest)):
+            raise ValueError("Derivative preprocessing/split manifest mismatch")
+        records = manifest["samples"]
+        families = {"legacy" if r["patient_id"].startswith("p") else "current" for r in records}
+        if len(families) > 1:
+            raise ValueError("Mixed preprocessing families require an explicit verified manifest")
+        if families != {"current"}:
+            raise ValueError("Legacy derivatives are excluded from CHAOS v2")
+        mods = self.MODALITIES if self.modality == "all" else (self.modality,)
+        self.records = []
+        for record in records:
+            mod, pid, split = record["modality"], record["patient_id"], record["split"]
+            if mod not in self.MODALITIES or "OutPhase" in Path(record["dicom"]).parts:
+                raise ValueError("Excluded modality/phase in derivative manifest")
+            if patient_split(self.split_manifest, mod, pid) != split:
+                raise ValueError(f"Patient {mod}/{pid} is in the wrong split")
+            if mod not in mods or (self.image_set != "all" and split != self.image_set):
                 continue
-                
-            for fname in sorted(os.listdir(img_dir)):
-                if not fname.lower().endswith(".png"):
-                    continue
-                parts = fname.split("_")
-                if len(parts) < 3:
-                    continue
-                mod = parts[0]
-                pid = parts[1]
-                
-                if mod in mods_wanted:
-                    img_path = join(img_dir, fname)
-                    mask_path = join(label_dir, fname)
-                    if not os.path.exists(mask_path):
-                        mask_path = None
-                    self.samples.append((img_path, mask_path, mod, pid))
+            image, mask = (preprocessed_root / record[k] for k in ("images", "labels"))
+            if not image.is_file() or not mask.is_file():
+                raise FileNotFoundError(f"Missing derivative pair: {image}, {mask}")
+            self.samples.append((str(image), str(mask), mod, pid))
+            self.records.append(record)
+        if not self.records or len({r["sample_id"] for r in self.records}) != len(self.records):
+            raise ValueError("Empty or duplicate derivative sample IDs")
 
     # ------------------------------------------------------------------
     # Dataset interface
@@ -398,50 +222,19 @@ class CHAOS(Dataset):
         return len(self.samples)
 
     def __getitem__(self, index):
-        if self.use_preprocessed_data:
-            img_path, mask_path, mod, _ = self.samples[index]
-            img = Image.open(img_path).convert("RGB")
-
-            seed = np.random.randint(2147483647)
-            random.seed(seed); torch.manual_seed(seed)
-            img = self.transform(img)
-
-            if mask_path is not None and os.path.exists(mask_path):
-                mask_pil = self._load_mask(mask_path, mod)
-                random.seed(seed); torch.manual_seed(seed)
-                label = self.target_transform(mask_pil).squeeze(0).long()
-                label[label == 255] = -1
-            else:
-                label = torch.full(img.shape[1:], -1, dtype=torch.long)
-
-            img_sum = img.sum(0)
-            valid_mask = (img_sum > (img_sum.min() + 0.01)).float()
-            return img, label, valid_mask
-
         dcm_path, mask_path, mod, _ = self.samples[index]
+        if dcm_path.lower().endswith((".nii", ".nii.gz")):
+            raise NotImplementedError("Paired NIfTI orientation/slice/affine workflow is not implemented")
 
-        if mod == "CT":
-            img, label = self._preprocess_ct_slice(dcm_path, mask_path, self.transform, self.target_transform, mod)
+        if self.use_preprocessed_data:
+            with Image.open(dcm_path) as image:
+                img = self.transform(image)
         else:
-            img = self._load_dicom_as_pil(dcm_path)
-
-            seed = np.random.randint(2147483647)
-
-            random.seed(seed); torch.manual_seed(seed)
-            img = self.transform(img)                            # [3, H, W]
-
-            if mask_path is not None and os.path.exists(mask_path):
-                mask_pil = self._load_mask(mask_path, mod)
-                random.seed(seed); torch.manual_seed(seed)
-                label = self.target_transform(mask_pil).squeeze(0).long()  # [H, W]
-                label[label == 255] = -1                         # restore ignore sentinel
-            else:
-                label = torch.full(img.shape[1:], -1, dtype=torch.long)
-
+            img = self.transform(read_image(dcm_path, mod))
+        label = self.target_transform(self._load_mask(mask_path, mod)).squeeze(0).long()
+        label[label == 255] = -1
         img_sum = img.sum(0)
-        # Soft-tissue Intensity Window: Exclude air/lungs (dark) and bone (very bright)
-        # img_sum ranges from 0.0 to 3.0. Soft tissue usually lies between 0.3 and 2.5
-        valid_mask = ((img_sum > 0.3) & (img_sum < 2.5)).float()
+        valid_mask = (img_sum > (img_sum.min() + 0.01)).float()
         return img, label, valid_mask
 
 
@@ -544,16 +337,15 @@ class ContrastiveSegDataset(Dataset):
         self.num_neighbors = num_neighbors
         self.nns = None
         if num_neighbors is not None and num_neighbors > 0:
-            model_type = getattr(cfg, "model_type", "vit_base")
-            nice_name = getattr(cfg, "dir_dataset_name", None) if dataset_name == "directory" else dataset_name
-            crop_t = getattr(cfg, "crop_type", "five")
-            nns_file = os.path.join(pytorch_data_dir, "nns",
-                                    f"nns_{model_type}_{nice_name}_{image_set}_{crop_t}_224.npz")
-            if os.path.exists(nns_file):
-                self.nns = torch.from_numpy(np.load(nns_file)["nns"])
-                print(f"Loaded KNN neighbors from {nns_file}, shape={self.nns.shape}")
-            else:
-                print(f"KNN file not found: {nns_file}, falling back to patient-based sampling")
+            from knn_cache import expected_identity, cache_path, read_cache
+            identity = expected_identity(self.dataset, cfg)
+            if num_neighbors >= identity["k"]:
+                raise ValueError("Requested positive-neighbor count exceeds cached non-self ranks")
+            nns_file = cache_path(pytorch_data_dir, identity)
+            if not nns_file.is_file():
+                raise FileNotFoundError(f"Verified KNN cache missing: {nns_file}; legacy/unverified caches cannot be reused")
+            self.nns = torch.from_numpy(read_cache(nns_file, identity))
+            print(f"Loaded verified KNN neighbors from {nns_file}, shape={self.nns.shape}")
 
     def __len__(self):
         return len(self.dataset)
@@ -574,9 +366,10 @@ class ContrastiveSegDataset(Dataset):
                 # Use precomputed KNN: pick a random neighbor from top-k
                 # Skip index 0 (self), pick from indices 1..num_neighbors
                 knn_neighbors = self.nns[ind]
-                k = min(self.num_neighbors, len(knn_neighbors))
-                pos_idx = knn_neighbors[random.randint(1, k - 1)].item()
-                pos_idx = min(pos_idx, len(self.dataset) - 1)  # bounds check
+                k = min(self.num_neighbors, len(knn_neighbors) - 1)
+                assert k >= 1, "KNN cache must contain a non-self neighbor"
+                pos_idx = knn_neighbors[random.randint(1, k)].item()
+                assert 0 <= pos_idx < len(self.dataset), "KNN cache index outside dataset"
             else:
                 # Fallback: patient-based sampling
                 pos_idx = random.choice(self._pos_candidates[ind])
@@ -649,8 +442,21 @@ class NegativeImageDataset(Dataset):
 
     def __getitem__(self, idx):
         img_path = self.image_paths[idx]
-        # Load using CHAOS dicom loader to preserve domain statistics (Hounsfield windowing)
-        img = CHAOS._load_dicom_as_pil(img_path)
+        try:
+            import pydicom
+            from PIL import Image
+            import numpy as np
+            ds = pydicom.dcmread(img_path, force=True)
+            arr = ds.pixel_array
+            if arr.max() > arr.min():
+                arr = (arr - arr.min()) / (arr.max() - arr.min()) * 65535.0
+            else:
+                arr = np.zeros_like(arr)
+            img = Image.fromarray(arr.astype(np.uint16))
+        except Exception:
+            from PIL import Image
+            import numpy as np
+            img = Image.fromarray(np.zeros((256, 256), dtype=np.uint16))
         if self.transform:
             img = self.transform(img)
         # We don't have labels or masks, just return the image

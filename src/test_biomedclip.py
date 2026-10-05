@@ -1,28 +1,17 @@
 import sys
 import torch
-from configs.train_config import make_cfg
+from pathlib import Path
+from omegaconf import OmegaConf
 from modules import BiomedCLIPFeaturizer
 
 def main():
     print("Testing BiomedCLIP Connection...")
     
-    # 1. Mock configuration
-    class DummyCfg:
-        use_text_prompts = False
-        shallow_layer_n = 7
-        dropout = False
-        projection_type = "nonlinear"
-        dim = 70
-        dino_feat_type = "feat"
-        continuous = True
-        zero_clamp = True
-        pretrained_weights = None
-
-    cfg = DummyCfg()
+    cfg = OmegaConf.load(Path(__file__).parent / "configs" / "train_config.yaml")
     
     # 2. Instantiate Featurizer
     try:
-        model = BiomedCLIPFeaturizer(dim=70, cfg=cfg)
+        model = BiomedCLIPFeaturizer(dim=cfg.dim, cfg=cfg)
         print("✅ BiomedCLIPFeaturizer initialized successfully.")
     except Exception as e:
         print(f"❌ Failed to initialize: {e}")

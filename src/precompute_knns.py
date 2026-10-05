@@ -1,3 +1,5 @@
+from knn_cache import expected_identity, cache_path, prepare_target, write_cache
+from chaos_preprocessing import get_chaos_transform
 from data import ContrastiveSegDataset
 from modules import *
 import os
@@ -64,6 +66,7 @@ def my_app(cfg: DictConfig) -> None:
         cut_model = load_model(cfg.model_type, join(cfg.output_root, "data")).to(device)
         no_ap_model = nn.Sequential(*list(cut_model.children())[:-1]).to(device)
 
+    no_ap_model.eval()
     if torch.cuda.is_available():
         par_model = torch.nn.DataParallel(no_ap_model)
     else:
@@ -72,39 +75,37 @@ def my_app(cfg: DictConfig) -> None:
     nice_dataset_name = cfg.dir_dataset_name if dataset_name == "directory" else dataset_name
 
     for image_set in image_sets:
-        feature_cache_file = join(pytorch_data_dir, "nns", "nns_{}_{}_{}_{}_{}.npz".format(
-            cfg.model_type, nice_dataset_name, image_set, crop_type, res))
-
-        if not os.path.exists(feature_cache_file):
-            print("{} not found, computing".format(feature_cache_file))
-            dataset = ContrastiveSegDataset(
-                pytorch_data_dir=pytorch_data_dir,
-                dataset_name=dataset_name,
-                crop_type=crop_type,
-                image_set=image_set,
-                transform=get_transform(res, False, "center"),
-                target_transform=get_transform(res, True, "center"),
-                cfg=cfg,
-            )
-
-            loader = DataLoader(dataset, 256, shuffle=False, num_workers=cfg.num_workers, pin_memory=False)
-
-            with torch.no_grad():
-                normed_feats = get_feats(par_model, loader, device)
-                all_nns = []
-                step = max(1, normed_feats.shape[0] // n_batches)
-                print(normed_feats.shape)
-                for i in tqdm(range(0, normed_feats.shape[0], step)):
-                    batch_feats = normed_feats[i:i + step, :].to(device)
-                    pairwise_sims = torch.einsum("nf,mf->nm", batch_feats, normed_feats.to(device))
-                    all_nns.append(torch.topk(pairwise_sims, 30)[1].cpu())
-                    del pairwise_sims
-                nearest_neighbors = torch.cat(all_nns, dim=0)
-
-                np.savez_compressed(feature_cache_file, nns=nearest_neighbors.numpy())
-                print("Saved NNs", cfg.model_type, nice_dataset_name, image_set)
-        else:
-            print("{} already exists, skipping".format(feature_cache_file))
+        dataset = ContrastiveSegDataset(
+            pytorch_data_dir=pytorch_data_dir,
+            dataset_name=dataset_name,
+            crop_type=crop_type,
+            image_set=image_set,
+            transform=get_chaos_transform(res, False, "center"),
+            target_transform=get_chaos_transform(res, True, "center"),
+            cfg=cfg,
+        )
+        identity = expected_identity(dataset.dataset, cfg)
+        feature_cache_file = cache_path(pytorch_data_dir, identity)
+        prepare_target(feature_cache_file, cfg.archive_existing_cache)
+        loader = DataLoader(dataset, 256, shuffle=False, num_workers=cfg.num_workers, pin_memory=False)
+        with torch.no_grad():
+            normed_feats = get_feats(par_model, loader, device)
+            if not torch.isfinite(normed_feats).all():
+                raise ValueError("Non-finite neighbor features")
+            all_nns = []
+            step = max(1, normed_feats.shape[0] // n_batches)
+            for i in tqdm(range(0, normed_feats.shape[0], step)):
+                batch_feats = normed_feats[i:i + step, :].to(device)
+                pairwise_sims = torch.einsum("nf,mf->nm", batch_feats, normed_feats.to(device))
+                self_indices = torch.arange(i, i + len(batch_feats), device=device)
+                pairwise_sims[torch.arange(len(batch_feats), device=device), self_indices] = -torch.inf
+                # Stable sorting resolves equal similarities by original sample index.
+                neighbors = torch.argsort(pairwise_sims, dim=1, descending=True, stable=True)[:, :identity["k"] - 1]
+                all_nns.append(torch.cat([self_indices[:, None], neighbors], dim=1).cpu())
+                del pairwise_sims
+            nearest_neighbors = torch.cat(all_nns, dim=0).numpy()
+        write_cache(feature_cache_file, identity, nearest_neighbors)
+        print("Saved verified neighbors", feature_cache_file)
 
 
 if __name__ == "__main__":

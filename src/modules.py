@@ -1,5 +1,5 @@
 import torch
-
+import torch.nn as nn
 from utils import *
 import torch.nn.functional as F
 import dino.vision_transformer as vits
@@ -164,29 +164,15 @@ class BiomedCLIPFeaturizer(nn.Module):
         self.model.patch_embed.flatten = False
         self.model.patch_embed.output_fmt = Format.NHWC
 
-        # Freeze the backbone parameters
-        for p in self.model.parameters():
-            p.requires_grad = False
-
+        # Freeze the complete pretrained model; segmentation heads remain trainable.
         device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-        self.model.eval().to(device)
+        self.full_model.requires_grad_(False)
+        self.full_model.eval().to(device)
         self.dropout = torch.nn.Dropout2d(p=.1)
 
         self.n_feats = 768
 
-        # ── Shallow-layer feature extraction ──────────────────────────
-        # shallow_layer_n: how many layers from the end to extract.
-        #   n=7 → block 6/12 (sharp edges + textures)
-        #   n=5 → block 8/12 (the previous default-equivalent)
-        #   n=4 → block 9/12 (old behaviour)
-        # We extract 2 consecutive layers and fuse them with a 1×1 conv
-        # so the network gets both the sharpest spatial detail AND one
-        # layer of additional semantic context.
         self.shallow_layer_n = getattr(cfg, "shallow_layer_n", 7)
-        # Fusion: simply add the shallow + next-deeper features instead of
-        # projecting with a randomly-initialized Conv2d, which corrupts 
-        # the pretrained representation and causes feature collapse.
-        self.feat_fusion = None
         self.cluster1 = self.make_clusterer(self.n_feats)
         self.proj_type = cfg.projection_type
         if self.proj_type == "nonlinear":
@@ -206,6 +192,7 @@ class BiomedCLIPFeaturizer(nn.Module):
         from open_clip import get_tokenizer
         tokenizer = get_tokenizer("hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224")
         text = tokenizer(prompts).to(device)
+        self.full_model.eval()
         with torch.no_grad():
             text_features = self.full_model.encode_text(text)
         return text_features
@@ -214,27 +201,18 @@ class BiomedCLIPFeaturizer(nn.Module):
         if n is None:
             n = self.shallow_layer_n  # default: 7 → extracts from block 6/12
 
-        self.model.eval()
+        self.full_model.eval()
         with torch.no_grad():
             assert (img.shape[2] % self.patch_size == 0)
             assert (img.shape[3] % self.patch_size == 0)
 
-            # Extract n layers from the end of the ViT backbone.
-            # layers[0] = shallowest (sharpest edges/textures)
-            # layers[1] = one block deeper  (more semantic)
-            # With n=7 on a 12-block ViT:
-            #   layers[0] = block 6,  layers[1] = block 7, ...
+            # Baseline uses normalized final-block patch tokens.
             layers = self.model.get_intermediate_layers(
-                img, n=max(n, 2), reshape=True
+                img, n=1, reshape=True, norm=True
             )
-
-            # Fuse the two shallowest extracted layers:
-            #   shallow (sharp spatial boundaries) + next-deeper (semantic)
-            shallow_feat = layers[0]   # sharpest edges & textures
-            deeper_feat  = layers[1]   # one block deeper, more semantic
             
-            # Simple addition preserves the pretrained feature representations
-            image_feat = shallow_feat + deeper_feat
+            # Use the specified layer directly (no fusion)
+            image_feat = layers[0]
 
             if return_class_feat:
                 return torch.zeros(img.shape[0], self.n_feats, 1, 1, device=img.device)
@@ -289,12 +267,10 @@ class ClusterLookup(nn.Module):
         self.n_classes = n_classes
         self.dim = dim
         self.clusters = torch.nn.Parameter(torch.randn(n_classes, dim))
-        torch.nn.init.orthogonal_(self.clusters)
 
     def reset_parameters(self):
         with torch.no_grad():
             self.clusters.copy_(torch.randn(self.n_classes, self.dim))
-            torch.nn.init.orthogonal_(self.clusters)
 
     def init_from(self, embeddings: torch.Tensor):
         with torch.no_grad():
@@ -321,13 +297,11 @@ class ClusterLookup(nn.Module):
         # Marginal entropy maximization to prevent collapse
         avg_probs = cluster_probs.mean(dim=(0, 2, 3))
         entropy = -(avg_probs * torch.log(avg_probs + 1e-8)).sum()
-        cluster_loss -= 0.5 * entropy
 
         # Cluster diversity regularization: penalize pairwise cosine similarity between centroids
         sim_matrix = torch.matmul(normed_clusters, normed_clusters.t())
         eye = torch.eye(self.n_classes, device=sim_matrix.device)
         diversity_loss = (sim_matrix * (1 - eye)).pow(2).sum() / (self.n_classes * (self.n_classes - 1) + 1e-8)
-        cluster_loss += 1.0 * diversity_loss
 
         if log_probs:
             return nn.functional.log_softmax(inner_products * alpha, dim=1)
@@ -502,6 +476,8 @@ class ContrastiveCorrelationLoss(nn.Module):
             fd = tensor_correlation(norm(f1), norm(f2))
 
             if self.cfg.pointwise:
+                # Pinned-reference variant (STEGO eb4d6b5): restores the global mean,
+                # unlike literal Paper A Eq(3), which only subtracts the row mean.
                 old_mean = fd.mean()
                 fd -= fd.mean([3, 4], keepdim=True)
                 fd = fd - fd.mean() + old_mean
@@ -555,32 +531,39 @@ class ContrastiveCorrelationLoss(nn.Module):
         neg_losses = []
         neg_cds = []
         
-        # Synchronize batch sizes (CombinedLoader might yield mismatched sizes at the end of an epoch)
-        min_batch = min(feats.shape[0], neg_feats.shape[0])
-        
-        feats_for_neg = feats[:min_batch]
-        code_for_neg = code[:min_batch]
-        coords2_neg = coords2[:min_batch]
-        
-        neg_feats_matched = neg_feats[:min_batch]
-        neg_code_matched = neg_code[:min_batch]
-        
-        # Ensure we don't try to take more samples than we have in the negative batch
-        num_neg = min(self.cfg.neg_samples, min_batch)
-        
+        # 1. IN-DOMAIN NEGATIVES: push Liver CT away from other Liver CTs
+        num_neg = self.cfg.neg_samples
         for i in range(num_neg):
-            # Roll the negative batch to get different negative images for each sample in the batch
-            rolled_neg_feats = torch.roll(neg_feats_matched, shifts=i, dims=0)
-            rolled_neg_code = torch.roll(neg_code_matched, shifts=i, dims=0)
-            
-            # Sample patches from the negative images using the same coords
-            feats_neg_sampled = sample(rolled_neg_feats, coords2_neg)
-            code_neg_sampled = sample(rolled_neg_code, coords2_neg)
-            
+            shift = torch.randint(1, feats.shape[0], ()).item() if feats.shape[0] > 1 else 0
+            rolled_feats = torch.roll(feats, shifts=shift, dims=0)
+            rolled_code = torch.roll(code, shifts=shift, dims=0)
+            feats_neg_sampled = sample(rolled_feats, coords2)
+            code_neg_sampled = sample(rolled_code, coords2)
             neg_inter_loss, neg_inter_cd = self.helper(
-                feats_for_neg, feats_neg_sampled, code_for_neg, code_neg_sampled, self.cfg.neg_inter_shift)
+                feats, feats_neg_sampled, code, code_neg_sampled, self.cfg.neg_inter_shift)
             neg_losses.append(neg_inter_loss)
             neg_cds.append(neg_inter_cd)
+            
+        # 2. CROSS-DOMAIN NEGATIVES: push Liver CT away from Lung CT (if provided)
+        if neg_feats is not orig_feats:
+            min_batch = min(feats.shape[0], neg_feats.shape[0])
+            feats_for_neg = feats[:min_batch]
+            code_for_neg = code[:min_batch]
+            coords2_neg = coords2[:min_batch]
+            neg_feats_matched = neg_feats[:min_batch]
+            neg_code_matched = neg_code[:min_batch]
+            num_cross_neg = min(self.cfg.neg_samples, min_batch)
+            for i in range(num_cross_neg):
+                shift = torch.randint(0, min_batch, ()).item()
+                rolled_neg_feats = torch.roll(neg_feats_matched, shifts=shift, dims=0)
+                rolled_neg_code = torch.roll(neg_code_matched, shifts=shift, dims=0)
+                feats_neg_sampled = sample(rolled_neg_feats, coords2_neg)
+                code_neg_sampled = sample(rolled_neg_code, coords2_neg)
+                cross_loss, cross_cd = self.helper(
+                    feats_for_neg, feats_neg_sampled, code_for_neg, code_neg_sampled, self.cfg.neg_inter_shift)
+                neg_losses.append(cross_loss)
+                neg_cds.append(cross_cd)
+
         neg_inter_loss = torch.cat(neg_losses, axis=0)
         neg_inter_cd = torch.cat(neg_cds, axis=0)
 

@@ -1,0 +1,16 @@
+[
+  {
+    "pid": 52596,
+    "before": "52596 T    /Library/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python train_segmentation.py",
+    "after": "52596 S    /Library/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python train_segmentation.py",
+    "gone": true,
+    "final_verification": "ps -p 52596,67971 returned no rows (exit1)"
+  },
+  {
+    "pid": 67971,
+    "before": "67971 T    caffeinate -i python3 -B train_segmentation.py pytorch_data_dir=/Users/navneetbavineni/STEGO/src/pytorch_data_dir experiment_name=chaos_v2_ct",
+    "after": "",
+    "gone": true,
+    "final_verification": "ps -p 52596,67971 returned no rows (exit1)"
+  }
+]

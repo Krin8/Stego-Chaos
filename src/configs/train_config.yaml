@@ -8,14 +8,16 @@ submitting_to_aml: False
 # Loader params
 num_workers: 0
 max_steps: 5000
+seed: 0
 batch_size: 16
 chaos_modality: "CT"       # or "CT" or "T1DUAL" or "T2SPIR"
 chaos_n_classes: 2         # use 2 if CT only, 5 if MR or all
 
 num_neighbors: 7
+knn_k: 30
+archive_existing_cache: False
 dataset_name: "chaos"
-use_preprocessed_data: False
-use_nns: True
+use_preprocessed_data: True
 
 # Used if dataset_name is "directory"
 dir_dataset_name: ~
@@ -28,14 +30,13 @@ res: 224
 loader_crop_type: "center"
 
 # Model Params
-extra_clusters: 0
+extra_clusters: 6
 use_true_labels: False
 use_recalibrator: False
 model_type: "vit_base"
 arch: "biomedclip"
-use_fit_model: True
-use_text_prompts: True
-text_align_weight: 0.05
+use_text_prompts: False
+text_align_weight: 0.0
 shallow_layer_n: 2          # extract the deepest 2 layers (blocks 11-12) for strongest semantic signal
 dino_feat_type: "feat"
 projection_type: "nonlinear"
@@ -43,26 +44,23 @@ projection_type: "nonlinear"
 dino_patch_size: 16
 granularity: 1
 continuous: True
-dim: 128
+dim: 70
 dropout: True
 zero_clamp: True
-spatial_weight: 5.0
-hungarian_weight: 2.0
+spatial_weight: 0
 
 lr: 1e-4
-backbone_lr: 5e-7
 pretrained_weights: ~
-use_salience: True
+use_salience: False
 stabalize: False
-stop_at_zero: True
 
 # Feature Contrastive params
 pointwise: True
-feature_samples: 25
+feature_samples: 11
 neg_samples: 20
-aug_alignment_weight: 0.5
+aug_alignment_weight: 0.0
 
-correspondence_weight: 0.5
+correspondence_weight: 1.0
 
 
 # IAROA vit small 1/31/22
@@ -73,11 +71,10 @@ neg_inter_shift: 0.46
 pos_inter_shift: 0.12
 pos_intra_shift: 0.18
 
-rec_weight: 0.2
-repulsion_weight: 0.0
+rec_weight: 0.0
 
 # CRF Params
-crf_weight: 0.05  # Increased for better boundary snapping
+crf_weight: 0.0
 alpha: .5
 beta: .1
 gamma: .05
@@ -87,12 +84,10 @@ shift: 0.00
 crf_samples: 2000
 color_space: "rgb"
 
-reset_probe_steps: 1500
 
 # Logging params
 n_images: 5
 scalar_log_freq: 10
-checkpoint_freq: 50
 val_freq: 50
 hist_freq: 100
 
@@ -103,3 +98,11 @@ hydra:
   output_subdir: ~
   #job_logging: "disabled"
   #hydra_logging: "disabled"
+
+# Label-free early stop: three consecutive validation checks; sanity checks excluded.
+collapse_early_stop: False
+collapse_cosine_threshold: 0.99
+collapse_std_threshold: 0.01
+
+# Reference is the existing DIAG frozen-feature probe; labels are evaluation-only by default.
+train_linear_probe: False

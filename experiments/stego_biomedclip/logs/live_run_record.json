@@ -1,0 +1,22 @@
+{
+  "suite_pid": 8482,
+  "initial_seed0_pid": 8484,
+  "exec_session": 56406,
+  "keep_awake_session": 66306,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "batches_each": 5000,
+  "alignment_weight": 0,
+  "config": "configs/locked.json",
+  "source_sealed": true,
+  "do_not_start_duplicate": true,
+  "pending": "Wait for sequential suite: train/fit/name/predict each seed; seal all predictions; evaluate; report. Inspect final PNG/PDF and metrics after completion. Do not open GT/reference scores before seal.",
+  "known_failure": "Seed0 crossed collapse diagnostic atbatch150; budget fixed5000, report without retuning.",
+  "authorized_old_processes_terminated": [
+    52596,
+    67971
+  ]
+}
