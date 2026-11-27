@@ -1,0 +1,269 @@
+Bootstrap command (read-only, before this directory existed):
+pwd
+rg --files -g AGENTS.md -g '!external_data/**' -g '!pytorch_data_dir/**' -g '!logs/**' -g '!checkpoints/**' -g '!audit/**' -g '!experiments/**' -g '!*.venv/**' -g '!venv/**'
+ls -ld audit/eagle_diag
+Result: project root confirmed; no AGENTS.md returned; audit/eagle_diag did not exist.
+File creation: apply_patch created this log and run_logged.py. Subsequent commands use run_logged.py and are appended here with UTC timestamps.
+
+2026-10-31T09:19:32.628807+00:00
+ls src_eagle; cat src_eagle/configs/ct_seed0_full.json; sed -n "1,260p" src_eagle/eval_segmentation.py; sed -n "1,240p" src_eagle/fit_clusters.py; sed -n "1,180p" audit/final_pipeline/README.md; ls audit/naming; ls audit/final_pipeline_n3
+
+2026-10-31T09:19:50.546134+00:00
+nl -ba src2/metrics.py; nl -ba src2/preprocessing.py | sed -n "1,230p"; nl -ba audit/naming/stage_b.py | sed -n "1,240p"; nl -ba audit/naming/common.py | sed -n "1,150p"; nl -ba src_eagle/backbone.py; nl -ba src_eagle/loss.py; nl -ba src_eagle/modules.py
+
+2026-10-31T09:20:02.834076+00:00
+nl -ba audit/final_pipeline/segment_ct.py | sed -n "1,210p"; nl -ba audit/scratch/forensics/common.py | sed -n "1,130p"; nl -ba src_eagle/train_segmentation.py | sed -n "1,260p"; nl -ba src_eagle/data.py | sed -n "1,200p"; nl -ba src_eagle/reference.py | sed -n "1,170p"; rg -n "70.83|77.96|inductive|seed" audit/naming/NAMING.md audit/final_pipeline/FINAL_PIPELINE.md | head -45; cat audit/improve/figure_selection.json
+
+2026-10-31T09:20:38.897304+00:00
+sed -n "1,95p" src_eagle/train_segmentation.py; sed -n "1,200p" src_eagle/utils.py; sed -n "1,160p" src2/utils.py; sed -n "1,190p" src2/data.py; rg -n "class CorrespondenceLoss|class newLocal|def forward|shift|shift_value|color|rgb|eigen" src_eagle/vendor/modules.py src_eagle/vendor/eigen_modules.py | head -100; ls -lh src_eagle/runs/ct_seed0_fit/ src_eagle/runs/ct_seed0_evaluation/
+
+2026-10-31T09:22:30.792843+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/controls.py
+
+2026-10-31T09:22:43.556644+00:00
+nl -ba src_eagle/vendor/modules.py | sed -n "245,360p"; nl -ba src_eagle/vendor/modules.py | sed -n "460,590p"; nl -ba src_eagle/vendor/eigen_modules.py | sed -n "145,295p"; sed -n "1,150p" src2/correspondence.py; sed -n "1,120p" src_eagle/runs/ct_seed0_fit/fit.json
+
+2026-10-31T09:23:21.650974+00:00
+ps -axo pid,ppid,etime,pcpu,command | rg "[c]ontrols.py|[d]ownload_amos.py|[s]rc_eagle.train"; ls -lh audit/eagle_diag; df -h .
+
+2026-10-31T09:23:31.316032+00:00
+lsof -p 89199 -Fn | rg "^n.*(STEGO|python|safetensors)" | tail -12; ls -lO audit/improve/scoring_masks_native.npy audit/naming/inductive_s0_grids.npy src_eagle/runs/ct_seed0_fit/train_codes.npy
+
+2026-10-31T09:23:57.509003+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/controls.py
+
+2026-10-31T09:24:16.775218+00:00
+sed -n "1,65p" src2/train_segmentation.py; sed -n "1,110p" src2/backbone.py; cat src_eagle/runs/ct_seed0_training/initial.json; cat src_eagle/runs/ct_seed0_training/complete.json; rg -n "def.*affinity|def.*pool|def.*sample|def.*cent" audit/stego_ideas/*.py audit/selectivity/*.py audit/scratch/selectivity/*.py 2>/dev/null | head -35
+
+2026-10-31T09:25:09.714486+00:00
+PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 audit/eagle_diag/h2_ablation.py
+
+2026-10-31T09:27:57.511234+00:00
+ls -lh audit/eagle_diag; ps -axo pid,ppid,etime,pcpu,command | rg "[h]2_ablation.py|[t]rain_segmentation|[d]ownload_amos.py"; tail -n 10 audit/eagle_diag/command_outputs.txt; rg --files audit/scratch/selectivity audit/stego_ideas | head -30
+
+2026-10-31T09:28:08.324682+00:00
+sed -n "1,210p" audit/scratch/selectivity/affinities.py; sed -n "1,150p" audit/scratch/selectivity/score.py; sed -n "1,150p" audit/stego_ideas/common.py; sed -n "1,90p" src2/clustering.py; sed -n "1,120p" src2/naming.py; tail -n 1 audit/eagle_diag/color1/train.jsonl
+
+2026-10-31T09:29:44.149133+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/feature_tests.py
+
+2026-10-31T09:30:22.586621+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+d=json.loads((p/"mapping_results.json").read_text())["results"]
+for name,r in d.items():
+ print(name)
+ for split in ("train","val"):
+  print(split,{k:round(v["patient_summary"]["pooled"]["liver_iou"]["mean"]*100,5) for k,v in r["scores"][split]["512"].items()})
+  print("cluster rank",r["rankings"][split]["512"]["clusters"])
+print("refined",json.loads((p/"inventory.json").read_text())["refinement_scores"]["512"]["patient_summary"])
+print("latest diagnostic",(p/"color1/train.jsonl").read_text().splitlines()[-1])
+PY
+
+2026-10-31T09:31:14.874192+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/figures_and_logs.py
+
+2026-10-31T09:33:10.207634+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/train_representations.py
+
+2026-10-31T09:33:14.257604+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+d=json.loads((p/"affinity_results.json").read_text())["results"]
+for name,r in d.items():
+ if name=="neighbors":print(name,r);continue
+ for pool,x in r.items():print(name,pool,"AUC",x["auc"],"AP",x["average_precision"],"base",x["base"],"dynamic",x["at_eagle_dynamic_shift"])
+s=json.loads((p/"spectral_results.json").read_text())["slices"]
+for x in s:print("spectral",{k:x[k] for k in ("index","color_min","color_mean","color_std","color_fraction_of_graph_mass","boundary_eigen_gap","subspace_min_cosine","perturbation_cue_ARI","cue_clusters_used")})
+print("load checks",(p/"feature_load_checks.json").read_text())
+PY
+
+2026-10-31T09:33:30.828420+00:00
+rg -n -A8 "def sample|def tensor_correlation|def norm" src_eagle/vendor/modules.py; sed -n "1,130p" audit/scratch/pairs/engine.py 2>/dev/null; sed -n "1,140p" audit/stego_ideas/score.py
+
+2026-10-31T09:34:29.087656+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/affinity_recheck.py
+
+2026-10-31T09:35:50.454165+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/mechanisms.py
+
+2026-10-31T09:36:12.256804+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+a=json.loads((p/"affinity_results.json").read_text())["results"]
+for name,r in a.items():
+ if name=="neighbors":continue
+ for pool,x in r.items():print(name,pool,"auc",round(x["auc"],6),"AP",round(x["average_precision"],6),"liver target share",round(x["at_eagle_dynamic_shift"]["liver_target_share"],6),"attraction",round(x["at_eagle_dynamic_shift"]["attraction"],6))
+print("ablation",(p/"color1/train.jsonl").read_text().splitlines()[-1])
+PY
+
+2026-10-31T09:36:49.021241+00:00
+cat audit/eagle_diag/gradient_results.json; cat audit/eagle_diag/spatial_template_results.json; sed -n "150,190p" src_eagle/vendor/modules.py; sed -n "1,150p" audit/eagle_diag/PROTOCOL.md
+
+2026-10-31T09:37:50.341722+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/actual_correspondence.py
+
+2026-10-31T09:38:27.643987+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+a=json.loads((p/"train_cue_purity.json").read_text())
+print("cue purity",a["mean_active_per_image"],sorted(a["rows"],key=lambda v:-v["precision"])[:5])
+print("gradients",(p/"gradient_results.json").read_text())
+print("latest",(p/"color1/train.jsonl").read_text().splitlines()[-1])
+PY
+
+2026-10-31T09:39:05.130663+00:00
+python3 - <<'PY'
+import numpy as np,json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+print((p/"actual_correspondence_results.json").read_text() if (p/"actual_correspondence_results.json").exists() else "actual forward running")
+a=np.load("audit/naming/body_patch_geometry.npy",mmap_mode="r",allow_pickle=False)
+print("body_geometry",a.shape,a.dtype)
+print("body first",a[0,:3])
+print("naming",json.loads(Path("src_eagle/runs/ct_seed0_fit/fit.json").read_text())["naming"])
+PY
+
+2026-10-31T09:40:10.205658+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/saved_artifact_checks.py
+
+2026-10-31T09:40:11.084951+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/eigen_figures.py
+
+2026-10-31T09:45:05.116972+00:00
+ps -axo pid,ppid,state,etime,command | rg "h2_ablation|actual_correspondence|h2_readout|train_segmentation|download_amos"
+
+2026-10-31T09:45:21.699115+00:00
+cat audit/eagle_diag/actual_correspondence_results.json audit/eagle_diag/PROTOCOL.md audit/eagle_diag/EXECUTION_NOTES.md
+
+2026-10-31T09:45:30.695328+00:00
+sed -n "1,240p" audit/eagle_diag/inventory.json; sed -n "1,200p" audit/eagle_diag/log_analysis.json; sed -n "1,200p" audit/eagle_diag/common.py; sed -n "1,160p" audit/eagle_diag/train_representations.json
+
+2026-10-31T09:45:42.810716+00:00
+nl -ba src_eagle/loss.py | head -180; nl -ba src_eagle/modules.py | head -150; nl -ba src_eagle/backbone.py | head -100; nl -ba src_eagle/vendor/modules.py | sed -n "250,365p"
+
+2026-10-31T09:46:02.108644+00:00
+sed -n "1,100p" audit/eagle_diag/control_results.json; sed -n "1,100p" audit/eagle_diag/mapping_results.json; sed -n "1,90p" audit/eagle_diag/spectral_results.json; sed -n "1,130p" audit/eagle_diag/h2_readout.py; rg -n "def |guided|threshold|normalize|optimizer|Adam" src_eagle/train_segmentation.py src_eagle/eval_segmentation.py src_eagle/fit_clusters.py src2/preprocessing.py src2/backbone.py src2/postprocessing.py
+
+2026-10-31T09:46:18.129704+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+for fn in ["control_results.json","mapping_results.json","gradient_results.json","feature_load_checks.json","train_cue_purity.json","saved_artifact_verification.json","log_analysis.json"]:
+ d=json.loads((p/fn).read_text());print(fn, list(d))
+ if fn=="mapping_results.json":
+  for k,v in d["results"].items():
+   print(k,list(v)); print("scores",list(v.get("scores",{})));print("valkeys",list(v.get("validation_mapping",{})))
+ elif fn not in ("control_results.json","log_analysis.json"):print(str(d)[:5000])
+ if fn=="log_analysis.json": print({k:v for k,v in d.items() if k!="intervals"});print(d["intervals"][-1])
+PY
+
+2026-10-31T09:46:53.530471+00:00
+sed -n "1,230p" audit/eagle_diag/h2_ablation.py; sed -n "1,210p" audit/eagle_diag/train_representations.py; nl -ba src_eagle/data.py | head -130; nl -ba src_eagle/eval_segmentation.py | head -90; nl -ba src_eagle/fit_clusters.py | head -75
+
+2026-10-31T09:47:07.687506+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag")
+m=json.loads((p/"mapping_results.json").read_text())
+for name,d in m["results"].items():
+ print(name,"settings",d["settings"])
+ for split in ("train","val"):
+  print(split,list(d["scores"][split]),"rank",list(d["rankings"][split]));print("scoreskeys",{k:list(v)[:5] for k,v in d["scores"][split].items()})
+a=json.loads((p/"affinity_results.json").read_text());print("affinity",str(a)[:2700])
+c=json.loads((p/"control_results.json").read_text());print("eagle control",str(c["eagle_through_reference"])[:600])
+PY
+
+2026-10-31T09:50:57.904811+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py
+
+2026-10-31T09:51:21.357955+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py
+
+2026-10-31T09:51:38.172412+00:00
+sed -n "1,190p" audit/eagle_diag/DIAGNOSIS.md; sed -n "1,130p" audit/eagle_diag/figures_and_logs.py; sed -n "1,110p" audit/eagle_diag/controls.py
+
+2026-10-31T09:51:59.110052+00:00
+rg -n "patch_labels|mask|liver_patch|same_patient|def lab|def stats" audit/eagle_diag/feature_tests.py; cat src_eagle/runs/ct_seed0_training/neighbors.json | head -20; nl -ba src2/preprocessing.py | sed -n "38,85p"; tail -3 audit/eagle_diag/color1/train.jsonl
+
+2026-10-31T09:52:29.628506+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/neighbors_full.py
+
+2026-10-31T10:02:16.310676+00:00
+ls audit/eagle_diag/color0 audit/eagle_diag/color1; tail -1 audit/eagle_diag/color0/train.jsonl; ps -axo pid,ppid,state,etime,command | rg "h2_ablation|train_segmentation|download_amos"
+
+2026-10-31T10:02:58.737532+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py
+
+2026-10-31T10:03:21.092303+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag");r=Path.cwd();seen={};reads=set()
+for f in p.glob("*_provenance.json"):
+ d=json.loads(f.read_text());seen.update(d.get("inputs",{}));reads.update(d.get("project_files_opened",[]))
+print("Explicit input records",len(seen),"project read paths",len(reads))
+print("Outside-output read bytes",sum((r/x).stat().st_size for x in reads if not x.startswith("audit/eagle_diag/") and (r/x).is_file()))
+print("Largest outside-output reads",sorted(((r/x).stat().st_size,x) for x in reads if not x.startswith("audit/eagle_diag/") and (r/x).is_file())[-8:])
+print("Control 300 complete",(p/"color1/complete.json").exists())
+print("Color0 latest",json.loads((p/"color0/train.jsonl").read_text().splitlines()[-1])["batch"])
+PY
+
+2026-10-31T10:04:00.286332+00:00
+nl -ba src2/naming.py | head -130; sed -n "1,80p" audit/eagle_diag/feature_plan.json; tail -1 audit/eagle_diag/color0/train.jsonl
+
+2026-10-31T10:04:49.927310+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py
+
+2026-10-31T10:05:34.303138+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/check_replay.py
+
+2026-10-31T10:07:17.163767+00:00
+sed -n "1,230p" audit/eagle_diag/actual_correspondence.py; sed -n "1,90p" src_eagle/train_segmentation.py; sed -n "1,120p" src_eagle/reference.py
+
+2026-10-31T10:07:51.923751+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/actual_correspondence_trainmode.py
+
+2026-10-31T10:09:54.500503+00:00
+sed -n "1,180p" audit/eagle_diag/mechanisms.py
+
+2026-10-31T10:10:29.966929+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/cue_per_image.py
+
+2026-10-31T10:12:39.619323+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py; python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_diag/actual_correspondence_trainmode_results.json")
+d=json.loads(p.read_text())
+for term,r in d["results"].items():
+ print(term,"attraction",r["attraction"],"liver_target_share",r["attracted"]["liver_target_share"],"AUC",r["auc"],"shift",r["mean_shift"])
+PY
+
+2026-10-31T10:15:05.741233+00:00
+sed -n "62,83p" audit/eagle_diag/feature_tests.py; rg -n "label|mask" audit/eagle_diag/*_provenance.json | head -25; tail -1 audit/eagle_diag/color0/train.jsonl
+
+2026-10-31T10:20:04.035004+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/h2_readout.py
+
+2026-10-31T10:21:18.871885+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/build_report.py
+
+2026-10-31T10:22:09.732193+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/verify_report.py; ps -axo pid,ppid,state,etime,command | rg "h2_ablation|h2_readout|train_segmentation"
+
+2026-10-31T10:22:24.305161+00:00
+python3 audit/eagle_diag/finalize.py
+
+2026-10-31T10:22:24.327260+00:00
+PYTHONDONTWRITEBYTECODE=1 python3 audit/eagle_diag/seal.py

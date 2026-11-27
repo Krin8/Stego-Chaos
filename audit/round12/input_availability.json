@@ -1,0 +1,157 @@
+{
+  "paths": {
+    "round7/FINAL_MANIFEST.json": "online-only",
+    "round7/CT_448/k8_s0/centers.npy": "online-only",
+    "round7/CT_448/k8_s0/fit.json": "online-only",
+    "round5/phaseB/V12_features.npy": "online-only",
+    "round5/round5_manifest.json": "online-only",
+    "round9/STAGE_A_SEAL_AMENDED.json": "online-only",
+    "round9/AMENDED_FOLDS.json": "online-only",
+    "round11/v31_amended.py": "resident",
+    "naming/inductive_s0_naming.json": "resident",
+    "final_pipeline_n3/inductive_seed0_centers.npy": "resident",
+    "improve/B2_448_features.npy": "resident",
+    "round5/phaseB/mri/T1DUAL/original/V12_features.npy": "online-only",
+    "round6_mri/T1DUAL/records.json": "online-only",
+    "round5/phaseB/mri/T2SPIR/repaired/V12_features.npy": "online-only",
+    "round6_mri/T2SPIR/records.json": "online-only",
+    "round9/amended/CT_448/index.json": "online-only",
+    "round9/amended/CT_448/ensemble_probabilities.npy": "online-only",
+    "round9/amended/CT_448/records.json": "online-only",
+    "round9/amended/CT_448/ensemble_text.npy": "online-only",
+    "round9/amended/T1DUAL_448/index.json": "online-only",
+    "round9/amended/T1DUAL_448/ensemble_probabilities.npy": "online-only",
+    "round9/amended/T1DUAL_448/records.json": "online-only",
+    "round9/amended/T1DUAL_448/ensemble_text.npy": "online-only",
+    "round9/amended/T2SPIR_448/index.json": "online-only",
+    "round9/amended/T2SPIR_448/ensemble_probabilities.npy": "online-only",
+    "round9/amended/T2SPIR_448/records.json": "online-only",
+    "round9/amended/T2SPIR_448/ensemble_text.npy": "online-only"
+  },
+  "image_sources": [
+    {
+      "split": "train",
+      "image": "resident",
+      "dicom": "online-only",
+      "count": 1209
+    },
+    {
+      "split": "train",
+      "image": "resident",
+      "dicom": "resident",
+      "count": 660
+    },
+    {
+      "split": "val",
+      "image": "online-only",
+      "dicom": "online-only",
+      "count": 14
+    },
+    {
+      "split": "val",
+      "image": "resident",
+      "dicom": "online-only",
+      "count": 458
+    }
+  ],
+  "unavailable_image_and_dicom": [
+    {
+      "sample_id": "CT/5/1.3.6.1.4.1.9590.100.1.2.280621948011537737001462982561708730043",
+      "patient": "5",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_5_0076.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/5/DICOM_anon/i0075,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/5/1.3.6.1.4.1.9590.100.1.2.289845589112931784514225317611056203220",
+      "patient": "5",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_5_0025.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/5/DICOM_anon/i0024,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/6/1.3.6.1.4.1.9590.100.1.2.163074126811283425020693313560527135029",
+      "patient": "6",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_6_0029.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/6/DICOM_anon/i0028,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.398351269312060912808130743382011879790",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0096.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0095,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.91305115311677718524513465973184842995",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0088.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0087,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.133495791112075164042522937763987480340",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0045.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0044,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.54210602310896252139975963050854793134",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0036.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0035,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.378948433712205601417984152523239624450",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0031.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0030,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/8/1.3.6.1.4.1.9590.100.1.2.34487169912559963616775530390203875442",
+      "patient": "8",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_8_0012.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/8/DICOM_anon/i0011,0000b.dcm"
+    },
+    {
+      "sample_id": "CT/30/1.3.6.1.4.1.9590.100.1.2.6918945110389872934940233183400747069",
+      "patient": "30",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_30_0198.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/30/DICOM_anon/IMG-0002-00198.dcm"
+    },
+    {
+      "sample_id": "CT/30/1.3.6.1.4.1.9590.100.1.2.71594313511016662227904780111038776580",
+      "patient": "30",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_30_0168.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/30/DICOM_anon/IMG-0002-00168.dcm"
+    },
+    {
+      "sample_id": "CT/30/1.3.6.1.4.1.9590.100.1.2.242133263812689864431994574193203909144",
+      "patient": "30",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_30_0135.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/30/DICOM_anon/IMG-0002-00135.dcm"
+    },
+    {
+      "sample_id": "CT/30/1.3.6.1.4.1.9590.100.1.2.272524137512176944230039848121866251307",
+      "patient": "30",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_30_0082.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/30/DICOM_anon/IMG-0002-00082.dcm"
+    },
+    {
+      "sample_id": "CT/30/1.3.6.1.4.1.9590.100.1.2.208597153113149906839967333692315930482",
+      "patient": "30",
+      "split": "val",
+      "image": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/val/images/CT_30_0062.png",
+      "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/30/DICOM_anon/IMG-0002-00062.dcm"
+    }
+  ]
+}

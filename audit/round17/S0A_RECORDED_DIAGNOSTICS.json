@@ -1,0 +1,480 @@
+{
+  "status": "complete",
+  "producer": "Round16 select_sampled.py; copied without recomputation",
+  "rows": [
+    {
+      "fold": 0,
+      "K": 8,
+      "N1": 3,
+      "N2": 5,
+      "best_single_cluster": 6,
+      "best_single_iou": 0.0620370797251221,
+      "best_subset": [
+        6
+      ],
+      "best_subset_iou": 0.0620370797251221,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.017895262224896496,
+        0.0017917633310201384,
+        0.001220578794848028,
+        3.574972252316834e-05,
+        1.5176531256174438e-05,
+        0.00012084296683105806,
+        0.0620370797251221,
+        0.002555908252678291
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 992
+    },
+    {
+      "fold": 0,
+      "K": 12,
+      "N1": 1,
+      "N2": 5,
+      "best_single_cluster": 1,
+      "best_single_iou": 0.06095502006046505,
+      "best_subset": [
+        1,
+        6
+      ],
+      "best_subset_iou": 0.06251148054851699,
+      "equals_N1": true,
+      "equals_N2": false,
+      "neither": false,
+      "per_cluster_patient_mean_iou": [
+        0.0037688969734787203,
+        0.06095502006046505,
+        0.0034083646044221773,
+        3.47455767139784e-05,
+        2.1497181997101567e-05,
+        4.331373385465054e-05,
+        0.05052198306482769,
+        0.01710300187307962,
+        0.00035017469087739606,
+        0.0005449058015014561,
+        0.0,
+        0.00039156720780831185
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 992
+    },
+    {
+      "fold": 0,
+      "K": 16,
+      "N1": 9,
+      "N2": 0,
+      "best_single_cluster": 5,
+      "best_single_iou": 0.056491401104273586,
+      "best_subset": [
+        5
+      ],
+      "best_subset_iou": 0.05649140110427355,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        4.985318004727304e-05,
+        0.002629098866063532,
+        0.0003127379817520908,
+        0.0006571166757755984,
+        0.0,
+        0.056491401104273586,
+        8.044402546037632e-06,
+        0.00042701078183434387,
+        0.0,
+        0.0002766820924331326,
+        2.6063158187455337e-05,
+        0.0044765318816253254,
+        0.03380993532371033,
+        0.010143416686756909,
+        0.01745626527957802,
+        0.001583434736677606
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 992
+    },
+    {
+      "fold": 1,
+      "K": 8,
+      "N1": 1,
+      "N2": 0,
+      "best_single_cluster": 3,
+      "best_single_iou": 0.06449770712981272,
+      "best_subset": [
+        3
+      ],
+      "best_subset_iou": 0.06449770712981275,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.00013401239984678966,
+        0.015850143108110327,
+        4.231045059022151e-05,
+        0.06449770712981272,
+        2.1222830911521836e-05,
+        0.00186104231331448,
+        0.0019127033610397198,
+        0.0012638176899702471
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1034
+    },
+    {
+      "fold": 1,
+      "K": 12,
+      "N1": 7,
+      "N2": 6,
+      "best_single_cluster": 8,
+      "best_single_iou": 0.06410131180107202,
+      "best_subset": [
+        8
+      ],
+      "best_subset_iou": 0.06410131180107201,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.0035029407858441215,
+        0.0,
+        0.00041402984327396753,
+        0.0009161446650080275,
+        3.371844514080618e-05,
+        5.1565592140123594e-05,
+        7.857898004041928e-05,
+        3.886624245112732e-05,
+        0.06410131180107202,
+        0.014883562645822666,
+        0.01864672718523475,
+        0.002453611607692609
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1034
+    },
+    {
+      "fold": 1,
+      "K": 16,
+      "N1": 3,
+      "N2": 3,
+      "best_single_cluster": 8,
+      "best_single_iou": 0.05331897043352185,
+      "best_subset": [
+        3,
+        8
+      ],
+      "best_subset_iou": 0.057655707943902804,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.0011085267405944723,
+        4.1021483378547596e-05,
+        2.7506068934037627e-05,
+        0.051374153603011306,
+        0.0023389007896687506,
+        2.9529366822503594e-05,
+        0.00040989633604318973,
+        1.5164426692691257e-05,
+        0.05331897043352185,
+        0.0005616811523055138,
+        0.00022614023660991016,
+        0.003257778714723521,
+        0.0,
+        0.008925621585804901,
+        0.011323401562425204,
+        0.00041737429335095006
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1034
+    },
+    {
+      "fold": 2,
+      "K": 8,
+      "N1": 0,
+      "N2": 4,
+      "best_single_cluster": 7,
+      "best_single_iou": 0.06386848334510375,
+      "best_subset": [
+        7
+      ],
+      "best_subset_iou": 0.06386848334510375,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        4.6355395157533254e-05,
+        0.017700710887174047,
+        1.701175178080646e-05,
+        0.0016247075646392219,
+        9.676772357801989e-05,
+        0.0023905511171776004,
+        0.0012711240770749942,
+        0.06386848334510375
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1018
+    },
+    {
+      "fold": 2,
+      "K": 12,
+      "N1": 6,
+      "N2": 1,
+      "best_single_cluster": 4,
+      "best_single_iou": 0.06558599318956114,
+      "best_subset": [
+        4
+      ],
+      "best_subset_iou": 0.06558599318956114,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.0004046073138336561,
+        8.413082940786647e-05,
+        0.019464948509581883,
+        0.0,
+        0.06558599318956114,
+        2.6383497645646528e-05,
+        4.172231172982955e-05,
+        0.0053897353147060205,
+        0.0005365808813762479,
+        0.00035774162502678013,
+        0.0155093965696272,
+        0.0027933660226876884
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1018
+    },
+    {
+      "fold": 2,
+      "K": 16,
+      "N1": 10,
+      "N2": 11,
+      "best_single_cluster": 10,
+      "best_single_iou": 0.06535047096957192,
+      "best_subset": [
+        2,
+        10
+      ],
+      "best_subset_iou": 0.06549558174326554,
+      "equals_N1": true,
+      "equals_N2": false,
+      "neither": false,
+      "per_cluster_patient_mean_iou": [
+        0.0016834840009319898,
+        0.00029578631976440547,
+        0.051590573705456104,
+        3.891766439286262e-05,
+        0.0006037888478924693,
+        1.0509185035064769e-05,
+        0.0003199249787017108,
+        1.305234453204812e-06,
+        0.015243402608986524,
+        0.0003869917953245066,
+        0.06535047096957192,
+        4.847808446387582e-05,
+        0.0023168182263802297,
+        0.0,
+        0.0035529050650706033,
+        0.0047526253957111885
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1018
+    },
+    {
+      "fold": 3,
+      "K": 8,
+      "N1": 0,
+      "N2": 5,
+      "best_single_cluster": 3,
+      "best_single_iou": 0.06859194412314525,
+      "best_subset": [
+        3
+      ],
+      "best_subset_iou": 0.06859194412314525,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        3.488651110150855e-05,
+        0.00745700843389237,
+        0.0006978797670625584,
+        0.06859194412314525,
+        0.004987314826639801,
+        0.00011103821425520943,
+        6.680261847421108e-06,
+        0.0006619701025880497
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1017
+    },
+    {
+      "fold": 3,
+      "K": 12,
+      "N1": 5,
+      "N2": 0,
+      "best_single_cluster": 6,
+      "best_single_iou": 0.06009559831794997,
+      "best_subset": [
+        6
+      ],
+      "best_subset_iou": 0.06009559831794997,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        3.000415631973653e-05,
+        2.7358139239459014e-05,
+        4.2396498950125227e-05,
+        0.0040837764913898645,
+        0.0006304130895992467,
+        3.145878911687001e-05,
+        0.06009559831794997,
+        0.002466017955895981,
+        0.016801474910407586,
+        0.0004505982758217255,
+        0.018782411187132763,
+        0.0
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1017
+    },
+    {
+      "fold": 3,
+      "K": 16,
+      "N1": 10,
+      "N2": 11,
+      "best_single_cluster": 10,
+      "best_single_iou": 0.054611712564708696,
+      "best_subset": [
+        4,
+        10
+      ],
+      "best_subset_iou": 0.05873062093157803,
+      "equals_N1": true,
+      "equals_N2": false,
+      "neither": false,
+      "per_cluster_patient_mean_iou": [
+        2.4244478011140717e-05,
+        0.0003109334860719513,
+        0.010228700631772523,
+        0.0005528095454816078,
+        0.05114512056876645,
+        1.3421324246336453e-05,
+        0.0027086460072578843,
+        0.0005816629264585286,
+        0.0004935974628334078,
+        0.0038408517205355914,
+        0.054611712564708696,
+        1.993334639659878e-05,
+        0.0012053082742198636,
+        2.6423937053248578e-05,
+        0.008782591004092451,
+        0.0
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1017
+    },
+    {
+      "fold": 4,
+      "K": 8,
+      "N1": 5,
+      "N2": 7,
+      "best_single_cluster": 3,
+      "best_single_iou": 0.06228865046368899,
+      "best_subset": [
+        3
+      ],
+      "best_subset_iou": 0.062288650463689026,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        1.4855780714927667e-05,
+        0.0019108606827486516,
+        0.0011988475434507712,
+        0.06228865046368899,
+        0.01664748717555471,
+        3.6461948220902664e-05,
+        0.0016259170780416887,
+        9.92225201351608e-05
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1023
+    },
+    {
+      "fold": 4,
+      "K": 12,
+      "N1": 6,
+      "N2": 3,
+      "best_single_cluster": 5,
+      "best_single_iou": 0.06404947681844146,
+      "best_subset": [
+        5
+      ],
+      "best_subset_iou": 0.06404947681844143,
+      "equals_N1": false,
+      "equals_N2": false,
+      "neither": true,
+      "per_cluster_patient_mean_iou": [
+        0.004528590172435063,
+        0.0028406667784413035,
+        0.00044044371731490186,
+        8.256889798108649e-05,
+        1.9029627375173337e-05,
+        0.06404947681844146,
+        3.34305380563594e-05,
+        0.00047600339722983064,
+        0.0004022740137528016,
+        0.01747036893310627,
+        0.0,
+        0.014604862490935965
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1023
+    },
+    {
+      "fold": 4,
+      "K": 16,
+      "N1": 13,
+      "N2": 13,
+      "best_single_cluster": 13,
+      "best_single_iou": 0.05701931311201762,
+      "best_subset": [
+        3,
+        13
+      ],
+      "best_subset_iou": 0.059456889200237714,
+      "equals_N1": true,
+      "equals_N2": true,
+      "neither": false,
+      "per_cluster_patient_mean_iou": [
+        3.56216331474327e-05,
+        0.007540734096954488,
+        0.00038039338573555225,
+        0.050011852582594954,
+        4.544691770454518e-06,
+        1.317243536129328e-05,
+        0.0032567422870503817,
+        0.0005081906722777863,
+        0.01007429409625739,
+        0.0,
+        0.0024922998632553504,
+        0.0010375423172477574,
+        0.00033350878090049134,
+        0.05701931311201762,
+        2.7069739163812502e-05,
+        0.000307299452566142
+      ],
+      "scope": "outer-training every-third slices; native nearest inverse crop; patient-mean pooled IoU; labels diagnostic only",
+      "spleen_bearing_sampled_slices": 1023
+    }
+  ],
+  "missing_sources": [
+    "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageB_v2/selections/fold_2.json"
+  ],
+  "labels_opened": 0
+}

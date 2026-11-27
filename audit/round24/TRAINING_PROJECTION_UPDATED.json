@@ -1,0 +1,62 @@
+{
+  "status": "STOPPED at declared 12-hour projection gate; timing-only partial checkpoints retained",
+  "timing_basis": "MPS timings from actual 20-update W/R timing units and repeated batch-16 image-only inference; historical K8 1M-patch first-fit time used as a lower bound for each K-means fit",
+  "training": {
+    "W_seconds_per_update": 2.0971159145992715,
+    "R_seconds_per_update": 2.1158981874992606,
+    "configured_updates_per_arm_fold": 1000,
+    "folds": 5,
+    "arms": 2,
+    "configured_total_hours": 5.85140847513685,
+    "updates_completed_timing_only": {
+      "W_fold0": 20,
+      "R_fold0": 20
+    }
+  },
+  "snapshot_inference": {
+    "every_third_slice_rows": 6768,
+    "folds": 5,
+    "nonzero_snapshots_per_fold_arm": 5,
+    "arms": 2,
+    "total_image_forwards": 338400,
+    "seconds_per_image": {
+      "W": 0.04961998178168869,
+      "R": 0.05106823698497465
+    },
+    "projected_hours": 4.732346282033177
+  },
+  "selected_all_slice_inference": {
+    "all_slice_rows": 20186,
+    "arms": 2,
+    "total_image_forwards": 40372,
+    "seconds_per_image": {
+      "W": 0.04961998178168869,
+      "R": 0.05106823698497465
+    },
+    "projected_hours": 0.5645812177844073
+  },
+  "kmeans": {
+    "K": [
+      16,
+      32,
+      48
+    ],
+    "nonzero_snapshot_fits": 150,
+    "head_off_reference_fits": 15,
+    "estimated_fit_count": 165,
+    "historical_lower_bound_seconds_each": 26.533305666060187,
+    "projected_lower_bound_hours": 1.2161098430277586,
+    "caveat": "Historical timing is K=8; K=16/32/48 may take longer."
+  },
+  "minimum_subtotal_hours": 12.364445817982194,
+  "hard_limit_hours": 12.0,
+  "exceeds_by_hours": 0.3644458179821939,
+  "excluded_unmeasured_work": [
+    "N1 crop extraction/text-tower scoring",
+    "N2/N3 and N-dense naming",
+    "cluster assignment and F1/B1 rendering",
+    "input preprocessing/I/O for other folds",
+    "serialization, hashing and retry overhead"
+  ],
+  "conclusion": "Even this measured-plus-historical lower-bound subtotal exceeds 12 hours; full task would exceed the declared cap by more. Stop before additional training."
+}

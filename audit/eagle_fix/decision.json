@@ -1,0 +1,41 @@
+{
+  "threshold_iou_percent": 68.6012614654535,
+  "auc_threshold": 0.95,
+  "control": {
+    "iou": 66.55617303725163,
+    "auc": 0.9059319473028433
+  },
+  "points": {
+    "color": {
+      "seed0": {
+        "iou": 68.10583285997305,
+        "auc": 0.91193082308278
+      },
+      "replicated": true,
+      "seed1": {
+        "iou": 67.65430945915517,
+        "auc": 0.9027711637503845
+      }
+    },
+    "negative": {
+      "seed0": {
+        "iou": 24.370874068352784,
+        "auc": 0.8741609724555628
+      },
+      "replicated": false
+    }
+  },
+  "combined_eligible": false,
+  "passing": [],
+  "selected": null,
+  "selected_seed": null,
+  "selected_batch": null,
+  "outcome": "FAILURE: no corrected configuration passed the pre-declared replicated train gate; validation remains closed",
+  "validation_labels_opened": 0,
+  "run_names": [
+    "control_seed0",
+    "color_seed0_retry1",
+    "negative_seed0",
+    "color_seed1"
+  ]
+}

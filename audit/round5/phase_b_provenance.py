@@ -1,0 +1,5 @@
+from common import *
+import importlib.metadata
+R=guard();files=['src/modules.py','src/chaos_preprocessing.py','src/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/open_clip_config.json','audit/final_pipeline_n3/segment_ct.py','audit/naming/stage_a.py','audit/naming/image_records.json','audit/naming/body_patch_geometry.npy','audit/naming/patch_centres_xy.npy','audit/naming/text_embeddings.npy','audit/naming/crop_keys.json','audit/naming/crop_embeddings.npy'];data={str(p):sha(ROOT/p) for p in files};timm=Path(importlib.util.find_spec('timm').origin).parent/'models/vision_transformer.py';data[str(timm)]=sha(timm)
+dump(OUT/'phaseB/source_provenance.json',dict(timestamp=now(),files=data,packages={k:importlib.metadata.version(k) for k in ['torch','timm','open_clip_torch','numpy','scipy','scikit-learn']},labels_read=False,reads=R,note='Supplemental dependency hashes before scoring; no prior manifest modified. Source-file metadata independently compared against initial inventory.'))
+print('Source provenance saved')

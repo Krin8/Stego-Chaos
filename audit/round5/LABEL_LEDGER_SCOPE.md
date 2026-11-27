@@ -1,0 +1,7 @@
+# File-access scope qualifications
+
+A2 and Phase B CT scoring memory-map the existing `audit/improve/scoring_masks_224.npy` and `scoring_masks_native.npy`. These files contain all2341 CT slices. The A2 scorers access only the472 validation indices. The Phase B LOPO scorer accesses only the16 training patients' held-out indices; the conditional confirmation scorer accesses only validation5/6/8/30. These are file-level accesses to mixed-cohort arrays, not claims that the files themselves contain only the scored patients.
+
+A7/A8 load `audit/mri/phase0_label_records.json` to obtain image-to-mask associations. That metadata file contains both MRI sequences' mask paths and pre-existing pixel counts. The one-record schema preview, after the image-only seal/inspection, displayed a T1DUAL metadata record; no T1 PNG mask was opened for the round5 A7/A8 computation and no value from that record informed a rule. The diagnostic computation opened492 T2SPIR PNG masks only. Exact paths/timestamps are in mri_label_ledger.json; cached metadata exposure is explicitly disclosed rather than called image-only.
+
+The first failed A2 scorer did not serialize its audit-hook reads; its known accesses and timestamp limitation are in control/failed_scoring_ledger_note.json. Successful replays3/4 have complete saved read ledgers. No exception influenced a hyperparameter, layer, naming rule or post-processing rule.

@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-10-11T10:04:22.768387+00:00",
+  "checks": [
+    {
+      "manifest": "/Users/navneetbavineni/STEGO/audit/mri/stageA_manifest.json",
+      "sha256": "56ec1aa8e4dc59cddf7b66ad72795d2d1302fc24dc023ca691a9ac0fa5f07059",
+      "verified_files": 263,
+      "mismatches": []
+    },
+    {
+      "manifest": "/Users/navneetbavineni/STEGO/audit/mri/round2/stageA_manifest.json",
+      "sha256": "6023c469ff9232d61d48b58c4df95f5b046aca806a90f2e5be77ad3cdb3d26d4",
+      "verified_files": 222,
+      "mismatches": []
+    },
+    {
+      "sequence": "T1DUAL",
+      "stageA_forbidden_reads": [],
+      "stageA_read_count": 579
+    },
+    {
+      "sequence": "T2SPIR",
+      "stageA_forbidden_reads": [],
+      "stageA_read_count": 567
+    }
+  ],
+  "score_rows": 600,
+  "per_patient_counts_verified": true,
+  "empty_abstentions_verified": true,
+  "full_frame_retention_verified": true,
+  "cluster_diagnostic_rows": 1440
+}

@@ -1,0 +1,13 @@
+Round 24 seed-0 execution under DECLARED_ADDENDUM_3 (24-hour cap). All runs use local scratch ~/stego_scratch/round24; labels remain closed.
+Completed units (from batch-zero initialization, trainer hash 3b7297e961a9013d8d3a96b3986dc4c44dd240c51c6dc445e8ab5b27147da9c2):
+python3 -u audit/round24/run_snapshots.py --arm W --fold 0 --seed 0
+python3 -u audit/round24/run_snapshots.py --arm R --fold 0 --seed 0
+Remaining units (logging-isolated trainer hash 63d637e557cf95562054c8985d6fd03edd0f298c815cfbb2c1c7e462e3a8c415):
+W/R arms, folds 1-4, seed 0, 1000 updates, snapshots 0/100/200/300/500/1000; one unit runs at a time.
+{
+  "seal": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round24/RUN24_TRAINING_SEAL.json",
+  "sha256": "79cd8fc66aa18992adcd540dc006e2c6e9af61ff41bde4aa6f139a8807e39f3d",
+  "snapshots": 60,
+  "labels_opened": 0,
+  "scratch_free_GiB": 45.7763671875
+}

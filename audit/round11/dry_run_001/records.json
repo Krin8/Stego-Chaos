@@ -1,0 +1,830 @@
+[
+  {
+    "kind": "nifti",
+    "sequence": "CT",
+    "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/CT_patient1_three_slices.nii.gz",
+    "sha256": "cfce1d09fe61c020cb992e0f5aa1cca954e6ec92d35fdecfdd8ca5524c0a38b0",
+    "documentation": {
+      "sequence": "CT",
+      "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+      "intensity_units": "HU"
+    },
+    "orientation": {
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "flip": [
+        false,
+        false,
+        false
+      ],
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "affine_ras": [
+        [
+          -0.6876710057258606,
+          0.0,
+          0.0,
+          167.78590393066406
+        ],
+        [
+          0.0,
+          -0.6876710057258606,
+          0.0,
+          176.04379272460938
+        ],
+        [
+          0.0,
+          0.0,
+          1.5,
+          -159.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_lps": [
+        [
+          0.6876710057258606,
+          0.0,
+          0.0,
+          -167.78590393066406
+        ],
+        [
+          0.0,
+          0.6876710057258606,
+          0.0,
+          -176.04379272460938
+        ],
+        [
+          0.0,
+          0.0,
+          1.5,
+          -159.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_index_to_native": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_affine_lps": [
+        [
+          0.0,
+          0.0,
+          0.6876710057258606,
+          -167.78590393066406
+        ],
+        [
+          0.0,
+          0.6876710057258606,
+          0.0,
+          -176.04379272460938
+        ],
+        [
+          1.5,
+          0.0,
+          0.0,
+          -159.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spacing": [
+        0.6876710057258606,
+        0.6876710057258606,
+        1.5
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          -30,
+          -4,
+          515
+        ],
+        "shape": [
+          512,
+          512
+        ],
+        "flags": {
+          "empty_body": false,
+          "constant": false
+        }
+      },
+      {
+        "box": [
+          -30,
+          -4,
+          515
+        ],
+        "shape": [
+          512,
+          512
+        ],
+        "flags": {
+          "empty_body": false,
+          "constant": false
+        }
+      },
+      {
+        "box": [
+          -30,
+          -4,
+          515
+        ],
+        "shape": [
+          512,
+          512
+        ],
+        "flags": {
+          "empty_body": false,
+          "constant": false
+        }
+      }
+    ],
+    "outputs": {
+      "base": "000_base_native.npy",
+      "shift": "000_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  },
+  {
+    "kind": "dicom",
+    "sequence": "CT",
+    "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/1/DICOM_anon/i0049,0000b.dcm",
+    "sha256": "4eead02084a2d63963dded79567dde3ffb01b59db985a89a48a20f88de75e0d8",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          -30,
+          -4,
+          515
+        ],
+        "shape": [
+          512,
+          512
+        ],
+        "flags": {
+          "empty_body": false,
+          "constant": false
+        }
+      }
+    ],
+    "outputs": {
+      "base": "001_base_native.npy",
+      "shift": "001_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  },
+  {
+    "kind": "nifti",
+    "sequence": "T1DUAL",
+    "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/T1DUAL_patient1_three_slices.nii.gz",
+    "sha256": "5c2d3aa8682d011f6989215b0fa0e3d85ae351c93e5478df55b247c9b2a23724",
+    "documentation": {
+      "sequence": "T1DUAL",
+      "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+      "intensity_units": "CHAOS-compatible stored MR signal"
+    },
+    "orientation": {
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "flip": [
+        false,
+        false,
+        false
+      ],
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "affine_ras": [
+        [
+          -1.89453125,
+          0.0,
+          0.0,
+          232.9969482421875
+        ],
+        [
+          0.0,
+          -1.89453125,
+          0.0,
+          238.76329040527344
+        ],
+        [
+          0.0,
+          0.0,
+          5.5,
+          76.26079559326172
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_lps": [
+        [
+          1.89453125,
+          0.0,
+          0.0,
+          -232.9969482421875
+        ],
+        [
+          0.0,
+          1.89453125,
+          0.0,
+          -238.76329040527344
+        ],
+        [
+          0.0,
+          0.0,
+          5.5,
+          76.26079559326172
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_index_to_native": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_affine_lps": [
+        [
+          0.0,
+          0.0,
+          1.89453125,
+          -232.9969482421875
+        ],
+        [
+          0.0,
+          1.89453125,
+          0.0,
+          -238.76329040527344
+        ],
+        [
+          5.5,
+          0.0,
+          0.0,
+          76.26079559326172
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spacing": [
+        1.89453125,
+        1.89453125,
+        5.5
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          33,
+          28,
+          193
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          71,
+          37,
+          187,
+          211
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 201.0,
+          "high": 951.8740000000034,
+          "otsu": 224.67578125
+        }
+      },
+      {
+        "box": [
+          32,
+          28,
+          193
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          69,
+          37,
+          188,
+          211
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 201.0,
+          "high": 942.9560000000165,
+          "otsu": 222.044921875
+        }
+      },
+      {
+        "box": [
+          31,
+          27,
+          194
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          68,
+          36,
+          188,
+          211
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 199.0,
+          "high": 941.3760000000002,
+          "otsu": 213.373046875
+        }
+      }
+    ],
+    "outputs": {
+      "base": "002_base_native.npy",
+      "shift": "002_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.5,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": false
+    }
+  },
+  {
+    "kind": "dicom",
+    "sequence": "T1DUAL",
+    "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T1DUAL/DICOM_anon/InPhase/IMG-0004-00046.dcm",
+    "sha256": "dc0ecd61862eb0190791e1ce159c4d0f437dbd40aed0eacada37d1e614355247",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          32,
+          28,
+          193
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          69,
+          37,
+          188,
+          211
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 201.0,
+          "high": 942.9560000000165,
+          "otsu": 222.044921875
+        }
+      }
+    ],
+    "outputs": {
+      "base": "003_base_native.npy",
+      "shift": "003_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.5,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": false
+    }
+  },
+  {
+    "kind": "nifti",
+    "sequence": "T2SPIR",
+    "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/T2SPIR_patient1_three_slices.nii.gz",
+    "sha256": "cf4949dc975dee494b19deb70f84e02cda2f2495758f526e52f4cc96e4bfa6c2",
+    "documentation": {
+      "sequence": "T2SPIR",
+      "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+      "intensity_units": "CHAOS-compatible stored MR signal"
+    },
+    "orientation": {
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "flip": [
+        false,
+        false,
+        false
+      ],
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "affine_ras": [
+        [
+          -1.54296875,
+          0.0,
+          0.0,
+          192.6536865234375
+        ],
+        [
+          0.0,
+          -1.54296875,
+          0.0,
+          192.79574584960938
+        ],
+        [
+          0.0,
+          0.0,
+          7.6999969482421875,
+          100.0078353881836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_lps": [
+        [
+          1.54296875,
+          0.0,
+          0.0,
+          -192.6536865234375
+        ],
+        [
+          0.0,
+          1.54296875,
+          0.0,
+          -192.79574584960938
+        ],
+        [
+          0.0,
+          0.0,
+          7.6999969482421875,
+          100.0078353881836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_index_to_native": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "canonical_affine_lps": [
+        [
+          0.0,
+          0.0,
+          1.54296875,
+          -192.6536865234375
+        ],
+        [
+          0.0,
+          1.54296875,
+          0.0,
+          -192.79574584960938
+        ],
+        [
+          7.6999969482421875,
+          0.0,
+          0.0,
+          100.0078353881836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spacing": [
+        1.54296875,
+        1.54296875,
+        7.6999969482421875
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          0,
+          0,
+          256
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          50,
+          20,
+          204,
+          232
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 16.0,
+          "high": 1205.19200000001,
+          "otsu": 259.74609375
+        }
+      },
+      {
+        "box": [
+          0,
+          0,
+          256
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          45,
+          20,
+          206,
+          231
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 17.0,
+          "high": 1256.0,
+          "otsu": 247.76171875
+        }
+      },
+      {
+        "box": [
+          0,
+          0,
+          256
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          48,
+          18,
+          206,
+          231
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 16.0,
+          "high": 1281.5190000000039,
+          "otsu": 233.982421875
+        }
+      }
+    ],
+    "outputs": {
+      "base": "004_base_native.npy",
+      "shift": "004_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  },
+  {
+    "kind": "dicom",
+    "sequence": "T2SPIR",
+    "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T2SPIR/DICOM_anon/IMG-0002-00025.dcm",
+    "sha256": "d5cc41e8e3f94b07e91c404006f87064f583b80b623ac6a759db39897b2fc0b8",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "geometry": [
+      {
+        "box": [
+          0,
+          0,
+          256
+        ],
+        "shape": [
+          256,
+          256
+        ],
+        "body_bbox": [
+          45,
+          20,
+          206,
+          231
+        ],
+        "flags": {
+          "constant": false,
+          "empty_body": false,
+          "low": 17.0,
+          "high": 1256.0,
+          "otsu": 247.76171875
+        }
+      }
+    ],
+    "outputs": {
+      "base": "005_base_native.npy",
+      "shift": "005_shift_native.npy"
+    },
+    "setting": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  }
+]

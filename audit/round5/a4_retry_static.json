@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-10-12T01:40:48.940331+00:00",
+  "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4",
+  "load_artifact_line": 138,
+  "predict_features_line": 125,
+  "n3_singleton_assignment": true,
+  "label_mapping_algorithm_in_source": false,
+  "mask_read_in_check_only": "Image.open(ROOT / r['mask']) at source line177",
+  "metadata_references": [
+    {
+      "line": 143,
+      "value": "abstention_status"
+    },
+    {
+      "line": 143,
+      "value": "N3 naming abstained; no valid liver cluster"
+    },
+    {
+      "line": 149,
+      "value": "_mask.png"
+    },
+    {
+      "line": 162,
+      "value": "Re-run label-free N3 naming on the inputs"
+    },
+    {
+      "line": 177,
+      "value": "mask"
+    }
+  ],
+  "qualification": "predict_features consumes liver_clusters supplied by caller. CLI load_artifact derives them from N3 liver_cluster; other callers (study.py) can and do supply label-derived mappings. Existing metadata retains historical mapping fields, unused by this CLI path."
+}

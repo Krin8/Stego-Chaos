@@ -1,0 +1,44 @@
+{
+  "started": "2026-11-14T00:40:39.500450+00:00",
+  "scorer_sha256": "8b4a386665222731206c145cf7ba3ba631ec41f83eeb7247a9a0cb34a3c753c2",
+  "commands": [
+    {
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round19/scoring.py",
+        "verify"
+      ],
+      "returncode": 0,
+      "log": "/Users/navneetbavineni/stego_scratch/round19/stageB_v2_verify.log",
+      "finished": "2026-11-14T00:40:41.185230+00:00"
+    },
+    {
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round19/scoring.py",
+        "train",
+        "--fold",
+        "0"
+      ],
+      "returncode": 0,
+      "log": "/Users/navneetbavineni/stego_scratch/round19/stageB_v2_train_fold0.log",
+      "finished": "2026-11-14T00:40:42.076815+00:00"
+    },
+    {
+      "argv": [
+        "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+        "-B",
+        "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round19/scoring.py",
+        "select",
+        "--fold",
+        "0"
+      ],
+      "returncode": 1,
+      "log": "/Users/navneetbavineni/stego_scratch/round19/stageB_v2_select_fold0.log",
+      "finished": "2026-11-14T00:40:42.947429+00:00"
+    }
+  ],
+  "labels_opened_at_start": 0
+}

@@ -1,0 +1,209 @@
+{
+  "scope": "all native slices",
+  "groups": {
+    "liver_all128": {
+      "cases": 128,
+      "B1_patient_mean_iou": 0.8075767265938822,
+      "oracle_patient_mean_iou": 0.8075767265938822,
+      "B1_nonbest_cases": 0,
+      "HU": {
+        "TP": {
+          "voxels": 90567467,
+          "mean": 77.6732063291557,
+          "quartiles": [
+            57.0,
+            72.0,
+            96.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 4.438679951157296e-06,
+            "fat_minus150_to_minus30": 0.0005099844517016248,
+            "soft_0_to120": 0.8860307311012684,
+            "bone_gt200": 0.002274425981241145
+          }
+        },
+        "FP": {
+          "voxels": 9628872,
+          "mean": 43.38585630798706,
+          "quartiles": [
+            14.0,
+            34.0,
+            64.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.0005680831565732725,
+            "fat_minus150_to_minus30": 0.027899114247234773,
+            "soft_0_to120": 0.837046956278991,
+            "bone_gt200": 0.009058693479360821
+          }
+        }
+      },
+      "FP_bbox": {
+        "inside": 8224587,
+        "outside_le10": 730698,
+        "gt10_le30": 530096,
+        "gt30": 143491
+      },
+      "GT_absent_cases": 0,
+      "FP_bbox_shares": {
+        "inside": 0.8541589295194701,
+        "outside_le10": 0.07588614741165943,
+        "gt10_le30": 0.05505276215116371,
+        "gt30": 0.014902160917706663
+      }
+    },
+    "liver_Round20_failures": {
+      "cases": 5,
+      "B1_patient_mean_iou": 0.5035405542507638,
+      "oracle_patient_mean_iou": 0.5035405542507638,
+      "B1_nonbest_cases": 0,
+      "HU": {
+        "TP": {
+          "voxels": 3337480,
+          "mean": 97.80435717966849,
+          "quartiles": [
+            51.0,
+            77.0,
+            158.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.0,
+            "fat_minus150_to_minus30": 0.0002651701283603198,
+            "soft_0_to120": 0.6949452880616513,
+            "bone_gt200": 0.035634071215408035
+          }
+        },
+        "FP": {
+          "voxels": 2993932,
+          "mean": 21.101451869982352,
+          "quartiles": [
+            8.0,
+            16.0,
+            27.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.0,
+            "fat_minus150_to_minus30": 0.0027191666343791376,
+            "soft_0_to120": 0.8910219069771792,
+            "bone_gt200": 0.006554257077315049
+          }
+        }
+      },
+      "FP_bbox": {
+        "inside": 1953927,
+        "outside_le10": 486379,
+        "gt10_le30": 460102,
+        "gt30": 93524
+      },
+      "GT_absent_cases": 0,
+      "FP_bbox_shares": {
+        "inside": 0.652629051027211,
+        "outside_le10": 0.16245492549596985,
+        "gt10_le30": 0.15367817305135856,
+        "gt30": 0.031237850425460564
+      }
+    },
+    "spleen_all128": {
+      "cases": 128,
+      "B1_patient_mean_iou": 0.5996261806802258,
+      "oracle_patient_mean_iou": 0.6137001674886408,
+      "B1_nonbest_cases": 4,
+      "HU": {
+        "TP": {
+          "voxels": 12796516,
+          "mean": 91.42603525834689,
+          "quartiles": [
+            58.0,
+            92.0,
+            118.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 4.610629955841105e-06,
+            "fat_minus150_to_minus30": 0.00199827828136971,
+            "soft_0_to120": 0.7663735973135187,
+            "bone_gt200": 0.00935238935347715
+          }
+        },
+        "FP": {
+          "voxels": 4896046,
+          "mean": 11.337587718742839,
+          "quartiles": [
+            0.0,
+            24.0,
+            58.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.027100235577852006,
+            "fat_minus150_to_minus30": 0.12349557173278192,
+            "soft_0_to120": 0.6447474145463502,
+            "bone_gt200": 0.02593194590083508
+          }
+        }
+      },
+      "FP_bbox": {
+        "inside": 3412185,
+        "outside_le10": 817392,
+        "gt10_le30": 478010,
+        "gt30": 188459
+      },
+      "GT_absent_cases": 0,
+      "FP_bbox_shares": {
+        "inside": 0.6969266628622361,
+        "outside_le10": 0.1669494118315065,
+        "gt10_le30": 0.09763184414525516,
+        "gt30": 0.03849208116100216
+      }
+    },
+    "spleen_Round20_failures": {
+      "cases": 20,
+      "B1_patient_mean_iou": 0.292550634018269,
+      "oracle_patient_mean_iou": 0.38262414959212504,
+      "B1_nonbest_cases": 4,
+      "HU": {
+        "TP": {
+          "voxels": 1231383,
+          "mean": 79.25314707121993,
+          "quartiles": [
+            46.0,
+            63.0,
+            93.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.0,
+            "fat_minus150_to_minus30": 0.0015949546160698986,
+            "soft_0_to120": 0.8507198816290301,
+            "bone_gt200": 0.06369910905055536
+          }
+        },
+        "FP": {
+          "voxels": 1912212,
+          "mean": 8.342708339870265,
+          "quartiles": [
+            6.0,
+            20.0,
+            40.0
+          ],
+          "fractions": {
+            "air_lt_minus200": 0.023010523937722387,
+            "fat_minus150_to_minus30": 0.02933304466241191,
+            "soft_0_to120": 0.7942550302999877,
+            "bone_gt200": 0.006828217791751124
+          }
+        }
+      },
+      "FP_bbox": {
+        "inside": 927105,
+        "outside_le10": 434383,
+        "gt10_le30": 367834,
+        "gt30": 182890
+      },
+      "GT_absent_cases": 0,
+      "FP_bbox_shares": {
+        "inside": 0.4848337945792621,
+        "outside_le10": 0.22716257402421908,
+        "gt10_le30": 0.19236047049176555,
+        "gt30": 0.09564316090475324
+      }
+    }
+  }
+}

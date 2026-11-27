@@ -1,0 +1,343 @@
+Predeclaration: pwd; rg --files for audit/eagle_fix and audit/eagle_gate0; ps overlap scan; targeted reads of train_bounded.py, snapshot_readout.py, PROTOCOL.md, adapters.py, readout.py, run_logged.py, Gate0 run.py, src_eagle loss/modules/train/data/reference/backbone/utils/config and vendor modules. No pixel/label computation.
+apply_patch: created PROTOCOL.md.
+python3 -B heredoc: SHA256/timestamp declaration sealing; previous invocation rejected before execution by automatic review usage limit.
+python3 -B heredoc: copy common/readout/snapshot/run_logged and preserve bounded/Gate0 originals; hash copied sources.
+apply_patch: T0-only ablation/runtime/part1/verification/report/orchestration implementation.
+python3 -B heredoc: AST parse, source/implementation SHA256 seal, copied-code diffs.
+Next: caffeinate -i python3 -B audit/eagle_t0/orchestrate.py > audit/eagle_t0/orchestrate.log 2>&1
+
+2026-11-01T12:53:54.666867+00:00
+python3 -B audit/eagle_t0/verify.py
+
+2026-11-01T12:53:57.330998+00:00
+python3 -B audit/eagle_t0/part1.py
+
+2026-11-01T12:55:53.239324+00:00
+python3 -B audit/eagle_t0/part1_score.py
+
+2026-11-01T12:56:22.965137+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T12:56:23.737468+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run part1_seed0 --batch 0
+
+2026-11-01T12:56:31.859643+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 0 --benchmark
+2026-11-01T12:57:02.702401+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T12:58:18.488858+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+
+2026-11-01T12:58:58.720342+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 0 --benchmark
+2026-11-01T13:00:01.018916+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+
+2026-11-01T13:00:23.467464+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 0 --benchmark
+2026-11-01T13:01:19.005639+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T13:02:23.373712+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+
+2026-11-01T13:02:42.193765+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:02:43.342211+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 0
+2026-11-01T13:03:52.407427+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T13:05:47.729735+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T13:07:10.004865+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T13:08:55.754016+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+2026-11-01T13:17:55.233560+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/progress.py'
+
+Live speed investigation commands (read-only except new profiling/report outputs):
+python3 -B audit/eagle_t0/progress.py
+ps -axo pid,ppid,state,etime,%cpu,%mem,command | rg 'eagle_t0|Python|python'
+sysctl -n hw.memsize hw.ncpu hw.perflevel0.physicalcpu hw.perflevel1.physicalcpu
+memory_pressure | tail -n 5
+sysctl vm.swapusage
+sample 89500 3 -file audit/eagle_t0/speed_profile.txt
+pmset -g custom
+ioreg -r -c IOAccelerator -l | rg 'PerformanceStatistics|GPU Activity|Device Utilization|Renderer Utilization|Tiler Utilization'
+vm_stat 1 3 (invalid syntax; no measurement; corrected below)
+rg -n 'eigh|syevd|syevr|lapack|MPS|Metal|wait|cdist|read|png|blas|Total number' audit/eagle_t0/speed_profile.txt | head -n 65
+rg -n 'Sort by|Total number|syevd|syevr|linalg_eigh|apply_lapack|Physical footprint' audit/eagle_t0/speed_profile.txt | head -n 35
+vm_stat -c 3 1
+ps -axo pid,%cpu,%mem,comm | sort -k2 -nr | head -n 12
+sed -n '6969,6994p' audit/eagle_t0/speed_profile.txt
+python3 -B heredoc: write SPEED_CHECK.md and speed_check_hashes.json; append command inventory. No labels or numerical training changes.
+
+2026-11-01T13:46:26.150639+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 0
+
+2026-11-01T13:46:35.417087+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:46:36.189619+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 50
+
+2026-11-01T13:46:43.967257+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:46:44.744736+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 100
+
+2026-11-01T13:46:52.448290+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:46:53.238774+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 200
+
+2026-11-01T13:47:01.152710+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:47:01.919269+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 250
+
+2026-11-01T13:47:09.687907+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:47:10.457662+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 300
+
+2026-11-01T13:47:19.344140+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:47:20.116066+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 500
+
+2026-11-01T13:47:28.042659+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T13:47:28.819307+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 1
+
+2026-11-01T16:54:18.426404+00:00
+Restart preparation: inspect lifecycle scripts/status/checkpoints and ps overlap checks; write and AST-validate orchestrate_restart.py and RESTART.md. Original preparation rejected by approval-service usage limit without execution; retried after user continue.
+
+2026-11-01T16:54:29.755428+00:00
+Detached launch (start_new_session=True): ['caffeinate', '-i', 'python3', '-B', '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_t0/orchestrate_restart.py']; stdout/stderr=orchestrate_restart.log; stdin=DEVNULL
+
+2026-11-01T16:54:30.286402+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 1
+
+2026-11-01T18:01:35.441024+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 0
+
+2026-11-01T18:01:45.142386+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:01:46.004628+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 50
+
+2026-11-01T18:01:54.403944+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:01:55.251893+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 100
+
+2026-11-01T18:02:03.323225+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:02:04.149864+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 200
+
+2026-11-01T18:02:12.140742+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:02:12.967547+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 250
+
+2026-11-01T18:02:21.478431+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:02:22.315979+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 300
+
+2026-11-01T18:02:30.771994+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:02:31.727858+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 500
+
+2026-11-01T18:02:40.267956+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:02:41.200662+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 0
+
+2026-11-01T18:35:22.173968+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 0
+
+2026-11-01T18:35:31.228353+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:35:32.076754+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 50
+
+2026-11-01T18:35:40.025035+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:35:40.835946+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 100
+
+2026-11-01T18:35:48.740380+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:35:49.549198+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 200
+
+2026-11-01T18:35:57.452233+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:35:58.284053+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 250
+
+2026-11-01T18:36:06.232178+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:36:07.038283+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 300
+
+2026-11-01T18:36:15.309865+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:36:16.114516+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 500
+
+2026-11-01T18:36:24.072965+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T18:36:24.896854+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 1
+
+2026-11-01T19:09:08.967423+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 0
+
+2026-11-01T19:09:18.379478+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:09:19.238766+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 50
+
+2026-11-01T19:09:27.666091+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:09:28.491591+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 100
+
+2026-11-01T19:09:36.361932+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:09:37.176899+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 200
+
+2026-11-01T19:09:45.502515+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:09:46.335640+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 250
+
+2026-11-01T19:09:54.469905+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:09:55.310726+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 300
+
+2026-11-01T19:10:03.535544+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:10:04.510311+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 500
+
+2026-11-01T19:10:12.738155+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:10:13.890439+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 0
+
+2026-11-01T19:53:54.392059+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 0
+
+2026-11-01T19:54:03.760020+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:04.585941+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 50
+
+2026-11-01T19:54:12.323714+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:13.155048+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 100
+
+2026-11-01T19:54:20.885251+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:21.688373+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 200
+
+2026-11-01T19:54:29.461380+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:30.278955+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 250
+
+2026-11-01T19:54:37.988492+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:38.802537+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 300
+
+2026-11-01T19:54:46.620571+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:47.426876+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 500
+
+2026-11-01T19:54:55.257715+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T19:54:56.055613+00:00
+python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 1
+
+2026-11-01T20:37:10.222486+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 0
+
+2026-11-01T20:37:19.370157+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:37:20.197833+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 50
+
+2026-11-01T20:37:28.234085+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:37:29.046851+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 100
+
+2026-11-01T20:37:36.702876+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:37:37.495657+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 200
+
+2026-11-01T20:37:45.219920+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:37:46.044976+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 250
+
+2026-11-01T20:37:53.744374+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:37:54.530189+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 300
+
+2026-11-01T20:38:02.042162+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:38:02.846337+00:00
+python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 500
+
+2026-11-01T20:38:10.412222+00:00
+python3 -B audit/eagle_t0/report.py
+
+2026-11-01T20:38:11.237449+00:00
+python3 -B audit/eagle_t0/report.py

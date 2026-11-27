@@ -51,7 +51,7 @@ def train(cfg, output):
         lock=(Path(__file__).resolve().parent/'.training.lock').open('a')
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         def batch(rows):return store.batch([ids[int(j)] for j in rows])
-        model=StegoHead()
+        model=StegoHead(clean_teacher=getattr(c, 'clean_teacher', False))
         criterion,partners,pair_metadata,neighbors=prepare_correspondence(cfg,store,c)
         if neighbors is not None:
             np.save(out/'train_neighbors.npy',neighbors,allow_pickle=False)
@@ -95,7 +95,13 @@ def train(cfg, output):
 
 def main():
     p=parser('train_config.yaml',__doc__);p.add_argument('--output')
+    p.add_argument('--clean-teacher', action='store_true',
+                   help='Compute correspondence targets from the clean frozen features used for shift calibration.')
     a=p.parse_args();cfg=load_config(a.config)
+    if a.clean_teacher:
+        if not a.output:
+            p.error('--clean-teacher requires a separate --output directory')
+        cfg['training']['clean_teacher']=True
     train(cfg,a.output or resolve_path(cfg,cfg['output']))
 
 

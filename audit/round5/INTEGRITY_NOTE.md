@@ -1,0 +1,1 @@
+The initial integrity comparison used stat whereas inventory.py used lstat. It therefore compared symbolic links against their targets and counted existing broken links as missing. integrity_check_v2.py uses lstat consistently. The first output is retained as a diagnostic-wrapper error, not evidence of file changes.

@@ -1,0 +1,15 @@
+{
+  "status": "PASS: static orchestration/guard/seal checks",
+  "limitations": "not an external-data or end-to-end inference test",
+  "external_data_used": false,
+  "dry_run": {
+    "status": "schema/command dry run only; no image inference",
+    "opened": [
+      "audit/round8/external_images.template.json"
+    ],
+    "label_files_opened": [],
+    "input_count": 0,
+    "configuration": "V3-base;448;15baseprompts;scale1;threshold0.5;frozen F1",
+    "external_data_run": false
+  }
+}

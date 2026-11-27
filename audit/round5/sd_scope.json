@@ -1,0 +1,4413 @@
+{
+  "files_scanned": [
+    "patch.py",
+    "Handoff label-free CT liver segmentation on CHAOS with frozen BiomedCLIP (STEGO adaptation).md",
+    "download_lung_ct.py",
+    "README.md",
+    "patch2.py",
+    "experiments/stego_calibrated/run_stage2.py",
+    "experiments/stego_calibrated/runtime.py",
+    "experiments/stego_calibrated/model.py",
+    "experiments/stego_calibrated/stages.py",
+    "experiments/stego_calibrated/reference_loss.py",
+    "experiments/stego_calibrated/seal_predictions.py",
+    "experiments/stego_calibrated/train.py",
+    "experiments/stego_calibrated/check_state.py",
+    "experiments/stego_calibrated/evaluate.py",
+    "experiments/stego_calibrated/seal_all.py",
+    "experiments/stego_calibrated/state.py",
+    "experiments/self_training/prepare_dataset.py",
+    "experiments/self_training/train_gpu_end_to_end.py",
+    "experiments/self_training/runtime.py",
+    "experiments/self_training/train_fcn.py",
+    "experiments/self_training/evaluate.py",
+    "experiments/self_training/score.py",
+    "experiments/stego_residual/run_stage2.py",
+    "experiments/stego_residual/runtime.py",
+    "experiments/stego_residual/model.py",
+    "experiments/stego_residual/stages.py",
+    "experiments/stego_residual/reference_loss.py",
+    "experiments/stego_residual/seal_predictions.py",
+    "experiments/stego_residual/train.py",
+    "experiments/stego_residual/check_state.py",
+    "experiments/stego_residual/evaluate.py",
+    "experiments/stego_residual/seal_all.py",
+    "experiments/stego_residual/state.py",
+    "experiments/stego_masked/run_stage2.py",
+    "experiments/stego_masked/compute_metrics.py",
+    "experiments/stego_masked/runtime.py",
+    "experiments/stego_masked/compute_masks.py",
+    "experiments/stego_masked/model.py",
+    "experiments/stego_masked/stages.py",
+    "experiments/stego_masked/reference_loss.py",
+    "experiments/stego_masked/seal_predictions.py",
+    "experiments/stego_masked/train.py",
+    "experiments/stego_masked/check_state.py",
+    "experiments/stego_masked/evaluate.py",
+    "experiments/stego_masked/seal_all.py",
+    "experiments/stego_masked/state.py",
+    "experiments/feature_head/train_cnn_head.py",
+    "experiments/feature_head/run_ensemble.py",
+    "experiments/stego_colocated/run_round.py",
+    "experiments/stego_colocated/runtime.py",
+    "experiments/stego_colocated/model.py",
+    "experiments/stego_colocated/stages.py",
+    "experiments/stego_colocated/reference_loss.py",
+    "experiments/stego_colocated/loss.py",
+    "experiments/stego_colocated/train.py",
+    "experiments/stego_colocated/check_state.py",
+    "experiments/stego_colocated/evaluate.py",
+    "experiments/stego_colocated/seal_all.py",
+    "experiments/stego_colocated/state.py",
+    "experiments/dense_stego_biomedclip/TRAINING_PROTOCOL.md",
+    "experiments/dense_stego_biomedclip/sanity.py",
+    "experiments/dense_stego_biomedclip/ARCHITECTURE.md",
+    "experiments/dense_stego_biomedclip/integration_checks.py",
+    "experiments/dense_stego_biomedclip/runtime.py",
+    "experiments/dense_stego_biomedclip/model.py",
+    "experiments/dense_stego_biomedclip/README.md",
+    "experiments/dense_stego_biomedclip/stages.py",
+    "experiments/dense_stego_biomedclip/seal_predictions.py",
+    "experiments/dense_stego_biomedclip/RESULTS.md",
+    "experiments/dense_stego_biomedclip/correspondence.py",
+    "experiments/dense_stego_biomedclip/train.py",
+    "experiments/dense_stego_biomedclip/evaluate.py",
+    "experiments/dense_stego_biomedclip/LABEL_USAGE.md",
+    "experiments/dense_stego_biomedclip/run_suite.py",
+    "experiments/dense_stego_biomedclip/report.py",
+    "experiments/dense_stego_biomedclip/preflight.py",
+    "experiments/stego_biomedclip/FIDELITY.md",
+    "experiments/stego_biomedclip/integration_checks.py",
+    "experiments/stego_biomedclip/checks.py",
+    "experiments/stego_biomedclip/STATUS.md",
+    "experiments/stego_biomedclip/runtime.py",
+    "experiments/stego_biomedclip/record_trajectories.py",
+    "experiments/stego_biomedclip/model.py",
+    "experiments/stego_biomedclip/README.md",
+    "experiments/stego_biomedclip/stages.py",
+    "experiments/stego_biomedclip/reference_loss.py",
+    "experiments/stego_biomedclip/seal_predictions.py",
+    "experiments/stego_biomedclip/resume_seed1.py",
+    "experiments/stego_biomedclip/geometry.py",
+    "experiments/stego_biomedclip/train.py",
+    "experiments/stego_biomedclip/evaluate.py",
+    "experiments/stego_biomedclip/LABEL_USAGE.md",
+    "experiments/stego_biomedclip/run_suite.py",
+    "experiments/stego_biomedclip/report.py",
+    "experiments/stego_biomedclip/preflight.py",
+    "experiments/stego_biomedclip/reference/src/train_segmentation.py",
+    "experiments/stego_biomedclip/reference/src/modules.py",
+    "experiments/stego_biomedclip/reference/src/precompute_knns.py",
+    "src2/metrics.py",
+    "src2/clustering.py",
+    "src2/preprocess.py",
+    "src2/naming.py",
+    "src2/backbone.py",
+    "src2/extract_features.py",
+    "src2/__init__.py",
+    "src2/fit_clusters.py",
+    "src2/README.md",
+    "src2/reference_loss.py",
+    "src2/loss.py",
+    "src2/demo_segmentation.py",
+    "src2/collapse_monitor.py",
+    "src2/utils.py",
+    "src2/visualize_segmentation.py",
+    "src2/preprocessing.py",
+    "src2/correspondence.py",
+    "src2/postprocessing.py",
+    "src2/train_segmentation.py",
+    "src2/modules.py",
+    "src2/eval_segmentation.py",
+    "src2/data.py",
+    "src2/state.py",
+    "src2/tests/smoke_backbone.py",
+    "src2/tests/test_overlap.py",
+    "src2/tests/test_knn.py",
+    "src2/tests/check_knn_neighbors.py",
+    "src2/tests/test_pipeline.py",
+    "src2/verification/knn_results_review/check_results.py",
+    "picie/fpn.py",
+    "picie/backbone.py",
+    "optimized_p1_pipeline/README.md",
+    "optimized_p1_pipeline/06_provenance/original_reference_loss.py",
+    "optimized_p1_pipeline/06_provenance/original_colocated_loss.py",
+    "optimized_p1_pipeline/06_provenance/original_full_head.py",
+    "optimized_p1_pipeline/01_evaluation/run_p1_optimized.py",
+    "optimized_p1_pipeline/01_evaluation/generate_p1_viz.py",
+    "optimized_p1_pipeline/02_support/experiments/stego_colocated/runtime.py",
+    "optimized_p1_pipeline/02_support/audit/final_pipeline_n3/segment_ct.py",
+    "optimized_p1_pipeline/02_support/audit/final_pipeline/segment_ct.py",
+    "optimized_p1_pipeline/02_support/src/chaos_preprocessing.py",
+    "optimized_p1_pipeline/02_support/src/chaos_splits.py",
+    "dino/vision_transformer.py",
+    "dino/utils.py",
+    "audit/DIAG.md",
+    "audit/CROSSPATIENT.md",
+    "audit/WRITEUP.md",
+    "audit/FIXES8.md",
+    "audit/FINAL_BASELINE.md",
+    "audit/FIXES6.md",
+    "audit/SELECTIVITY.md",
+    "audit/FIXES2.md",
+    "audit/FIXES3.md",
+    "audit/FIXES7.md",
+    "audit/AUDIT.md",
+    "audit/FIXES.md",
+    "audit/BASELINE.md",
+    "audit/FIXES4.md",
+    "audit/FIXES5.md",
+    "audit/FORENSICS.md",
+    "audit/PAIRS.md",
+    "audit/DECISIONS.md",
+    "audit/ensemble/ENSEMBLE.md",
+    "audit/ensemble/run_ensembles.py",
+    "audit/ensemble/generate_report.py",
+    "audit/ensemble/verify/run.py",
+    "audit/ensemble/verify4/run.py",
+    "audit/ensemble/verify4/run_oracle.py",
+    "audit/ensemble/verify4/run_n2_only.py",
+    "audit/ensemble/verify4/run_p1_optimized.py",
+    "audit/ensemble/verify4/generate_n2_viz.py",
+    "audit/ensemble/verify4/VERIFY4.md",
+    "audit/ensemble/verify4/run_optimized2.py",
+    "audit/ensemble/verify4/generate_p1_viz.py",
+    "audit/ensemble/verify4/naming_logic.py",
+    "audit/ensemble/verify4/run_optimized3.py",
+    "audit/ensemble/verify4/run_optimized.py",
+    "audit/ensemble/verify4/run_p1_crf.py",
+    "audit/final_pipeline_n3/package_check.py",
+    "audit/final_pipeline_n3/verify_cli.py",
+    "audit/final_pipeline_n3/name_clusters.py",
+    "audit/final_pipeline_n3/segment_ct.py",
+    "audit/final_pipeline_n3/run_remaining.py",
+    "audit/final_pipeline_n3/write_readme.py",
+    "audit/final_pipeline_n3/README.md",
+    "audit/final_pipeline_n3/build_scripts.py",
+    "audit/final_pipeline_n3/final_verify.py",
+    "audit/final_pipeline_n3/verify_naming.py",
+    "audit/final_pipeline_n3/CHANGES.md",
+    "audit/final_pipeline_n3/FINAL_PIPELINE.md",
+    "audit/final_pipeline_n3/VERIFICATION_NOTES.md",
+    "audit/final_pipeline_n3/report.py",
+    "audit/final_pipeline_n3/study.py",
+    "audit/final_pipeline/package_check.py",
+    "audit/final_pipeline/verify_cli.py",
+    "audit/final_pipeline/segment_ct.py",
+    "audit/final_pipeline/run_remaining.py",
+    "audit/final_pipeline/write_readme.py",
+    "audit/final_pipeline/README.md",
+    "audit/final_pipeline/build_scripts.py",
+    "audit/final_pipeline/final_verify.py",
+    "audit/final_pipeline/FINAL_PIPELINE.md",
+    "audit/final_pipeline/VERIFICATION_NOTES.md",
+    "audit/final_pipeline/report.py",
+    "audit/final_pipeline/study.py",
+    "audit/project_review_20261005/provenance_checks.py",
+    "audit/project_review_20261005/REVIEW.md",
+    "audit/project_review_20261005/check_artifacts.py",
+    "audit/project_review_20261005/PYTHON_FILES.md",
+    "audit/project_review_20261005/inventory.py",
+    "audit/stego_ideas/batch_shifts.py",
+    "audit/stego_ideas/IDEAS.md",
+    "audit/stego_ideas/pair_plan.py",
+    "audit/stego_ideas/common.py",
+    "audit/stego_ideas/report.py",
+    "audit/stego_ideas/score.py",
+    "audit/calibrated/summarize.py",
+    "audit/calibrated/calibrate.py",
+    "audit/dino/fit_score.py",
+    "audit/dino/DINO.md",
+    "audit/dino/validate.py",
+    "audit/dino/run_rest.py",
+    "audit/dino/pair_score.py",
+    "audit/dino/common.py",
+    "audit/dino/figures.py",
+    "audit/dino/EXECUTION_NOTES.md",
+    "audit/dino/extract.py",
+    "audit/dino/report.py",
+    "audit/dino/prepare.py",
+    "audit/dino/pair_affinities.py",
+    "audit/scratch/extract_lung.py",
+    "audit/scratch/followup_cache_portability.py",
+    "audit/scratch/fixes3_experiment.py",
+    "audit/scratch/fixes3_common.py",
+    "audit/scratch/fixes2_smoke.py",
+    "audit/scratch/diag_common.py",
+    "audit/scratch/backbone_checks.py",
+    "audit/scratch/diag_ceiling.py",
+    "audit/scratch/decision_guard.py",
+    "audit/scratch/decision_overlay_check.py",
+    "audit/scratch/visual_checks.py",
+    "audit/scratch/fixes3_monitor_check.py",
+    "audit/scratch/test_dcm.py",
+    "audit/scratch/fixes2_cache_check.py",
+    "audit/scratch/full_c_write_summary.py",
+    "audit/scratch/decision_inventory.py",
+    "audit/scratch/fixes2_overlays.py",
+    "audit/scratch/diag_report.py",
+    "audit/scratch/decision_geometry.py",
+    "audit/scratch/followup_geometry_check.py",
+    "audit/scratch/future_baselines.py",
+    "audit/scratch/fixes3_visual_check.py",
+    "audit/scratch/diag_plan.py",
+    "audit/scratch/decision_followup.py",
+    "audit/scratch/diag_collapse.py",
+    "audit/scratch/diag_affinity.py",
+    "audit/scratch/log_fix.py",
+    "audit/scratch/fixes2_guard.py",
+    "audit/scratch/decision_runs.py",
+    "audit/scratch/fixes3_select.py",
+    "audit/scratch/fixes2_centering_check.py",
+    "audit/scratch/full_c_evaluate_saved.py",
+    "audit/scratch/seed_validation_common.py",
+    "audit/scratch/run_visual_collapse_check.py",
+    "audit/scratch/numeric_checks.py",
+    "audit/scratch/fixes2_preprocess_check.py",
+    "audit/scratch/decision_samples.py",
+    "audit/scratch/decision_families.py",
+    "audit/scratch/fixes3_results.py",
+    "audit/scratch/seed_support_check.py",
+    "audit/scratch/fixes2_unsupervised_check.py",
+    "audit/scratch/decision_pickle_keys.py",
+    "audit/scratch/data_checks.py",
+    "audit/scratch/final_smoke.py",
+    "audit/scratch/reference.py",
+    "audit/scratch/full_c_postrun_audit.py",
+    "audit/scratch/guard.py",
+    "audit/scratch/provenance.py",
+    "audit/scratch/fixes2_loader_check.py",
+    "audit/scratch/fixes2_split_check.py",
+    "audit/scratch/full_c_aux_audit.py",
+    "audit/scratch/decision_summarize.py",
+    "audit/scratch/fixes3_metric_check.py",
+    "audit/scratch/fixes3_calibrate.py",
+    "audit/scratch/decision_cloud_weights.py",
+    "audit/scratch/diag_extract.py",
+    "audit/scratch/fix_checks.py",
+    "audit/scratch/seed_validation_experiment.py",
+    "audit/scratch/followup_crf_check.py",
+    "audit/scratch/inventory.py",
+    "audit/scratch/fixes3_unlabeled_check.py",
+    "audit/scratch/decision_cache_centering.py",
+    "audit/scratch/final_baseline/fit.py",
+    "audit/scratch/final_baseline/validate.py",
+    "audit/scratch/final_baseline/common.py",
+    "audit/scratch/final_baseline/verify.py",
+    "audit/scratch/final_baseline/report.py",
+    "audit/scratch/final_baseline/score.py",
+    "audit/scratch/pairs/purity.py",
+    "audit/scratch/pairs/codes.py",
+    "audit/scratch/pairs/setup.py",
+    "audit/scratch/pairs/common.py",
+    "audit/scratch/pairs/verify.py",
+    "audit/scratch/pairs/report.py",
+    "audit/scratch/baseline/final_checks.py",
+    "audit/scratch/baseline/kmeans.py",
+    "audit/scratch/baseline/common.py",
+    "audit/scratch/baseline/proxies.py",
+    "audit/scratch/baseline/verify.py",
+    "audit/scratch/baseline/extract.py",
+    "audit/scratch/baseline/report.py",
+    "audit/scratch/baseline/heads.py",
+    "audit/scratch/forensics/backbone_check.py",
+    "audit/scratch/forensics/task3.py",
+    "audit/scratch/forensics/task2.py",
+    "audit/scratch/forensics/task5.py",
+    "audit/scratch/forensics/task1.py",
+    "audit/scratch/forensics/common.py",
+    "audit/scratch/forensics/task4.py",
+    "audit/scratch/forensics/report.py",
+    "audit/scratch/selectivity/affinities.py",
+    "audit/scratch/selectivity/common.py",
+    "audit/scratch/selectivity/verify.py",
+    "audit/scratch/selectivity/extract.py",
+    "audit/scratch/selectivity/report.py",
+    "audit/scratch/selectivity/score.py",
+    "audit/scratch/crosspatient/purity.py",
+    "audit/scratch/crosspatient/engine.py",
+    "audit/scratch/crosspatient/common.py",
+    "audit/scratch/crosspatient/neighbours.py",
+    "audit/scratch/crosspatient/rank_check.py",
+    "audit/scratch/crosspatient/calibrate.py",
+    "audit/scratch/crosspatient/verify.py",
+    "audit/scratch/crosspatient/report.py",
+    "audit/scratch/fixes4/verify_round.py",
+    "audit/scratch/fixes4/run.py",
+    "audit/scratch/fixes4/process_check.py",
+    "audit/scratch/fixes4/verify_scoring.py",
+    "audit/scratch/fixes4/common.py",
+    "audit/scratch/fixes4/evaluate.py",
+    "audit/scratch/fixes4/calibrate.py",
+    "audit/scratch/fixes4/report.py",
+    "audit/scratch/fixes4/verify_runner.py",
+    "audit/naming/seal.py",
+    "audit/naming/stage_a.py",
+    "audit/naming/presentation.py",
+    "audit/naming/validate.py",
+    "audit/naming/common.py",
+    "audit/naming/EXECUTION_NOTES.md",
+    "audit/naming/run_b.py",
+    "audit/naming/stage_b.py",
+    "audit/naming/NAMING.md",
+    "audit/naming/report.py",
+    "audit/naming/publication/stability.py",
+    "audit/naming/publication/reproduce.py",
+    "audit/naming/publication/audit_record.py",
+    "audit/naming/publication/FINAL_RESULTS.md",
+    "audit/naming/publication/finalize.py",
+    "audit/naming/publication/README.md",
+    "audit/naming/publication/report_results.py",
+    "audit/naming/publication/SUPPLEMENTARY_TABLES.md",
+    "audit/naming/actual_predictions/README.md",
+    "audit/naming/actual_predictions/extract_visualize.py",
+    "audit/dino2/fit_score.py",
+    "audit/dino2/validate.py",
+    "audit/dino2/pair_score.py",
+    "audit/dino2/common.py",
+    "audit/dino2/figures.py",
+    "audit/dino2/EXECUTION_NOTES.md",
+    "audit/dino2/DINO2.md",
+    "audit/dino2/run_all.py",
+    "audit/dino2/extract.py",
+    "audit/dino2/report.py",
+    "audit/dino2/verify_weights.py",
+    "audit/dino2/pair_affinities.py",
+    "audit/improve/fit.py",
+    "audit/improve/IMPROVE.md",
+    "audit/improve/ceiling.py",
+    "audit/improve/checks.py",
+    "audit/improve/postprocess.py",
+    "audit/improve/validate.py",
+    "audit/improve/common.py",
+    "audit/improve/pipeline.py",
+    "audit/improve/figures.py",
+    "audit/improve/select_parent.py",
+    "audit/improve/soft_weights.py",
+    "audit/improve/extract.py",
+    "audit/improve/report.py",
+    "audit/improve/prepare.py",
+    "audit/improve/score.py",
+    "audit/improve/PROTOCOL.md",
+    "audit/mri/phase0.py",
+    "audit/mri/MRI.md",
+    "audit/mri/seal.py",
+    "audit/mri/stage_a.py",
+    "audit/mri/checks.py",
+    "audit/mri/common.py",
+    "audit/mri/stage_b.py",
+    "audit/mri/report.py",
+    "audit/mri/prepare.py",
+    "audit/mri/AMENDMENTS.md",
+    "audit/mri/round4/INTERPRETATION.md",
+    "audit/mri/round4/ROUND4.md",
+    "audit/mri/round4/mask_rule.py",
+    "audit/mri/round4/stage_a.py",
+    "audit/mri/round4/PROPOSAL_REVIEW.md",
+    "audit/mri/round4/figures.py",
+    "audit/mri/round4/stage_b.py",
+    "audit/mri/round4/ranking.py",
+    "audit/mri/round4/verify.py",
+    "audit/mri/round4/IMPLEMENTATION_NOTES.md",
+    "audit/mri/round4/helpers.py",
+    "audit/mri/round4/report.py",
+    "audit/mri/round4/score.py",
+    "audit/mri/round4/DECLARED.md",
+    "audit/mri/round3/check_reused_t2.py",
+    "audit/mri/round3/INTERPRETATION.md",
+    "audit/mri/round3/fast_components.py",
+    "audit/mri/round3/inspect_mask.py",
+    "audit/mri/round3/mask_rule.py",
+    "audit/mri/round3/seal.py",
+    "audit/mri/round3/diagnostics.py",
+    "audit/mri/round3/run_stage_a.py",
+    "audit/mri/round3/stage_a.py",
+    "audit/mri/round3/inspect_results.py",
+    "audit/mri/round3/stage_b.py",
+    "audit/mri/round3/check_fast_components.py",
+    "audit/mri/round3/verify.py",
+    "audit/mri/round3/ROUND3.md",
+    "audit/mri/round3/key_results.py",
+    "audit/mri/round3/helpers.py",
+    "audit/mri/round3/check_reused_t1.py",
+    "audit/mri/round3/report.py",
+    "audit/mri/round3/HANDOFF.md",
+    "audit/mri/round3/DECLARED.md",
+    "audit/mri/round2/INTERPRETATION.md",
+    "audit/mri/round2/seal.py",
+    "audit/mri/round2/grid_crop.py",
+    "audit/mri/round2/stage_a.py",
+    "audit/mri/round2/inspect_results.py",
+    "audit/mri/round2/stage_b.py",
+    "audit/mri/round2/full_helpers.py",
+    "audit/mri/round2/verify.py",
+    "audit/mri/round2/helpers.py",
+    "audit/mri/round2/ROUND2.md",
+    "audit/mri/round2/report.py",
+    "audit/mri/round2/DECLARED.md",
+    "audit/mri/diagnose/norm_seal.py",
+    "audit/mri/diagnose/crop_coverage.py",
+    "audit/mri/diagnose/DIAGNOSE.md",
+    "audit/mri/diagnose/diagnostics.py",
+    "audit/mri/diagnose/norm_stage_a.py",
+    "audit/mri/diagnose/finalize.py",
+    "audit/mri/diagnose/probe.py",
+    "audit/mri/diagnose/norm_stage_b.py",
+    "audit/mri/diagnose/helpers.py",
+    "audit/mri/diagnose/report.py",
+    "audit/mri/diagnose/norm_helpers.py",
+    "audit/mri/diagnose/DECLARED.md",
+    "audit/improve2/run.py",
+    "audit/improve2/validate.py",
+    "audit/improve2/common.py",
+    "audit/improve2/figures.py",
+    "audit/improve2/report.py",
+    "audit/improve2/IMPROVE2.md",
+    "audit/improve2/PROTOCOL.md",
+    "audit/colocated/report_amendment.py",
+    "audit/colocated/report_screen.py",
+    "audit/colocated/screen_summary.md",
+    "audit/colocated/amended_summary.md",
+    "audit/colocated/common.py",
+    "audit/colocated/report_final.py",
+    "audit/colocated/amended_calibration.py",
+    "audit/colocated/check_loss.py",
+    "audit/colocated/progress.py",
+    "audit/colocated/verify.py",
+    "audit/colocated/prepare_round.py",
+    "audit/colocated/verify2/VERIFY2.md",
+    "audit/colocated/verify2/diagnostics.py",
+    "audit/colocated/verify2/run_frozen.py",
+    "audit/colocated/verify2/builder.py",
+    "audit/colocated/verify2/run_untrained.py",
+    "audit/preflight/PREFLIGHT.md",
+    "audit/preflight/diagnose.py",
+    "audit/preflight/report.py",
+    "PROJECT_MAP/README.md",
+    "PROJECT_MAP/FILE_GUIDE.md",
+    "PROJECT_MAP/02_core_source/crop_datasets.py",
+    "PROJECT_MAP/02_core_source/metrics_and_shared_utilities.py",
+    "PROJECT_MAP/02_core_source/neighbor_cache_identity_and_validation.py",
+    "PROJECT_MAP/02_core_source/optional_CRF_postprocessing.py",
+    "PROJECT_MAP/02_core_source/patient_split_manifest.py",
+    "PROJECT_MAP/02_core_source/empty_mask_diagnostic.py",
+    "PROJECT_MAP/02_core_source/download_models.py",
+    "PROJECT_MAP/02_core_source/show_rgb.py",
+    "PROJECT_MAP/02_core_source/neighbor_cache_generation.py",
+    "PROJECT_MAP/02_core_source/fixed_slice_validation_visuals.py",
+    "PROJECT_MAP/02_core_source/legacy_segmentation_demo.py",
+    "PROJECT_MAP/02_core_source/__init__.py",
+    "PROJECT_MAP/02_core_source/representation_collapse_monitor.py",
+    "PROJECT_MAP/02_core_source/legacy_lightning_training.py",
+    "PROJECT_MAP/02_core_source/download_datasets.py",
+    "PROJECT_MAP/02_core_source/README.md",
+    "PROJECT_MAP/02_core_source/derivative_generation.py",
+    "PROJECT_MAP/02_core_source/backbone_heads_and_losses.py",
+    "PROJECT_MAP/02_core_source/plot_dino_correspondence.py",
+    "PROJECT_MAP/02_core_source/label_free_training_support.py",
+    "PROJECT_MAP/02_core_source/dataset_and_pair_loaders.py",
+    "PROJECT_MAP/02_core_source/plot_potsdam.py",
+    "PROJECT_MAP/02_core_source/test_timm.py",
+    "PROJECT_MAP/02_core_source/test_biomedclip.py",
+    "PROJECT_MAP/02_core_source/CHAOS_dataset_support.py",
+    "PROJECT_MAP/02_core_source/CRF_parameter_experiment.py",
+    "PROJECT_MAP/02_core_source/vis_corr.py",
+    "PROJECT_MAP/02_core_source/plot_pr_curves.py",
+    "PROJECT_MAP/02_core_source/frozen_feature_ensemble_evaluation.py",
+    "PROJECT_MAP/02_core_source/CT_MRI_intensity_and_spatial_transforms.py",
+    "PROJECT_MAP/05_reports/research_writeup.md",
+    "PROJECT_MAP/05_reports/initial_method_and_backbone_audit.md",
+    "PROJECT_MAP/05_reports/all_patient_frozen_feature_baseline.md",
+    "PROJECT_MAP/05_reports/fixes6_implementation_history.md",
+    "PROJECT_MAP/05_reports/fixes3_implementation_history.md",
+    "PROJECT_MAP/05_reports/frozen_features_vs_trained_heads.md",
+    "PROJECT_MAP/05_reports/fixes_implementation_history.md",
+    "PROJECT_MAP/05_reports/fixes4_implementation_history.md",
+    "PROJECT_MAP/05_reports/affinity_pair_selectivity.md",
+    "PROJECT_MAP/05_reports/README.md",
+    "PROJECT_MAP/05_reports/pair_purity_and_code_vs_probe.md",
+    "PROJECT_MAP/05_reports/fixes5_implementation_history.md",
+    "PROJECT_MAP/05_reports/mapping_information_and_training_trajectory.md",
+    "PROJECT_MAP/05_reports/fixes2_implementation_history.md",
+    "PROJECT_MAP/05_reports/cross_patient_positive_pairs.md",
+    "PROJECT_MAP/05_reports/fixes7_implementation_history.md",
+    "PROJECT_MAP/05_reports/collapse_and_feature_ceiling.md",
+    "PROJECT_MAP/05_reports/project_handoff.md",
+    "PROJECT_MAP/05_reports/preprocessing_and_provenance_decisions.md",
+    "PROJECT_MAP/05_reports/fixes8_implementation_history.md",
+    "PROJECT_MAP/10_original_tree/patch.py",
+    "PROJECT_MAP/10_original_tree/Handoff label-free CT liver segmentation on CHAOS with frozen BiomedCLIP (STEGO adaptation).md",
+    "PROJECT_MAP/10_original_tree/download_lung_ct.py",
+    "PROJECT_MAP/10_original_tree/README.md",
+    "PROJECT_MAP/10_original_tree/patch2.py",
+    "PROJECT_MAP/08_maintenance/collect_pydicom_sample_negatives.py",
+    "PROJECT_MAP/08_maintenance/README.md",
+    "PROJECT_MAP/08_maintenance/derive_optimized_evaluator_variant.py",
+    "PROJECT_MAP/08_maintenance/rewrite_optimized_evaluator_printout.py",
+    "PROJECT_MAP/09_infrastructure/README.md",
+    "PROJECT_MAP/01_pipeline/frozen_feature_ensemble_evaluator.py",
+    "PROJECT_MAP/01_pipeline/optimized_P1_branch_only_evaluator.py",
+    "PROJECT_MAP/01_pipeline/README.md",
+    "PROJECT_MAP/04_diagnostics/README.md",
+    "PROJECT_MAP/06_results_and_logs/README.md",
+    "PROJECT_MAP/07_data_and_weights/README.md",
+    "PROJECT_MAP/03_experiments/README.md",
+    "src/crop_datasets.py",
+    "src/validation_visuals.py",
+    "src/knn_cache.py",
+    "src/download_models.py",
+    "src/count_empty_labels.py",
+    "src/preprocess.py",
+    "src/crf.py",
+    "src/show_rgb.py",
+    "src/chaos.py",
+    "src/__init__.py",
+    "src/chaos_preprocessing.py",
+    "src/download_datasets.py",
+    "src/README.md",
+    "src/plot_dino_correspondence.py",
+    "src/demo_segmentation.py",
+    "src/plot_potsdam.py",
+    "src/collapse_monitor.py",
+    "src/utils.py",
+    "src/train_crf.py",
+    "src/test_timm.py",
+    "src/test_biomedclip.py",
+    "src/train_segmentation.py",
+    "src/modules.py",
+    "src/vis_corr.py",
+    "src/unlabeled_training.py",
+    "src/precompute_knns.py",
+    "src/eval_segmentation.py",
+    "src/plot_pr_curves.py",
+    "src/data.py",
+    "src/chaos_splits.py",
+    "src/tests/test_utils.py",
+    "src/tests/conftest.py",
+    "src/tests/test_train_segmentation.py",
+    "src/tests/test_data.py",
+    "src/tests/test_preprocess.py",
+    "src/tests/test_modules.py",
+    "src/picie/fpn.py",
+    "src/picie/backbone.py",
+    "src/dino/vision_transformer.py",
+    "src/dino/utils.py"
+  ],
+  "metric_files": [
+    "audit/ensemble/ensemble_metrics.json",
+    "audit/final_pipeline_n3/inductive_seed1_results.json",
+    "audit/final_pipeline_n3/summary.json",
+    "audit/final_pipeline_n3/inductive_seed0_results.json",
+    "audit/final_pipeline_n3/inductive_seed2_results.json",
+    "audit/final_pipeline/inductive_seed1_results.json",
+    "audit/final_pipeline/summary.json",
+    "audit/final_pipeline/inductive_seed0_results.json",
+    "audit/final_pipeline/inductive_seed2_results.json",
+    "audit/project_review_20261005/inventory_summary.json",
+    "audit/stego_ideas/score_access.json",
+    "audit/calibrated/summary.json",
+    "audit/calibrated/stage1_results.json",
+    "audit/dino/summary.json",
+    "audit/dino/D1_k8_s2_scores.json",
+    "audit/dino/D1_k2_s1_scores.json",
+    "audit/dino/D1_k2_s2_scores.json",
+    "audit/dino/D1_k8_s1_scores.json",
+    "audit/dino/D1_k2_s0_scores.json",
+    "audit/dino/D1_k8_s0_scores.json",
+    "audit/scratch/diag/summary.json",
+    "audit/scratch/final_baseline/summary.json",
+    "audit/scratch/final_baseline/k8_s2_scores.json",
+    "audit/scratch/final_baseline/k16_s0_scores.json",
+    "audit/scratch/final_baseline/k8_s1_scores.json",
+    "audit/scratch/final_baseline/k16_s1_scores.json",
+    "audit/scratch/final_baseline/k8_s0_scores.json",
+    "audit/scratch/final_baseline/k16_s2_scores.json",
+    "audit/scratch/pairs/summary.json",
+    "audit/scratch/baseline/summary.json",
+    "audit/scratch/forensics/summary.json",
+    "audit/scratch/selectivity/score_random.json",
+    "audit/scratch/selectivity/score_knn.json",
+    "audit/scratch/selectivity/score_intra.json",
+    "audit/scratch/crosspatient/summary.json",
+    "audit/scratch/fixes3/fixes3_C_seed2_result.json",
+    "audit/scratch/fixes3/fixes3_C_seed1_result.json",
+    "audit/scratch/fixes3/fixes3_A_seed0_retry1_result.json",
+    "audit/scratch/fixes3/fixes3_B_seed0_result.json",
+    "audit/scratch/fixes3/fixes3_C_seed0_result.json",
+    "audit/scratch/fixes4/round_summary.json",
+    "audit/scratch/fixes4/experiments/fixes4_E_seed0/result.json",
+    "audit/scratch/fixes4/experiments/fixes4_E_seed1/result.json",
+    "audit/scratch/fixes4/experiments/fixes4_D_seed1/result.json",
+    "audit/scratch/fixes4/experiments/fixes4_D_seed0/result.json",
+    "audit/scratch/fixes4/experiments/fixes4_E_seed2/result.json",
+    "audit/scratch/fixes4/experiments/fixes4_D_seed2/result.json",
+    "audit/naming/inductive_s2_scores.json",
+    "audit/naming/summary.json",
+    "audit/naming/transductive_s0_scores.json",
+    "audit/naming/inductive_s1_scores.json",
+    "audit/naming/transductive_s1_scores.json",
+    "audit/naming/inductive_s0_scores.json",
+    "audit/naming/transductive_s2_scores.json",
+    "audit/naming/publication/results.json",
+    "audit/naming/publication/reproduction/inductive_s2_scores.json",
+    "audit/naming/publication/reproduction/transductive_s0_scores.json",
+    "audit/naming/publication/reproduction/inductive_s1_scores.json",
+    "audit/naming/publication/reproduction/transductive_s1_scores.json",
+    "audit/naming/publication/reproduction/inductive_s0_scores.json",
+    "audit/naming/publication/reproduction/transductive_s2_scores.json",
+    "audit/dino2/D3_k2_s2_scores.json",
+    "audit/dino2/summary.json",
+    "audit/dino2/D3_k8_s1_scores.json",
+    "audit/dino2/D2_k2_s2_scores.json",
+    "audit/dino2/D2_k8_s1_scores.json",
+    "audit/dino2/D2_k8_s2_scores.json",
+    "audit/dino2/D2_k2_s1_scores.json",
+    "audit/dino2/D3_k8_s2_scores.json",
+    "audit/dino2/D3_k2_s1_scores.json",
+    "audit/dino2/D2_k8_s0_scores.json",
+    "audit/dino2/D3_k8_s0_scores.json",
+    "audit/dino2/D3_k2_s0_scores.json",
+    "audit/dino2/D2_k2_s0_scores.json",
+    "audit/improve/B6_s1_scores.json",
+    "audit/improve/B5_2D_s2_scores.json",
+    "audit/improve/B4_soft_s0_scores.json",
+    "audit/improve/summary.json",
+    "audit/improve/B1_s1_scores.json",
+    "audit/improve/B5_3D_s1_scores.json",
+    "audit/improve/B3_s2_scores.json",
+    "audit/improve/B2_336_s1_scores.json",
+    "audit/improve/B0_s1_scores.json",
+    "audit/improve/B4_guided_s2_scores.json",
+    "audit/improve/B4_guided_s1_scores.json",
+    "audit/improve/B2_448_s0_scores.json",
+    "audit/improve/B0_s2_scores.json",
+    "audit/improve/B2_336_s2_scores.json",
+    "audit/improve/B3_s1_scores.json",
+    "audit/improve/B5_3D_s2_scores.json",
+    "audit/improve/B1_s2_scores.json",
+    "audit/improve/B5_2D_s1_scores.json",
+    "audit/improve/B6_s2_scores.json",
+    "audit/improve/B0_s0_scores.json",
+    "audit/improve/B2_448_s2_scores.json",
+    "audit/improve/B2_336_s0_scores.json",
+    "audit/improve/B5_3D_s0_scores.json",
+    "audit/improve/B1_s0_scores.json",
+    "audit/improve/B4_soft_s1_scores.json",
+    "audit/improve/B6_s0_scores.json",
+    "audit/improve/B4_soft_s2_scores.json",
+    "audit/improve/B5_2D_s0_scores.json",
+    "audit/improve/B3_s0_scores.json",
+    "audit/improve/B2_448_s1_scores.json",
+    "audit/improve/B4_guided_s0_scores.json",
+    "audit/mri/scores.json",
+    "audit/mri/naming_summary.json",
+    "audit/mri/phase0_summary.json",
+    "audit/mri/round4/summary.json",
+    "audit/mri/round4/scores.json",
+    "audit/mri/round4/naming_summary.json",
+    "audit/mri/round3/summary.json",
+    "audit/mri/round3/scores.json",
+    "audit/mri/round3/naming_summary.json",
+    "audit/mri/round3/key_results.json",
+    "audit/mri/round3/retention_summary.json",
+    "audit/mri/round3/token_summary.json",
+    "audit/mri/round2/summary.json",
+    "audit/mri/round2/scores.json",
+    "audit/mri/diagnose/main_summary.json",
+    "audit/mri/diagnose/probe_T1DUAL_scores.json",
+    "audit/mri/diagnose/crop_summary.json",
+    "audit/mri/diagnose/probe_T2SPIR_scores.json",
+    "audit/mri/diagnose/probe_scores.json",
+    "audit/mri/diagnose/normalization/scores.json",
+    "audit/mri/diagnose/normalization/naming_summary.json",
+    "audit/improve2/summary.json",
+    "audit/run_records/fixes3_full_C/monitor_summary.json",
+    "audit/run_records/fixes3_C_seed_validation/seed1_result.json",
+    "audit/run_records/fixes3_C_seed_validation/seed2_result.json",
+    "audit/colocated/verify2/frozen_results.json",
+    "audit/colocated/verify2/untrained_results.json",
+    "experiments/stego_calibrated/D448/stage2/metrics/results.json",
+    "experiments/stego_residual/metrics/results.json",
+    "experiments/stego_masked/metrics/results.json",
+    "experiments/stego_colocated/P1/stage2/metrics/results.json",
+    "experiments/stego_colocated/C448/stage2/metrics/results.json",
+    "experiments/stego_biomedclip/metrics/results.json"
+  ],
+  "syntax_failures": [
+    "audit/ensemble/verify4/naming_logic.py",
+    "audit/final_pipeline_n3/name_clusters.py"
+  ],
+  "reads": [
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/round5/source_paths.json",
+      "label": false,
+      "time": "2026-10-12T01:40:17.319102+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.319378+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/Handoff label-free CT liver segmentation on CHAOS with frozen BiomedCLIP (STEGO adaptation).md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.320207+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/download_lung_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.320906+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.321134+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.321350+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/run_stage2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.321497+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.321833+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.323032+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.323407+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.326695+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/seal_predictions.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.327712+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.328007+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/check_state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.329573+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.330093+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/seal_all.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.330889+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.331415+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/prepare_dataset.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.331826+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/train_gpu_end_to_end.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.332265+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.332902+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/train_fcn.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.334228+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.335602+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/self_training/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.336657+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/run_stage2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.337149+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.337527+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.339029+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.339546+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.343223+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/seal_predictions.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.344435+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.344846+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/check_state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.346463+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.347002+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/seal_all.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.347705+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.348044+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/run_stage2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.348341+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/compute_metrics.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.348602+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.348995+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/compute_masks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.350133+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.350636+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.350943+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.354085+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/seal_predictions.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.355160+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.355455+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/check_state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.357109+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.357643+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/seal_all.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.358545+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.359016+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/feature_head/train_cnn_head.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.359359+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/feature_head/run_ensemble.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.360289+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/run_round.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.361664+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.362246+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.363440+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.363760+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.366854+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.367836+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.368487+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/check_state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.370515+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.371058+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/seal_all.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.371790+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.372168+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/TRAINING_PROTOCOL.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.372529+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/sanity.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.372632+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/ARCHITECTURE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.373578+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/integration_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.373661+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.374530+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.375656+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.376171+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.376240+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/seal_predictions.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.379368+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/RESULTS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.379821+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/correspondence.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.379882+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.380686+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.382235+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/LABEL_USAGE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.384638+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/run_suite.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.384734+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.385471+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/dense_stego_biomedclip/preflight.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.386174+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/FIDELITY.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.386694+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/integration_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.386781+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.387251+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/STATUS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.388160+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.388216+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/record_trajectories.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.389399+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/model.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.389800+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.390076+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/stages.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.390132+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.393371+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/seal_predictions.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.394578+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/resume_seed1.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.394916+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/geometry.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.396012+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/train.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.396254+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.397433+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/LABEL_USAGE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.400157+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/run_suite.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.400249+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.400779+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/preflight.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.401193+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/reference/src/train_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.401721+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/reference/src/modules.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.405012+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/reference/src/precompute_knns.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.408857+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/metrics.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.409720+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/clustering.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.410599+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/preprocess.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.411206+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/naming.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.411748+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/backbone.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.412718+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/extract_features.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.413274+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/__init__.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.413723+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/fit_clusters.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.413926+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.414706+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.415059+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.416120+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/demo_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.417004+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/collapse_monitor.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.418038+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.418652+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/visualize_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.419547+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/preprocessing.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.420450+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/correspondence.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.421544+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/postprocessing.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.422219+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/train_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.422599+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/modules.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.423745+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/eval_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.424310+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/data.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.425328+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/state.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.425895+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/tests/smoke_backbone.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.426348+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/tests/test_overlap.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.426929+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/tests/test_knn.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.427359+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/tests/check_knn_neighbors.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.428740+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/tests/test_pipeline.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.429241+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/verification/knn_results_review/check_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.431694+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/picie/fpn.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.432911+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/picie/backbone.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.433443+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.435069+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/06_provenance/original_reference_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.435468+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/06_provenance/original_colocated_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.436538+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/06_provenance/original_full_head.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.437333+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/01_evaluation/run_p1_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.437788+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/01_evaluation/generate_p1_viz.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.439978+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/02_support/experiments/stego_colocated/runtime.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.442548+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/02_support/audit/final_pipeline_n3/segment_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.444092+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/02_support/audit/final_pipeline/segment_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.447241+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/02_support/src/chaos_preprocessing.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.451152+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/optimized_p1_pipeline/02_support/src/chaos_splits.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.454218+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/dino/vision_transformer.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.454747+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/dino/utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.457377+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/DIAG.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.463072+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/CROSSPATIENT.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.463603+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/WRITEUP.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.463976+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES8.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.464193+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FINAL_BASELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.464371+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES6.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.464775+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/SELECTIVITY.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.465129+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.465422+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES3.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.465713+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES7.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.465923+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/AUDIT.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.466106+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.480463+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/BASELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.480905+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES4.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.481344+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES5.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.481643+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FORENSICS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.482165+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/PAIRS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.482578+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/DECISIONS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.482884+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/ENSEMBLE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.485498+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/run_ensembles.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.486004+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/generate_report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.505841+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify/run.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.506765+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.509616+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_oracle.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.516311+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_n2_only.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.518298+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_p1_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.520562+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/generate_n2_viz.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.522766+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/VERIFY4.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.525474+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.526018+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/generate_p1_viz.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.532634+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/naming_logic.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.535446+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/<unknown>",
+      "label": false,
+      "time": "2026-10-12T01:40:17.535725+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized3.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.535773+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.539085+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_p1_crf.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.542781+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/package_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.545395+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/verify_cli.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.546314+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/name_clusters.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.547165+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/<unknown>",
+      "label": false,
+      "time": "2026-10-12T01:40:17.548680+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/<unknown>",
+      "label": false,
+      "time": "2026-10-12T01:40:17.548708+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.548772+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/run_remaining.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.551874+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/write_readme.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.552474+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.552962+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/build_scripts.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.553165+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/final_verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.553550+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/verify_naming.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.554371+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/CHANGES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.554699+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/FINAL_PIPELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.554783+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/VERIFICATION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.554991+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.555071+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/study.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.556558+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/package_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.558933+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/verify_cli.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.559774+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/segment_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.560512+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/run_remaining.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.563455+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/write_readme.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.563951+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.564361+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/build_scripts.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.564621+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/final_verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.564918+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/FINAL_PIPELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.565677+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/VERIFICATION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.566021+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.566104+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/study.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.567715+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/provenance_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.570136+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/REVIEW.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.570983+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/check_artifacts.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.571400+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/PYTHON_FILES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.572665+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/inventory.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.573193+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/batch_shifts.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.574403+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/IDEAS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.575430+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/pair_plan.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.575644+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.577023+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.577823+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.578977+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/calibrated/summarize.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.579766+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/calibrated/calibrate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.581085+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/fit_score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.584790+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/DINO.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.586213+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.586877+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/run_rest.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.587733+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/pair_score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.588182+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.588640+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/figures.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.589497+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/EXECUTION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.590028+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.590136+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.590749+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/prepare.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.592317+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/pair_affinities.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.593072+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/extract_lung.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.594017+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/followup_cache_portability.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.594670+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_experiment.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.595198+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.596153+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_smoke.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.596550+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.597331+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/backbone_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.597854+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_ceiling.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.598447+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_guard.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.600295+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_overlay_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.600714+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/visual_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.601251+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_monitor_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.602360+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/test_dcm.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.602832+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_cache_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.602964+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/full_c_write_summary.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.603771+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_inventory.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.605259+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_overlays.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.605806+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.606476+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_geometry.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.607651+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/followup_geometry_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.608666+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/future_baselines.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.609032+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_visual_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.609896+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_plan.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.610348+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_followup.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.610922+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_collapse.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.611527+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_affinity.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.612325+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/log_fix.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.613356+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_guard.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.613609+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_runs.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.614035+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_select.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.614522+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_centering_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.615011+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/full_c_evaluate_saved.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.615291+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/seed_validation_common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.615997+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/run_visual_collapse_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.616472+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/numeric_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.617668+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_preprocess_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.619018+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_samples.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.619612+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_families.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.621442+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.622485+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/seed_support_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.622927+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_unsupervised_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.623198+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_pickle_keys.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.624309+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/data_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.624712+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_smoke.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.625471+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/reference.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.626167+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/full_c_postrun_audit.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.626410+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/guard.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.627158+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/provenance.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.627638+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_loader_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.628183+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes2_split_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.628732+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/full_c_aux_audit.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.629135+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_summarize.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.630013+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_metric_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.630482+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_calibrate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.630939+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_cloud_weights.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.632114+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag_extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.632794+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fix_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.633524+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/seed_validation_experiment.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.637317+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/followup_crf_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.638455+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/inventory.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.638710+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3_unlabeled_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.639087+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/decision_cache_centering.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.639731+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/fit.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.640542+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.641035+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.641922+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.642811+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.643485+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.644421+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/purity.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.645421+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/codes.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.647229+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/setup.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.648672+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.649215+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.650422+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.651185+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/final_checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.652987+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/kmeans.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.653487+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.654089+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/proxies.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.655265+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.656553+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.657420+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.658131+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/heads.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.659984+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/backbone_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.660415+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/task3.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.660651+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/task2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.661301+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/task5.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.662504+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/task1.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.663236+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.663845+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/task4.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.665055+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.665906+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/affinities.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.667522+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.669252+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.669874+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.670583+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.671365+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.672967+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/purity.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.674407+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/engine.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.675501+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.676065+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/neighbours.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.677301+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/rank_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.678900+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/calibrate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.679381+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.680171+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.680883+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/verify_round.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.682714+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/run.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.683918+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/process_check.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.685512+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/verify_scoring.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.685941+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.686211+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/evaluate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.686601+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/calibrate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.687483+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.688725+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/verify_runner.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.689797+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/seal.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.690329+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.690540+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/presentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.693060+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.693284+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.694177+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/EXECUTION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.695202+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/run_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.695249+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.695451+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/NAMING.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.696897+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.698675+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/stability.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.700315+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduce.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.701269+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/audit_record.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.701694+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/FINAL_RESULTS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.702358+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/finalize.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.702773+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.703321+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/report_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.703372+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/SUPPLEMENTARY_TABLES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.706767+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/actual_predictions/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.709491+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/actual_predictions/extract_visualize.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.709553+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/fit_score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.711976+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.713654+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/pair_score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.714387+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.714856+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/figures.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.715858+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/EXECUTION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.716410+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/DINO2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.716508+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/run_all.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.717123+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.717590+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.719077+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/verify_weights.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.720618+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/pair_affinities.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.721125+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/fit.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.722079+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/IMPROVE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.722940+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/ceiling.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.724129+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.725219+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/postprocess.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.725758+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.726935+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.728126+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/pipeline.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.729321+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/figures.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.730595+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/select_parent.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.731404+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/soft_weights.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.731659+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/extract.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.732083+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.732843+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/prepare.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.734477+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.735144+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/PROTOCOL.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.735704+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/phase0.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.735823+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/MRI.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.737076+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/seal.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.743640+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.744184+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/checks.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.747225+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.747765+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.752197+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.769822+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/prepare.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.770912+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/AMENDMENTS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.771409+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/INTERPRETATION.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.771759+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/ROUND4.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.772061+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/mask_rule.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.772981+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.773827+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/PROPOSAL_REVIEW.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.775965+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/figures.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.776278+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.777178+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/ranking.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.778241+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.778873+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/IMPLEMENTATION_NOTES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.779548+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.779781+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.781032+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/score.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.782504+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/DECLARED.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.784167+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/check_reused_t2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.784478+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/INTERPRETATION.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.784880+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/fast_components.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.785256+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/inspect_mask.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.785683+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/mask_rule.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.786430+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/seal.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.787052+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/diagnostics.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.787519+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/run_stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.788404+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.788821+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/inspect_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.791507+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.792263+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/check_fast_components.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.793345+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.793922+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/ROUND3.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.794766+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/key_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.797468+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.798043+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/check_reused_t1.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.799336+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.799748+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/HANDOFF.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.801677+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/DECLARED.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.801874+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/INTERPRETATION.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.802064+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/seal.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.802262+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/grid_crop.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.802635+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.803706+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/inspect_results.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.806690+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.807378+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/full_helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.808430+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.809356+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.809951+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/ROUND2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.811050+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.813082+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/DECLARED.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.814921+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/norm_seal.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.815176+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/crop_coverage.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.815631+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/DIAGNOSE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.816089+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/diagnostics.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.817166+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/norm_stage_a.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.819095+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/finalize.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.821700+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/probe.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.822674+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/norm_stage_b.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.823725+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.826344+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.827682+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/norm_helpers.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.829828+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/DECLARED.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.830621+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/run.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.830831+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/validate.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.832623+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.833504+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/figures.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.834639+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.835511+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/IMPROVE2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.837017+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/PROTOCOL.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.837345+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/report_amendment.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.837432+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/report_screen.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.837815+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/screen_summary.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.838229+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/amended_summary.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.838325+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/common.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.838404+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/report_final.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.839055+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/amended_calibration.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.840074+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/check_loss.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.841277+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/progress.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.842191+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.842647+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/prepare_round.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.843810+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/VERIFY2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.844409+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/diagnostics.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.844553+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/run_frozen.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.845263+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/builder.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.848264+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/run_untrained.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.850509+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/preflight/PREFLIGHT.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.853659+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/preflight/diagnose.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.853856+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/preflight/report.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.857410+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.859148+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/FILE_GUIDE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.859387+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/crop_datasets.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.860471+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.861622+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/knn_cache.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.864074+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/crf.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.864938+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos_splits.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.865342+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/count_empty_labels.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.865656+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/download_models.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.865993+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/show_rgb.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.866429+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/precompute_knns.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.866860+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/validation_visuals.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.867737+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/demo_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.868350+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/__init__.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.870191+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/collapse_monitor.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.870317+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/train_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.870807+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/download_datasets.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.875783+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/02_core_source/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.876512+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/preprocess.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.876785+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/modules.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.878453+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_dino_correspondence.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.883262+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/unlabeled_training.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.885867+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/data.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.886127+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_potsdam.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.888349+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/test_timm.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.889359+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/test_biomedclip.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.891121+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.891600+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/train_crf.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.892562+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/vis_corr.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.894117+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_pr_curves.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.898884+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/eval_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.901385+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos_preprocessing.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.903089+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/WRITEUP.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.904996+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/AUDIT.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.905099+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FINAL_BASELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.918608+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES6.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.918854+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES3.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919017+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/BASELINE.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919144+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919297+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES4.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919417+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/SELECTIVITY.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919534+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/05_reports/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919684+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/PAIRS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.919910+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES5.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920057+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FORENSICS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920377+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES2.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920568+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/CROSSPATIENT.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920739+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES7.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920883+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/DIAG.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.920940+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/Handoff label-free CT liver segmentation on CHAOS with frozen BiomedCLIP (STEGO adaptation).md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.921128+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/DECISIONS.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.921321+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/FIXES8.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.923345+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.923415+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/Handoff label-free CT liver segmentation on CHAOS with frozen BiomedCLIP (STEGO adaptation).md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.923692+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/download_lung_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.923875+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/10_original_tree/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.924085+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.924284+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/download_lung_ct.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.924431+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/08_maintenance/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.924627+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch2.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.924899+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/patch.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.925078+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/09_infrastructure/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.925209+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/eval_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.925391+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_p1_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.926882+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/01_pipeline/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.928900+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/04_diagnostics/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.929098+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/06_results_and_logs/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.929245+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/07_data_and_weights/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.929465+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/PROJECT_MAP/03_experiments/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.929560+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/crop_datasets.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.929756+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/validation_visuals.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.930682+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/knn_cache.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.931225+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/download_models.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.931998+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/count_empty_labels.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.932214+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/preprocess.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.932384+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/crf.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.933923+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/show_rgb.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.934309+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.934573+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/__init__.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.935219+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos_preprocessing.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.935290+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/download_datasets.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.937078+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/README.md",
+      "label": false,
+      "time": "2026-10-12T01:40:17.937320+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_dino_correspondence.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.937421+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/demo_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.939253+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_potsdam.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.941028+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/collapse_monitor.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.941858+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.942360+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/train_crf.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.944743+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/test_timm.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.945931+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/test_biomedclip.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.947728+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/train_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.947982+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/modules.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.952615+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/vis_corr.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.957153+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/unlabeled_training.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.962057+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/precompute_knns.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.962374+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/eval_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.963135+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/plot_pr_curves.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.964634+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/data.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.966775+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/chaos_splits.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.968998+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/test_utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.969348+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/conftest.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.971438+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/test_train_segmentation.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.972026+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/test_data.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.972489+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/test_preprocess.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.975090+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/tests/test_modules.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.976466+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/picie/fpn.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.978954+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/picie/backbone.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.979491+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/dino/vision_transformer.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.981061+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/dino/utils.py",
+      "label": false,
+      "time": "2026-10-12T01:40:17.983302+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/ensemble_metrics.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.013086+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/inductive_seed1_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.013702+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.020555+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/inductive_seed0_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.021226+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/inductive_seed2_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.027941+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/inductive_seed1_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.035603+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.043136+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/inductive_seed0_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.043840+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline/inductive_seed2_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.051101+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/project_review_20261005/inventory_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.060042+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/stego_ideas/score_access.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.060429+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/calibrated/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.060866+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/calibrated/stage1_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.060971+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.061818+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k8_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.063517+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k2_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.064440+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k2_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.065176+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k8_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.065670+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k2_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.066731+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino/D1_k8_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.067346+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/diag/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.068224+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.068330+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k8_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.068492+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k16_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.068848+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k8_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.069254+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k16_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.069588+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k8_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.069998+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/final_baseline/k16_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.070322+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/pairs/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.070723+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/baseline/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.070787+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/forensics/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.072451+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/score_random.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.072539+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/score_knn.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.072994+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/selectivity/score_intra.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.073442+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/crosspatient/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074068+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3/fixes3_C_seed2_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074133+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3/fixes3_C_seed1_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074203+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3/fixes3_A_seed0_retry1_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074269+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3/fixes3_B_seed0_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074335+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes3/fixes3_C_seed0_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074396+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/round_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.074459+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_E_seed0/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076093+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_E_seed1/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076170+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_D_seed1/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076240+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_D_seed0/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076310+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_E_seed2/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076380+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/scratch/fixes4/experiments/fixes4_D_seed2/result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076447+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/inductive_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.076507+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.121941+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/transductive_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.125584+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/inductive_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.277913+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/transductive_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.307599+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/inductive_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.455099+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/transductive_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.484804+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.632494+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/inductive_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.638239+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/transductive_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.669149+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/inductive_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.816709+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/transductive_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.846063+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/inductive_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:18.993559+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/publication/reproduction/transductive_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.023505+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k2_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.172527+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.174232+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k8_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.176816+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k2_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.177762+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k8_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.178515+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k8_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.179508+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k2_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.180365+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k8_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.180984+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k2_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.181930+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k8_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.182591+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k8_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.183505+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D3_k2_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.184352+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/dino2/D2_k2_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.184934+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B6_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.185647+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_2D_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.186528+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_soft_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.187309+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.187966+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B1_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.189630+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_3D_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.190607+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B3_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.191328+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_336_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.192556+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B0_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.193441+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_guided_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.194416+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_guided_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.195222+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_448_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.195892+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B0_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.196718+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_336_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.197570+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B3_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.198399+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_3D_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.199282+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B1_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.200032+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_2D_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.200916+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B6_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.201575+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B0_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.202540+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_448_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.203491+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_336_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.204337+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_3D_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.205230+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B1_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.205901+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_soft_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.206794+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B6_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.207492+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_soft_s2_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.208381+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B5_2D_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.209063+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B3_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.209670+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B2_448_s1_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.210577+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve/B4_guided_s0_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.211467+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.212175+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/naming_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.260638+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/phase0_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.261205+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.263841+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.287005+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/naming_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.374477+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.375658+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.463239+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/naming_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.798775+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/key_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.800390+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/retention_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.801002+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/token_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.801281+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.801694+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.818381+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/main_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.879415+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/probe_T1DUAL_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.879891+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/crop_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.881049+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/probe_T2SPIR_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.881286+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/probe_scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.882369+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/scores.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.884355+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/naming_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.898679+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/improve2/summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.898948+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/run_records/fixes3_full_C/monitor_summary.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.900093+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/run_records/fixes3_C_seed_validation/seed1_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.900172+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/run_records/fixes3_C_seed_validation/seed2_result.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.900247+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/frozen_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.900319+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/untrained_results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.901872+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/D448/stage2/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.903406+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:19.953720+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:20.003659+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/P1/stage2/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:20.055676+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/C448/stage2/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:20.110861+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/metrics/results.json",
+      "label": false,
+      "time": "2026-10-12T01:40:20.163429+00:00"
+    }
+  ],
+  "limitations": "Static scope excludes environment/vendor directories and files>=5MB; report occurrences are inventoried, but without producer links a particular printed SD cannot be proved affected. Recomputed patient-score observations are not silently substituted for across-seed, pixel, channel or algorithmic zscore SD."
+}

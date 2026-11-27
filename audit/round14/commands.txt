@@ -1,0 +1,16 @@
+Round14 producer/reproduction commands (working directory: STEGO project root)
+These commands are recorded after execution as a reproducibility ledger, not a contemporaneous shell transcript. Output writers intentionally refuse to overwrite completed results. Do not rerun against this sealed directory.
+
+1. Protocol written to audit/round14/PROTOCOL.md; SHA-256 and declaration timestamp recorded before calculations (PROTOCOL.sha256, DECLARATION.json).
+2. python3 audit/round14/descriptive.py
+3. python3 audit/round14/images.py images
+4. Read-only visual inspection of all six figures/*_image_only.png; write IMAGE_ONLY_REVIEW.md and IMAGE_ONLY_REVIEW_SEAL.json before any CT label volume read.
+5. python3 audit/round14/images.py labels
+6. Read-only visual inspection of all six figures/*_overlays.png.
+7. python3 audit/round14/relations.py
+8. Read-only visual inspection of figures/primary_relations.png and figures/secondary_relations.png.
+9. python3 audit/round14/report.py
+10. python3 audit/round14/verify_final.py
+11. python3 audit/round14/seal.py
+
+Additional inspections used pwd, ls, sed and short Python JSON/schema reads of Round14 and sealed Round13 metadata. No label opens occur through those inspections; actual CT label member opens are individually captured in access.jsonl. All image/label decoding occurs exclusively in images.py. No inference, training, network, package installation or git mutation was invoked.

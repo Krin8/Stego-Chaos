@@ -1,0 +1,15 @@
+# Round 13 Stage B CT-only amendment
+
+User approval recorded before any external label member access. MRI Stage B is deferred by the user. MRI external label opens, decodes and hashes remain zero. MRI predictions remain sealed and unscored.
+
+Score exactly the 40 locked CT label volumes, each opened and decoded once. Share each in-memory label volume between two independent scorer implementations. No prediction generation, parameter changes, fitting or selection. Re-verify every Stage A output hash and both frozen declaration hashes before label access.
+
+Use dataset.json documentation labels. Liver is ID6, all other documented labels are negative for liver. Reject unknown IDs, noninteger values, unsupported scaling, or geometry mismatch. Read only the corresponding labelsTr/labelsVa member for each locked CT case from the verified official local archive. Hash each member from the same bytes read for its single decode. Do not hash the archive again. Log every label member open before access, then log decoded identity and hash. If interrupted after any label read, preserve partial outputs and stop for the bug/recovery policy.
+
+Primary uses every native axial slice. Secondary uses first to last liver-bearing canonical slice including intervening empty slices, zero-mm margin. Patient-pooled counts followed by equal-patient mean, sample SD ddof1, min/max and percentile bootstrap95%,10000 joint patient resamples, seed20261104. Paired A1-A5 and A2-A5 IoU and Dice intervals. Empty annotated volume plus empty prediction scores1, plus any prediction scores0. Absent volumes remain in primary, secondary NA. Report false-positive total/mean pixels on empty-GT slices, count of empty slices and those with any FP, absence and naming abstentions. Native512 scoring only. All five arms reported unconditionally. No pass/fail thresholds or multiple-comparison correction. Case IDs serve as patient IDs, independence remains unverified.
+
+Scorer A uses boolean operations on canonical slice arrays. Scorer B uses native-axis per-slice integer histograms and independent nibabel orientation transforms, then reorders slice counts to canonical physical order. Both consume the same in-memory label decoding. Assert exact equality of TP/FP/FN/TN on every slice and arm, then pooled primary and secondary metrics. Tests before external labels cover hand-computed masks, empty masks, false positives, slice-range endpoints, known multi-label mapping, independent orientation for all48 axis permutations/flips, unequal case size/pooling and reproducible patient bootstrap. No labels used in tests.
+
+Bug policy remains in force. If a bug is found after the prediction seal, report and stop because both stages must be rerun. Any scorer disagreement stops before reporting scores. No automatic parameter repair or additional arm. Stage A prediction seal and frozen contract identities are bound in AUTHORIZATION.json.
+
+Language is label-free inference with label-assisted development choices. This is an external single run. The 20 CHAOS development patients informed prior choices. MRI Stage B deferred by the user.

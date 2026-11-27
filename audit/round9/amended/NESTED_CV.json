@@ -1,0 +1,4055 @@
+{
+  "CT": {
+    "all20_selected": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4
+    },
+    "frozen": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "train": [
+          "1",
+          "2",
+          "5",
+          "6",
+          "8",
+          "10",
+          "14",
+          "18",
+          "19",
+          "22",
+          "23",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        "test": [
+          "16",
+          "21",
+          "24",
+          "25"
+        ],
+        "scale_multiplier": 1.0,
+        "threshold": 0.4,
+        "train_objective": 0.8354829166471293
+      },
+      {
+        "fold": 2,
+        "train": [
+          "2",
+          "5",
+          "6",
+          "8",
+          "10",
+          "14",
+          "16",
+          "18",
+          "19",
+          "21",
+          "24",
+          "25",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        "test": [
+          "1",
+          "22",
+          "23",
+          "26"
+        ],
+        "scale_multiplier": 1.0,
+        "threshold": 0.4,
+        "train_objective": 0.8325953978020856
+      },
+      {
+        "fold": 3,
+        "train": [
+          "1",
+          "2",
+          "5",
+          "6",
+          "10",
+          "14",
+          "16",
+          "18",
+          "19",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "28"
+        ],
+        "test": [
+          "8",
+          "27",
+          "29",
+          "30"
+        ],
+        "scale_multiplier": 1.0,
+        "threshold": 0.4,
+        "train_objective": 0.8379283167448202
+      },
+      {
+        "fold": 4,
+        "train": [
+          "1",
+          "2",
+          "5",
+          "6",
+          "8",
+          "14",
+          "16",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "29",
+          "30"
+        ],
+        "test": [
+          "10",
+          "18",
+          "19",
+          "28"
+        ],
+        "scale_multiplier": 1.0,
+        "threshold": 0.4,
+        "train_objective": 0.8378680943324701
+      },
+      {
+        "fold": 5,
+        "train": [
+          "1",
+          "8",
+          "10",
+          "16",
+          "18",
+          "19",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        "test": [
+          "2",
+          "5",
+          "6",
+          "14"
+        ],
+        "scale_multiplier": 1.0,
+        "threshold": 0.4,
+        "train_objective": 0.8328462852163754
+      }
+    ],
+    "folds_differing_from_all20": 0,
+    "instability": false,
+    "any_fold_variation": false,
+    "gate": {
+      "gain_points": 2.945445032390388,
+      "ci99": [
+        2.406167139397404,
+        3.4100735633952253
+      ],
+      "includes_zero": false
+    },
+    "gate_pass": true,
+    "oof_patient_objective": {
+      "patient_ids": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "8",
+        "10",
+        "14",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "tuned": [
+        0.855191884004743,
+        0.87431512327781,
+        0.8525161157537264,
+        0.847061394998373,
+        0.8085099812111346,
+        0.8478773342985924,
+        0.8074508454796088,
+        0.8346652587205186,
+        0.8199528564064545,
+        0.8068516513429779,
+        0.8763471888433808,
+        0.8552490282118755,
+        0.8322280104558379,
+        0.8176876127043007,
+        0.8104573163492534,
+        0.8426887554656954,
+        0.8378236330077616,
+        0.8263126916039752,
+        0.823345505357207,
+        0.8303518554782955
+      ],
+      "default": [
+        0.8179815168765107,
+        0.8446141250631,
+        0.8139202108388232,
+        0.8198495889142939,
+        0.7811251322185728,
+        0.8099359456289658,
+        0.7732257666392832,
+        0.8176591668781185,
+        0.7781228484071279,
+        0.7726027566675118,
+        0.8495926913486346,
+        0.820749652884688,
+        0.819678985016635,
+        0.7914352518977222,
+        0.7798002217537534,
+        0.8143579574963026,
+        0.8119320110792773,
+        0.7930981006000146,
+        0.8168367350841749,
+        0.7912763711999344
+      ]
+    },
+    "oof_organ_rows": [
+      {
+        "patient": "1",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.855191884004743,
+          "dice": 0.9219443997983301,
+          "mean_slice_iou": 0.7876669492605253,
+          "mean_slice_dice": 0.8547011825834748
+        },
+        "default": {
+          "iou": 0.8179815168765107,
+          "dice": 0.8998788043586841,
+          "mean_slice_iou": 0.7355683097774514,
+          "mean_slice_dice": 0.8182867304851689
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.87431512327781,
+          "dice": 0.932943572208716,
+          "mean_slice_iou": 0.7444535834668459,
+          "mean_slice_dice": 0.8002734125183605
+        },
+        "default": {
+          "iou": 0.8446141250631,
+          "dice": 0.9157623956004431,
+          "mean_slice_iou": 0.7037974521965121,
+          "mean_slice_dice": 0.7721978901063671
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8525161157537264,
+          "dice": 0.9203872597965134,
+          "mean_slice_iou": 0.8071113828538882,
+          "mean_slice_dice": 0.887688814896395
+        },
+        "default": {
+          "iou": 0.8139202108388232,
+          "dice": 0.8974156701880913,
+          "mean_slice_iou": 0.7602081867443361,
+          "mean_slice_dice": 0.855617280682067
+        }
+      },
+      {
+        "patient": "6",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.847061394998373,
+          "dice": 0.9171989597011951,
+          "mean_slice_iou": 0.7833171019932049,
+          "mean_slice_dice": 0.8575532131705209
+        },
+        "default": {
+          "iou": 0.8198495889142939,
+          "dice": 0.9010080766107808,
+          "mean_slice_iou": 0.7473820872383481,
+          "mean_slice_dice": 0.8304955408497824
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8085099812111346,
+          "dice": 0.8941172452580952,
+          "mean_slice_iou": 0.6748564016316507,
+          "mean_slice_dice": 0.7585420655573757
+        },
+        "default": {
+          "iou": 0.7811251322185728,
+          "dice": 0.8771142668068491,
+          "mean_slice_iou": 0.6364866041571208,
+          "mean_slice_dice": 0.725603071014226
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8478773342985924,
+          "dice": 0.9176770758113392,
+          "mean_slice_iou": 0.7557114914340591,
+          "mean_slice_dice": 0.8387970347450028
+        },
+        "default": {
+          "iou": 0.8099359456289658,
+          "dice": 0.8949885188865148,
+          "mean_slice_iou": 0.6986403775647796,
+          "mean_slice_dice": 0.7947598068026102
+        }
+      },
+      {
+        "patient": "14",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8074508454796088,
+          "dice": 0.8934692166030672,
+          "mean_slice_iou": 0.607685403655161,
+          "mean_slice_dice": 0.6815532932555763
+        },
+        "default": {
+          "iou": 0.7732257666392832,
+          "dice": 0.8721120358009956,
+          "mean_slice_iou": 0.5681561567192746,
+          "mean_slice_dice": 0.649122588281267
+        }
+      },
+      {
+        "patient": "16",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8346652587205186,
+          "dice": 0.9098828843607227,
+          "mean_slice_iou": 0.7902503150984487,
+          "mean_slice_dice": 0.8755484512207831
+        },
+        "default": {
+          "iou": 0.8176591668781185,
+          "dice": 0.8996837050396763,
+          "mean_slice_iou": 0.7565783843491763,
+          "mean_slice_dice": 0.8508485493373731
+        }
+      },
+      {
+        "patient": "18",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8199528564064545,
+          "dice": 0.9010704354457547,
+          "mean_slice_iou": 0.7594820391164636,
+          "mean_slice_dice": 0.8543217272235185
+        },
+        "default": {
+          "iou": 0.7781228484071279,
+          "dice": 0.8752183226307263,
+          "mean_slice_iou": 0.7046973340483006,
+          "mean_slice_dice": 0.8135856252588901
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8068516513429779,
+          "dice": 0.8931022651951195,
+          "mean_slice_iou": 0.7586269418067685,
+          "mean_slice_dice": 0.84102567514269
+        },
+        "default": {
+          "iou": 0.7726027566675118,
+          "dice": 0.8717156212935184,
+          "mean_slice_iou": 0.7169905900865347,
+          "mean_slice_dice": 0.8113610134240953
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8763471888433808,
+          "dice": 0.9340991838334347,
+          "mean_slice_iou": 0.7665512015075175,
+          "mean_slice_dice": 0.8297041422279247
+        },
+        "default": {
+          "iou": 0.8495926913486346,
+          "dice": 0.9186808482997976,
+          "mean_slice_iou": 0.7236757238861318,
+          "mean_slice_dice": 0.7968184546351914
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8552490282118755,
+          "dice": 0.9219776053850635,
+          "mean_slice_iou": 0.7485646038348013,
+          "mean_slice_dice": 0.8219448519237891
+        },
+        "default": {
+          "iou": 0.820749652884688,
+          "dice": 0.9015513490109317,
+          "mean_slice_iou": 0.6964190931475434,
+          "mean_slice_dice": 0.7801750069213634
+        }
+      },
+      {
+        "patient": "23",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8322280104558379,
+          "dice": 0.9084327995278152,
+          "mean_slice_iou": 0.6772753738452687,
+          "mean_slice_dice": 0.7519645018390186
+        },
+        "default": {
+          "iou": 0.819678985016635,
+          "dice": 0.900905040686769,
+          "mean_slice_iou": 0.6447797033831866,
+          "mean_slice_dice": 0.723912902230434
+        }
+      },
+      {
+        "patient": "24",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8176876127043007,
+          "dice": 0.8997009243934603,
+          "mean_slice_iou": 0.6479262807264935,
+          "mean_slice_dice": 0.7274462927336933
+        },
+        "default": {
+          "iou": 0.7914352518977222,
+          "dice": 0.883576731070052,
+          "mean_slice_iou": 0.6059145448120836,
+          "mean_slice_dice": 0.693784234770004
+        }
+      },
+      {
+        "patient": "25",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8104573163492534,
+          "dice": 0.8953067371767951,
+          "mean_slice_iou": 0.6722387283237152,
+          "mean_slice_dice": 0.7521596563928389
+        },
+        "default": {
+          "iou": 0.7798002217537534,
+          "dice": 0.8762783735192091,
+          "mean_slice_iou": 0.6368888186616803,
+          "mean_slice_dice": 0.7232732107979692
+        }
+      },
+      {
+        "patient": "26",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8426887554656954,
+          "dice": 0.9146295086092562,
+          "mean_slice_iou": 0.6775929739030363,
+          "mean_slice_dice": 0.7472786526717418
+        },
+        "default": {
+          "iou": 0.8143579574963026,
+          "dice": 0.8976816885903421,
+          "mean_slice_iou": 0.6345118289443455,
+          "mean_slice_dice": 0.7139483184607682
+        }
+      },
+      {
+        "patient": "27",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8378236330077616,
+          "dice": 0.9117562947393257,
+          "mean_slice_iou": 0.6686704783209529,
+          "mean_slice_dice": 0.7443166325784437
+        },
+        "default": {
+          "iou": 0.8119320110792773,
+          "dice": 0.8962058246276581,
+          "mean_slice_iou": 0.6254782672337451,
+          "mean_slice_dice": 0.7078278515954775
+        }
+      },
+      {
+        "patient": "28",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8263126916039752,
+          "dice": 0.9048972778897559,
+          "mean_slice_iou": 0.7789792736685679,
+          "mean_slice_dice": 0.872205579405252
+        },
+        "default": {
+          "iou": 0.7930981006000146,
+          "dice": 0.8846120581295853,
+          "mean_slice_iou": 0.726020646470682,
+          "mean_slice_dice": 0.8337520721843795
+        }
+      },
+      {
+        "patient": "29",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.823345505357207,
+          "dice": 0.9031151835328186,
+          "mean_slice_iou": 0.6597781136977827,
+          "mean_slice_dice": 0.736367072187541
+        },
+        "default": {
+          "iou": 0.8168367350841749,
+          "dice": 0.8991856222527672,
+          "mean_slice_iou": 0.6282153009450033,
+          "mean_slice_dice": 0.7073871469604485
+        }
+      },
+      {
+        "patient": "30",
+        "organ": "liver",
+        "selected_scale": 1.0,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.8303518554782955,
+          "dice": 0.9073139167128207,
+          "mean_slice_iou": 0.6666364800642541,
+          "mean_slice_dice": 0.7494484546689839
+        },
+        "default": {
+          "iou": 0.7912763711999344,
+          "dice": 0.8834777077641869,
+          "mean_slice_iou": 0.609339527745558,
+          "mean_slice_dice": 0.702150850886152
+        }
+      }
+    ],
+    "outer_objective": {
+      "mean": 83.5344202148576,
+      "sd": 2.0998778000210763,
+      "min": 80.68516513429779,
+      "max": 87.63471888433808
+    },
+    "default_objective": {
+      "mean": 80.58897518246722,
+      "sd": 2.228408335773243,
+      "min": 77.26027566675117,
+      "max": 84.95926913486346
+    },
+    "in_sample_selected_objective": {
+      "mean": 83.5344202148576,
+      "sd": 2.0998778000210763,
+      "min": 80.68516513429779,
+      "max": 87.63471888433808
+    },
+    "in_sample_frozen_objective": {
+      "mean": 83.5344202148576,
+      "sd": 2.0998778000210763,
+      "min": 80.68516513429779,
+      "max": 87.63471888433808
+    }
+  },
+  "T1DUAL": {
+    "all20_selected": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4
+    },
+    "frozen": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.5,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": false
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "8",
+          "10",
+          "13",
+          "19",
+          "20",
+          "22",
+          "31",
+          "34",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "15",
+          "21",
+          "32",
+          "33"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.36183390513569913
+      },
+      {
+        "fold": 2,
+        "train": [
+          "2",
+          "3",
+          "5",
+          "8",
+          "10",
+          "13",
+          "15",
+          "19",
+          "20",
+          "21",
+          "32",
+          "33",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "1",
+          "22",
+          "31",
+          "34"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.34204294006053115
+      },
+      {
+        "fold": 3,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "10",
+          "13",
+          "15",
+          "19",
+          "20",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "37"
+        ],
+        "test": [
+          "8",
+          "36",
+          "38",
+          "39"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.35103501393994524
+      },
+      {
+        "fold": 4,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "8",
+          "13",
+          "15",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "36",
+          "38",
+          "39"
+        ],
+        "test": [
+          "10",
+          "19",
+          "20",
+          "37"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.3414751698153812
+      },
+      {
+        "fold": 5,
+        "train": [
+          "1",
+          "8",
+          "10",
+          "15",
+          "19",
+          "20",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "2",
+          "3",
+          "5",
+          "13"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.3172881068313792
+      }
+    ],
+    "folds_differing_from_all20": 0,
+    "instability": false,
+    "any_fold_variation": false,
+    "gate": {
+      "gain_points": 1.2313343763188054,
+      "ci99": [
+        -0.050276022252674635,
+        2.507683449174014
+      ],
+      "includes_zero": true
+    },
+    "gate_pass": false,
+    "oof_patient_objective": {
+      "patient_ids": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "8",
+        "10",
+        "13",
+        "15",
+        "19",
+        "20",
+        "21",
+        "22",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "tuned": [
+        0.2576231290715639,
+        0.4881512209807808,
+        0.42636087909663345,
+        0.4240619585623488,
+        0.39252386294003344,
+        0.2617839708648302,
+        0.43951677518991417,
+        0.19383148896910793,
+        0.37463927217752857,
+        0.31247589580673935,
+        0.23633531611647976,
+        0.35799550887131637,
+        0.28029805306962113,
+        0.3491749533629902,
+        0.2860163025119791,
+        0.4860968111507431,
+        0.22165762357735463,
+        0.4421986872365468,
+        0.31160828412384073,
+        0.3123505494513912
+      ],
+      "default": [
+        0.2537390836364611,
+        0.4804390639102773,
+        0.40737121619682426,
+        0.3641502246731035,
+        0.4200617209281656,
+        0.2557178374895059,
+        0.4567653449701527,
+        0.21248403619339712,
+        0.3629744696431044,
+        0.31515578044818143,
+        0.22422243121762725,
+        0.3443461367523035,
+        0.2652830381837312,
+        0.319334336339843,
+        0.3026591179185132,
+        0.43943513333414275,
+        0.1850521173999267,
+        0.4022753366885068,
+        0.28714211231395204,
+        0.3098251296302628
+      ]
+    },
+    "oof_organ_rows": [
+      {
+        "patient": "1",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6881358467983244,
+          "dice": 0.8152612221385208,
+          "mean_slice_iou": 0.4851565774788233,
+          "mean_slice_dice": 0.5792714173684894
+        },
+        "default": {
+          "iou": 0.6807600009895847,
+          "dice": 0.8100621154582119,
+          "mean_slice_iou": 0.5089598258944448,
+          "mean_slice_dice": 0.6162660786043054
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.2933604963422539,
+          "dice": 0.45364072456504617,
+          "mean_slice_iou": 0.4354696342220102,
+          "mean_slice_dice": 0.5130367766439814
+        },
+        "default": {
+          "iou": 0.24101858224363387,
+          "dice": 0.3884205856255546,
+          "mean_slice_iou": 0.20860287390759308,
+          "mean_slice_dice": 0.28615768556709575
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.039895718122926214,
+          "dice": 0.07673022867127555,
+          "mean_slice_iou": 0.07134577252835245,
+          "mean_slice_dice": 0.09321607783884688
+        },
+        "default": {
+          "iou": 0.08291738061536169,
+          "dice": 0.15313703907539902,
+          "mean_slice_iou": 0.11006525911051311,
+          "mean_slice_dice": 0.15348109912212307
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.009100455022751138,
+          "dice": 0.018036767256330213,
+          "mean_slice_iou": 0.28332981861035317,
+          "mean_slice_dice": 0.2864445333913515
+        },
+        "default": {
+          "iou": 0.0102603706972639,
+          "dice": 0.02031232936551272,
+          "mean_slice_iou": 0.28365884124670315,
+          "mean_slice_dice": 0.28702462474300133
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7025910892958278,
+          "dice": 0.8253198242525884,
+          "mean_slice_iou": 0.5761899550531906,
+          "mean_slice_dice": 0.6494956416203893
+        },
+        "default": {
+          "iou": 0.694543376672172,
+          "dice": 0.8197410420217753,
+          "mean_slice_iou": 0.5775054635680025,
+          "mean_slice_dice": 0.6501439897558127
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5190498812351544,
+          "dice": 0.6833875406554916,
+          "mean_slice_iou": 0.7527928154845319,
+          "mean_slice_dice": 0.8146691629952988
+        },
+        "default": {
+          "iou": 0.5287529411764705,
+          "dice": 0.6917441359354799,
+          "mean_slice_iou": 0.7102725673576706,
+          "mean_slice_dice": 0.7699806068242516
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.49786046511627907,
+          "dice": 0.6647621413489008,
+          "mean_slice_iou": 0.7221462616754577,
+          "mean_slice_dice": 0.7685613820040605
+        },
+        "default": {
+          "iou": 0.4555565209835781,
+          "dice": 0.6259551098376314,
+          "mean_slice_iou": 0.714337083265114,
+          "mean_slice_dice": 0.7661034764763877
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.23310344827586207,
+          "dice": 0.378076062639821,
+          "mean_slice_iou": 0.5668230627011555,
+          "mean_slice_dice": 0.6126525047195651
+        },
+        "default": {
+          "iou": 0.24290341680888858,
+          "dice": 0.3908645088972958,
+          "mean_slice_iou": 0.5697810533100603,
+          "mean_slice_dice": 0.6174197917565094
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5321382138742377,
+          "dice": 0.6946347386358148,
+          "mean_slice_iou": 0.4781862811314996,
+          "mean_slice_dice": 0.5667317013357371
+        },
+        "default": {
+          "iou": 0.5526471966265812,
+          "dice": 0.711877363804619,
+          "mean_slice_iou": 0.5166626343857704,
+          "mean_slice_dice": 0.6207589703791939
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.355776397515528,
+          "dice": 0.5248304929448415,
+          "mean_slice_iou": 0.626994957215769,
+          "mean_slice_dice": 0.6822356620948179
+        },
+        "default": {
+          "iou": 0.25045601234741127,
+          "dice": 0.4005834829443447,
+          "mean_slice_iou": 0.5131784230803189,
+          "mean_slice_dice": 0.5560547045614508
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4169367218147706,
+          "dice": 0.5885043635269335,
+          "mean_slice_iou": 0.6854499327437514,
+          "mean_slice_dice": 0.7396775479192983
+        },
+        "default": {
+          "iou": 0.4164985067398499,
+          "dice": 0.5880676961650236,
+          "mean_slice_iou": 0.68725176186558,
+          "mean_slice_dice": 0.744800849851523
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.40059218318199763,
+          "dice": 0.5720325844913606,
+          "mean_slice_iou": 0.5592707329832318,
+          "mean_slice_dice": 0.6402122150327046
+        },
+        "default": {
+          "iou": 0.4098831490734548,
+          "dice": 0.5814427235942514,
+          "mean_slice_iou": 0.5671016586515637,
+          "mean_slice_dice": 0.6477819177169793
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.47824131772686973,
+          "dice": 0.6470409289631734,
+          "mean_slice_iou": 0.28809571447439236,
+          "mean_slice_dice": 0.3579009814546766
+        },
+        "default": {
+          "iou": 0.4746837057443118,
+          "dice": 0.6437769725064215,
+          "mean_slice_iou": 0.283853477909853,
+          "mean_slice_dice": 0.3524226646025333
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.51584229390681,
+          "dice": 0.6806015322046722,
+          "mean_slice_iou": 0.7136360119601562,
+          "mean_slice_dice": 0.7747771275595063
+        },
+        "default": {
+          "iou": 0.26740143501738295,
+          "dice": 0.4219680168086845,
+          "mean_slice_iou": 0.24190677350565534,
+          "mean_slice_dice": 0.3003514066600487
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4105916966328866,
+          "dice": 0.5821552723059096,
+          "mean_slice_iou": 0.6347440542945916,
+          "mean_slice_dice": 0.6955659884310433
+        },
+        "default": {
+          "iou": 0.39177763686324246,
+          "dice": 0.5629888374212165,
+          "mean_slice_iou": 0.5880643742035735,
+          "mean_slice_dice": 0.6487117841531463
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.29157252598282873,
+          "dice": 0.45150004373305347,
+          "mean_slice_iou": 0.6575970130252876,
+          "mean_slice_dice": 0.6836628385756497
+        },
+        "default": {
+          "iou": 0.3227381210674767,
+          "dice": 0.4879849093742311,
+          "mean_slice_iou": 0.6633431094281811,
+          "mean_slice_dice": 0.69093994309871
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3346801389247827,
+          "dice": 0.5015136273690275,
+          "mean_slice_iou": 0.18408519873694054,
+          "mean_slice_dice": 0.25081464022781536
+        },
+        "default": {
+          "iou": 0.42015220850344753,
+          "dice": 0.5917002501389661,
+          "mean_slice_iou": 0.2560642391757093,
+          "mean_slice_dice": 0.3464397916244815
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5339172307907042,
+          "dice": 0.6961486840010009,
+          "mean_slice_iou": 0.6718217436747281,
+          "mean_slice_dice": 0.7521698494699591
+        },
+        "default": {
+          "iou": 0.5287387356981336,
+          "dice": 0.6917319792471576,
+          "mean_slice_iou": 0.6646539163983438,
+          "mean_slice_dice": 0.747361709248441
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5184901950073743,
+          "dice": 0.6829022626713191,
+          "mean_slice_iou": 0.7044790088996824,
+          "mean_slice_dice": 0.7645623200867842
+        },
+        "default": {
+          "iou": 0.4915536150527574,
+          "dice": 0.6591162531363256,
+          "mean_slice_iou": 0.6899566277568764,
+          "mean_slice_dice": 0.7499764712722187
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1830078870372726,
+          "dice": 0.309394196002527,
+          "mean_slice_iou": 0.3185167716628884,
+          "mean_slice_dice": 0.37170854660661323
+        },
+        "default": {
+          "iou": 0.23980232445832395,
+          "dice": 0.3868396110050767,
+          "mean_slice_iou": 0.31370808429826424,
+          "mean_slice_dice": 0.38347847586635836
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6156333233631016,
+          "dice": 0.7620953522815431,
+          "mean_slice_iou": 0.4661885480837418,
+          "mean_slice_dice": 0.5366970301077246
+        },
+        "default": {
+          "iou": 0.6192891273367424,
+          "dice": 0.7648901198457277,
+          "mean_slice_iou": 0.47071548750444336,
+          "mean_slice_dice": 0.5446167578304298
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.2633889376646181,
+          "dice": 0.41695621959694235,
+          "mean_slice_iou": 0.49158269512126057,
+          "mean_slice_dice": 0.521364355854345
+        },
+        "default": {
+          "iou": 0.1732324212432887,
+          "dice": 0.2953079340574516,
+          "mean_slice_iou": 0.11268825370738937,
+          "mean_slice_dice": 0.14439348721762524
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.16739430147058823,
+          "dice": 0.28678279696880227,
+          "mean_slice_iou": 0.48780391494840125,
+          "mean_slice_dice": 0.5105579793114093
+        },
+        "default": {
+          "iou": 0.21924648206990469,
+          "dice": 0.3596425912137007,
+          "mean_slice_iou": 0.5221773937198155,
+          "mean_slice_dice": 0.5553482986689463
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.0007193209610128039,
+          "dice": 0.001437607820586544,
+          "mean_slice_iou": 0.5153264749107704,
+          "mean_slice_dice": 0.5154994259471871
+        },
+        "default": {
+          "iou": 0.011103319308087892,
+          "dice": 0.021962778869494857,
+          "mean_slice_iou": 0.4581772425680294,
+          "mean_slice_dice": 0.4614983169242179
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3211039897303281,
+          "dice": 0.48611463174200814,
+          "mean_slice_iou": 0.35060629236374097,
+          "mean_slice_dice": 0.4122640308292937
+        },
+        "default": {
+          "iou": 0.3776697177726926,
+          "dice": 0.5482732369022078,
+          "mean_slice_iou": 0.27738637173701963,
+          "mean_slice_dice": 0.3444372055491533
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5652259525450428,
+          "dice": 0.7222292112215373,
+          "mean_slice_iou": 0.7633289012162165,
+          "mean_slice_dice": 0.8145799949602694
+        },
+        "default": {
+          "iou": 0.5890998721928062,
+          "dice": 0.7414258631584995,
+          "mean_slice_iou": 0.6727454008929947,
+          "mean_slice_dice": 0.7222800622093778
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7671318661656826,
+          "dice": 0.8682225484736495,
+          "mean_slice_iou": 0.8596530480061039,
+          "mean_slice_dice": 0.9065506648708542
+        },
+        "default": {
+          "iou": 0.7144502962475313,
+          "dice": 0.8334453297494481,
+          "mean_slice_iou": 0.8323513441909656,
+          "mean_slice_dice": 0.8875094211254088
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1046052923186029,
+          "dice": 0.18939849925765417,
+          "mean_slice_iou": 0.5139871374394444,
+          "mean_slice_dice": 0.5325439135165027
+        },
+        "default": {
+          "iou": 0.14584149366758062,
+          "dice": 0.25455788514129446,
+          "mean_slice_iou": 0.531608728926008,
+          "mean_slice_dice": 0.5588092250659132
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6051669372485353,
+          "dice": 0.7540236759247858,
+          "mean_slice_iou": 0.6000662260611351,
+          "mean_slice_dice": 0.6528602613272092
+        },
+        "default": {
+          "iou": 0.6168539483074684,
+          "dice": 0.7630298938913987,
+          "mean_slice_iou": 0.5728097255321999,
+          "mean_slice_dice": 0.6321774210037254
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.48,
+          "mean_slice_dice": 0.48
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.24,
+          "mean_slice_dice": 0.24
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1501590186278964,
+          "dice": 0.26111001382579496,
+          "mean_slice_iou": 0.5167351699542903,
+          "mean_slice_dice": 0.5498375237742461
+        },
+        "default": {
+          "iou": 0.18606701940035272,
+          "dice": 0.3137546468401487,
+          "mean_slice_iou": 0.5758271380462535,
+          "mean_slice_dice": 0.6082357103928883
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.02,
+          "dice": 0.0392156862745098,
+          "mean_slice_iou": 0.5264336219385966,
+          "mean_slice_dice": 0.5320527227891193
+        },
+        "default": {
+          "iou": 0.047015177065767286,
+          "dice": 0.08980801443113001,
+          "mean_slice_iou": 0.5405173478268186,
+          "mean_slice_dice": 0.5559291786006826
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6753094680495149,
+          "dice": 0.8061907139291064,
+          "mean_slice_iou": 0.5175063837337845,
+          "mean_slice_dice": 0.5869340700086203
+        },
+        "default": {
+          "iou": 0.6935114433877558,
+          "dice": 0.8190218567409652,
+          "mean_slice_iou": 0.5399654761880808,
+          "mean_slice_dice": 0.6123112262950666
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3038120465276978,
+          "dice": 0.4660365692076672,
+          "mean_slice_iou": 0.6338060155176796,
+          "mean_slice_dice": 0.6639239087587412
+        },
+        "default": {
+          "iou": 0.15841584158415842,
+          "dice": 0.27350427350427353,
+          "mean_slice_iou": 0.102281411344491,
+          "mean_slice_dice": 0.1243129320352174
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.22041314745090057,
+          "dice": 0.36121070624530977,
+          "mean_slice_iou": 0.5710698564478766,
+          "mean_slice_dice": 0.5998128900865173
+        },
+        "default": {
+          "iou": 0.24433346139070303,
+          "dice": 0.3927138005557271,
+          "mean_slice_iou": 0.5795611394051499,
+          "mean_slice_dice": 0.6118662646412774
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.29902242668200113,
+          "dice": 0.46038069942452414,
+          "mean_slice_iou": 0.6138752909232063,
+          "mean_slice_dice": 0.6510254451694447
+        },
+        "default": {
+          "iou": 0.3556371322098003,
+          "dice": 0.5246789480162475,
+          "mean_slice_iou": 0.638360605835401,
+          "mean_slice_dice": 0.6830861600258937
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6809234245060809,
+          "dice": 0.8101778041509083,
+          "mean_slice_iou": 0.5653822131295902,
+          "mean_slice_dice": 0.6398421448422422
+        },
+        "default": {
+          "iou": 0.6695388942519694,
+          "dice": 0.8020644461259512,
+          "mean_slice_iou": 0.5607261309432227,
+          "mean_slice_dice": 0.6409771714846608
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.031885346072658596,
+          "dice": 0.06180017226528854,
+          "mean_slice_iou": 0.4440592099971137,
+          "mean_slice_dice": 0.45660272807116004
+        },
+        "default": {
+          "iou": 0.03429448899505204,
+          "dice": 0.06631474760805015,
+          "mean_slice_iou": 0.06778178384735889,
+          "mean_slice_dice": 0.08282790095490726
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1836969827896594,
+          "dice": 0.3103783915318165,
+          "mean_slice_iou": 0.436427441914291,
+          "mean_slice_dice": 0.47645725096010527
+        },
+        "default": {
+          "iou": 0.202436070945224,
+          "dice": 0.33670991055032284,
+          "mean_slice_iou": 0.4545601966192788,
+          "mean_slice_dice": 0.5079852496287341
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.35339782985855855,
+          "dice": 0.5222379141770777,
+          "mean_slice_iou": 0.5298355364743311,
+          "mean_slice_dice": 0.6190404438137515
+        },
+        "default": {
+          "iou": 0.35435366760048026,
+          "dice": 0.5232808476508084,
+          "mean_slice_iou": 0.48279535909472465,
+          "mean_slice_dice": 0.5724609838486062
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6786226022648486,
+          "dice": 0.8085469614780957,
+          "mean_slice_iou": 0.48629238848026063,
+          "mean_slice_dice": 0.5583898913135842
+        },
+        "default": {
+          "iou": 0.6523262427482652,
+          "dice": 0.7895852839125406,
+          "mean_slice_iou": 0.47492083316212624,
+          "mean_slice_dice": 0.5514529428802637
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.026737967914438502,
+          "dice": 0.052083333333333336,
+          "mean_slice_iou": 0.5348269811730081,
+          "mean_slice_dice": 0.5435711788931693
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.047619047619047616,
+          "mean_slice_dice": 0.047619047619047616
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.19140429785107446,
+          "dice": 0.3213087248322148,
+          "mean_slice_iou": 0.5743446939721498,
+          "mean_slice_dice": 0.6036254536174545
+        },
+        "default": {
+          "iou": 0.18426197458455523,
+          "dice": 0.3111844820470491,
+          "mean_slice_iou": 0.5678887979583771,
+          "mean_slice_dice": 0.5977058918617311
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.04857639643555749,
+          "dice": 0.09265208829930563,
+          "mean_slice_iou": 0.45176020082502755,
+          "mean_slice_dice": 0.4657777058491067
+        },
+        "default": {
+          "iou": 0.06030150753768844,
+          "dice": 0.11374407582938388,
+          "mean_slice_iou": 0.45721992567034464,
+          "mean_slice_dice": 0.4728015977769287
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4010760877576591,
+          "dice": 0.5725257768113909,
+          "mean_slice_iou": 0.4986332042461503,
+          "mean_slice_dice": 0.5700273037524334
+        },
+        "default": {
+          "iou": 0.39685165811050827,
+          "dice": 0.5682087368494392,
+          "mean_slice_iou": 0.4985148368298194,
+          "mean_slice_dice": 0.5716951272082799
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5708793849111005,
+          "dice": 0.7268277760783114,
+          "mean_slice_iou": 0.72134145809469,
+          "mean_slice_dice": 0.7789944733458233
+        },
+        "default": {
+          "iou": 0.4265681732815826,
+          "dice": 0.5980340530103563,
+          "mean_slice_iou": 0.6619021227624945,
+          "mean_slice_dice": 0.7112291992169762
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3024043892205906,
+          "dice": 0.46437863957378267,
+          "mean_slice_iou": 0.5563166553179666,
+          "mean_slice_dice": 0.596714203351007
+        },
+        "default": {
+          "iou": 0.3581081081081081,
+          "dice": 0.527363184079602,
+          "mean_slice_iou": 0.5818894547206143,
+          "mean_slice_dice": 0.627156969005268
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.15762217359591538,
+          "dice": 0.2723205847142587,
+          "mean_slice_iou": 0.6140238485049265,
+          "mean_slice_dice": 0.6544732719779097
+        },
+        "default": {
+          "iou": 0.19585660750901507,
+          "dice": 0.3275586826701354,
+          "mean_slice_iou": 0.5902343070953003,
+          "mean_slice_dice": 0.6368313077984155
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5226209048361935,
+          "dice": 0.6864754098360656,
+          "mean_slice_iou": 0.41527214667555545,
+          "mean_slice_dice": 0.48297685113666217
+        },
+        "default": {
+          "iou": 0.5360767994363345,
+          "dice": 0.6979817671005103,
+          "mean_slice_iou": 0.4327863161839911,
+          "mean_slice_dice": 0.5039026279530192
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1158,
+          "dice": 0.20756407958415488,
+          "mean_slice_iou": 0.4986219862728512,
+          "mean_slice_dice": 0.5210547624943794
+        },
+        "default": {
+          "iou": 0.023158627894828487,
+          "dice": 0.04526889040163377,
+          "mean_slice_iou": 0.12957577785801724,
+          "mean_slice_dice": 0.14360553798729772
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.05661850839515814,
+          "dice": 0.10716925351071692,
+          "mean_slice_iou": 0.47650822669104204,
+          "mean_slice_dice": 0.484647550776583
+        },
+        "default": {
+          "iou": 0.06768090501267798,
+          "dice": 0.1267811472415053,
+          "mean_slice_iou": 0.48125543134484533,
+          "mean_slice_dice": 0.49079667005469235
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4261527990471329,
+          "dice": 0.5976257233192149,
+          "mean_slice_iou": 0.6159849094204547,
+          "mean_slice_dice": 0.6689804027238339
+        },
+        "default": {
+          "iou": 0.4342158203910839,
+          "dice": 0.6055097346125793,
+          "mean_slice_iou": 0.617593636370965,
+          "mean_slice_dice": 0.6733524050147365
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.27944606539457945,
+          "dice": 0.43682351754061416,
+          "mean_slice_iou": 0.23619235042239548,
+          "mean_slice_dice": 0.2864373643444491
+        },
+        "default": {
+          "iou": 0.33089354424967937,
+          "dice": 0.49725020559210525,
+          "mean_slice_iou": 0.27166548048704975,
+          "mean_slice_dice": 0.33273916226026495
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.49509237875288686,
+          "dice": 0.6622900173778722,
+          "mean_slice_iou": 0.7039172751763181,
+          "mean_slice_dice": 0.7624273005097032
+        },
+        "default": {
+          "iou": 0.34070972886762363,
+          "dice": 0.5082527881040892,
+          "mean_slice_iou": 0.4755214315759432,
+          "mean_slice_dice": 0.5311559408708297
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.33850476423161496,
+          "dice": 0.5057953819476134,
+          "mean_slice_iou": 0.5598218867830419,
+          "mean_slice_dice": 0.6348301100369651
+        },
+        "default": {
+          "iou": 0.30678518518518516,
+          "dice": 0.4695265735534192,
+          "mean_slice_iou": 0.5357904172110326,
+          "mean_slice_dice": 0.6095523393234048
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.2836566050728796,
+          "dice": 0.4419509142116322,
+          "mean_slice_iou": 0.6669634556524123,
+          "mean_slice_dice": 0.7028151850238878
+        },
+        "default": {
+          "iou": 0.29894888705688377,
+          "dice": 0.46029353431178105,
+          "mean_slice_iou": 0.6418404079056299,
+          "mean_slice_dice": 0.6803530451135529
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.42143947234550144,
+          "dice": 0.592975614572021,
+          "mean_slice_iou": 0.3537626742101016,
+          "mean_slice_dice": 0.4061413359274231
+        },
+        "default": {
+          "iou": 0.448010555536516,
+          "dice": 0.6187945990083192,
+          "mean_slice_iou": 0.37777255532029264,
+          "mean_slice_dice": 0.43458553922865933
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3075480543834974,
+          "dice": 0.47041950519899606,
+          "mean_slice_iou": 0.5654297604012943,
+          "mean_slice_dice": 0.6340480705497046
+        },
+        "default": {
+          "iou": 0.2884367170298383,
+          "dice": 0.4477312905126694,
+          "mean_slice_iou": 0.4432471714877357,
+          "mean_slice_dice": 0.5091158141810064
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3138064516129032,
+          "dice": 0.4777057552543705,
+          "mean_slice_iou": 0.5648119304958935,
+          "mean_slice_dice": 0.6263132867079814
+        },
+        "default": {
+          "iou": 0.3258876249569114,
+          "dice": 0.4915765391014975,
+          "mean_slice_iou": 0.5716515253012832,
+          "mean_slice_dice": 0.6322868281276204
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.10127123170601432,
+          "dice": 0.18391696575807548,
+          "mean_slice_iou": 0.5743921094683868,
+          "mean_slice_dice": 0.5972833670695054
+        },
+        "default": {
+          "iou": 0.14830157415078707,
+          "dice": 0.2582972582972583,
+          "mean_slice_iou": 0.5907265699616426,
+          "mean_slice_dice": 0.6197430787164487
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.715712243292068,
+          "dice": 0.8343033583752673,
+          "mean_slice_iou": 0.608390242081506,
+          "mean_slice_dice": 0.6774005734038977
+        },
+        "default": {
+          "iou": 0.7040161120916484,
+          "dice": 0.8263021776566204,
+          "mean_slice_iou": 0.6110628141752055,
+          "mean_slice_dice": 0.6858025038938854
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3652072511396162,
+          "dice": 0.5350209659885076,
+          "mean_slice_iou": 0.5807814051463025,
+          "mean_slice_dice": 0.6237598096541295
+        },
+        "default": {
+          "iou": 0.19570563185989323,
+          "dice": 0.32734751203852325,
+          "mean_slice_iou": 0.18093857994707205,
+          "mean_slice_dice": 0.20875938262381524
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4539825794941757,
+          "dice": 0.6244677011909058,
+          "mean_slice_iou": 0.6885193248768694,
+          "mean_slice_dice": 0.732772001049192
+        },
+        "default": {
+          "iou": 0.44986449864498645,
+          "dice": 0.6205607476635514,
+          "mean_slice_iou": 0.6930407727875882,
+          "mean_slice_dice": 0.7405440716288751
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4094851706771125,
+          "dice": 0.5810421836228288,
+          "mean_slice_iou": 0.6967102843615877,
+          "mean_slice_dice": 0.7386912935915879
+        },
+        "default": {
+          "iou": 0.4081542907400427,
+          "dice": 0.5797010930180683,
+          "mean_slice_iou": 0.6751090115192652,
+          "mean_slice_dice": 0.7209842988926135
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6149813204407748,
+          "dice": 0.761595583375452,
+          "mean_slice_iou": 0.43775718877903236,
+          "mean_slice_dice": 0.5198494225582888
+        },
+        "default": {
+          "iou": 0.5975000775410192,
+          "dice": 0.7480438792350257,
+          "mean_slice_iou": 0.4351507573133065,
+          "mean_slice_dice": 0.5218968861141251
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.13826269912834385,
+          "dice": 0.2429363612358067,
+          "mean_slice_iou": 0.5412354006868446,
+          "mean_slice_dice": 0.5707272458722713
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.2857142857142857,
+          "mean_slice_dice": 0.2857142857142857
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.09691217751637482,
+          "dice": 0.17669997562758957,
+          "mean_slice_iou": 0.47788691205529704,
+          "mean_slice_dice": 0.49178779979214243
+        },
+        "default": {
+          "iou": 0.10134326373187924,
+          "dice": 0.1840357444753049,
+          "mean_slice_iou": 0.47874195362701677,
+          "mean_slice_dice": 0.49563061267080566
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.036474297223925034,
+          "dice": 0.07038147944742512,
+          "mean_slice_iou": 0.25402782041626254,
+          "mean_slice_dice": 0.2663265560229045
+        },
+        "default": {
+          "iou": 0.04136512832680824,
+          "dice": 0.07944404359548855,
+          "mean_slice_iou": 0.2576084681253753,
+          "mean_slice_dice": 0.27227371947772233
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5891783353092591,
+          "dice": 0.7414880032260233,
+          "mean_slice_iou": 0.4890198122807059,
+          "mean_slice_dice": 0.5529671862296289
+        },
+        "default": {
+          "iou": 0.5678638396076734,
+          "dice": 0.7243790248390064,
+          "mean_slice_iou": 0.43672318883394884,
+          "mean_slice_dice": 0.5031732989674945
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.384185303514377,
+          "dice": 0.5551067512983267,
+          "mean_slice_iou": 0.6505424391090961,
+          "mean_slice_dice": 0.7015366451416094
+        },
+        "default": {
+          "iou": 0.14201990602738343,
+          "dice": 0.24871704123164043,
+          "mean_slice_iou": 0.10962484194511705,
+          "mean_slice_dice": 0.14353779853686863
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5942312601038033,
+          "dice": 0.7454768639590116,
+          "mean_slice_iou": 0.7337895229861119,
+          "mean_slice_dice": 0.7928524620391485
+        },
+        "default": {
+          "iou": 0.6048987432962459,
+          "dice": 0.7538154613466335,
+          "mean_slice_iou": 0.7436981457364524,
+          "mean_slice_dice": 0.8020610962050192
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.20119985001874766,
+          "dice": 0.3349981271070046,
+          "mean_slice_iou": 0.577395431191512,
+          "mean_slice_dice": 0.5992286406347673
+        },
+        "default": {
+          "iou": 0.29431885782272454,
+          "dice": 0.45478570607836377,
+          "mean_slice_iou": 0.6073195189288573,
+          "mean_slice_dice": 0.6345623586440705
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7591377122779621,
+          "dice": 0.863079345044489,
+          "mean_slice_iou": 0.642878631216291,
+          "mean_slice_dice": 0.6932708901564265
+        },
+        "default": {
+          "iou": 0.7481422568315093,
+          "dice": 0.8559283478308107,
+          "mean_slice_iou": 0.6464524114861684,
+          "mean_slice_dice": 0.7046268458016322
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.213830889974826,
+          "dice": 0.3523240209832866,
+          "mean_slice_iou": 0.6493193187754293,
+          "mean_slice_dice": 0.66555362665524
+        },
+        "default": {
+          "iou": 0.06192905933668011,
+          "dice": 0.116635021505793,
+          "mean_slice_iou": 0.10404376641987102,
+          "mean_slice_dice": 0.11300534643770477
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.16145169200588524,
+          "dice": 0.27801705936998566,
+          "mean_slice_iou": 0.5498516474439546,
+          "mean_slice_dice": 0.5798045354572469
+        },
+        "default": {
+          "iou": 0.1737902833219745,
+          "dice": 0.29611811546118116,
+          "mean_slice_iou": 0.5545348001509689,
+          "mean_slice_dice": 0.5852781925226224
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.11201284223668956,
+          "dice": 0.20145961985724598,
+          "mean_slice_iou": 0.609752292327282,
+          "mean_slice_dice": 0.6279412983741378
+        },
+        "default": {
+          "iou": 0.1647068497656443,
+          "dice": 0.282829709121717,
+          "mean_slice_iou": 0.6237249245356373,
+          "mean_slice_dice": 0.6473020463800346
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6717273363668184,
+          "dice": 0.803632651992986,
+          "mean_slice_iou": 0.41117928465484077,
+          "mean_slice_dice": 0.47522411651673174
+        },
+        "default": {
+          "iou": 0.6700066944522426,
+          "dice": 0.8024000103448722,
+          "mean_slice_iou": 0.4201109963983713,
+          "mean_slice_dice": 0.492078204805076
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.09432759719566602,
+          "dice": 0.17239370995923123,
+          "mean_slice_iou": 0.5434017165963765,
+          "mean_slice_dice": 0.5736678498297235
+        },
+        "default": {
+          "iou": 0.011334246158527309,
+          "dice": 0.022414441519368184,
+          "mean_slice_iou": 0.012971184817619916,
+          "mean_slice_dice": 0.020388615216201424
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.12028649673477985,
+          "dice": 0.2147423843550207,
+          "mean_slice_iou": 0.537017622824958,
+          "mean_slice_dice": 0.5610983823304653
+        },
+        "default": {
+          "iou": 0.16489468405215646,
+          "dice": 0.2831065954882039,
+          "mean_slice_iou": 0.5639503222905846,
+          "mean_slice_dice": 0.6044754506233239
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3630607675083005,
+          "dice": 0.532713986291282,
+          "mean_slice_iou": 0.511687718077838,
+          "mean_slice_dice": 0.5596058439957441
+        },
+        "default": {
+          "iou": 0.39306489385812493,
+          "dice": 0.5643167028199566,
+          "mean_slice_iou": 0.5248978404052033,
+          "mean_slice_dice": 0.5709748594669583
+        }
+      }
+    ],
+    "outer_objective": {
+      "mean": 34.27350271565872,
+      "sd": 8.891445252491017,
+      "min": 19.383148896910793,
+      "max": 48.81512209807808
+    },
+    "default_objective": {
+      "mean": 33.04216833933991,
+      "sd": 8.501097652352728,
+      "min": 18.50521173999267,
+      "max": 48.04390639102773
+    },
+    "in_sample_selected_objective": {
+      "mean": 34.27350271565872,
+      "sd": 8.891445252491017,
+      "min": 19.383148896910793,
+      "max": 48.81512209807808
+    },
+    "in_sample_frozen_objective": {
+      "mean": 33.04216833933991,
+      "sd": 8.501097652352728,
+      "min": 18.50521173999267,
+      "max": 48.04390639102773
+    }
+  },
+  "T2SPIR": {
+    "all20_selected": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4
+    },
+    "frozen": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "8",
+          "10",
+          "13",
+          "19",
+          "20",
+          "22",
+          "31",
+          "34",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "15",
+          "21",
+          "32",
+          "33"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.43422041037595205
+      },
+      {
+        "fold": 2,
+        "train": [
+          "2",
+          "3",
+          "5",
+          "8",
+          "10",
+          "13",
+          "15",
+          "19",
+          "20",
+          "21",
+          "32",
+          "33",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "1",
+          "22",
+          "31",
+          "34"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.41012917217522715
+      },
+      {
+        "fold": 3,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "10",
+          "13",
+          "15",
+          "19",
+          "20",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "37"
+        ],
+        "test": [
+          "8",
+          "36",
+          "38",
+          "39"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.4224925821299358
+      },
+      {
+        "fold": 4,
+        "train": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "8",
+          "13",
+          "15",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "36",
+          "38",
+          "39"
+        ],
+        "test": [
+          "10",
+          "19",
+          "20",
+          "37"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.4201002476316785
+      },
+      {
+        "fold": 5,
+        "train": [
+          "1",
+          "8",
+          "10",
+          "15",
+          "19",
+          "20",
+          "21",
+          "22",
+          "31",
+          "32",
+          "33",
+          "34",
+          "36",
+          "37",
+          "38",
+          "39"
+        ],
+        "test": [
+          "2",
+          "3",
+          "5",
+          "13"
+        ],
+        "scale_multiplier": 0.5,
+        "threshold": 0.4,
+        "train_objective": 0.42453852513799667
+      }
+    ],
+    "folds_differing_from_all20": 0,
+    "instability": false,
+    "any_fold_variation": false,
+    "gate": {
+      "gain_points": 10.957335015164912,
+      "ci99": [
+        8.353454720383912,
+        13.582355341613551
+      ],
+      "includes_zero": false
+    },
+    "gate_pass": true,
+    "oof_patient_objective": {
+      "patient_ids": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "8",
+        "10",
+        "13",
+        "15",
+        "19",
+        "20",
+        "21",
+        "22",
+        "31",
+        "32",
+        "33",
+        "34",
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "tuned": [
+        0.33345968371411466,
+        0.32868080277018524,
+        0.5164796388112829,
+        0.34193697783294924,
+        0.525871407029404,
+        0.42615640890662276,
+        0.4662099281807961,
+        0.22365030110715664,
+        0.3623530391737472,
+        0.45440266010744657,
+        0.4324028949526675,
+        0.6564677477281508,
+        0.5259997610248968,
+        0.45385431697972967,
+        0.38848967074837487,
+        0.3679298025323642,
+        0.4323219118061233,
+        0.4814076795084878,
+        0.2766658022693679,
+        0.4511833146192926
+      ],
+      "default": [
+        0.2713944152734316,
+        0.22915268837310887,
+        0.36244640397063244,
+        0.30572300594479185,
+        0.4526761651905535,
+        0.3730719872661543,
+        0.33061922039193054,
+        0.15979198355742238,
+        0.2590086118853565,
+        0.25068614250111315,
+        0.32220109243713335,
+        0.4837205464803655,
+        0.3796346980897981,
+        0.3233160888331992,
+        0.26867982867260043,
+        0.2867411623232964,
+        0.25302553521276816,
+        0.35294471662137716,
+        0.24423651383763356,
+        0.3453859399075117
+      ]
+    },
+    "oof_organ_rows": [
+      {
+        "patient": "1",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7359961462807595,
+          "dice": 0.8479237098049734,
+          "mean_slice_iou": 0.5735926569362513,
+          "mean_slice_dice": 0.666814892911496
+        },
+        "default": {
+          "iou": 0.7159053332703481,
+          "dice": 0.8344345336416694,
+          "mean_slice_iou": 0.5577807263900131,
+          "mean_slice_dice": 0.6552539275587886
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.21016632986165087,
+          "dice": 0.3473346178548491,
+          "mean_slice_iou": 0.5175835388308404,
+          "mean_slice_dice": 0.5638288337764851
+        },
+        "default": {
+          "iou": 0.06561572700296736,
+          "dice": 0.12315082320999687,
+          "mean_slice_iou": 0.06567103992178437,
+          "mean_slice_dice": 0.09307702510712718
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.14827178524236734,
+          "dice": 0.2582520743746593,
+          "mean_slice_iou": 0.34086732290443184,
+          "mean_slice_dice": 0.37958141478973567
+        },
+        "default": {
+          "iou": 0.0994675186368477,
+          "dice": 0.1809376210771019,
+          "mean_slice_iou": 0.16735290430414995,
+          "mean_slice_dice": 0.20888809379430642
+        }
+      },
+      {
+        "patient": "1",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.2394044734716809,
+          "dice": 0.3863217837209961,
+          "mean_slice_iou": 0.504411291499997,
+          "mean_slice_dice": 0.5782506373976795
+        },
+        "default": {
+          "iou": 0.20458908218356328,
+          "dice": 0.3396827768232863,
+          "mean_slice_iou": 0.5003911388124664,
+          "mean_slice_dice": 0.5651553002894335
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6635710888128836,
+          "dice": 0.7977670365579685,
+          "mean_slice_iou": 0.5724714379346711,
+          "mean_slice_dice": 0.6578010915578495
+        },
+        "default": {
+          "iou": 0.6420888127815924,
+          "dice": 0.7820390806925179,
+          "mean_slice_iou": 0.5601231928470858,
+          "mean_slice_dice": 0.6498465130129708
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.286735807860262,
+          "dice": 0.4456793789504942,
+          "mean_slice_iou": 0.6220438668921026,
+          "mean_slice_dice": 0.6775092466387541
+        },
+        "default": {
+          "iou": 0.04445911742049081,
+          "dice": 0.08513328416394479,
+          "mean_slice_iou": 0.046814054867228894,
+          "mean_slice_dice": 0.06843436445445182
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.18946231091902885,
+          "dice": 0.318567993588031,
+          "mean_slice_iou": 0.531697668018394,
+          "mean_slice_dice": 0.5726906299833521
+        },
+        "default": {
+          "iou": 0.07364770483117383,
+          "dice": 0.13719156572454017,
+          "mean_slice_iou": 0.21925962097889232,
+          "mean_slice_dice": 0.24125549902402632
+        }
+      },
+      {
+        "patient": "2",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.17495400348856657,
+          "dice": 0.2978057063835845,
+          "mean_slice_iou": 0.22887713777520616,
+          "mean_slice_dice": 0.2836816484054157
+        },
+        "default": {
+          "iou": 0.15641511845917846,
+          "dice": 0.2705172493206209,
+          "mean_slice_iou": 0.2659196256629251,
+          "mean_slice_dice": 0.3191327267998968
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5962986227651575,
+          "dice": 0.7471015939764839,
+          "mean_slice_iou": 0.5324258454288581,
+          "mean_slice_dice": 0.6153851839877296
+        },
+        "default": {
+          "iou": 0.588342758519389,
+          "dice": 0.7408259399474034,
+          "mean_slice_iou": 0.5314268259566943,
+          "mean_slice_dice": 0.6151900191600879
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3600997506234414,
+          "dice": 0.5295196186285295,
+          "mean_slice_iou": 0.6078706491025772,
+          "mean_slice_dice": 0.6553456658000437
+        },
+        "default": {
+          "iou": 0.03528259902091678,
+          "dice": 0.0681603246384786,
+          "mean_slice_iou": 0.06187118818885837,
+          "mean_slice_dice": 0.07499423786860128
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4447830619937445,
+          "dice": 0.6157091312794893,
+          "mean_slice_iou": 0.6119431243631579,
+          "mean_slice_dice": 0.6456067768824107
+        },
+        "default": {
+          "iou": 0.2587749483826566,
+          "dice": 0.41115363586659376,
+          "mean_slice_iou": 0.3591964111814391,
+          "mean_slice_dice": 0.39467624026258347
+        }
+      },
+      {
+        "patient": "3",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6647371198627878,
+          "dice": 0.7986091160357826,
+          "mean_slice_iou": 0.6076986934062105,
+          "mean_slice_dice": 0.6729453108517917
+        },
+        "default": {
+          "iou": 0.5673853099595674,
+          "dice": 0.7239895721291452,
+          "mean_slice_iou": 0.561605657063034,
+          "mean_slice_dice": 0.6391800890123336
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6037948525267706,
+          "dice": 0.752957713482488,
+          "mean_slice_iou": 0.4112486066134456,
+          "mean_slice_dice": 0.5011587136281058
+        },
+        "default": {
+          "iou": 0.5885862000397694,
+          "dice": 0.7410189009888597,
+          "mean_slice_iou": 0.4002047859607059,
+          "mean_slice_dice": 0.49342840991990017
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.0940426638917794,
+          "dice": 0.1719177267863512,
+          "mean_slice_iou": 0.494640166962498,
+          "mean_slice_dice": 0.5127610196233884
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.0,
+          "mean_slice_dice": 0.0
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.03613225769798886,
+          "dice": 0.06974448952736045,
+          "mean_slice_iou": 0.47050115774300244,
+          "mean_slice_dice": 0.4783466538896044
+        },
+        "default": {
+          "iou": 0.0074850299401197605,
+          "dice": 0.014858841010401188,
+          "mean_slice_iou": 0.3360066836838323,
+          "mean_slice_dice": 0.3383886580066326
+        }
+      },
+      {
+        "patient": "5",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6337781372152581,
+          "dice": 0.7758435772626021,
+          "mean_slice_iou": 0.7094088801212165,
+          "mean_slice_dice": 0.7420670163627062
+        },
+        "default": {
+          "iou": 0.6268207937992784,
+          "dice": 0.7706082884955026,
+          "mean_slice_iou": 0.7099063158980058,
+          "mean_slice_dice": 0.7460739586648789
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6478000292354918,
+          "dice": 0.7862604900377907,
+          "mean_slice_iou": 0.525280212209712,
+          "mean_slice_dice": 0.6231660953737529
+        },
+        "default": {
+          "iou": 0.6222957603758477,
+          "dice": 0.767179173582598,
+          "mean_slice_iou": 0.5091369338429932,
+          "mean_slice_dice": 0.6110403063619226
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5111270884689126,
+          "dice": 0.6764845820966536,
+          "mean_slice_iou": 0.6370173733536609,
+          "mean_slice_dice": 0.7195692372007124
+        },
+        "default": {
+          "iou": 0.32903330776561374,
+          "dice": 0.49514681963657986,
+          "mean_slice_iou": 0.3096843386266533,
+          "mean_slice_dice": 0.38611847531029064
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.47099538562953197,
+          "dice": 0.6403764284113824,
+          "mean_slice_iou": 0.6377586102752111,
+          "mean_slice_dice": 0.705198260235407
+        },
+        "default": {
+          "iou": 0.4422712350302862,
+          "dice": 0.6132982816106693,
+          "mean_slice_iou": 0.4154952903256335,
+          "mean_slice_dice": 0.4792922609176617
+        }
+      },
+      {
+        "patient": "8",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.4735631247836798,
+          "dice": 0.6427456236097102,
+          "mean_slice_iou": 0.5488474937208563,
+          "mean_slice_dice": 0.6259323067835688
+        },
+        "default": {
+          "iou": 0.4171043575904662,
+          "dice": 0.5886713358212771,
+          "mean_slice_iou": 0.4819405342315148,
+          "mean_slice_dice": 0.5628154711977753
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6958500969753314,
+          "dice": 0.8206504787379842,
+          "mean_slice_iou": 0.5804408319282525,
+          "mean_slice_dice": 0.6420948334119881
+        },
+        "default": {
+          "iou": 0.6713723748493116,
+          "dice": 0.8033785707506881,
+          "mean_slice_iou": 0.5613791693164852,
+          "mean_slice_dice": 0.6234235676162843
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.16354300385109113,
+          "dice": 0.28111209179170343,
+          "mean_slice_iou": 0.5012432966454474,
+          "mean_slice_dice": 0.5233841941150768
+        },
+        "default": {
+          "iou": 0.0679923965492031,
+          "dice": 0.1273274917853231,
+          "mean_slice_iou": 0.20422210767906412,
+          "mean_slice_dice": 0.2214319758372332
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.2871248538391581,
+          "dice": 0.44614918744322196,
+          "mean_slice_iou": 0.523140108226843,
+          "mean_slice_dice": 0.5574539843487394
+        },
+        "default": {
+          "iou": 0.20719544051294228,
+          "dice": 0.3432674338546277,
+          "mean_slice_iou": 0.41628415358539483,
+          "mean_slice_dice": 0.45098333137367175
+        }
+      },
+      {
+        "patient": "10",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5581076809609103,
+          "dice": 0.7163916689207466,
+          "mean_slice_iou": 0.5584951388648576,
+          "mean_slice_dice": 0.6014373378204834
+        },
+        "default": {
+          "iou": 0.5457277371531604,
+          "dice": 0.7061110751085478,
+          "mean_slice_iou": 0.5580912076871882,
+          "mean_slice_dice": 0.6013474800229076
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.573002323918484,
+          "dice": 0.7285460615100504,
+          "mean_slice_iou": 0.5808569026700164,
+          "mean_slice_dice": 0.6502870414232662
+        },
+        "default": {
+          "iou": 0.5540371306162803,
+          "dice": 0.7130294633263586,
+          "mean_slice_iou": 0.43002379597403706,
+          "mean_slice_dice": 0.498934933269373
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5451383857411969,
+          "dice": 0.705617556034887,
+          "mean_slice_iou": 0.751144003918597,
+          "mean_slice_dice": 0.7909446678290545
+        },
+        "default": {
+          "iou": 0.22886935342695133,
+          "dice": 0.3724876900684401,
+          "mean_slice_iou": 0.49455986010342123,
+          "mean_slice_dice": 0.5226599199597705
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5385864135864136,
+          "dice": 0.7001055109163217,
+          "mean_slice_iou": 0.7033655701496776,
+          "mean_slice_dice": 0.7413366516359596
+        },
+        "default": {
+          "iou": 0.36833936885669943,
+          "dice": 0.5383742911153119,
+          "mean_slice_iou": 0.5716271466376328,
+          "mean_slice_dice": 0.6166536028993994
+        }
+      },
+      {
+        "patient": "13",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.20811258947708983,
+          "dice": 0.3445251564958324,
+          "mean_slice_iou": 0.3538675827637278,
+          "mean_slice_dice": 0.398118580072015
+        },
+        "default": {
+          "iou": 0.17123102866779089,
+          "dice": 0.29239496645261615,
+          "mean_slice_iou": 0.302191205252979,
+          "mean_slice_dice": 0.34814135968604226
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.14937270233996616,
+          "dice": 0.2599203931603103,
+          "mean_slice_iou": 0.2642992729790316,
+          "mean_slice_dice": 0.2979880410328332
+        },
+        "default": {
+          "iou": 0.1649677770192875,
+          "dice": 0.2832143176378281,
+          "mean_slice_iou": 0.235203800623292,
+          "mean_slice_dice": 0.27269360784472607
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3935041979673,
+          "dice": 0.5647693039479943,
+          "mean_slice_iou": 0.5980357715929254,
+          "mean_slice_dice": 0.6557912595763754
+        },
+        "default": {
+          "iou": 0.20754184690615007,
+          "dice": 0.34374269916673156,
+          "mean_slice_iou": 0.25889385120985103,
+          "mean_slice_dice": 0.30361022192148324
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3492197385069591,
+          "dice": 0.5176617693029072,
+          "mean_slice_iou": 0.39614339898892087,
+          "mean_slice_dice": 0.4425587779578843
+        },
+        "default": {
+          "iou": 0.2629627449826379,
+          "dice": 0.41642201407334917,
+          "mean_slice_iou": 0.25758777139550965,
+          "mean_slice_dice": 0.30775001024354187
+        }
+      },
+      {
+        "patient": "15",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.0025045656144012524,
+          "dice": 0.004996616873991568,
+          "mean_slice_iou": 0.46216657763532765,
+          "mean_slice_dice": 0.4627803460006123
+        },
+        "default": {
+          "iou": 0.003695565321614063,
+          "dice": 0.007363916807642552,
+          "mean_slice_iou": 0.4240736487735673,
+          "mean_slice_dice": 0.4250445645488493
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7022511121607997,
+          "dice": 0.825085214683018,
+          "mean_slice_iou": 0.6616321443208092,
+          "mean_slice_dice": 0.7595543757877787
+        },
+        "default": {
+          "iou": 0.6863744100535905,
+          "dice": 0.8140237493662852,
+          "mean_slice_iou": 0.6623151817110018,
+          "mean_slice_dice": 0.7621408194962275
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.18634034281675207,
+          "dice": 0.3141431444105161,
+          "mean_slice_iou": 0.5920337789443958,
+          "mean_slice_dice": 0.6202508091851197
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.08,
+          "mean_slice_dice": 0.08
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.19227994227994227,
+          "dice": 0.3225416036308623,
+          "mean_slice_iou": 0.5606159962168517,
+          "mean_slice_dice": 0.5835034825415167
+        },
+        "default": {
+          "iou": 0.02883181441590721,
+          "dice": 0.05604767273312933,
+          "mean_slice_iou": 0.3454945054945055,
+          "mean_slice_dice": 0.35114093959731546
+        }
+      },
+      {
+        "patient": "19",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3685407594374948,
+          "dice": 0.5385893798135387,
+          "mean_slice_iou": 0.5927741352322429,
+          "mean_slice_dice": 0.6504877702825637
+        },
+        "default": {
+          "iou": 0.32082822307192843,
+          "dice": 0.48579855800742844,
+          "mean_slice_iou": 0.5028722370388709,
+          "mean_slice_dice": 0.5605500459742705
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6497977735834521,
+          "dice": 0.787730210317905,
+          "mean_slice_iou": 0.5495022078355131,
+          "mean_slice_dice": 0.6268684306879384
+        },
+        "default": {
+          "iou": 0.6274615713546238,
+          "dice": 0.771092334711601,
+          "mean_slice_iou": 0.5438304477090565,
+          "mean_slice_dice": 0.6248306609078648
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5449380165289256,
+          "dice": 0.7054496823804748,
+          "mean_slice_iou": 0.6777128193684919,
+          "mean_slice_dice": 0.7415010185491594
+        },
+        "default": {
+          "iou": 0.010441995227815021,
+          "dice": 0.020668173486714122,
+          "mean_slice_iou": 0.028533283656234476,
+          "mean_slice_dice": 0.03387144331416777
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3006974103908742,
+          "dice": 0.4623633567479945,
+          "mean_slice_iou": 0.4799844870634317,
+          "mean_slice_dice": 0.5379518486599281
+        },
+        "default": {
+          "iou": 0.0685234643265929,
+          "dice": 0.12825823037920445,
+          "mean_slice_iou": 0.07163081025286454,
+          "mean_slice_dice": 0.09917358892407162
+        }
+      },
+      {
+        "patient": "20",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.32217743992653436,
+          "dice": 0.487343725883624,
+          "mean_slice_iou": 0.2225399039450255,
+          "mean_slice_dice": 0.31265460139757745
+        },
+        "default": {
+          "iou": 0.2963175390954209,
+          "dice": 0.45716813999476286,
+          "mean_slice_iou": 0.20524578389015602,
+          "mean_slice_dice": 0.29419116065556183
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6662818140142961,
+          "dice": 0.7997228420913195,
+          "mean_slice_iou": 0.5085357326020988,
+          "mean_slice_dice": 0.574906772597589
+        },
+        "default": {
+          "iou": 0.6485829015112384,
+          "dice": 0.7868368656701333,
+          "mean_slice_iou": 0.5016526077879251,
+          "mean_slice_dice": 0.5705184465547715
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3393267023718439,
+          "dice": 0.5067123678948872,
+          "mean_slice_iou": 0.5964065654582755,
+          "mean_slice_dice": 0.6084602003561743
+        },
+        "default": {
+          "iou": 0.04768738271332377,
+          "dice": 0.09103361078916869,
+          "mean_slice_iou": 0.1280004567774352,
+          "mean_slice_dice": 0.13478478949183362
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.325533731853117,
+          "dice": 0.49117381780698366,
+          "mean_slice_iou": 0.5628014223731859,
+          "mean_slice_dice": 0.6086081529643109
+        },
+        "default": {
+          "iou": 0.22016140450233612,
+          "dice": 0.3608725922487816,
+          "mean_slice_iou": 0.3901511421432221,
+          "mean_slice_dice": 0.42721666315269163
+        }
+      },
+      {
+        "patient": "21",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.39846933157141284,
+          "dice": 0.5698649553132014,
+          "mean_slice_iou": 0.6508062803642592,
+          "mean_slice_dice": 0.7160923069161337
+        },
+        "default": {
+          "iou": 0.37237268102163523,
+          "dice": 0.5426699120014978,
+          "mean_slice_iou": 0.5470676517925148,
+          "mean_slice_dice": 0.611977446648356
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6946407127098053,
+          "dice": 0.8198088332234673,
+          "mean_slice_iou": 0.6746759396613193,
+          "mean_slice_dice": 0.7372043479785491
+        },
+        "default": {
+          "iou": 0.6667624481753622,
+          "dice": 0.8000689587232785,
+          "mean_slice_iou": 0.6649063792906602,
+          "mean_slice_dice": 0.7343791932402114
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7798317683881064,
+          "dice": 0.8762982909270759,
+          "mean_slice_iou": 0.8541866003618656,
+          "mean_slice_dice": 0.896938421947047
+        },
+        "default": {
+          "iou": 0.22687061240796758,
+          "dice": 0.3698362486043915,
+          "mean_slice_iou": 0.32748537526485716,
+          "mean_slice_dice": 0.37053935335250693
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6414448249199161,
+          "dice": 0.7815612382234186,
+          "mean_slice_iou": 0.7287478201482782,
+          "mean_slice_dice": 0.7552607522518149
+        },
+        "default": {
+          "iou": 0.5623288365960036,
+          "dice": 0.7198597675777446,
+          "mean_slice_iou": 0.4957972612413024,
+          "mean_slice_dice": 0.5243818511186802
+        }
+      },
+      {
+        "patient": "22",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5099536848947753,
+          "dice": 0.6754560619921434,
+          "mean_slice_iou": 0.5893198246465786,
+          "mean_slice_dice": 0.6532720895695734
+        },
+        "default": {
+          "iou": 0.4789202887421287,
+          "dice": 0.6476620712931952,
+          "mean_slice_iou": 0.5759250799439865,
+          "mean_slice_dice": 0.644061016390444
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7070108776635374,
+          "dice": 0.8283613032756476,
+          "mean_slice_iou": 0.5616297797691436,
+          "mean_slice_dice": 0.630373626177257
+        },
+        "default": {
+          "iou": 0.6888323489323035,
+          "dice": 0.8157498278236914,
+          "mean_slice_iou": 0.5088055532807999,
+          "mean_slice_dice": 0.5909366624910974
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5650756003557664,
+          "dice": 0.7221064595567342,
+          "mean_slice_iou": 0.7429092053998604,
+          "mean_slice_dice": 0.7842533457272165
+        },
+        "default": {
+          "iou": 0.13794917661914033,
+          "dice": 0.2424522631651949,
+          "mean_slice_iou": 0.19744605821551575,
+          "mean_slice_dice": 0.21899116743260447
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3281882211898696,
+          "dice": 0.49418932641317836,
+          "mean_slice_iou": 0.5609008829660993,
+          "mean_slice_dice": 0.5982773005255926
+        },
+        "default": {
+          "iou": 0.1929891166793217,
+          "dice": 0.32353877161345074,
+          "mean_slice_iou": 0.4050980451146399,
+          "mean_slice_dice": 0.4352707167531415
+        }
+      },
+      {
+        "patient": "31",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5037243448904132,
+          "dice": 0.6699689961156053,
+          "mean_slice_iou": 0.6737695014973322,
+          "mean_slice_dice": 0.7287907512649083
+        },
+        "default": {
+          "iou": 0.4987681501284269,
+          "dice": 0.665570789031897,
+          "mean_slice_iou": 0.6801836249196763,
+          "mean_slice_dice": 0.7334040760372903
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7264136823772722,
+          "dice": 0.8415291071801521,
+          "mean_slice_iou": 0.6160601888624375,
+          "mean_slice_dice": 0.7087573946393307
+        },
+        "default": {
+          "iou": 0.7032408430612204,
+          "dice": 0.8257679422450809,
+          "mean_slice_iou": 0.5959391737150344,
+          "mean_slice_dice": 0.6946620202650972
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.20930232558139536,
+          "dice": 0.34615384615384615,
+          "mean_slice_iou": 0.603909480772234,
+          "mean_slice_dice": 0.628369461439091
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.06666666666666667,
+          "mean_slice_dice": 0.06666666666666667
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3274911382434029,
+          "dice": 0.49339860554813825,
+          "mean_slice_iou": 0.5614320071887159,
+          "mean_slice_dice": 0.6217480907944328
+        },
+        "default": {
+          "iou": 0.11562038569958387,
+          "dice": 0.20727549833553924,
+          "mean_slice_iou": 0.3722765802046119,
+          "mean_slice_dice": 0.40394376545030836
+        }
+      },
+      {
+        "patient": "32",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5522101217168481,
+          "dice": 0.7115146512587701,
+          "mean_slice_iou": 0.713195755843403,
+          "mean_slice_dice": 0.7705225007907618
+        },
+        "default": {
+          "iou": 0.4744031265719924,
+          "dice": 0.6435188830275831,
+          "mean_slice_iou": 0.551272733556997,
+          "mean_slice_dice": 0.6048812230634684
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5300673992289738,
+          "dice": 0.6928680390106783,
+          "mean_slice_iou": 0.5244546621455171,
+          "mean_slice_dice": 0.5981518118531219
+        },
+        "default": {
+          "iou": 0.5066642858053901,
+          "dice": 0.6725642740440374,
+          "mean_slice_iou": 0.516817228895493,
+          "mean_slice_dice": 0.5953187352145272
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.42228663995225507,
+          "dice": 0.5938136914039084,
+          "mean_slice_iou": 0.6237949842609862,
+          "mean_slice_dice": 0.6819763289732945
+        },
+        "default": {
+          "iou": 0.126347158719791,
+          "dice": 0.22434851944474649,
+          "mean_slice_iou": 0.2721170067130275,
+          "mean_slice_dice": 0.30946259576348883
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.28110161443494774,
+          "dice": 0.43884358784284655,
+          "mean_slice_iou": 0.523952750312966,
+          "mean_slice_dice": 0.5799172762654199
+        },
+        "default": {
+          "iou": 0.26378644186863365,
+          "dice": 0.41745414118954977,
+          "mean_slice_iou": 0.5166374521102133,
+          "mean_slice_dice": 0.5755575253639807
+        }
+      },
+      {
+        "patient": "33",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.32050302937732295,
+          "dice": 0.48542566317088215,
+          "mean_slice_iou": 0.5841465260239667,
+          "mean_slice_dice": 0.6026113247614291
+        },
+        "default": {
+          "iou": 0.17792142829658703,
+          "dice": 0.3020938816842518,
+          "mean_slice_iou": 0.40339868997181205,
+          "mean_slice_dice": 0.418719077098874
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7430724471789002,
+          "dice": 0.85260076066435,
+          "mean_slice_iou": 0.6558778047016358,
+          "mean_slice_dice": 0.7286100578544067
+        },
+        "default": {
+          "iou": 0.7109628394032064,
+          "dice": 0.8310675404863782,
+          "mean_slice_iou": 0.6375672579847436,
+          "mean_slice_dice": 0.7158563488171211
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.218436873747495,
+          "dice": 0.35855263157894735,
+          "mean_slice_iou": 0.5652151233360739,
+          "mean_slice_dice": 0.5965921648137209
+        },
+        "default": {
+          "iou": 0.02309327376877905,
+          "dice": 0.045144024227058245,
+          "mean_slice_iou": 0.1202808988764045,
+          "mean_slice_dice": 0.13097304518664046
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.1777736061573118,
+          "dice": 0.30188077781319733,
+          "mean_slice_iou": 0.5022892076797063,
+          "mean_slice_dice": 0.5208853270983788
+        },
+        "default": {
+          "iou": 0.10942505479683022,
+          "dice": 0.1972644376899696,
+          "mean_slice_iou": 0.41155570380551554,
+          "mean_slice_dice": 0.4280827324439136
+        }
+      },
+      {
+        "patient": "34",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.33243628304574957,
+          "dice": 0.49899013900439587,
+          "mean_slice_iou": 0.5283973180032084,
+          "mean_slice_dice": 0.5756862763299737
+        },
+        "default": {
+          "iou": 0.30348348132437,
+          "dice": 0.4656499076091453,
+          "mean_slice_iou": 0.5168029085063907,
+          "mean_slice_dice": 0.5731993885602499
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6290818257512679,
+          "dice": 0.7723145833526935,
+          "mean_slice_iou": 0.4410962356999419,
+          "mean_slice_dice": 0.526271083956952
+        },
+        "default": {
+          "iou": 0.6123988974741313,
+          "dice": 0.7596121511041363,
+          "mean_slice_iou": 0.3923667728202417,
+          "mean_slice_dice": 0.482437451130518
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.37822656145512906,
+          "dice": 0.5488597768073751,
+          "mean_slice_iou": 0.6402210438990954,
+          "mean_slice_dice": 0.6822769504001995
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.0,
+          "mean_slice_dice": 0.0
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3573108827534976,
+          "dice": 0.526498221289793,
+          "mean_slice_iou": 0.5269348765677573,
+          "mean_slice_dice": 0.5547339771794613
+        },
+        "default": {
+          "iou": 0.04613905799423262,
+          "dice": 0.08820826952526799,
+          "mean_slice_iou": 0.1768390822191439,
+          "mean_slice_dice": 0.18985372892167773
+        }
+      },
+      {
+        "patient": "36",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3646683772645984,
+          "dice": 0.5344424819098627,
+          "mean_slice_iou": 0.43155303620033697,
+          "mean_slice_dice": 0.49064107809679536
+        },
+        "default": {
+          "iou": 0.3535641853827086,
+          "dice": 0.5224195338512764,
+          "mean_slice_iou": 0.42505248021013803,
+          "mean_slice_dice": 0.4844367477449699
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.6647185232473453,
+          "dice": 0.7985956952658727,
+          "mean_slice_iou": 0.48685534023040994,
+          "mean_slice_dice": 0.5524099026493409
+        },
+        "default": {
+          "iou": 0.6282968089196463,
+          "dice": 0.7717227049489989,
+          "mean_slice_iou": 0.4731112763511278,
+          "mean_slice_dice": 0.5423227094935474
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.3353170731707317,
+          "dice": 0.5022283919047271,
+          "mean_slice_iou": 0.6059372645780274,
+          "mean_slice_dice": 0.6547226208926183
+        },
+        "default": {
+          "iou": 0.05659989305252766,
+          "dice": 0.10713590532175808,
+          "mean_slice_iou": 0.10581274266515439,
+          "mean_slice_dice": 0.12556432043463736
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.36046029442255856,
+          "dice": 0.5299093195153547,
+          "mean_slice_iou": 0.6724748626219595,
+          "mean_slice_dice": 0.7148934810953667
+        },
+        "default": {
+          "iou": 0.19854144962047923,
+          "dice": 0.33130510368806654,
+          "mean_slice_iou": 0.3530412374624141,
+          "mean_slice_dice": 0.39101757605482607
+        }
+      },
+      {
+        "patient": "37",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.5651348271933156,
+          "dice": 0.7221548167920407,
+          "mean_slice_iou": 0.6945140036040511,
+          "mean_slice_dice": 0.7428120501622798
+        },
+        "default": {
+          "iou": 0.5283407148928555,
+          "dice": 0.691391271258379,
+          "mean_slice_iou": 0.6404438849446582,
+          "mean_slice_dice": 0.6919878311059134
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7543341737336695,
+          "dice": 0.859966345098613,
+          "mean_slice_iou": 0.5759064482253758,
+          "mean_slice_dice": 0.6424948846815962
+        },
+        "default": {
+          "iou": 0.7285671960712138,
+          "dice": 0.8429723735671287,
+          "mean_slice_iou": 0.5627560049513441,
+          "mean_slice_dice": 0.6383237789889001
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.005039133697866409,
+          "dice": 0.010027736291871132,
+          "mean_slice_iou": 0.5448509485094851,
+          "mean_slice_dice": 0.547583081570997
+        },
+        "default": {
+          "iou": 0.0,
+          "dice": 0.0,
+          "mean_slice_iou": 0.16666666666666666,
+          "mean_slice_dice": 0.16666666666666666
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.11398095909732017,
+          "dice": 0.20463717654506608,
+          "mean_slice_iou": 0.48706817120406937,
+          "mean_slice_dice": 0.5231295539832713
+        },
+        "default": {
+          "iou": 0.037144171980803366,
+          "dice": 0.07162778904665315,
+          "mean_slice_iou": 0.40342881019110716,
+          "mean_slice_dice": 0.4208406860011764
+        }
+      },
+      {
+        "patient": "38",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.23330894254861526,
+          "dice": 0.3783463080491181,
+          "mean_slice_iou": 0.5234012450783604,
+          "mean_slice_dice": 0.5773579790081969
+        },
+        "default": {
+          "iou": 0.21123468729851708,
+          "dice": 0.34879233481934924,
+          "mean_slice_iou": 0.47139614343910136,
+          "mean_slice_dice": 0.5237585393289176
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "liver",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.7234067938163659,
+          "dice": 0.8395078821923769,
+          "mean_slice_iou": 0.5203872797534687,
+          "mean_slice_dice": 0.6069545382609856
+        },
+        "default": {
+          "iou": 0.7064084471120331,
+          "dice": 0.8279476678723383,
+          "mean_slice_iou": 0.504120848789313,
+          "mean_slice_dice": 0.5930012070968153
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "right_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.26443012012891887,
+          "dice": 0.4182597613254548,
+          "mean_slice_iou": 0.5345172419108946,
+          "mean_slice_dice": 0.5546479296135198
+        },
+        "default": {
+          "iou": 0.012075660779155705,
+          "dice": 0.023863158155308564,
+          "mean_slice_iou": 0.03912337662337662,
+          "mean_slice_dice": 0.042051997906124586
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "left_kidney",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.34142011834319524,
+          "dice": 0.5090427878253198,
+          "mean_slice_iou": 0.585937985354332,
+          "mean_slice_dice": 0.6346753491594951
+        },
+        "default": {
+          "iou": 0.2401536125747968,
+          "dice": 0.3872965576839983,
+          "mean_slice_iou": 0.20810638276894589,
+          "mean_slice_dice": 0.25720541706538547
+        }
+      },
+      {
+        "patient": "39",
+        "organ": "spleen",
+        "selected_scale": 0.5,
+        "selected_threshold": 0.4,
+        "tuned": {
+          "iou": 0.47547622618869056,
+          "dice": 0.6445054386499949,
+          "mean_slice_iou": 0.5738624099617881,
+          "mean_slice_dice": 0.6474178758054842
+        },
+        "default": {
+          "iou": 0.4229060391640612,
+          "dice": 0.5944258124204926,
+          "mean_slice_iou": 0.520134056877549,
+          "mean_slice_dice": 0.5991620578242244
+        }
+      }
+    ],
+    "outer_objective": {
+      "mean": 42.2296187490158,
+      "sd": 9.871916138367794,
+      "min": 22.365030110715665,
+      "max": 65.64677477281508
+    },
+    "default_objective": {
+      "mean": 31.2722837338509,
+      "sd": 7.689959727653512,
+      "min": 15.979198355742238,
+      "max": 48.37205464803655
+    },
+    "in_sample_selected_objective": {
+      "mean": 42.2296187490158,
+      "sd": 9.871916138367794,
+      "min": 22.365030110715665,
+      "max": 65.64677477281508
+    },
+    "in_sample_frozen_objective": {
+      "mean": 42.2296187490158,
+      "sd": 9.871916138367794,
+      "min": 22.365030110715665,
+      "max": 65.64677477281508
+    }
+  }
+}

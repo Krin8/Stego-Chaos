@@ -24,7 +24,9 @@ except ImportError:
     os.system("pip install pydicom -q")
     import pydicom
 
-torch.multiprocessing.set_sharing_strategy('file_system')
+import sys
+if sys.platform != 'win32':
+    torch.multiprocessing.set_sharing_strategy('file_system')
 
 
 def get_device():

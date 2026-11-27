@@ -1,0 +1,17 @@
+{
+  "all_development_cases": 128,
+  "all_slice_count": 20186,
+  "training_batch_seconds_per_arm": {
+    "W": 1.9831791853997855,
+    "R": 1.9960906604494084
+  },
+  "training_projection_hours_10_runs": 5.526763674790546,
+  "all_slice_inference_compute_upper_bound_hours_both_arms": 0.6972703221207623,
+  "subtotal_hours_training_plus_all_slice_compute": 6.2240339969113085,
+  "12_hour_budget_remaining_before_snapshot_readouts_and_io": 5.7759660030886915,
+  "all_slice_bound_method": "same seconds per input view as timed forward/backward batch; two views x batch16 = 32 images per batch; input I/O/preprocess and extra readout work excluded",
+  "snapshot_kmeans_naming_f1_readout_projection": "UNVERIFIED; not timed in this preflight",
+  "input_archive_read_and_preprocessing_projection": "UNVERIFIED; excluded",
+  "stop_limit_hours": 12,
+  "labels_opened": 0
+}

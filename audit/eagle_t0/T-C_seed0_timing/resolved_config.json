@@ -1,0 +1,126 @@
+{
+  "seed": 0,
+  "threads": 2,
+  "paths": {
+    "records": "audit/naming/image_records.json",
+    "features": "audit/improve/B2_448_features.npy",
+    "feature_metadata": "audit/improve/metadata.json",
+    "feature_extract_metadata": "audit/improve/B2_448_extract.json",
+    "train_geometry": "audit/scratch/crosspatient/train_records.json",
+    "split_manifest": "src2/configs/chaos_splits_v2.json",
+    "backbone_folder": "src/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "scoring_masks": "audit/improve/scoring_masks_native.npy"
+  },
+  "preprocessing": {
+    "resolution": 448,
+    "grid": 28,
+    "patch_size": 16,
+    "feature_dim": 768,
+    "window_hu": [
+      -150,
+      250
+    ],
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "body_threshold": 0.05,
+    "body_margin_each_side": 0.05,
+    "native_shape": [
+      512,
+      512
+    ],
+    "orientation": "native_no_flip",
+    "normalization_application_count": 1,
+    "backbone_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be"
+  },
+  "inference": {
+    "head": "eagle_full_key_head_l2",
+    "batch_size": 4
+  },
+  "clustering": {
+    "k": 8,
+    "n_init": 3,
+    "max_iter": 100,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "fit_split": "train"
+  },
+  "naming": {
+    "rule": "N2",
+    "body_hu": -500,
+    "opening_radius": 5,
+    "x_max": 0.5,
+    "y_max": 0.6,
+    "hu_min": 40,
+    "hu_max": 180,
+    "selection": "largest_body_patch_area",
+    "no_candidate": "empty_prediction"
+  },
+  "postprocessing": {
+    "guided_size": 25,
+    "guided_epsilon": 0.01,
+    "threshold": 0.3,
+    "closing_radius": 3,
+    "largest_connectivity": 8,
+    "hole_fill_background_connectivity": 4
+  },
+  "eagle": {
+    "input_dim": 2304,
+    "dim": 512,
+    "dropout": 0.1,
+    "eigen_cluster": 4,
+    "eigen_cluster_out": 32,
+    "extra_clusters": 0,
+    "dataset_name": "chaos_ct",
+    "use_head": true,
+    "centroid_mode": "medoid",
+    "contrastive_temp": 0.07,
+    "global_loss_weight": 0.7,
+    "feature_samples": 11,
+    "neg_samples": 5,
+    "pointwise": true,
+    "zero_clamp": true,
+    "stabalize": true,
+    "shift_bias": 0,
+    "shift_value": 3.5,
+    "pos_inter_weight": 0.25,
+    "neg_inter_weight": 0.63,
+    "correspondence_weight": 1.0,
+    "local_pos_weight": 0.85,
+    "local_pos_aug_weight": 0.85,
+    "momentum_limit": 0.9,
+    "transition_batch": 200,
+    "lr": 0.0005,
+    "lr_cluster": 0.005,
+    "lr_cluster_eigen": 5e-05,
+    "batches": 500,
+    "batch_size": 16,
+    "monitor_every": 50,
+    "neighbor_k": 30,
+    "neighbor_sample_topk": 7,
+    "photo_blur_probability": 0.5,
+    "photo_blur_sigma": [
+      0.1,
+      2.0
+    ],
+    "device": "mps",
+    "benchmark_max_hours": 12
+  },
+  "output": "src_eagle/runs/ct_seed0",
+  "fixed_indices": [
+    1916,
+    2005,
+    2095,
+    2242
+  ],
+  "_root": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO",
+  "_config": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/src_eagle/configs/ct_seed0_full.json",
+  "audit_arm": "T-C"
+}

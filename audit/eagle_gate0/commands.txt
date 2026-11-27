@@ -1,0 +1,11 @@
+Pre-declaration read-only inspection (no cue computation):
+pwd; rg --files -g AGENTS.md -g '*eigen*' src_eagle audit/eagle_fix audit/eagle_diag; ls audit/eagle_fix
+ls AGENTS.md; sed -n '1,240p' audit/eagle_fix/readout.py; cat audit/eagle_fix/common.py; sed -n '1,220p' audit/eagle_diag/eigen_figures.py; rg -n 'color|sigma|radius|distance|eigh|laplac|eigengap' src_eagle/vendor/eigen_modules.py src_eagle/modules.py
+sed -n '130,290p' src_eagle/vendor/eigen_modules.py; cat audit/eagle_fix/baseline_spread.py; sed -n '1,180p' audit/eagle_diag/train_representations.py; sed -n '1,160p' audit/eagle_fix/phase_a.py; sed -n '1,130p' src_eagle/reference.py; cat src2/preprocessing.py
+sed -n '290,330p' src_eagle/vendor/eigen_modules.py; head -100 src_eagle/modules.py; head -40 audit/eagle_diag/feature_plan.json; ls audit/eagle_gate0; rg -n 'fixed|indices' audit/eagle_diag/visuals.py audit/naming/*.json; sed -n '1,90p' src2/metrics.py
+Files created with apply_patch: PROTOCOL.md, common.py, run.py, launch.py, commands.txt.
+Launch: python3 -B audit/eagle_gate0/launch.py
+2026-11-01T10:40:46.436937+00:00 ['/Library/Frameworks/Python.framework/Versions/3.14/bin/python3', '-B', '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_gate0/run.py']
+Post-run read-only checks: tail -8 audit/eagle_gate0/run.log; cat audit/eagle_gate0/exit.json; cat audit/eagle_gate0/results.json
+Stage A outputs rehashed with hashlib.sha256; graph_train8.json and spectra.json summarized; run_provenance.json train row count verified; cue_comparison.png inspected with view_image.
+python3 -B audit/eagle_gate0/verify_report.py

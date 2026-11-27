@@ -1,0 +1,17 @@
+Recorded 2026-11-13T09:49:23.120890+00:00 before extraction or label reads.
+
+# Round 19 declaration
+
+Exploratory AMOS DEVELOPMENT: label-free inference with label-assisted development choices. No neural training, downloads, installs, TEST features/labels or MRI access. All earlier artifacts remain read-only. Liver and spleen only. Scratch: ~/stego_scratch/round19; free space checked before every unit, stop below 15 GiB and preserve partial outputs.
+
+A. Verify Round18 teacher manifest SHA256 44961a7a969e2c2ebc8205cc83d2dfdc062a5778b893e35b99d1e04ce842d003. Record per-fold arm/scales/thresholds. Supersession is recorded in Round19 only, after Part C seals.
+
+B. D1 and D1-shift whole-frame dense V12, exact frozen Round9 CT four-template normalized ensemble and 15 competitors, frozen Round18 preprocessing, HU [-150,250], 448 input, inverse crop, guided filter and morphology. Scales {0.25,0.35,0.5,0.70,1.0}; thresholds {0.50,0.40,0.30,0.25,0.20,0.15,0.10}. Same 128 DEV cases, five metadata-group folds (seed 20261111), every-third slices offset zero for candidate selection and sampled OOF scoring. One SHARED scale for liver and spleen per arm/fold, thresholds separate. Maximize equal-weight mean of patient-pooled organ IoUs using outer-training labels only. This is outer-fold cross-validation of training-fold calibration, without an additional inner CV, as Round18. Tie: scale closest to 1, thresholds closest to .30, then higher scale and thresholds. No grid extension; report scale/threshold edges. Seal sampled candidate probabilities and rendering/code hashes before label access. Hash each fold selection before accessing its heldout scoring rows. Use immutable fold-specific selections and exclude the case's own labels from its selection; a case may be a training case in other folds. Report all arms.
+
+C. Arm fixed D1-shift. After selection hashes, stream ALL slices once per DEV case with its heldout fold's shared scale and organ thresholds. Seal float32 patch soft scores, bit-packed compressed native masks for both organs, geometry and teacher list. No abstentions. No new label reads in this inference pass. Teacher configurations are label-assisted using other cases only. Round16 liver pipeline is retained as the reference.
+
+D. Only after the global Part C seal, open DEV labels for all-slice scoring (log each open and derived access). Per-case native patient-pooled IoU/Dice, mean/sample SD, per-fold, minima/worst five, empty-GT slice and FP counts, fraction of FP outside first-to-last organ-bearing slice (label-derived diagnostic), secondary organ-bearing range. For absent organs: empty-empty IoU/Dice=0 as frozen scorer; secondary range undefined and counted; outside-range FP equals all FP. Pair liver with Round16 all-slice Kmeans liver teachers, same cases/scoring. No spleen-vs-liver contrast.
+
+E. List per-case/organ all-slice teacher IoU <40 only; no exclusion or filtering.
+
+Paired patient bootstrap 99% CI, 10000 resamples, seed 20261112; sampled comparisons versus Round18 D1-shift matched cases/slices. No multiplicity correction. Part C runtime: time 20 slices of streamed four-view V12 extraction plus both-organ F1 rendering, project over 20186 DEV slices, stop/ask if >6h. Frozen pretrained model only, no fitting of a neural head. Hash all relied-on inputs/outputs; unit receipts support resume and exclude partial units from seals. Bug after sealing requires rerunning both affected stages. Finish REPORT.md, ledger, manifest and UNVERIFIED list; stop before training.

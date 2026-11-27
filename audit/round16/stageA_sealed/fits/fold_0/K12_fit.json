@@ -1,0 +1,30 @@
+{
+  "K": 12,
+  "centers_sha256": "56e9cc593197e0b00a42d24b13ef4ffba1fcdc209531d1f40327db8dd284b1ef",
+  "fit_seconds": 38.10210370901041,
+  "fold": 0,
+  "heldout_case_count": 26,
+  "heldout_ids_sha256": "438222952a36e4114e2f5ccbfd590b154a7e799e4e6567538cf04f427755a8c1",
+  "iterations": 100,
+  "kmeans": {
+    "algorithm": "lloyd",
+    "copy_x": false,
+    "init": "k-means++",
+    "max_iter": 100,
+    "n_init": 3,
+    "random_state": 20261111,
+    "tol": 0.0001
+  },
+  "labels_opened": 0,
+  "reused_timed_fit": false,
+  "sample_ids_sha256": "bc1d2104f9f4ee646832e5ba2c2bdebc92ef884a43b84859fe7339f7d4554e65",
+  "sample_patches": 1000000,
+  "sample_rule": "uniform without replacement from sorted train-case every-third-slice body patches; global token IDs ascending",
+  "sample_seed": 20261111,
+  "sample_sha256": "73dc5770d8591211a7cc074767ac56feb778fb055f00218d2cc2baeaa63fd8d2",
+  "seed": 20261111,
+  "temperature": 0.08898588734822754,
+  "temperature_rule": "median (d_second_nearest_squared - d_nearest_squared) over same 1M fit sample / log(4), floor 1e-6",
+  "train_case_count": 102,
+  "train_ids_sha256": "ce7eb92af725fc4d9cbf2b0cb95387c214a632137d78556d1db8e598f5186890"
+}

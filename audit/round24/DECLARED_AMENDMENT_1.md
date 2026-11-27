@@ -1,0 +1,13 @@
+# Round24 Amendment1 — approved before code changes
+
+Original DECLARED.md and its recorded hash remain unchanged. This amendment is written and hashed before further code changes, numerical work, label reads or optimizer steps.
+
+Evidence: src_eagle/train_segmentation.py:99 selects kNN partners; :101 constructs anchor, partner, augmented partner. Imported src_eagle/vendor/modules.py:328–329 uses augmented partner versus partner for positives; :337–343 uses anchor versus permuted anchors for negatives. This is not STEGO anchor-neighbour correspondence.
+
+Change only the positive helper arguments to sampled anchor features/code versus sampled kNN neighbour features/code. Preserve .1 overall, .25 positive, .63 negative weights; dynamic positive abs(mean(A)-mean(C)-shift_bias) and negative (mean(A)+mean(C)-shift_bias)*shift_value; existing clamp; five random draws;11x11 coordinate sampling; negatives anchor versus permuted anchors. Inventory every helper term and preserve all other terms. No new loss. Record whether extra forwards are required and re-time. Reuse pinned source through an auditable copied/AST adapter; do not edit earlier code.
+
+Neighbours must be different-case outer-training images: cosine of normalized mean frozen B12 descriptor, cache30, exclude self and every same-case image, stable case/slice ties, uniformly sample first7. Report original same-case neighbour fraction as measurement only, both cache30 and sample-first7 fractions, per fold and W/R. No labels influence neighbours.
+
+Preflight only: eight fixed outer-training slices per feature arm (first eight in stable case/slice order, fold0, seed0), partner selection seed0; report teacher A/student C quantiles min,1,10,50,90,99,max separately for positives and random negatives; shifts per helper invocation, fraction A>shift, positive and negative A means. Record all sampled cases/slices and random negative permutations. Affinities are after inherited centering and normalization. Report if no negative pair exceeds shift; add no arm.
+
+Head-off parity against sealed Round16 v2 outputs bitwise and zero-residual initialization tests as declared.20-batch timing per W/R, forward/backward only with no optimizer updates, fresh timing state, zero labels. Report total projection including extraction, ten training runs, snapshot readouts and selected all-slice inference; mark unmeasured costs UNVERIFIED. Stop and ask if total exceeds12h. Irrespective of timing, STOP after preflight for explicit training approval. No efficacy training or label reads authorized by this amendment. All other folds, grids, selection, current-fold N-dense naming, advancement, scopes and stop rules unchanged.

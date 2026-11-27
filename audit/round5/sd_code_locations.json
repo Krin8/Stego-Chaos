@@ -1,0 +1,1237 @@
+[
+  {
+    "file": "experiments/stego_calibrated/stages.py",
+    "line": 64,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/stego_calibrated/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "experiments/stego_calibrated/train.py",
+    "line": 50,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        with torch.random.fork_rng(),torch.no_grad():",
+      "            torch.manual_seed(c['monitor_seed']);f,z=model(fixed[0]);fp,zp=model(fixed[1]);loss,_=objective(criterion,cfg,f,fp,z,zp)",
+      "            z=F.normalize(z,dim=1);std=float(z.flatten(2).std(2).mean());means=z.flatten(2).mean(2)",
+      "            cosine=float((means@means.T)[~torch.eye(len(means),dtype=torch.bool)].mean())"
+    ]
+  },
+  {
+    "file": "experiments/stego_residual/stages.py",
+    "line": 64,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/stego_residual/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "experiments/stego_residual/train.py",
+    "line": 50,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        with torch.random.fork_rng(),torch.no_grad():",
+      "            torch.manual_seed(c['monitor_seed']);f,z=model(fixed[0]);fp,zp=model(fixed[1]);loss,_=objective(criterion,cfg,f,fp,z,zp)",
+      "            z=F.normalize(z,dim=1);std=float(z.flatten(2).std(2).mean());means=z.flatten(2).mean(2)",
+      "            cosine=float((means@means.T)[~torch.eye(len(means),dtype=torch.bool)].mean())"
+    ]
+  },
+  {
+    "file": "experiments/stego_masked/stages.py",
+    "line": 64,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/stego_masked/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "experiments/stego_masked/train.py",
+    "line": 55,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "            m=batch_masks(monitor);mp=batch_masks(positive)",
+      "            loss,_=objective(criterion,cfg,f,fp,z,zp,m,mp)",
+      "            z=F.normalize(z,dim=1);std=float(z.flatten(2).std(2).mean());means=z.flatten(2).mean(2)",
+      "            cosine=float((means@means.T)[~torch.eye(len(means),dtype=torch.bool)].mean())"
+    ]
+  },
+  {
+    "file": "experiments/stego_colocated/stages.py",
+    "line": 64,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/stego_colocated/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "experiments/stego_colocated/train.py",
+    "line": 65,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        with torch.random.fork_rng(),torch.no_grad():",
+      "            torch.manual_seed(c['monitor_seed']);f,z=model(fixed[0]);fp,zp=model(fixed[1]);loss,_=objective(criterion,cfg,f,fp,z,zp)",
+      "            z=F.normalize(z,dim=1);std=float(z.flatten(2).std(2).mean());means=z.flatten(2).mean(2)",
+      "            cosine=float((means@means.T)[~torch.eye(len(means),dtype=torch.bool)].mean())"
+    ]
+  },
+  {
+    "file": "experiments/dense_stego_biomedclip/stages.py",
+    "line": 66,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/dense_stego_biomedclip/train.py",
+    "line": 33,
+    "call": "za.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  with torch.no_grad():",
+      "   for fa,fb,ia,ib,aa,ab in fixed:",
+      "    za,zb=m(fa,ia),m(fb,ib);v,_=corr.loss(za,zb,aa,ab,mg,c['temperature'],c['correspondences'],c['negative_distance']);values.append(float(v));stds.append(float(za.flatten(2).std(2).mean()));pooled=F.normalize(za.mean((2,3)),dim=1);cosines.append(float((pooled[0]*pooled[1]).sum()))",
+      "  criterion=float(np.mean(values));row.update(monitor_loss=criterion,code_std=float(np.mean(stds)),cross_image_cosine=float(np.mean(cosines)))"
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/stages.py",
+    "line": 63,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "  for i,t,x,y in keys[s:s+16]:inp.append(image_tensor(crop_image(load_image(rr[i]),[int(np.floor(y+.5))-56,int(np.floor(x+.5))-56,112]),224))",
+      "  with torch.no_grad():emb[s:s+len(inp)]=full.encode_image(torch.stack(inp),normalize=True).numpy()",
+      " lookup={k:i for i,k in enumerate(keys)};avg=np.stack([emb[[lookup[(i,t,x,y)] for _,i,t,x,y in nn]].mean(0) for nn in nearest]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);sim=avg@texts.T;std=sim.std(0,keepdims=True);zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0);n1=int(zz[:,0].argmax());selected=dict(N1=n1,N2=n2,N3=n1 if n1==n2 else None)",
+      " save_meta('naming.json',dict(selected=selected,nearest=nearest,N2_stats=stats,N1_cosine=sim.tolist(),N1_z_scores=zz.tolist(),liver_margin=float(np.sort(zz[:,0])[-1]-np.sort(zz[:,0])[-2]),checkpoint_sha256=sha(checkpoint),centers_sha256=sha(out/'centers.npy'),fit_patients=fit['fit_patients'],labels_read=False,mechanical_grid_generalization=dict(grid=G,subpixel_footprints_without_native_pixel=fallback_count,empty_footprint_rule='Use HU of same rounded native centre used for body membership; fixed before labels; thresholds unchanged.')))"
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/resume_seed1.py",
+    "line": 52,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "            fm,zm = model(fixed[0]); fp,zp = model(fixed[1])",
+      "            value,_ = objective(criterion, SimpleNamespace(**c), fm, fp, zm, zp)",
+      "            z = F.normalize(zm, dim=1); std = float(z.flatten(2).std(2).mean())",
+      "            means = z.flatten(2).mean(2)"
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/train.py",
+    "line": 73,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "            value, parts = objective(criterion, cfg, fm, fp, zm, zp)",
+      "            z = F.normalize(zm, dim=1)",
+      "            std = float(z.flatten(2).std(2).mean())",
+      "            # Mean cosine across ALL cross-image patch pairs, not cosine of GAPs."
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/evaluate.py",
+    "line": 86,
+    "call": "np.std(v,ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " summary[rule]={}",
+      " for kind in ['hard','F1']:",
+      "  summary[rule][kind]={metric:dict(mean=float(np.mean(v:=[results[f'seed{s}']['rules'][rule][kind]['224']['summary']['pooled'][metric]['mean'] for s in range(3)])),std=float(np.std(v,ddof=1))) for metric in ['iou','dice']}",
+      "dump('metrics/across_seeds.json',summary)"
+    ]
+  },
+  {
+    "file": "experiments/stego_biomedclip/reference/src/modules.py",
+    "line": 322,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "src2/metrics.py",
+    "line": 35,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "        for metric in ('liver_iou','liver_dice'):",
+      "            a = np.array([v[mode][metric] for v in output.values()])",
+      "            summary[mode][metric] = dict(mean=float(a.mean()), std=float(a.std(ddof=1)) if len(a)>1 else 0., min=float(a.min()), max=float(a.max()))",
+      "    c = sum((np.array([r[k] for k in ('tp','fp','fn','tn')]) for r in rows), start=np.zeros(4, np.int64))"
+    ]
+  },
+  {
+    "file": "src2/reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "src2/collapse_monitor.py",
+    "line": 15,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        torch.manual_seed(cfg.monitor_seed)",
+      "        f,z=model(fixed[0]);fp,zp=model(fixed[1]);loss,_=objective(criterion,cfg,f,fp,z,zp)",
+      "        z=F.normalize(z,dim=1);std=float(z.flatten(2).std(2).mean());means=z.flatten(2).mean(2)",
+      "        cosine=float((means@means.T)[~torch.eye(len(means),dtype=torch.bool)].mean())"
+    ]
+  },
+  {
+    "file": "optimized_p1_pipeline/06_provenance/original_reference_loss.py",
+    "line": 48,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "audit/ensemble/run_ensembles.py",
+    "line": 253,
+    "call": "np.std(pat_ious, ddof=0)",
+    "classification": "explicit population",
+    "ddof": "0",
+    "context": [
+      "                ",
+      "                out_metrics[arm_name][pred_name][res][kind] = {",
+      "                    \"pooled_iou\": np.mean(pat_ious), \"pooled_iou_sd\": np.std(pat_ious, ddof=0),",
+      "                    \"pooled_dice\": np.mean(pat_dices), \"pooled_dice_sd\": np.std(pat_dices, ddof=0),"
+    ]
+  },
+  {
+    "file": "audit/ensemble/run_ensembles.py",
+    "line": 254,
+    "call": "np.std(pat_dices, ddof=0)",
+    "classification": "explicit population",
+    "ddof": "0",
+    "context": [
+      "                out_metrics[arm_name][pred_name][res][kind] = {",
+      "                    \"pooled_iou\": np.mean(pat_ious), \"pooled_iou_sd\": np.std(pat_ious, ddof=0),",
+      "                    \"pooled_dice\": np.mean(pat_dices), \"pooled_dice_sd\": np.std(pat_dices, ddof=0),",
+      "                    \"mean_slice_iou\": np.mean(slice_ious), \"mean_slice_iou_sd\": np.std(slice_ious, ddof=0),"
+    ]
+  },
+  {
+    "file": "audit/ensemble/run_ensembles.py",
+    "line": 255,
+    "call": "np.std(slice_ious, ddof=0)",
+    "classification": "explicit population",
+    "ddof": "0",
+    "context": [
+      "                    \"pooled_iou\": np.mean(pat_ious), \"pooled_iou_sd\": np.std(pat_ious, ddof=0),",
+      "                    \"pooled_dice\": np.mean(pat_dices), \"pooled_dice_sd\": np.std(pat_dices, ddof=0),",
+      "                    \"mean_slice_iou\": np.mean(slice_ious), \"mean_slice_iou_sd\": np.std(slice_ious, ddof=0),",
+      "                    \"mean_slice_dice\": np.mean(slice_dices), \"mean_slice_dice_sd\": np.std(slice_dices, ddof=0)"
+    ]
+  },
+  {
+    "file": "audit/ensemble/run_ensembles.py",
+    "line": 256,
+    "call": "np.std(slice_dices, ddof=0)",
+    "classification": "explicit population",
+    "ddof": "0",
+    "context": [
+      "                    \"pooled_dice\": np.mean(pat_dices), \"pooled_dice_sd\": np.std(pat_dices, ddof=0),",
+      "                    \"mean_slice_iou\": np.mean(slice_ious), \"mean_slice_iou_sd\": np.std(slice_ious, ddof=0),",
+      "                    \"mean_slice_dice\": np.mean(slice_dices), \"mean_slice_dice_sd\": np.std(slice_dices, ddof=0)",
+      "                }"
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 162,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "    sim=avg@texts.T",
+      "    std=sim.std(0,keepdims=True)",
+      "    zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 346,
+    "call": "np.std(a_all_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_ious = [iou for s in seeds_to_ensemble for iou in res_b[s]['iou']]",
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\""
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 346,
+    "call": "np.std(a_all_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_ious = [iou for s in seeds_to_ensemble for iou in res_b[s]['iou']]",
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\""
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 347,
+    "call": "np.std(b_all_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 347,
+    "call": "np.std(b_all_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 331,
+    "call": "np.std(res['iou'])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        res_e['iou'].append(iou); res_e['dice'].append(dice)",
+      "        ",
+      "    def summarize(res): return f\"{np.mean(res['iou']):.2f}\u00b1{np.std(res['iou']):.2f} / {np.mean(res['dice']):.2f}\u00b1{np.std(res['dice']):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run.py",
+    "line": 331,
+    "call": "np.std(res['dice'])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        res_e['iou'].append(iou); res_e['dice'].append(dice)",
+      "        ",
+      "    def summarize(res): return f\"{np.mean(res['iou']):.2f}\u00b1{np.std(res['iou']):.2f} / {np.mean(res['dice']):.2f}\u00b1{np.std(res['dice']):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 162,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "    sim=avg@texts.T",
+      "    std=sim.std(0,keepdims=True)",
+      "    zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 346,
+    "call": "np.std(a_all_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_ious = [iou for s in seeds_to_ensemble for iou in res_b[s]['iou']]",
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\""
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 346,
+    "call": "np.std(a_all_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_ious = [iou for s in seeds_to_ensemble for iou in res_b[s]['iou']]",
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\""
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 347,
+    "call": "np.std(b_all_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 347,
+    "call": "np.std(b_all_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    b_all_dices = [dice for s in seeds_to_ensemble for dice in res_b[s]['dice']]",
+      "    final_res['A_mean'] = f\"{np.mean(a_all_ious):.2f}\u00b1{np.std(a_all_ious):.2f} / {np.mean(a_all_dices):.2f}\u00b1{np.std(a_all_dices):.2f}\"",
+      "    final_res['B_mean'] = f\"{np.mean(b_all_ious):.2f}\u00b1{np.std(b_all_ious):.2f} / {np.mean(b_all_dices):.2f}\u00b1{np.std(b_all_dices):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 331,
+    "call": "np.std(res['iou'])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        res_e['iou'].append(iou); res_e['dice'].append(dice)",
+      "        ",
+      "    def summarize(res): return f\"{np.mean(res['iou']):.2f}\u00b1{np.std(res['iou']):.2f} / {np.mean(res['dice']):.2f}\u00b1{np.std(res['dice']):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized2.py",
+    "line": 331,
+    "call": "np.std(res['dice'])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        res_e['iou'].append(iou); res_e['dice'].append(dice)",
+      "        ",
+      "    def summarize(res): return f\"{np.mean(res['iou']):.2f}\u00b1{np.std(res['iou']):.2f} / {np.mean(res['dice']):.2f}\u00b1{np.std(res['dice']):.2f}\"",
+      "    "
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized3.py",
+    "line": 152,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "        sim=avg@texts.T",
+      "        std=sim.std(0,keepdims=True)",
+      "        zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/ensemble/verify4/run_optimized.py",
+    "line": 166,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "        sim=avg@texts.T",
+      "        std=sim.std(0,keepdims=True)",
+      "        zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/final_pipeline_n3/report.py",
+    "line": 7,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def stats(v):",
+      "    a=np.asarray(v,float)",
+      "    return dict(mean=float(a.mean()),sd=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      "def fmt(s):return f\"{100*s['mean']:.3f} \u00b1 {100*s['sd']:.3f} [{100*s['min']:.3f}\u2013{100*s['max']:.3f}]\""
+    ]
+  },
+  {
+    "file": "audit/final_pipeline/report.py",
+    "line": 7,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def stats(v):",
+      "    a=np.asarray(v,float)",
+      "    return dict(mean=float(a.mean()),sd=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      "def fmt(s):return f\"{100*s['mean']:.3f} \u00b1 {100*s['sd']:.3f} [{100*s['min']:.3f}\u2013{100*s['max']:.3f}]\""
+    ]
+  },
+  {
+    "file": "audit/stego_ideas/batch_shifts.py",
+    "line": 31,
+    "call": "v.std(0,ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " rows.append(dict(batch=len(rows)+1,slices=len(ids),sample_start=start,**result));print('BATCH',len(rows),flush=True)",
+      "v=np.array([r['adaptive']['shifts'] for r in rows]);dump('batch_shifts.json',dict(seed=SEED,labels_used=False,batches=rows,fixed=fixed,",
+      " mean=v.mean(0).tolist(),sd=v.std(0,ddof=1).tolist(),minimum=v.min(0).tolist(),maximum=v.max(0).tolist(),",
+      " passes={k:sum(r[k]['admissible'] for r in rows) for k in ['adaptive','fixed']},seconds=time.monotonic()-START))"
+    ]
+  },
+  {
+    "file": "audit/calibrated/calibrate.py",
+    "line": 84,
+    "call": "flat.std(0)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    eig=torch.linalg.eigvalsh(cov).clamp_min(0).flip(0)",
+      "    p=eig/eig.sum(); nonzero=p[p>0]",
+      "    std=flat.std(0)",
+      "    return dict(images=len(t),patches=len(flat),patch_norm_min=float(t.norm(dim=2).min()),"
+    ]
+  },
+  {
+    "file": "audit/calibrated/calibrate.py",
+    "line": 71,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    z=F.normalize(code,dim=1)",
+      "    means=z.flatten(2).mean(2); cos=means@means.T",
+      "    return dict(code_std=float(z.flatten(2).std(2).mean()),",
+      "      cross_image_cosine=float(cos[~torch.eye(len(means),dtype=torch.bool)].mean()))"
+    ]
+  },
+  {
+    "file": "audit/scratch/diag_collapse.py",
+    "line": 25,
+    "call": "v.permute(1,0,2,3).reshape(v.shape[1],-1).std(dim=1,unbiased=False)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " different=torch.tensor([[a!=b for b in patients] for a in patients])",
+      " def summary_std(v):",
+      "    global_std=v.permute(1,0,2,3).reshape(v.shape[1],-1).std(dim=1,unbiased=False)",
+      "    within=v.flatten(2).std(dim=2,unbiased=False)"
+    ]
+  },
+  {
+    "file": "audit/scratch/diag_collapse.py",
+    "line": 26,
+    "call": "v.flatten(2).std(dim=2,unbiased=False)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " def summary_std(v):",
+      "    global_std=v.permute(1,0,2,3).reshape(v.shape[1],-1).std(dim=1,unbiased=False)",
+      "    within=v.flatten(2).std(dim=2,unbiased=False)",
+      "    return dict(global_per_channel_mean=float(global_std.mean()),global_per_channel_min=float(global_std.min()),global_per_channel_max=float(global_std.max()),within_image_per_channel_mean=float(within.mean()))"
+    ]
+  },
+  {
+    "file": "audit/scratch/final_baseline/validate.py",
+    "line": 35,
+    "call": "values.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "   for metric in ['iou','dice']:",
+      "    values=np.array([q[mapping][metric] for q in r['lopo'].values()])",
+      "    expected=dict(mean=values.mean(),std=values.std(ddof=1),min=values.min(),max=values.max(),median=np.median(values))",
+      "    for name,x in expected.items():assert abs(float(x)-r['summary'][mapping][metric][name])<1e-14"
+    ]
+  },
+  {
+    "file": "audit/scratch/final_baseline/report.py",
+    "line": 9,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def stats(v):",
+      " v=np.asarray(v,dtype=float)",
+      " return dict(mean=float(v.mean()),std=float(v.std(ddof=1)),min=float(v.min()),max=float(v.max()),median=float(np.median(v)))",
+      "summary=[]; averaged={}"
+    ]
+  },
+  {
+    "file": "audit/scratch/final_baseline/score.py",
+    "line": 44,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def stats(v):",
+      " v=np.asarray(v,dtype=float)",
+      " return dict(mean=float(v.mean()),std=float(v.std(ddof=1)),min=float(v.min()),max=float(v.max()),median=float(np.median(v)))",
+      "result['summary']={mapping:{metric:stats([r[mapping][metric] for r in result['lopo'].values()])"
+    ]
+  },
+  {
+    "file": "audit/naming/stage_a.py",
+    "line": 89,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "for key,r in fit_records.items():",
+      " averages=np.stack([embedding[[lookup[(v['image_index'],v['patch_index'])] for v in nn]].mean(0) for nn in r['nearest']]);averages/=np.maximum(np.linalg.norm(averages,axis=1,keepdims=True),1e-12)",
+      " sim=averages@text_embeddings.T;mean=sim.mean(0,keepdims=True);std=sim.std(0,keepdims=True);z=np.divide(sim-mean,std,out=np.zeros_like(sim),where=std>0)",
+      " selected=int(z[:,0].argmax());r['N1']=dict(selected_cluster=selected,cosine=sim.tolist(),z_scores=z.tolist(),cluster_prompt_ranking=[])"
+    ]
+  },
+  {
+    "file": "audit/naming/publication/report_results.py",
+    "line": 40,
+    "call": "np.std(v,ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "      for met in ['iou','dice']:",
+      "       v=[runs[(fit,s)]['rules'][rule]['results'][variant][res]['summary'][agg][met]['mean'] for s in range(3)]",
+      "       seedvariation.append(dict(fit=fit,variant=variant,resolution=res,aggregation=agg,metric=met,seed_values_percent=[100*x for x in v],sd_seed_means_percent=100*float(np.std(v,ddof=1)),range_pp=100*(max(v)-min(v))))",
+      "# Saved baseline/head results; align patient aggregation, retaining different mapping/feature protocols explicitly."
+    ]
+  },
+  {
+    "file": "audit/improve/pipeline.py",
+    "line": 48,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def patient_stats(values):",
+      " v=np.asarray(values,dtype=float)",
+      " return dict(mean=float(v.mean()),std=float(v.std(ddof=1)),min=float(v.min()),max=float(v.max()),median=float(np.median(v)))",
+      "def mapped_report(conf):"
+    ]
+  },
+  {
+    "file": "audit/mri/stage_a.py",
+    "line": 92,
+    "call": "cosine.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " if not (folder/'naming.json').exists():",
+      "  avg=np.stack([emb[[lookup[(v[1],v[2])] for v in near]].mean(0) for near in meta['nearest']]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "  cosine=avg@text.T;std=cosine.std(0,keepdims=True);z=np.divide(cosine-cosine.mean(0,keepdims=True),std,out=np.zeros_like(cosine),where=std>0)",
+      "  n1={organ:int(z[:,OBJECTS.index(organ)].argmax()) for organ in ('liver','spleen','kidney')};n2=meta['N2'];n3={organ:n1[organ] if n1[organ]==n2[organ] else None for organ in n1}"
+    ]
+  },
+  {
+    "file": "audit/mri/stage_b.py",
+    "line": 15,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def summarize(rows):",
+      " vals={key:np.array([r[key] for r in rows]) for key in ('iou','dice')}",
+      " return {key:dict(mean=float(v.mean()),std=float(v.std(ddof=1)) if len(v)>1 else 0.,min=float(v.min()),max=float(v.max())) for key,v in vals.items()}",
+      "def add_scores(key,method,scale,organ,conf):"
+    ]
+  },
+  {
+    "file": "audit/mri/round4/helpers.py",
+    "line": 32,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " out={}",
+      " for metric in ('iou','dice'):",
+      "  a=np.array([v[metric] for v in rows]);out[metric]=dict(mean=float(a.mean()),std=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      " return out"
+    ]
+  },
+  {
+    "file": "audit/mri/round4/report.py",
+    "line": 16,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "     row=dict(k=k,rule=rule,organ=o,scale=scale,method=method,selections=[r['selected'] for r in z],abstentions=sum(r['abstained'] for r in z),nonzero_patient_fraction=float(np.mean([r['nonzero_patient_fraction'] for r in z])),patients=patients)",
+      "     for m in ['iou','dice']:",
+      "      a=np.array([r['summary'][m]['mean'] for r in z]);b=np.array([r[m] for r in patients]);row[m]=dict(mean=float(a.mean()),seed_sd=float(a.std(ddof=1)),patient_sd=float(b.std(ddof=1)),patient_min=float(b.min()),patient_max=float(b.max()))",
+      "     summary.append(row)"
+    ]
+  },
+  {
+    "file": "audit/mri/round4/report.py",
+    "line": 16,
+    "call": "b.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "     row=dict(k=k,rule=rule,organ=o,scale=scale,method=method,selections=[r['selected'] for r in z],abstentions=sum(r['abstained'] for r in z),nonzero_patient_fraction=float(np.mean([r['nonzero_patient_fraction'] for r in z])),patients=patients)",
+      "     for m in ['iou','dice']:",
+      "      a=np.array([r['summary'][m]['mean'] for r in z]);b=np.array([r[m] for r in patients]);row[m]=dict(mean=float(a.mean()),seed_sd=float(a.std(ddof=1)),patient_sd=float(b.std(ddof=1)),patient_min=float(b.min()),patient_max=float(b.max()))",
+      "     summary.append(row)"
+    ]
+  },
+  {
+    "file": "audit/mri/round3/stage_a.py",
+    "line": 80,
+    "call": "cosine.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " np.save(dest/'n1_crop_embeddings.npy',emb);np.save(dest/'text_embeddings.npy',text);dump(dest/'n1_keys.json',keys);lookup={tuple(key):j for j,key in enumerate(keys)}",
+      " for key,meta in fits.items():",
+      "  avg=np.stack([emb[[lookup[(v[1],v[2])] for v in near]].mean(0) for near in meta['nearest']]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12);cosine=avg@text.T;std=cosine.std(0,keepdims=True);z=np.divide(cosine-cosine.mean(0,keepdims=True),std,out=np.zeros_like(cosine),where=std>0);n1={o:int(z[:,p.OBJECTS.index(o)].argmax()) for o in ['liver','spleen','kidney']};n2=meta['N2'];n3={o:n1[o] if n1[o]==n2[o] else None for o in n1};dump(dest/key/'naming.json',dict(N1=n1,N2=n2,N3=n3,cosine=cosine.tolist(),z_scores=z.tolist()))",
+      "# Compute exactly the existing predict helper once per distinct naming dictionary."
+    ]
+  },
+  {
+    "file": "audit/mri/round3/helpers.py",
+    "line": 32,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " out={}",
+      " for metric in ('iou','dice'):",
+      "  a=np.array([v[metric] for v in rows]);out[metric]=dict(mean=float(a.mean()),std=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      " return out"
+    ]
+  },
+  {
+    "file": "audit/mri/round3/report.py",
+    "line": 22,
+    "call": "x.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "       z=dict(sequence=seq,arm=arm,k=k,rule=rule,organ=organ,method=method,scale=scale,selections=[r['selected'] for r in rr],abstentions=sum(r['abstained'] for r in rr),patients=patients)",
+      "       for m in ['iou','dice']:",
+      "        x=np.array([r['summary'][m]['mean'] for r in rr]);v=np.array([p[m] for p in patients]);z[m]=dict(mean=float(x.mean()),seed_sd=float(x.std(ddof=1)),patient_sd=float(v.std(ddof=1)),patient_min=float(v.min()),patient_max=float(v.max()))",
+      "       summary.append(z)"
+    ]
+  },
+  {
+    "file": "audit/mri/round3/report.py",
+    "line": 22,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "       z=dict(sequence=seq,arm=arm,k=k,rule=rule,organ=organ,method=method,scale=scale,selections=[r['selected'] for r in rr],abstentions=sum(r['abstained'] for r in rr),patients=patients)",
+      "       for m in ['iou','dice']:",
+      "        x=np.array([r['summary'][m]['mean'] for r in rr]);v=np.array([p[m] for p in patients]);z[m]=dict(mean=float(x.mean()),seed_sd=float(x.std(ddof=1)),patient_sd=float(v.std(ddof=1)),patient_min=float(v.min()),patient_max=float(v.max()))",
+      "       summary.append(z)"
+    ]
+  },
+  {
+    "file": "audit/mri/round2/stage_a.py",
+    "line": 93,
+    "call": "cosine.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " if not (folder/'naming.json').exists():",
+      "  avg=np.stack([emb[[lookup[(v[1],v[2])] for v in near]].mean(0) for near in meta['nearest']]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "  cosine=avg@text.T;std=cosine.std(0,keepdims=True);z=np.divide(cosine-cosine.mean(0,keepdims=True),std,out=np.zeros_like(cosine),where=std>0)",
+      "  n1={organ:int(z[:,OBJECTS.index(organ)].argmax()) for organ in ('liver','spleen','kidney')};n2=meta['N2'];n3={organ:n1[organ] if n1[organ]==n2[organ] else None for organ in n1}"
+    ]
+  },
+  {
+    "file": "audit/mri/round2/helpers.py",
+    "line": 32,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " out={}",
+      " for metric in ('iou','dice'):",
+      "  a=np.array([v[metric] for v in rows]);out[metric]=dict(mean=float(a.mean()),std=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      " return out"
+    ]
+  },
+  {
+    "file": "audit/mri/round2/report.py",
+    "line": 25,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "     out=dict(sequence=seq,k=k,arm=arm,organ=o,method=method,scale=scale,abstentions=sum(r['abstained'] for r in rr),cluster_counts=[r['cluster_count'] for r in rr],patients=patients)",
+      "     for metric in ['iou','dice']:",
+      "      a=np.array([r['summary'][metric]['mean'] for r in rr]);v=np.array([r[metric] for r in patients]);out[metric]=dict(mean=float(a.mean()),seed_sd=float(a.std(ddof=1)),patient_sd=float(v.std(ddof=1)),patient_min=float(v.min()),patient_max=float(v.max()),primary_mean=float(mean(old,metric)/100) if len(old)==3 else None)",
+      "     summary.append(out)"
+    ]
+  },
+  {
+    "file": "audit/mri/round2/report.py",
+    "line": 25,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "     out=dict(sequence=seq,k=k,arm=arm,organ=o,method=method,scale=scale,abstentions=sum(r['abstained'] for r in rr),cluster_counts=[r['cluster_count'] for r in rr],patients=patients)",
+      "     for metric in ['iou','dice']:",
+      "      a=np.array([r['summary'][metric]['mean'] for r in rr]);v=np.array([r[metric] for r in patients]);out[metric]=dict(mean=float(a.mean()),seed_sd=float(a.std(ddof=1)),patient_sd=float(v.std(ddof=1)),patient_min=float(v.min()),patient_max=float(v.max()),primary_mean=float(mean(old,metric)/100) if len(old)==3 else None)",
+      "     summary.append(out)"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/diagnostics.py",
+    "line": 7,
+    "call": "a[body].std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " rr=read(BASE/seq/'records.json');ff=np.load(BASE/seq/'features.npy',mmap_mode='r');ys=[np.array(Image.open(labels_index[r['sample_id']])) for r in rr];planes=[]",
+      " for i,r in enumerate(rr):",
+      "  im,body,_,flags=p.normalize(r['dicom']);a=p.pydicom.dcmread(r['dicom']).pixel_array.astype(np.float32);planes.append(im);body_rows.append(dict(sequence=seq,patient=r['patient_id'],sample_id=r['sample_id'],shape=r['shape'],slice_count=1,raw_body_mean=float(a[body].mean()),raw_body_std=float(a[body].std()),normalized_body_mean=float(im[body].mean()),normalized_body_std=float(im[body].std()),low=flags['low'],high=flags['high'],body_fraction=float(body.mean())))",
+      " for scope in ('transductive','inductive'):"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/diagnostics.py",
+    "line": 7,
+    "call": "im[body].std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " rr=read(BASE/seq/'records.json');ff=np.load(BASE/seq/'features.npy',mmap_mode='r');ys=[np.array(Image.open(labels_index[r['sample_id']])) for r in rr];planes=[]",
+      " for i,r in enumerate(rr):",
+      "  im,body,_,flags=p.normalize(r['dicom']);a=p.pydicom.dcmread(r['dicom']).pixel_array.astype(np.float32);planes.append(im);body_rows.append(dict(sequence=seq,patient=r['patient_id'],sample_id=r['sample_id'],shape=r['shape'],slice_count=1,raw_body_mean=float(a[body].mean()),raw_body_std=float(a[body].std()),normalized_body_mean=float(im[body].mean()),normalized_body_std=float(im[body].std()),low=flags['low'],high=flags['high'],body_fraction=float(body.mean())))",
+      " for scope in ('transductive','inductive'):"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/norm_stage_a.py",
+    "line": 92,
+    "call": "cosine.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      " if not (folder/'naming.json').exists():",
+      "  avg=np.stack([emb[[lookup[(v[1],v[2])] for v in near]].mean(0) for near in meta['nearest']]);avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "  cosine=avg@text.T;std=cosine.std(0,keepdims=True);z=np.divide(cosine-cosine.mean(0,keepdims=True),std,out=np.zeros_like(cosine),where=std>0)",
+      "  n1={organ:int(z[:,OBJECTS.index(organ)].argmax()) for organ in ('liver','spleen','kidney')};n2=meta['N2'];n3={organ:n1[organ] if n1[organ]==n2[organ] else None for organ in n1}"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/finalize.py",
+    "line": 23,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "  tp,fp,fn,tn=r['counts'];assert abs(r['iou']-tp/max(1,tp+fp+fn))<1e-12;assert abs(r['dice']-2*tp/max(1,2*tp+fp+fn))<1e-12",
+      " for metric in ('iou','dice'):",
+      "  a=np.array([r[metric] for r in v['patients']]);assert abs(v['summary'][metric]['mean']-a.mean())<1e-12;assert abs(v['summary'][metric]['std']-a.std(ddof=1))<1e-12",
+      "for seq in ('T1DUAL','T2SPIR'):"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/norm_stage_b.py",
+    "line": 25,
+    "call": "v.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      "def summarize(rows):",
+      " vals={key:np.array([r[key] for r in rows]) for key in ('iou','dice')}",
+      " return {key:dict(mean=float(v.mean()),std=float(v.std(ddof=1)) if len(v)>1 else 0.,min=float(v.min()),max=float(v.max())) for key,v in vals.items()}",
+      "def add_scores(key,method,scale,organ,conf):"
+    ]
+  },
+  {
+    "file": "audit/mri/diagnose/helpers.py",
+    "line": 32,
+    "call": "a.std(ddof=1)",
+    "classification": "explicit sample",
+    "ddof": "1",
+    "context": [
+      " out={}",
+      " for metric in ('iou','dice'):",
+      "  a=np.array([v[metric] for v in rows]);out[metric]=dict(mean=float(a.mean()),std=float(a.std(ddof=1)) if len(a)>1 else 0.,min=float(a.min()),max=float(a.max()))",
+      " return out"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/run_frozen.py",
+    "line": 162,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "    sim=avg@texts.T",
+      "    std=sim.std(0,keepdims=True)",
+      "    zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 107,
+    "call": "np.std([data[s][res]['hard'][k]['mean'] for s in ['0', '1', '2']])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "            m_h = {k: np.mean([data[s][res]['hard'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            m_f1 = {k: np.mean([data[s][res]['F1'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            sd_h = {k: np.std([data[s][res]['hard'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            sd_f1 = {k: np.std([data[s][res]['F1'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 108,
+    "call": "np.std([data[s][res]['F1'][k]['mean'] for s in ['0', '1', '2']])",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "            m_f1 = {k: np.mean([data[s][res]['F1'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            sd_h = {k: np.std([data[s][res]['hard'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            sd_f1 = {k: np.std([data[s][res]['F1'][k]['mean'] for s in ['0', '1', '2']]) for k in ['pooled_iou', 'pooled_dice', 'mean_slice_iou', 'mean_slice_dice']}",
+      "            md.append(f\"| {arm_name} (Mean) | ALL | {res} | mean \u00b1 SD | \" +"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 74,
+    "call": "np.std(slice_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "                            slice_dices.append(dice)",
+      "                        out[s][res][kind] = {",
+      "                            'pooled_iou': {'mean': pooled_iou, 'sd': np.std(slice_ious)},",
+      "                            'pooled_dice': {'mean': pooled_dice, 'sd': np.std(slice_dices)},"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 75,
+    "call": "np.std(slice_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "                        out[s][res][kind] = {",
+      "                            'pooled_iou': {'mean': pooled_iou, 'sd': np.std(slice_ious)},",
+      "                            'pooled_dice': {'mean': pooled_dice, 'sd': np.std(slice_dices)},",
+      "                            'mean_slice_iou': {'mean': np.mean(slice_ious), 'sd': np.std(slice_ious)},"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 76,
+    "call": "np.std(slice_ious)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "                            'pooled_iou': {'mean': pooled_iou, 'sd': np.std(slice_ious)},",
+      "                            'pooled_dice': {'mean': pooled_dice, 'sd': np.std(slice_dices)},",
+      "                            'mean_slice_iou': {'mean': np.mean(slice_ious), 'sd': np.std(slice_ious)},",
+      "                            'mean_slice_dice': {'mean': np.mean(slice_dices), 'sd': np.std(slice_dices)}"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/builder.py",
+    "line": 77,
+    "call": "np.std(slice_dices)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "                            'pooled_dice': {'mean': pooled_dice, 'sd': np.std(slice_dices)},",
+      "                            'mean_slice_iou': {'mean': np.mean(slice_ious), 'sd': np.std(slice_ious)},",
+      "                            'mean_slice_dice': {'mean': np.mean(slice_dices), 'sd': np.std(slice_dices)}",
+      "                        }"
+    ]
+  },
+  {
+    "file": "audit/colocated/verify2/run_untrained.py",
+    "line": 162,
+    "call": "sim.std(0,keepdims=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    avg/=np.maximum(np.linalg.norm(avg,axis=1,keepdims=True),1e-12)",
+      "    sim=avg@texts.T",
+      "    std=sim.std(0,keepdims=True)",
+      "    zz=np.divide(sim-sim.mean(0,keepdims=True),std,out=np.zeros_like(sim),where=std>0)"
+    ]
+  },
+  {
+    "file": "audit/preflight/diagnose.py",
+    "line": 84,
+    "call": "flat.std(0)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    eig=torch.linalg.eigvalsh(cov).clamp_min(0).flip(0)",
+      "    p=eig/eig.sum(); nonzero=p[p>0]",
+      "    std=flat.std(0)",
+      "    return dict(images=len(t),patches=len(flat),patch_norm_min=float(t.norm(dim=2).min()),"
+    ]
+  },
+  {
+    "file": "audit/preflight/diagnose.py",
+    "line": 71,
+    "call": "z.flatten(2).std(2)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    z=F.normalize(code,dim=1)",
+      "    means=z.flatten(2).mean(2); cos=means@means.T",
+      "    return dict(code_std=float(z.flatten(2).std(2).mean()),",
+      "      cross_image_cosine=float(cos[~torch.eye(len(means),dtype=torch.bool)].mean()))"
+    ]
+  },
+  {
+    "file": "PROJECT_MAP/02_core_source/backbone_heads_and_losses.py",
+    "line": 470,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "PROJECT_MAP/02_core_source/vis_corr.py",
+    "line": 481,
+    "call": "self_corr_map.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        f\"Pair: same patient, diff slice\\n\"",
+      "        f\"Backbone corr mean: {self_corr_map.mean():.3f}\\n\"",
+      "        f\"Backbone corr std:  {self_corr_map.std():.3f}\\n\"",
+      "        f\"Backbone corr max:  {self_corr_map.max():.3f}\\n\""
+    ]
+  },
+  {
+    "file": "PROJECT_MAP/02_core_source/vis_corr.py",
+    "line": 529,
+    "call": "knn_corr_map.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        f\"Pair: diff patient, same modality\\n\"",
+      "        f\"Backbone corr mean: {knn_corr_map.mean():.3f}\\n\"",
+      "        f\"Backbone corr std:  {knn_corr_map.std():.3f}\\n\"",
+      "        f\"Backbone corr max:  {knn_corr_map.max():.3f}\\n\""
+    ]
+  },
+  {
+    "file": "PROJECT_MAP/02_core_source/plot_pr_curves.py",
+    "line": 30,
+    "call": "fd.std([3, 4], keepdim=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "def prep_fd_coord(fd):",
+      "    fd -= fd.mean([3, 4], keepdim=True)",
+      "    fd /= fd.std([3, 4], keepdim=True)",
+      "    return fd.reshape(-1)"
+    ]
+  },
+  {
+    "file": "src/modules.py",
+    "line": 470,
+    "call": "t1.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    def standard_scale(self, t):",
+      "        t1 = t - t.mean()",
+      "        t2 = t1 / t1.std()",
+      "        return t2"
+    ]
+  },
+  {
+    "file": "src/vis_corr.py",
+    "line": 481,
+    "call": "self_corr_map.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        f\"Pair: same patient, diff slice\\n\"",
+      "        f\"Backbone corr mean: {self_corr_map.mean():.3f}\\n\"",
+      "        f\"Backbone corr std:  {self_corr_map.std():.3f}\\n\"",
+      "        f\"Backbone corr max:  {self_corr_map.max():.3f}\\n\""
+    ]
+  },
+  {
+    "file": "src/vis_corr.py",
+    "line": 529,
+    "call": "knn_corr_map.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "        f\"Pair: diff patient, same modality\\n\"",
+      "        f\"Backbone corr mean: {knn_corr_map.mean():.3f}\\n\"",
+      "        f\"Backbone corr std:  {knn_corr_map.std():.3f}\\n\"",
+      "        f\"Backbone corr max:  {knn_corr_map.max():.3f}\\n\""
+    ]
+  },
+  {
+    "file": "src/plot_pr_curves.py",
+    "line": 30,
+    "call": "fd.std([3, 4], keepdim=True)",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "def prep_fd_coord(fd):",
+      "    fd -= fd.mean([3, 4], keepdim=True)",
+      "    fd /= fd.std([3, 4], keepdim=True)",
+      "    return fd.reshape(-1)"
+    ]
+  },
+  {
+    "file": "src/tests/test_modules.py",
+    "line": 188,
+    "call": "actual.std()",
+    "classification": "potential default population / receiver UNVERIFIED",
+    "ddof": null,
+    "context": [
+      "    actual = loss.standard_scale(torch.arange(1.0, 10.0))",
+      "    assert torch.allclose(actual.mean(), torch.tensor(0.0), atol=1e-6)",
+      "    assert torch.allclose(actual.std(), torch.tensor(1.0), atol=1e-6)",
+      ""
+    ]
+  }
+]

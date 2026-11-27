@@ -1,0 +1,1387 @@
+[
+  {
+    "sequence": "T2SPIR",
+    "scope": "inductive",
+    "k": 8,
+    "seed": 1,
+    "organ": "liver",
+    "majority": {
+      "clusters": [
+        5
+      ],
+      "precision": 0.6869992211940811,
+      "recall": 0.4865534434403241,
+      "iou": 0.39826699588813275,
+      "dice": 0.5696580081762808,
+      "organ_pixels": 156135,
+      "predicted_pixels": 227271,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.29664010311450417,
+            "dice": 0.4575519489208771,
+            "counts": [
+              23935,
+              1571,
+              55181,
+              1492177
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.1837397425426827,
+            "dice": 0.3104394250513347,
+            "counts": [
+              18898,
+              124,
+              83830,
+              2302524
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.6386580545647353,
+            "dice": 0.7794891103554578,
+            "counts": [
+              66248,
+              13613,
+              23869,
+              2353870
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.5254207087705405,
+            "dice": 0.6888862931381329,
+            "counts": [
+              26539,
+              1571,
+              22400,
+              1391282
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.41111465224811566,
+            "std": 0.20788269645678248,
+            "min": 0.1837397425426827,
+            "max": 0.6386580545647353
+          },
+          "dice": {
+            "mean": 0.5590916943664506,
+            "std": 0.21413385983666247,
+            "min": 0.3104394250513347,
+            "max": 0.7794891103554578
+          }
+        }
+      }
+    },
+    "optimal": {
+      "clusters": [
+        5
+      ],
+      "precision": 0.6869992211940811,
+      "recall": 0.4865534434403241,
+      "iou": 0.39826699588813275,
+      "dice": 0.5696580081762808,
+      "organ_pixels": 156135,
+      "predicted_pixels": 227271,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.29664010311450417,
+            "dice": 0.4575519489208771,
+            "counts": [
+              23935,
+              1571,
+              55181,
+              1492177
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.1837397425426827,
+            "dice": 0.3104394250513347,
+            "counts": [
+              18898,
+              124,
+              83830,
+              2302524
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.6386580545647353,
+            "dice": 0.7794891103554578,
+            "counts": [
+              66248,
+              13613,
+              23869,
+              2353870
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.5254207087705405,
+            "dice": 0.6888862931381329,
+            "counts": [
+              26539,
+              1571,
+              22400,
+              1391282
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.41111465224811566,
+            "std": 0.20788269645678248,
+            "min": 0.1837397425426827,
+            "max": 0.6386580545647353
+          },
+          "dice": {
+            "mean": 0.5590916943664506,
+            "std": 0.21413385983666247,
+            "min": 0.3104394250513347,
+            "max": 0.7794891103554578
+          }
+        }
+      }
+    },
+    "best_single": {
+      "cluster": 5,
+      "precision": 0.6869992211940811,
+      "recall": 0.4865534434403241,
+      "iou": 0.39826699588813275,
+      "dice": 0.5696580081762808,
+      "organ_pixels": 156135,
+      "predicted_pixels": 227271
+    },
+    "max_recall_single": {
+      "cluster": 5,
+      "precision": 0.6869992211940811,
+      "recall": 0.4865534434403241,
+      "iou": 0.39826699588813275,
+      "dice": 0.5696580081762808,
+      "organ_pixels": 156135,
+      "predicted_pixels": 227271
+    },
+    "crop_target_coverage": 0.8998846992832659,
+    "ranking": [
+      {
+        "cluster": 0,
+        "precision": 0.0014885645444109447,
+        "recall": 0.0007354315986288564,
+        "iou": 0.00049248131283832,
+        "dice": 0.00098447778876277,
+        "organ_pixels": 236,
+        "predicted_pixels": 158542
+      },
+      {
+        "cluster": 1,
+        "precision": 0.004906275072329873,
+        "recall": 0.006288563415394204,
+        "iou": 0.0027636566820781385,
+        "dice": 0.00551207986779749,
+        "organ_pixels": 2018,
+        "predicted_pixels": 411310
+      },
+      {
+        "cluster": 2,
+        "precision": 0.1525233939188933,
+        "recall": 0.1629947023995014,
+        "iou": 0.08553193159407776,
+        "dice": 0.15758528902687582,
+        "organ_pixels": 52305,
+        "predicted_pixels": 342931
+      },
+      {
+        "cluster": 3,
+        "precision": 0.04733720797000383,
+        "recall": 0.0373356185727641,
+        "iou": 0.021317822560843247,
+        "dice": 0.04174571732703367,
+        "organ_pixels": 11981,
+        "predicted_pixels": 253099
+      },
+      {
+        "cluster": 4,
+        "precision": 0.10369229986258843,
+        "recall": 0.12698348395138673,
+        "iou": 0.060536507752577136,
+        "dice": 0.11416204404101529,
+        "organ_pixels": 40749,
+        "predicted_pixels": 392980
+      },
+      {
+        "cluster": 5,
+        "precision": 0.6869992211940811,
+        "recall": 0.4865534434403241,
+        "iou": 0.39826699588813275,
+        "dice": 0.5696580081762808,
+        "organ_pixels": 156135,
+        "predicted_pixels": 227271
+      },
+      {
+        "cluster": 6,
+        "precision": 0.19702145221766582,
+        "recall": 0.06991897787472733,
+        "iou": 0.05441330539549502,
+        "dice": 0.10321058187915295,
+        "organ_pixels": 22437,
+        "predicted_pixels": 113881
+      },
+      {
+        "cluster": 7,
+        "precision": 0.0059425782055128025,
+        "recall": 0.009074478030539108,
+        "iou": 0.00360391133289027,
+        "dice": 0.007181939592291747,
+        "organ_pixels": 2912,
+        "predicted_pixels": 490023
+      }
+    ],
+    "N1_top3": [
+      5,
+      1,
+      2
+    ],
+    "N1_top3_z": [
+      2.105377674102783,
+      0.4893035888671875,
+      0.30718573927879333
+    ],
+    "N2_top3": [
+      5,
+      3
+    ],
+    "N2_top3_stats": [
+      {
+        "cluster": 5,
+        "area": 855103.0,
+        "x": 0.37118555797962693,
+        "y": 0.4856225989855726
+      },
+      {
+        "cluster": 3,
+        "area": 139030.0,
+        "x": 0.4889940753069463,
+        "y": 0.49276397105922337
+      }
+    ],
+    "N1": 5,
+    "N2": 5,
+    "N3": 5,
+    "N3_reason": "accepted: same cluster",
+    "N1_in_majority": true,
+    "N2_in_majority": true,
+    "N1_in_optimal": true,
+    "N2_in_optimal": true,
+    "N1_equals_best_single": true,
+    "N2_equals_best_single": true
+  },
+  {
+    "sequence": "T2SPIR",
+    "scope": "inductive",
+    "k": 8,
+    "seed": 1,
+    "organ": "right_kidney",
+    "majority": {
+      "clusters": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "organ_pixels": 0,
+      "predicted_pixels": 0,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              7189,
+              1565675
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              15282,
+              2390094
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              9213,
+              2448387
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              6476,
+              1435316
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "dice": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      }
+    },
+    "optimal": {
+      "clusters": [
+        6
+      ],
+      "precision": 0.05626926352947375,
+      "recall": 0.16792452830188678,
+      "iou": 0.04400101625318437,
+      "dice": 0.08429305253188285,
+      "organ_pixels": 6408,
+      "predicted_pixels": 113881,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              2162,
+              7189,
+              1563513
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.04898446833930705,
+            "dice": 0.09339407744874716,
+            "counts": [
+              2173,
+              29079,
+              13109,
+              2361015
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              3,
+              9213,
+              2448384
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              6476,
+              1435316
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.012246117084826763,
+            "std": 0.024492234169653522,
+            "min": 0.0,
+            "max": 0.04898446833930705
+          },
+          "dice": {
+            "mean": 0.02334851936218679,
+            "std": 0.04669703872437357,
+            "min": 0.0,
+            "max": 0.09339407744874716
+          }
+        }
+      }
+    },
+    "best_single": {
+      "cluster": 6,
+      "precision": 0.05626926352947375,
+      "recall": 0.16792452830188678,
+      "iou": 0.04400101625318437,
+      "dice": 0.08429305253188285,
+      "organ_pixels": 6408,
+      "predicted_pixels": 113881
+    },
+    "max_recall_single": {
+      "cluster": 2,
+      "precision": 0.030924588328264287,
+      "recall": 0.27790880503144655,
+      "iou": 0.02862456341130299,
+      "dice": 0.05565599817366456,
+      "organ_pixels": 10605,
+      "predicted_pixels": 342931
+    },
+    "crop_target_coverage": 0.6034329140461215,
+    "ranking": [
+      {
+        "cluster": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "iou": 0.0,
+        "dice": 0.0,
+        "organ_pixels": 0,
+        "predicted_pixels": 158542
+      },
+      {
+        "cluster": 1,
+        "precision": 2.4312562300940894e-06,
+        "recall": 2.620545073375262e-05,
+        "iou": 2.2248475423221624e-06,
+        "dice": 4.449685184773177e-06,
+        "organ_pixels": 1,
+        "predicted_pixels": 411310
+      },
+      {
+        "cluster": 2,
+        "precision": 0.030924588328264287,
+        "recall": 0.27790880503144655,
+        "iou": 0.02862456341130299,
+        "dice": 0.05565599817366456,
+        "organ_pixels": 10605,
+        "predicted_pixels": 342931
+      },
+      {
+        "cluster": 3,
+        "precision": 0.0005096819821492776,
+        "recall": 0.003380503144654088,
+        "iou": 0.00044310102016281385,
+        "dice": 0.0008858095372160173,
+        "organ_pixels": 129,
+        "predicted_pixels": 253099
+      },
+      {
+        "cluster": 4,
+        "precision": 0.0020840755254720343,
+        "recall": 0.021462264150943395,
+        "iou": 0.0019032303791820524,
+        "dice": 0.003799229948508605,
+        "organ_pixels": 819,
+        "predicted_pixels": 392980
+      },
+      {
+        "cluster": 5,
+        "precision": 0.022176168538880894,
+        "recall": 0.1320754716981132,
+        "iou": 0.019355507678836825,
+        "dice": 0.03797597115634572,
+        "organ_pixels": 5040,
+        "predicted_pixels": 227271
+      },
+      {
+        "cluster": 6,
+        "precision": 0.05626926352947375,
+        "recall": 0.16792452830188678,
+        "iou": 0.04400101625318437,
+        "dice": 0.08429305253188285,
+        "organ_pixels": 6408,
+        "predicted_pixels": 113881
+      },
+      {
+        "cluster": 7,
+        "precision": 5.101801344018546e-05,
+        "recall": 0.0006551362683438155,
+        "iou": 4.7334320411694983e-05,
+        "dice": 9.466415995971094e-05,
+        "organ_pixels": 25,
+        "predicted_pixels": 490023
+      }
+    ],
+    "N1_top3": [
+      4,
+      7,
+      3
+    ],
+    "N1_top3_z": [
+      1.5173659324645996,
+      0.6490033268928528,
+      0.40724802017211914
+    ],
+    "N2_top3": [
+      1
+    ],
+    "N2_top3_stats": [
+      {
+        "cluster": 1,
+        "area": 1051.0,
+        "x": 0.05710553426936191,
+        "y": 0.5604410474042414
+      }
+    ],
+    "N1": 4,
+    "N2": 1,
+    "N3": null,
+    "N3_reason": "abstained: N1/N2 disagree",
+    "N1_in_majority": false,
+    "N2_in_majority": false,
+    "N1_in_optimal": false,
+    "N2_in_optimal": false,
+    "N1_equals_best_single": false,
+    "N2_equals_best_single": false
+  },
+  {
+    "sequence": "T2SPIR",
+    "scope": "inductive",
+    "k": 8,
+    "seed": 1,
+    "organ": "left_kidney",
+    "majority": {
+      "clusters": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "organ_pixels": 0,
+      "predicted_pixels": 0,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              8763,
+              1564101
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              12284,
+              2393092
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              9209,
+              2448391
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              5831,
+              1435961
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "dice": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      }
+    },
+    "optimal": {
+      "clusters": [
+        6
+      ],
+      "precision": 0.05873675152132489,
+      "recall": 0.18535760800288192,
+      "iou": 0.0466851387851674,
+      "dice": 0.08920569721540596,
+      "organ_pixels": 6689,
+      "predicted_pixels": 113881,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.09310398025300833,
+            "dice": 0.1703478935854915,
+            "counts": [
+              1207,
+              4201,
+              7556,
+              1559900
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.036015540233103494,
+            "dice": 0.06952702702702702,
+            "counts": [
+              1029,
+              16287,
+              11255,
+              2376805
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              190,
+              9209,
+              2448201
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              3133,
+              5831,
+              1432828
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.03227988012152795,
+            "std": 0.04396023822574971,
+            "min": 0.0,
+            "max": 0.09310398025300833
+          },
+          "dice": {
+            "mean": 0.05996873015312963,
+            "std": 0.08055519422837853,
+            "min": 0.0,
+            "max": 0.1703478935854915
+          }
+        }
+      }
+    },
+    "best_single": {
+      "cluster": 6,
+      "precision": 0.05873675152132489,
+      "recall": 0.18535760800288192,
+      "iou": 0.0466851387851674,
+      "dice": 0.08920569721540596,
+      "organ_pixels": 6689,
+      "predicted_pixels": 113881
+    },
+    "max_recall_single": {
+      "cluster": 2,
+      "precision": 0.03288708224103391,
+      "recall": 0.3125225150331144,
+      "iou": 0.030668407026703648,
+      "dice": 0.059511685460848826,
+      "organ_pixels": 11278,
+      "predicted_pixels": 342931
+    },
+    "crop_target_coverage": 0.5357885110981794,
+    "ranking": [
+      {
+        "cluster": 0,
+        "precision": 0.0004289084280506112,
+        "recall": 0.0018843350791143624,
+        "iou": 0.0003495047825617673,
+        "dice": 0.0006987653432941648,
+        "organ_pixels": 68,
+        "predicted_pixels": 158542
+      },
+      {
+        "cluster": 1,
+        "precision": 1.9450049840752715e-05,
+        "recall": 0.00022168647989580736,
+        "iou": 1.7881530390778495e-05,
+        "dice": 3.576242129473376e-05,
+        "organ_pixels": 8,
+        "predicted_pixels": 411310
+      },
+      {
+        "cluster": 2,
+        "precision": 0.03288708224103391,
+        "recall": 0.3125225150331144,
+        "iou": 0.030668407026703648,
+        "dice": 0.059511685460848826,
+        "organ_pixels": 11278,
+        "predicted_pixels": 342931
+      },
+      {
+        "cluster": 3,
+        "precision": 0.0005096819821492776,
+        "recall": 0.0035746944883198934,
+        "iou": 0.00044627876162832935,
+        "dice": 0.0008921593714771807,
+        "organ_pixels": 129,
+        "predicted_pixels": 253099
+      },
+      {
+        "cluster": 4,
+        "precision": 0.0011781770064634332,
+        "recall": 0.01283010502396985,
+        "iou": 0.0010802512342395312,
+        "dice": 0.002158171101482985,
+        "organ_pixels": 463,
+        "predicted_pixels": 392980
+      },
+      {
+        "cluster": 5,
+        "precision": 0.0025256191947058797,
+        "recall": 0.015906004932524177,
+        "iou": 0.0021843034583536288,
+        "dice": 0.00435908535149872,
+        "organ_pixels": 574,
+        "predicted_pixels": 227271
+      },
+      {
+        "cluster": 6,
+        "precision": 0.05873675152132489,
+        "recall": 0.18535760800288192,
+        "iou": 0.0466851387851674,
+        "dice": 0.08920569721540596,
+        "organ_pixels": 6689,
+        "predicted_pixels": 113881
+      },
+      {
+        "cluster": 7,
+        "precision": 0.0002571307877385347,
+        "recall": 0.003491562058358966,
+        "iou": 0.00023955101295856907,
+        "dice": 0.000478987284028055,
+        "organ_pixels": 126,
+        "predicted_pixels": 490023
+      }
+    ],
+    "N1_top3": [
+      4,
+      7,
+      3
+    ],
+    "N1_top3_z": [
+      1.5173659324645996,
+      0.6490033268928528,
+      0.40724802017211914
+    ],
+    "N2_top3": [
+      1
+    ],
+    "N2_top3_stats": [
+      {
+        "cluster": 1,
+        "area": 1051.0,
+        "x": 0.05710553426936191,
+        "y": 0.5604410474042414
+      }
+    ],
+    "N1": 4,
+    "N2": 1,
+    "N3": null,
+    "N3_reason": "abstained: N1/N2 disagree",
+    "N1_in_majority": false,
+    "N2_in_majority": false,
+    "N1_in_optimal": false,
+    "N2_in_optimal": false,
+    "N1_equals_best_single": false,
+    "N2_equals_best_single": false
+  },
+  {
+    "sequence": "T2SPIR",
+    "scope": "inductive",
+    "k": 8,
+    "seed": 1,
+    "organ": "spleen",
+    "majority": {
+      "clusters": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "organ_pixels": 0,
+      "predicted_pixels": 0,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              11984,
+              1560880
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              24770,
+              2380606
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              10878,
+              2446722
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              13953,
+              1427839
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "dice": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      }
+    },
+    "optimal": {
+      "clusters": [
+        5,
+        6
+      ],
+      "precision": 0.06770882187412063,
+      "recall": 0.3750750994560364,
+      "iou": 0.06084480478771883,
+      "dice": 0.11471009616697746,
+      "organ_pixels": 23099,
+      "predicted_pixels": 341152,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              35674,
+              11984,
+              1525206
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.07242746816948445,
+            "dice": 0.13507201245620865,
+            "counts": [
+              6940,
+              71050,
+              17830,
+              2309556
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              85165,
+              10878,
+              2361557
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              34452,
+              13953,
+              1393387
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.018106867042371112,
+            "std": 0.036213734084742225,
+            "min": 0.0,
+            "max": 0.07242746816948445
+          },
+          "dice": {
+            "mean": 0.03376800311405216,
+            "std": 0.06753600622810432,
+            "min": 0.0,
+            "max": 0.13507201245620865
+          }
+        }
+      }
+    },
+    "best_single": {
+      "cluster": 5,
+      "precision": 0.07144334296940656,
+      "recall": 0.26365186327839574,
+      "iou": 0.05955931171341689,
+      "dice": 0.11242279890325975,
+      "organ_pixels": 16237,
+      "predicted_pixels": 227271
+    },
+    "max_recall_single": {
+      "cluster": 5,
+      "precision": 0.07144334296940656,
+      "recall": 0.26365186327839574,
+      "iou": 0.05955931171341689,
+      "dice": 0.11242279890325975,
+      "organ_pixels": 16237,
+      "predicted_pixels": 227271
+    },
+    "crop_target_coverage": 0.6236258829260372,
+    "ranking": [
+      {
+        "cluster": 0,
+        "precision": 3.153738441548612e-05,
+        "recall": 8.118860112040269e-05,
+        "iou": 2.271467640671991e-05,
+        "dice": 4.5428320923830336e-05,
+        "organ_pixels": 5,
+        "predicted_pixels": 158542
+      },
+      {
+        "cluster": 1,
+        "precision": 7.293768690282269e-06,
+        "recall": 4.871316067224162e-05,
+        "iou": 6.343943225937423e-06,
+        "dice": 1.2687805961154167e-05,
+        "organ_pixels": 3,
+        "predicted_pixels": 411310
+      },
+      {
+        "cluster": 2,
+        "precision": 0.03784143165826362,
+        "recall": 0.21071689534789315,
+        "iou": 0.03314356935069048,
+        "dice": 0.06416062652651564,
+        "organ_pixels": 12977,
+        "predicted_pixels": 342931
+      },
+      {
+        "cluster": 3,
+        "precision": 0.001110237495999589,
+        "recall": 0.004562799382966632,
+        "iou": 0.0008937573750886601,
+        "dice": 0.0017859185722820354,
+        "organ_pixels": 281,
+        "predicted_pixels": 253099
+      },
+      {
+        "cluster": 4,
+        "precision": 0.005165657285358034,
+        "recall": 0.032962572054883496,
+        "iou": 0.004485840874186527,
+        "dice": 0.008931615940514557,
+        "organ_pixels": 2030,
+        "predicted_pixels": 392980
+      },
+      {
+        "cluster": 5,
+        "precision": 0.07144334296940656,
+        "recall": 0.26365186327839574,
+        "iou": 0.05955931171341689,
+        "dice": 0.11242279890325975,
+        "organ_pixels": 16237,
+        "predicted_pixels": 227271
+      },
+      {
+        "cluster": 6,
+        "precision": 0.06025588113908378,
+        "recall": 0.11142323617764066,
+        "iou": 0.040698915802709304,
+        "dice": 0.07821458288215381,
+        "organ_pixels": 6862,
+        "predicted_pixels": 113881
+      },
+      {
+        "cluster": 7,
+        "precision": 2.2447925913681603e-05,
+        "recall": 0.00017861492246488593,
+        "iou": 1.994209540661026e-05,
+        "dice": 3.988339545474322e-05,
+        "organ_pixels": 11,
+        "predicted_pixels": 490023
+      }
+    ],
+    "N1_top3": [
+      2,
+      5,
+      4
+    ],
+    "N1_top3_z": [
+      1.9676289558410645,
+      0.9129729270935059,
+      0.31282320618629456
+    ],
+    "N2_top3": [
+      0
+    ],
+    "N2_top3_stats": [
+      {
+        "cluster": 0,
+        "area": 2080.0,
+        "x": 0.784212823269459,
+        "y": 0.5989654766285989
+      }
+    ],
+    "N1": 2,
+    "N2": 0,
+    "N3": null,
+    "N3_reason": "abstained: N1/N2 disagree",
+    "N1_in_majority": false,
+    "N2_in_majority": false,
+    "N1_in_optimal": false,
+    "N2_in_optimal": false,
+    "N1_equals_best_single": false,
+    "N2_equals_best_single": false
+  },
+  {
+    "sequence": "T2SPIR",
+    "scope": "inductive",
+    "k": 8,
+    "seed": 1,
+    "organ": "kidney",
+    "majority": {
+      "clusters": [],
+      "precision": 0.0,
+      "recall": 0.0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "organ_pixels": 0,
+      "predicted_pixels": 0,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              15952,
+              1556912
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              27566,
+              2377810
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              18422,
+              2439178
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              0,
+              12307,
+              1429485
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "dice": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      }
+    },
+    "optimal": {
+      "clusters": [
+        6
+      ],
+      "precision": 0.11500601505079865,
+      "recall": 0.176397699570353,
+      "iou": 0.07482674497660415,
+      "dice": 0.1392349889436979,
+      "organ_pixels": 13097,
+      "predicted_pixels": 113881,
+      "f1": {
+        "patients": [
+          {
+            "patient": "5",
+            "iou": 0.13534124915532386,
+            "dice": 0.23841510075673839,
+            "counts": [
+              2804,
+              4766,
+              13148,
+              1552146
+            ]
+          },
+          {
+            "patient": "8",
+            "iou": 0.07383743071129353,
+            "dice": 0.13752068720939398,
+            "counts": [
+              5235,
+              43333,
+              22331,
+              2334477
+            ]
+          },
+          {
+            "patient": "38",
+            "iou": 0.0,
+            "dice": 0.0,
+            "counts": [
+              0,
+              193,
+              18422,
+              2438985
+            ]
+          },
+          {
+            "patient": "39",
+            "iou": 0.09776039815143975,
+            "dice": 0.17810880829015543,
+            "counts": [
+              1375,
+              1758,
+              10932,
+              1427727
+            ]
+          }
+        ],
+        "summary": {
+          "iou": {
+            "mean": 0.07673476950451429,
+            "std": 0.05707718732865992,
+            "min": 0.0,
+            "max": 0.13534124915532386
+          },
+          "dice": {
+            "mean": 0.13851114906407194,
+            "std": 0.10121774154387954,
+            "min": 0.0,
+            "max": 0.23841510075673839
+          }
+        }
+      }
+    },
+    "best_single": {
+      "cluster": 6,
+      "precision": 0.11500601505079865,
+      "recall": 0.176397699570353,
+      "iou": 0.07482674497660415,
+      "dice": 0.1392349889436979,
+      "organ_pixels": 13097,
+      "predicted_pixels": 113881
+    },
+    "max_recall_single": {
+      "cluster": 2,
+      "precision": 0.06381167056929819,
+      "recall": 0.29473244710223984,
+      "iou": 0.055358656193475755,
+      "dice": 0.10490965487154165,
+      "organ_pixels": 21883,
+      "predicted_pixels": 342931
+    },
+    "crop_target_coverage": 0.5705550392608456,
+    "ranking": [
+      {
+        "cluster": 0,
+        "precision": 0.0004289084280506112,
+        "recall": 0.00091586192034695,
+        "iou": 0.0002921953755784824,
+        "dice": 0.0005842200447615652,
+        "organ_pixels": 68,
+        "predicted_pixels": 158542
+      },
+      {
+        "cluster": 1,
+        "precision": 2.1881306070846808e-05,
+        "recall": 0.00012121701886944927,
+        "iou": 1.8535757535815203e-05,
+        "dice": 3.707082793575214e-05,
+        "organ_pixels": 9,
+        "predicted_pixels": 411310
+      },
+      {
+        "cluster": 2,
+        "precision": 0.06381167056929819,
+        "recall": 0.29473244710223984,
+        "iou": 0.055358656193475755,
+        "dice": 0.10490965487154165,
+        "organ_pixels": 21883,
+        "predicted_pixels": 342931
+      },
+      {
+        "cluster": 3,
+        "precision": 0.0010193639642985552,
+        "recall": 0.0034748878742575456,
+        "iou": 0.0007887785550066037,
+        "dice": 0.0015763137475331911,
+        "organ_pixels": 258,
+        "predicted_pixels": 253099
+      },
+      {
+        "cluster": 4,
+        "precision": 0.0032622525319354677,
+        "recall": 0.01726669091007044,
+        "iou": 0.0027513976971530974,
+        "dice": 0.0054876965586321,
+        "organ_pixels": 1282,
+        "predicted_pixels": 392980
+      },
+      {
+        "cluster": 5,
+        "precision": 0.024701787733586774,
+        "recall": 0.07561248265923202,
+        "iou": 0.01897236941710825,
+        "dice": 0.03723824116636486,
+        "organ_pixels": 5614,
+        "predicted_pixels": 227271
+      },
+      {
+        "cluster": 6,
+        "precision": 0.11500601505079865,
+        "recall": 0.176397699570353,
+        "iou": 0.07482674497660415,
+        "dice": 0.1392349889436979,
+        "organ_pixels": 13097,
+        "predicted_pixels": 113881
+      },
+      {
+        "cluster": 7,
+        "precision": 0.00030814880117872016,
+        "recall": 0.0020337522054763154,
+        "iou": 0.00026767401913426066,
+        "dice": 0.0005352047778545731,
+        "organ_pixels": 151,
+        "predicted_pixels": 490023
+      }
+    ],
+    "N1_top3": [
+      4,
+      7,
+      3
+    ],
+    "N1_top3_z": [
+      1.5173659324645996,
+      0.6490033268928528,
+      0.40724802017211914
+    ],
+    "N2_top3": [
+      1
+    ],
+    "N2_top3_stats": [
+      {
+        "cluster": 1,
+        "area": 1051.0,
+        "x": 0.05710553426936191,
+        "y": 0.5604410474042414
+      }
+    ],
+    "N1": 4,
+    "N2": 1,
+    "N3": null,
+    "N3_reason": "abstained: N1/N2 disagree",
+    "N1_in_majority": false,
+    "N2_in_majority": false,
+    "N1_in_optimal": false,
+    "N2_in_optimal": false,
+    "N1_equals_best_single": false,
+    "N2_equals_best_single": false
+  }
+]

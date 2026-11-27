@@ -1,0 +1,64 @@
+{
+  "positive_unchanged_max": 0.0,
+  "fixed_negative_formula_max": 0.0,
+  "negative_loss_before": 0.2636578381061554,
+  "negative_loss_after": -0.010150101967155933,
+  "finite_negative_gradients": true,
+  "optimizer_updates": 0,
+  "labels_opened": 0,
+  "full_objective": {
+    "control": {
+      "loss": -0.21354353427886963,
+      "finite_gradients": true,
+      "parts": {
+        "correspondence": 1.1119167804718018,
+        "positive": -0.33829036355018616,
+        "negative": 1.8991893529891968,
+        "eigen": -0.31504350900650024,
+        "object_nce": 0.0678054690361023,
+        "cluster_probe": -0.07071663439273834,
+        "mix": 0.9
+      }
+    },
+    "color": {
+      "loss": -0.21139568090438843,
+      "finite_gradients": true,
+      "parts": {
+        "correspondence": 1.1119167804718018,
+        "positive": -0.33829036355018616,
+        "negative": 1.8991893529891968,
+        "eigen": -0.3110186457633972,
+        "object_nce": 0.06571990251541138,
+        "cluster_probe": -0.07071663439273834,
+        "mix": 0.9
+      }
+    },
+    "negative": {
+      "loss": -0.3256094455718994,
+      "finite_gradients": true,
+      "parts": {
+        "correspondence": -0.008742406964302063,
+        "positive": -0.33829036355018616,
+        "negative": 0.12036536633968353,
+        "eigen": -0.31504350900650024,
+        "object_nce": 0.0678054690361023,
+        "cluster_probe": -0.07071663439273834,
+        "mix": 0.9
+      }
+    },
+    "combined": {
+      "loss": -0.3234615921974182,
+      "finite_gradients": true,
+      "parts": {
+        "correspondence": -0.008742406964302063,
+        "positive": -0.33829036355018616,
+        "negative": 0.12036536633968353,
+        "eigen": -0.3110186457633972,
+        "object_nce": 0.06571990251541138,
+        "cluster_probe": -0.07071663439273834,
+        "mix": 0.9
+      }
+    }
+  },
+  "existing_sources_unchanged": true
+}

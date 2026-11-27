@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "contract": {
+    "seed": 0,
+    "preprocessing": {
+      "resolution": 448,
+      "grid": 28,
+      "patch_size": 16,
+      "feature_dim": 768,
+      "window_hu": [
+        -150,
+        250
+      ],
+      "mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "body_threshold": 0.05,
+      "body_margin_each_side": 0.05,
+      "native_shape": [
+        512,
+        512
+      ],
+      "orientation": "native_no_flip",
+      "normalization_application_count": 1,
+      "backbone_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be"
+    },
+    "inference": {
+      "head": "nonlinear_only_unnormalized",
+      "checkpoint_sha256": "8cd84ec7873eef1a06694fa4e7a225a5b45dc879729405f7f3837c21481d6001",
+      "batch_size": 32
+    },
+    "clustering": {
+      "k": 8,
+      "n_init": 3,
+      "max_iter": 100,
+      "tol": 0.0001,
+      "algorithm": "lloyd",
+      "fit_split": "train"
+    },
+    "naming": {
+      "rule": "N2",
+      "body_hu": -500,
+      "opening_radius": 5,
+      "x_max": 0.5,
+      "y_max": 0.6,
+      "hu_min": 40,
+      "hu_max": 180,
+      "selection": "largest_body_patch_area",
+      "no_candidate": "empty_prediction"
+    },
+    "postprocessing": {
+      "guided_size": 25,
+      "guided_epsilon": 0.01,
+      "threshold": 0.3,
+      "closing_radius": 3,
+      "largest_connectivity": 8,
+      "hole_fill_background_connectivity": 4
+    }
+  },
+  "checkpoint_sha256": "8cd84ec7873eef1a06694fa4e7a225a5b45dc879729405f7f3837c21481d6001",
+  "centers_sha256": "911d59f614cae84deafb61c414fb87f87277c4630def9a32a112935d46914744",
+  "feature_cache_sha256": "2542fe4a1a09af63b6d85ffdb9c6f9475b48203ecc0b98bfc9974ecd15ff2413",
+  "ordered_sample_ids_sha256": "11e4d7286a7d57777bd76e92fbe6f5491fff440ff80913d9d6a59fe1b0b0548d",
+  "temperature": 0.12318289614795705,
+  "naming": {
+    "rule": "N2",
+    "selected_cluster": 2,
+    "abstained": false,
+    "clusters": [
+      {
+        "cluster": 0,
+        "area": 0.0947069481916556,
+        "centroid_x": 0.6055229140229063,
+        "centroid_y": 0.34130896453537773,
+        "mean_hu": -89.87252218779992,
+        "candidate": false
+      },
+      {
+        "cluster": 1,
+        "area": 0.05442011741703741,
+        "centroid_x": 0.5738500190753313,
+        "centroid_y": 0.3873717304458298,
+        "mean_hu": 26.66139917125028,
+        "candidate": false
+      },
+      {
+        "cluster": 2,
+        "area": 0.12701255083605917,
+        "centroid_x": 0.35390395477351533,
+        "centroid_y": 0.43088595069942853,
+        "mean_hu": 132.51031570925792,
+        "candidate": true
+      },
+      {
+        "cluster": 3,
+        "area": 2.387603562304515e-05,
+        "centroid_x": 0.00729339842581463,
+        "centroid_y": 0.2777112372130473,
+        "mean_hu": -108.1913559446919,
+        "candidate": false
+      },
+      {
+        "cluster": 4,
+        "area": 0.0009935083712033787,
+        "centroid_x": 0.6888108587907805,
+        "centroid_y": 0.6183468059975984,
+        "mean_hu": -791.6399887355633,
+        "candidate": false
+      },
+      {
+        "cluster": 5,
+        "area": 0.05462306371983329,
+        "centroid_x": 0.5048511703266771,
+        "centroid_y": 0.7108705771879088,
+        "mean_hu": 168.95182129759513,
+        "candidate": false
+      },
+      {
+        "cluster": 6,
+        "area": 0.09801643201829435,
+        "centroid_x": 0.530078936376679,
+        "centroid_y": 0.5365745907248222,
+        "mean_hu": 96.01493170829876,
+        "candidate": false
+      },
+      {
+        "cluster": 7,
+        "area": 0.5702035034102938,
+        "centroid_x": 0.5054426991834101,
+        "centroid_y": 0.5352234723356286,
+        "mean_hu": -105.62958942341582,
+        "candidate": false
+      }
+    ]
+  },
+  "train_samples": 1860,
+  "train_patients": [
+    "2",
+    "5",
+    "6",
+    "8",
+    "10",
+    "14",
+    "16",
+    "18",
+    "19",
+    "21",
+    "24",
+    "25",
+    "27",
+    "28",
+    "29",
+    "30"
+  ],
+  "iterations": 14,
+  "inertia": 47682.078125,
+  "labels_read": false
+}

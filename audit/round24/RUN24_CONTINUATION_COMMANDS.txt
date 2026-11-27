@@ -1,0 +1,130 @@
+Round 24 continuation commands (timing-only; no labels)
+
+1. Read-only inventory of declarations, training seal, and scratch state; checked the recorded run clock and `df -h ~/stego_scratch/round24`.
+2. Attempted to load `~/stego_scratch/round16_v2/stageA/timing/first_fold_sample_1m.npy`; it was absent, so no fit was run in that attempt.
+3. Built the declared fold-0 1,000,000-patch sample in memory from the verified frozen B12 cache and `stageA/fits/fold_0/sample_flat_patch_ids.npy`; fitted sklearn KMeans K=16 with n_init=3, max_iter=100, tol=1e-4, Lloyd, k-means++, random_state=20261111, threadpool limit 2. Output: READOUT_KMEANS_TIMING.json.
+4. Imported the frozen Round16 Stage A model loader and image preprocessing; encoded 512 112x112 N1 crops from cached training image amos_0006 at batch sizes 16, 32, and 64. No mask/label file was accessed. Output: READOUT_CROP_TIMING.json.
+5. Imported frozen Round16 `render_f1`; rendered 20 representative slices from cached training image amos_0006 using generated soft maps and threshold 0.30. No mask/label file was accessed. Output: READOUT_F1_TIMING.json.
+6. Read-only hash and free-space checks; process enumeration was denied by macOS sandbox (`sysmond service not found` / `Cannot get process list`).
+
+All successful measurements reported labels_opened=0. These were runtime probes only; no candidate prediction, selection, scoring, or pipeline setting change occurred.
+
+[2026-11-18T12:28:59.993078+00:00] Image-only candidate cluster-map readout launched after user instruction 'start them'.
+Command: python3 audit/round24/cluster_map_readout.py --arm W --fold 0 --batch-size 8
+Script SHA-256 at launch: 680610332c2d130d58236edc131bd84f16d685985051a74b6b93f1862d30af83
+Output: 2,304 per-case/config cluster-ID maps for W/fold0, 128 DEV cases x 6 snapshots x 3 K; labels opened=0.
+
+[2026-11-18T19:57:00Z] Verify all saved image-only cluster maps, fit records, declarations and partial manifest; no labels opened.
+Command: python3 - <<'PY'  # verify all 23,040 cluster maps, fit centers, declarations, and partial manifest; no labels
+
+[2026-11-18T20:01:00Z] Initial N1 benchmark attempt failed before model loading: full BiomedCLIPFeaturizer requested unavailable HF text config; HF_HUB_OFFLINE/TRANSFORMERS_OFFLINE set, so no network or labels. Replaced benchmark path with local visual-only TimmModel loader from Round24 train.py.
+
+[2026-11-18T20:02:00Z] N1 visual encoder throughput probe: local visual-only TimmModel, 64 deterministic synthetic normalized 224 crops x 5 repeats on CPU and MPS; no labels. Output audit/round24/N1_ENCODER_TIMING.json.
+
+[2026-11-18T19:45:00Z] Continue all remaining image-only cluster map units; completed folds 0-4, arms W/R, 2,304 maps per fold-arm.
+Command: python3 audit/round24/cluster_map_readout.py --all --batch-size 8
+
+[2026-11-18T20:15:00Z] Generate fold-local N-dense cluster naming choices from sealed Round19 D1-shift soft maps at each current-fold scale; image-only, no labels.
+Command: python3 audit/round24/build_ndense_choices.py
+
+[2026-11-18T20:18:00Z] N-dense pass generated and sealed fold0/W, then stopped at fold0/R because the frozen inverse_shift accepts a single 2-D probability channel, not HxWx2. No labels opened. Preserved exact pre-fix script snapshot.
+
+# User-approved total runtime extension; no model or label operation.
+2026-11-18T20:17:55Z | write DECLARED_ADDENDUM_4.md and SHA-256 sidecar before further work | labels_opened=0
+
+# Resume image-only N-dense naming after correcting channel-wise use of frozen inverse_shift; cap amendment SHA256=ac169a5e268f28f15744d67b5580eedea937ecd33ee16061bf73253a0fae6e63; labels_opened=0; script_sha256=71eb5021a61f3c70530bcde66005e774a0cb3082a46960b97f124e1c06b849eb
+python3 audit/round24/build_ndense_choices.py
+
+# Build exact frozen N1 top-200 candidates; image/feature-only; labels_opened=0; script_sha256=039097c4a0fc914d8adba1e9c0087177a2b547494619205ce99c0eb321795b04; cap_addendum_sha256=ac169a5e268f28f15744d67b5580eedea937ecd33ee16061bf73253a0fae6e63
+python3 audit/round24/build_n1_candidates.py
+2026-11-18 continuation: build_n1_candidates.py first launch under default sandbox failed at scratch-directory creation before reading any case; labels=0, no candidate content read. Retried same command with require_escalated for the approved ~/stego_scratch/round24 write; it is running in exec session 99991. Script SHA-256 at retry: 039097c4a0fc914d8adba1e9c0087177a2b547494619205ce99c0eb321795b04.
+2026-11-18 continuation: created audit/round24/build_n1_image_embeddings.py (AST syntax check passed, SHA-256 15a178cdb42b747241187ca082cd73631e59cb938ac4c2658a2a2123df3b81d9); it verifies and uses the frozen N1 text vector artifact, performs no reads or inference until candidate units are sealed, and opens no labels.
+2026-11-18 continuation: refined build_n1_image_embeddings.py before execution to read only the already sealed metadata and windowed image cache (candidate receipts already hash-bind feature arrays), avoiding unnecessary repeat hashing of every cached feature array. AST parse passed; final pre-run SHA-256 f52d2862da05273d606c842e6b8406398be4aa4c7bf5f5c086353c397f2e1243.
+2026-11-18 continuation: before execution, build_n1_image_embeddings.py added global N1 candidate-manifest/sidecar verification and strict DEV outer-fold membership checks; no labels or scores are read. AST parse passed; SHA-256 331e152771c8cab3f9616ce3a2d907eca4e1c81e8a8b179348677be4916e3876.
+331e152771c8cab3f9616ce3a2d907eca4e1c81e8a8b179348677be4916e3876  audit/round24/build_n1_image_embeddings.py
+
+Continuation command: image-only frozen N1 crop embedding extraction from verified 10-unit candidate manifest.
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 python3 -u audit/round24/build_n1_image_embeddings.py
+Script SHA-256 recorded above; inputs bound by N1_CANDIDATES_PARTIAL_MANIFEST.json.
+
+[2026-11-19T00:25:48.924083+00:00] Verify all ten sealed image-only N1 crop embedding units and their candidate/receipt hash links; no labels.
+Command: python3 audit/round24/verify_n1_image_embeddings.py
+Verifier SHA-256: 769dd6467510530f560009123ed4307d00fedd519bfa124884da5a92cd68636d
+
+[2026-11-19T00:27:48.816496+00:00] Recover exact frozen prompt vectors using the local BiomedCLIP text tower and cached tokenizer; verify all 15 cached vectors bitwise before using the special spleen prompt; network disabled; no labels.
+Command: HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 python3 audit/round24/recover_exact_n1_text_vectors.py
+Script SHA-256: 033e848da84939e7760db9f713924bf7a8db1bb4acc969712d0975d8a79ff083
+
+[2026-11-19T00:29:08.380921+00:00] First recovery attempt failed while reading the Drive-backed model weight (local storage read timeout); no labels opened. Retry using the frozen-hash-verified scratch checkpoint, with network disabled.
+Pre-unit free scratch: 43.488 GiB; elapsed: 23.748 h.
+Command: HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 python3 audit/round24/recover_exact_n1_text_vectors.py
+Script SHA-256: 429d55393a1131657ad1ee497aae9994aff00c8075f67ef0f63db6851cf1d9c9
+
+[2026-11-19T00:29:44.487936+00:00] Retry prompt-vector recovery with the already cached HF tokenizer/config location; XDG_CACHE_HOME is left unchanged; HF_HUB_OFFLINE and TRANSFORMERS_OFFLINE stay enabled.
+Pre-unit free scratch: 43.488 GiB; elapsed: 23.758 h.
+Command: HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 MPLCONFIGDIR=$HOME/stego_scratch/round24/mpl python3 audit/round24/recover_exact_n1_text_vectors.py
+Script SHA-256: 231aeeb5bf1cfcd0ad9c0d02c425107cbb5d1c0693853adfab956b8270d70356
+
+[2026-11-19T00:30:17.734241+00:00] Vector reconstruction reached exact bitwise parity for all 15 saved standard prompts; prior attempt failed only when writing the small vector file to protected scratch. Write the small artifact under audit/round24 (large embeddings remain in scratch).
+Pre-unit free scratch: 43.488 GiB; elapsed: 23.768 h.
+Command: HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 MPLCONFIGDIR=$HOME/stego_scratch/round24/mpl python3 audit/round24/recover_exact_n1_text_vectors.py
+Script SHA-256: 3ec9b6ed7319c76bd7740c2ab176224ffbde91ebc2464ab384bc78999aae4fc7
+
+[2026-11-19T00:32:45.909473+00:00] Compute frozen N1 text rankings for 5 folds x 2 feature arms x 6 snapshots x 3 K values from verified top-200 crop embeddings; exact 15 prompts plus parity-verified special spleen prompt; no labels.
+Pre-unit free scratch 43.488 GiB; elapsed 23.809 h.
+Command: python3 audit/round24/score_n1_candidates.py
+Script SHA-256: 7725ffbb3072dd474e2c501d464a3edd764c80bbaa1e79e0c8b82d75d667494a
+
+[2026-11-19T00:42:12.844592+00:00] Build float32 N2 geometry for all 128 DEV cases; reuse hash-verified Round16 W geometry and read only the corresponding DEV CT image for Round17 ROI geometry; no labels, test or MRI files.
+Pre-unit free scratch 43.488 GiB; elapsed 23.966 h.
+Command: python3 audit/round24/build_n2_geometry.py
+Script SHA-256: 17f12360f5ba9e5ad09e4f2032c5465f0677c5768393b6f363b519d29066f2ac
+
+[2026-11-19T00:42:38.069967+00:00] First N2 geometry launch stopped before any image read because audit.round13.geometry could not import legacy_geometry; retry via base.to_canonical from the active Round24 runner.
+Retry command: python3 audit/round24/build_n2_geometry.py
+Script SHA-256: 2761018e3f2f7b5e9e06b87dfd25ced45e400ee97f2c380d279cc2386e45bf2e; pre-unit free 43.488 GiB; elapsed 23.973 h.
+
+[2026-11-19T00:43:19.175277+00:00] Second N2 launch stopped at import before main due manifest code indentation; no image rows or labels were read. Corrected indentation; rerun under same rules.
+Command: python3 audit/round24/build_n2_geometry.py
+Script SHA-256: 62149042f4fb2732cfb7bb7f55d28db0c9d4dbf9a6fb7bf18d790f0af4e0caf5; pre-unit free 43.488 GiB; elapsed 23.985 h.
+
+[2026-11-19T00:58:45Z] Build complete fold-local N1/N2/N3/N-dense choices for 180 fit configurations from sealed image-only N1 rankings, N2 geometry, N-dense choices and candidate maps; no labels.
+Command: python3 audit/round24/build_n1_n2_ndense_decisions.py
+Script SHA-256: dafc6b1f4f541c0b5a895cfd84bed7b7161d2b7941dce49771be88163ee484ba
+
+[2026-11-19T00:59:15Z] Retry N1/N2/N3/N-dense choice assembly after fixing manifest schema lookup; prior run stopped before choices, labels remain unopened.
+Command: python3 audit/round24/build_n1_n2_ndense_decisions.py
+Script SHA-256: a693ab1f0dc4fb2afbf9fcf423740438b3a0c2b42b06bfc4ae5f05b53cb8ff6b
+
+[2026-11-19T01:04:47Z] Generate fold-local N-dense soft scores for both organs from sealed head codes, centers and N-dense choices; verify hard argmin parity to every sealed cluster map; no labels.
+Command: python3 audit/round24/generate_ndense_soft_scores.py
+Script SHA-256: e1099ba0ae21aa951d60c913178f6011e9d1b7e2c5e27b779ec7d836dbd160d3
+
+[2026-11-19T01:05:42Z] Resume N-dense soft-score generation after fixing tuple unpacking; failed attempt produced no completed maps, partial maps are overwritten.
+Command: python3 audit/round24/generate_ndense_soft_scores.py
+Script SHA-256: 6cf839928a7207f31827c403728d035d6f884e4aa111a300c296f6c6f2552d53
+
+
+[2026-11-19T01:10:10Z] N-dense soft-score pass stopped at first declared hard/soft argmin parity error: fold 0, W, amos_0206, batch 0, K=32, row 8. No labels were opened; no fix or further candidate processing performed. Stop inventory SHA-256 f7b1f08ee8fe7827c0ed949415d8af2e4c1672bf9a2101747ee3eac826c29997.
+
+[2026-11-19T01:39:34Z] Diagnose first image-only argmin mismatch with frozen candidate assignment function; read only sealed DEV features/centers/maps; no labels.
+Command: python3 audit/round24/diagnose_soft_argmin.py
+Script SHA-256: c23388cf74d07e38fbfcab01018ba94e2458609e0d19c44a72dc266691cc6413
+
+[2026-11-19T01:40:19Z] Extend the image-only mismatch diagnosis to the full four-row inference chunk named in the error; no labels.
+Command: python3 audit/round24/diagnose_soft_argmin.py
+Updated script SHA-256: f3eb7fc0711117a6d5fc8f8b53b4e4d1d1c4bd8b9703240bb12ed1ae7d0d4d2f
+
+[2026-11-19T01:42:05Z] Reproduce failing soft-score chunk exactly (DEV features/images, frozen keys/heads/centers/maps only).
+Command: HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python3 audit/round24/diagnose_full_chunk.py
+Script SHA-256: 722ce1b112a393b85f89f1f2d9d1512b0ca5784317dfe5748e63b2ff39f6fe38
+
+[2026-11-19T02:47:57Z] Scan the complete sealed DEV case using the soft-score batch size 4, checking every patch assignment against the sealed map; no labels.
+Command: python3 audit/round24/diagnose_full_chunk.py
+Script SHA-256: 821b7791d0369e00108d979e6f481690e11d0e38af9530ab4ec169b41cacd07d
+
+[2026-11-19T02:50:10Z] Rerun full N-dense soft-score Stage A into v2 scratch using the exact frozen kmeans_assign helper and distance arithmetic; parity check every case/fold/arm/snapshot/K; no labels. v1 partials preserved and excluded.
+Command: python3 audit/round24/generate_ndense_soft_scores.py
+Script SHA-256: dbfd35f88fc2d35708e946ab4c506fff05e7349fba0482bea8e4e938be649814
+
+[2026-11-19T02:55:33Z] Corrected v2 soft-score rerun stopped at the same hard/soft argmin parity discrepancy: fold0/W/amos_0206/batch0/K32/chunk rows8-11. Focused CPU replays passed; root remains unresolved. No labels opened. Follow-up report SHA-256 73b2b71719e74f51d0faa2548668ec7559c80b0320b07c93567e7445a83f4a54.

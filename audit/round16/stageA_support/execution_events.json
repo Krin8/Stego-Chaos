@@ -1,0 +1,17 @@
+[
+  {
+    "event": "N1 image allowlist correction",
+    "detail": "Initial guard allowed imagesTr only; a DEV image resides in imagesVa. Attempt stopped before reading that member. Guard corrected to allow DEV image folders imagesTr and imagesVa only.",
+    "labels_opened": 0
+  },
+  {
+    "event": "score chunk indexing correction",
+    "detail": "First candidate score attempt failed on the final short slice batch before any score archive was written. Chunk endpoint corrected to use slice count; rerun from sealed fit and naming artifacts.",
+    "labels_opened": 0
+  },
+  {
+    "event": "post-seal audit helper correction",
+    "detail": "A verification helper initially queried an absent manifest key after all hash checks had passed. Re-ran with test_case_ids_used; no artifact changed.",
+    "labels_opened": 0
+  }
+]

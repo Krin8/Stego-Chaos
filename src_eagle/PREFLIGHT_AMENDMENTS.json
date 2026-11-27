@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-10-30T20:07:41.468485+00:00",
+  "before_any_training": true,
+  "before_any_segmentation_score": true,
+  "declaration_sha256": "0a632d09662b3b44a8d085da3713f37067a9a21808bb6090617853c2cd79b979",
+  "initial_manifest": "DECLARATION_MANIFEST.json",
+  "technical_errors": [
+    "MPS: Unsupported Border padding mode",
+    "aten::grid_sampler_2d_backward not implemented for MPS"
+  ],
+  "resolution": "Execute unchanged reference grid sampler on CPU with autograd device transfers; tiny full backward passes both phases",
+  "method_parameters_changed": false
+}

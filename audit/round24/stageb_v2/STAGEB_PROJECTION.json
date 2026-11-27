@@ -1,0 +1,33 @@
+{
+  "schema": "Round24 Stage B v2 projection; image-only/label-gated sequence declared before labels",
+  "utc": "2026-11-19T17:37:45.695163+00:00",
+  "stageA_seal_sha256": "c858a453ba0b80b7edfad0c3e138468ee3d97166add1ad8b4fe1fd11f29ffeae",
+  "addendum1_sha256": "da9ed9b24dd1d5c3c4ba2f9548ac23345590a578bcba4146a9d3a0c5fee61d08",
+  "total_cap_hours": 72,
+  "session_start_utc": "2026-11-18T00:44:14Z",
+  "elapsed_hours": 39.52267292307483,
+  "remaining_hours": 32.47732707692517,
+  "scratch_free_GiB": 35.6292724609375,
+  "scratch_floor_GiB": 15,
+  "projection_hours": {
+    "training_everythird_F1_selection": 9.581345928020776,
+    "all_slice_F1_trajectories": 7.1442467827654905,
+    "all_slice_forward_compute_proxy": 0.6972703221207623,
+    "label_decode_and_selection_io_allowance": 1.5,
+    "sealing_scoring_bootstrap_and_report_allowance": 1.0,
+    "subtotal": 19.922863032907028,
+    "with_25_percent_uncertainty_buffer": 24.903578791133786
+  },
+  "basis": {
+    "f1_seconds_per_native_slice": 0.01769604375003837,
+    "sampled_slices": 6768,
+    "all_slices": 20186,
+    "candidate_maps_per_scope": 72,
+    "historical_f1_total_hours_for_all_folds_and_all_cases": 11.976682410025969,
+    "training_factor": 0.8,
+    "all_slice_render_count": 1453392
+  },
+  "passes_cap": true,
+  "labels_opened": 0,
+  "projection_correction": "Supersedes the initial StageB projection: its training_everythird_F1_selection value had a unit error (hours were multiplied by 3600). Recomputed from READOUT_F1_TIMING.json: 11.9766824 h * 0.8 training-case share = 9.5813459 h. All-slice trajectories: 20,186 slices * 72 renders/slice * 0.01769604 s/render = 7.1442468 h."
+}

@@ -1,0 +1,28 @@
+[2026-11-19T05:42:34Z] Wrote and hashed predeclared 461-map determinism sample; no labels. Sample SHA-256 bf7b7a160cb4377bdd247e74ce65cf48c5564cda639c39f5f8c438770d853a3a; helper SHA-256 65f6d829de173c084c84599dcb5cea0e5162715b4f26c6f55e873eaa70c1998f.
+[2026-11-19T05:55:31Z] Begin Amendment 4 CPU hard-map regeneration, old-map comparison, and per-map receipts; labels=0; runner_sha256=daac914565756ba46b01bdd70b4dd76359b3166264376cfb3da26855bceb4517; projected Stage A=6.15h plus required 8h reserve, remaining 18.82h; free=43.49GiB.
+[2026-11-19T05:56:05Z] Restart after removing an availability-only MPS guard; no images/maps were loaded by prior launch, CPU remains explicit; runner_sha256=be49784dde0bf26a0df291013aceb9cba92b00d646002677180d188a5fde6305.
+[2026-11-19T11:44Z] Resumed poll of the already-running CPU soft-score unit (fold4/R); no labels.
+[2026-11-19T11:48Z] Soft-score generation completed: 10/10 units, 23,040 maps; partial-manifest SHA-256 3bcf561d8fc3de7a3bfaba90a540f59b907beb6a8a43823bab585f0f0c4db46c; labels=0; free scratch 38.42 GiB.
+[2026-11-19T11:49Z] Read-only schema inspection of hard/soft unit indexes, prior partial manifests, declaration hashes, and Round 16 file inventory. No label members opened.
+[2026-11-19T11:50Z] Created audit/round24/finalize_amend4_stagea.py (verification/reporting only; no pipeline or saved output edits); corrected it iteratively for index-level fold/arm keys, receipt metadata fields, soft-map storage shape, sidecar naming, stdout summary composition, and feature hash location. Each failed verifier attempt was a verifier-schema issue; no predictions/maps were changed. Final script SHA-256 is recorded in the Stage A seal.
+[2026-11-19T11:51Z] OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 audit/round24/finalize_amend4_stagea.py — final run exit 0. Verified 23,040 hard maps + receipts, 23,040 soft maps, 23,040 old/new map pairs, unchanged feature/center/checkpoint/body hashes for all pairs, 461/461 determinism already sealed, labels=0.
+[2026-11-19T11:52Z] Wrote image-only v1/v2 per-fit comparison CSV, naming-decision diff JSON and full 360-row naming decision CSV; validated old 1,224 complete + 18 incomplete partial soft files are hash-identical and left unchanged.
+[2026-11-19T12:03Z] Stage A reports/seal assembly. No scoring labels opened; Stage B remains stopped pending separate approval.
+
+Finalization commands (all read-only with respect to datasets/checkpoints; only new audit metadata/CSV/report files were written):
+1) `find audit/round24 -maxdepth 2 -type f ...` and `python3 - <<'PY'` index/manifest inspection; outputs established 9/10 then 10/10 soft-index files and the 23,040-map partial manifest. No labels.
+2) `find audit/round16 -type f ...` / `rg --files audit/round16 ...` inventory only; Stage A v2 contains no `.npy` or `.npz` patch-ID maps. The single prior attempt to read a scoring JSON timed out; its contents were not used. This is why the direct Round16 batch-0 map comparison is UNVERIFIED.
+3) `rg -n 'N1|cluster_map|assign|asgn|candidate' ...` and `sed -n '200,255p' audit/round24/build_n1_candidates.py` source inspection; confirms map IDs are used as an equality assertion, while candidate selection uses all body-eligible patches and center distances.
+4) `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 audit/round24/finalize_amend4_stagea.py` attempt 1: exit 1, verifier initially expected per-map `fold` in item instead of unit index; no outputs changed.
+5) Same command attempt 2: verifier reached full pass but its first draft checked wrong sidecar/receipt metadata and assumed a reshaped on-disk soft tensor; report was invalidated, no data changed.
+6) Same command attempt 3: exit 1 after verification because the verifier summary print expression had a Python type error; hashes/results had already been written, no data changed.
+7) Same command attempt 4: exit 0; 23,040 maps and receipts each, v1/v2 pair count 23,040, 1,982 changed patch IDs, naming changed 0; this was before adding the separate fit-input identity assertion.
+8) Same command attempt 5: its first fit-input identity assertion wrongly expected `feature_sha256` in the hard index instead of the per-map receipt; it reported false mismatches, no map/prediction changed.
+9) Same command attempt 6: exit 0 after reading the receipt’s feature hash; confirmed centers/features/checkpoints/body hashes identical for 23,040/23,040 pairs.
+10) Same command attempt 7: exit 0 after adding the full 360-row per-organ naming CSV. Final verification has `failures=[]`; SHA is captured by the final seal.
+11) `sha256sum` was run for the final verification JSON, per-fit diff CSV, naming diff JSON and supersession inventory; final hashes are recorded in the seal.
+12) `python3 - <<'PY'` inspected existing Round16 parity records and the current soft-score implementation; this used only declared parity metadata/source and no labels.
+[2026-11-19T12:06Z] Final verification rerun after adding full naming-decision CSV completed exit 0: 23,040 hard maps, 23,040 receipts, 23,040 soft maps, 23,040 v1/v2 pairs, 0 verification failures, labels=0; 360 naming rows, no changed choices.
+[2026-11-19T12:06Z] Created audit/round24/seal_amend4_stagea.py (manifest construction and hash-of-hashes verification only); next command will write the global Stage A seal and sidecar.
+[2026-11-19T12:06Z] `python3 audit/round24/seal_amend4_stagea.py` — pending execution.
+[2026-11-19T12:11Z] Global Stage A seal first run succeeded (provisional SHA-256 47197c9aad8d2243f0e08499f3f8009b4de314f55be169f7147779c1439f5909). This completion record is included in the command log; rerun seal_amend4_stagea.py now so the final seal binds the completed command log.

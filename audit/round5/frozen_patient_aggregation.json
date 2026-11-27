@@ -1,0 +1,38 @@
+{
+  "patients": [
+    {
+      "patient": "5",
+      "iou": 0.790414831217168,
+      "dice": 0.8829404419965293
+    },
+    {
+      "patient": "6",
+      "iou": 0.8018543614398222,
+      "dice": 0.8900323784201957
+    },
+    {
+      "patient": "8",
+      "iou": 0.7551440439501541,
+      "dice": 0.8604923869959019
+    },
+    {
+      "patient": "30",
+      "iou": 0.7710874764386992,
+      "dice": 0.8707503008142784
+    }
+  ],
+  "summary": {
+    "iou": {
+      "mean": 0.7796251782614609,
+      "population_sd": 0.017907899690251042,
+      "sample_sd": 0.020678261413574508
+    },
+    "dice": {
+      "mean": 0.8760538770567263,
+      "population_sd": 0.011325978665343153,
+      "sample_sd": 0.013078113662543656
+    }
+  },
+  "source": "audit/final_pipeline/inductive_seed{0,1,2}_results.json",
+  "definition": "Average seeds within patient then equal-patient sample SD"
+}

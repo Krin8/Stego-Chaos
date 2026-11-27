@@ -1,0 +1,102 @@
+[
+  {
+    "case": "amos_0154",
+    "fold": 3,
+    "kind": "base",
+    "organ": "liver",
+    "threshold": 0.5,
+    "iou": 0.7551876573891815,
+    "dice": 0.8605207018291289,
+    "counts": [
+      137349,
+      16321,
+      28204
+    ],
+    "empty_gt_slices": 16,
+    "empty_gt_fp_pixels": 0,
+    "empty_gt_fp_slices": 0,
+    "outside_range_fp": 0,
+    "outside_range_fp_share": 0.0,
+    "empty_prediction_slices": 17,
+    "empty_case": false,
+    "teacher_agreement": {
+      "iou": 0.874150493829489,
+      "dice": 0.9328498396554269
+    }
+  },
+  {
+    "case": "amos_0154",
+    "fold": 3,
+    "kind": "base",
+    "organ": "spleen",
+    "threshold": 0.5,
+    "iou": 0.17975435124279643,
+    "dice": 0.3047318300685844,
+    "counts": [
+      12352,
+      50282,
+      6082
+    ],
+    "empty_gt_slices": 24,
+    "empty_gt_fp_pixels": 30895,
+    "empty_gt_fp_slices": 6,
+    "outside_range_fp": 30895,
+    "outside_range_fp_share": 0.6144345889184997,
+    "empty_prediction_slices": 18,
+    "empty_case": false,
+    "teacher_agreement": {
+      "iou": 0.7984187373677327,
+      "dice": 0.8879119426172611
+    }
+  },
+  {
+    "case": "amos_0154",
+    "fold": 3,
+    "kind": "roi",
+    "organ": "liver",
+    "threshold": 0.2,
+    "iou": 0.06225189151303808,
+    "dice": 0.1172074006370908,
+    "counts": [
+      10836,
+      8514,
+      154717
+    ],
+    "empty_gt_slices": 16,
+    "empty_gt_fp_pixels": 274,
+    "empty_gt_fp_slices": 4,
+    "outside_range_fp": 274,
+    "outside_range_fp_share": 0.03218228799624148,
+    "empty_prediction_slices": 18,
+    "empty_case": false,
+    "teacher_agreement": {
+      "iou": 0.055552691276551866,
+      "dice": 0.10525801646030235
+    }
+  },
+  {
+    "case": "amos_0154",
+    "fold": 3,
+    "kind": "roi",
+    "organ": "spleen",
+    "threshold": 0.5,
+    "iou": 0.19213990909565853,
+    "dice": 0.3223445631333881,
+    "counts": [
+      14711,
+      58130,
+      3723
+    ],
+    "empty_gt_slices": 24,
+    "empty_gt_fp_pixels": 29661,
+    "empty_gt_fp_slices": 10,
+    "outside_range_fp": 29661,
+    "outside_range_fp_share": 0.5102528814725615,
+    "empty_prediction_slices": 14,
+    "empty_case": false,
+    "teacher_agreement": {
+      "iou": 0.6647087181569066,
+      "dice": 0.7985886190262081
+    }
+  }
+]

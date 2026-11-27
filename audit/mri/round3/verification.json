@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-10-11T12:10:19.921703+00:00",
+  "checks": [
+    {
+      "manifest": "/Users/navneetbavineni/STEGO/audit/mri/stageA_manifest.json",
+      "sha256": "56ec1aa8e4dc59cddf7b66ad72795d2d1302fc24dc023ca691a9ac0fa5f07059",
+      "verified_files": 263,
+      "mismatches": []
+    },
+    {
+      "manifest": "/Users/navneetbavineni/STEGO/audit/mri/round2/stageA_manifest.json",
+      "sha256": "6023c469ff9232d61d48b58c4df95f5b046aca806a90f2e5be77ad3cdb3d26d4",
+      "verified_files": 222,
+      "mismatches": []
+    },
+    {
+      "manifest": "/Users/navneetbavineni/STEGO/audit/mri/round3/stageA_manifest.json",
+      "sha256": "cf625c0e194bc4a374ede07ebca2bbc6468a9e5ebc66e9d3f2b1d7eb57560afe",
+      "verified_files": 785,
+      "mismatches": []
+    },
+    {
+      "sequence": "T1DUAL",
+      "arm": "original_crop_all",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T1DUAL",
+      "arm": "original_crop_body",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T1DUAL",
+      "arm": "full_frame_all",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T1DUAL",
+      "arm": "full_frame_body",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T2SPIR",
+      "arm": "original_crop_all",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T2SPIR",
+      "arm": "original_crop_body",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T2SPIR",
+      "arm": "full_frame_all",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T2SPIR",
+      "arm": "full_frame_body",
+      "forbidden_label_reads": []
+    },
+    {
+      "sequence": "T2SPIR",
+      "arm": "repair_full_body",
+      "forbidden_label_reads": []
+    }
+  ],
+  "exact_reused_prediction_files": 48,
+  "score_rows": 3240,
+  "counts_and_abstentions_verified": true,
+  "grid_reproduction_verified": true
+}

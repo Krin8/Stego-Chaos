@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "grid_label_reads.jsonl": {
+      "header_entries": 1,
+      "row_reads": 1869,
+      "patients": 16,
+      "indices_unique": 1869,
+      "sha256": "7321b2607f42d48f42fee9bd8d550849dd7969235d3d8cee6f80e332e1283b96"
+    },
+    "monitor_label_reads.jsonl": {
+      "header_entries": 1,
+      "row_reads": 368,
+      "patients": 16,
+      "indices_unique": 368,
+      "sha256": "803dcab2543914b2ff60e241d9eccc01f4100b40c9ef67c76a0380d8f3f7994d"
+    }
+  },
+  "validation_row_reads": 0,
+  "optimizer_steps": 0,
+  "protocol_amended_before_first_ground_truth_read": true,
+  "uses": "Train-only scoring; threshold selection on sealed E0 score grid; diagnostic K8 oracle and AUC. Cue fitting, identity checks, timings and E0 replay use no labels."
+}

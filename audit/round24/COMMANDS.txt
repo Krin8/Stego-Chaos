@@ -1,0 +1,11 @@
+Round24 prelaunch commands and outcomes
+
+- `python3 -m py_compile audit/round24/parity.py audit/round24/preflight.py` — passed after script setup fixes.
+- `python3 -u audit/round24/parity.py` — passed: 1,920/1,920 K-means cluster/soft-score outputs bitwise; 15 fit naming records consistent; no labels.
+- `python3 -m py_compile audit/round24/preflight.py && python3 -u audit/round24/preflight.py` — first stopped at sandbox scratch-write permission; rerun with the declared, user-authorized local scratch permission.
+- Preflight attempts stopped before labels: convenience importer timed out on Drive-resident PROVENANCE.json; whole-model offline constructor lacked a local HF text config; extracted preprocessing namespace lacked InterpolationMode; vendor grid_sample border mode unsupported on MPS; initial strict init assert stopped; W result then hit a print-only bug.
+- Final W run completed 20/20 forward/backward batches, no optimizer steps; final resumed R run completed 20/20.
+- No downloads/network calls; offline mode blocked the unavailable text-config lookup. No labels or masks opened.
+- `python3 - <<'PY' ...` — verified all 102 fold-0 W metadata hashes; updated the input hashes, projection, label ledger, run log, and prelaunch manifest (metadata/image/features only; zero labels).
+- `apply_patch` — wrote `audit/round24/REPORT.md`; no computation or data reads.
+- `shasum -a 256 audit/round24/REPORT.md` — recorded in `REPORT.sha256` after final manifest hash was inserted.

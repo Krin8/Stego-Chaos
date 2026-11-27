@@ -1,0 +1,1 @@
+Pre-scoring operational retry: the inherited label guard rejected a WRITE to an output directory named masks before any predictions or label opens. Renamed this new output folder to predictions. No model, scoring, or threshold settings changed.

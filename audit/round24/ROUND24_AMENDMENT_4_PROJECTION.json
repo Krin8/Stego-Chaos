@@ -1,0 +1,43 @@
+{
+  "amendment4_sha256": "372353960c5a2d4b2bf05b096d6c3e8c72cd86d102bb202a3987d9b801ccb91f",
+  "execution_details_sha256": "58f3b1f4044c4f3210e6d740ce31307264b9e6ea2d5d4414ba74123b7e99a694",
+  "labels_opened": 0,
+  "proceed_with_stageA": true,
+  "projection_plus_reserve_hours": 14.149999999999999,
+  "remaining_hours": 19.293130369451312,
+  "remaining_margin_hours": 5.143130369451313,
+  "required_stageB_all_slice_reserve_hours": 8.0,
+  "schema": "Round24 Amendment 4 pre-run projection",
+  "scratch_floor_GiB": 15,
+  "scratch_free_GiB": 43.487548828125,
+  "session_cap_hours": 48.0,
+  "session_elapsed_hours": 28.706869630548688,
+  "stageA_projection_breakdown": [
+    {
+      "basis": "extrapolate observed Amendment-3 assignment throughput to the full 955,100,160 slots; +15% for writing 23,040 new maps and receipts",
+      "hours": 3.3,
+      "unit": "hard maps + old-map comparisons"
+    },
+    {
+      "basis": "461 sampled maps; conservative allowance for repeated CPU feature inference",
+      "hours": 0.35,
+      "unit": "seeded 2% determinism rerun"
+    },
+    {
+      "basis": "prior Round-24 naming pass timings; N1 rankings reused only after confirming assignment independence",
+      "hours": 1.0,
+      "unit": "N2/N3/N-dense re-derivation"
+    },
+    {
+      "basis": "prior soft-map throughput for 1,224 maps, scaled to 23,040 with overhead",
+      "hours": 1.0,
+      "unit": "all N-dense soft maps + consistency gate"
+    },
+    {
+      "basis": "manifest/index creation and verification overhead",
+      "hours": 0.5,
+      "unit": "sealing, hashes and report"
+    }
+  ],
+  "stageA_projection_hours": 6.1499999999999995
+}

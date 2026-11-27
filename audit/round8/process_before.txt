@@ -1,0 +1,2 @@
+71327 69889 Ss         00:00 /bin/zsh -c ps -axo pid,ppid,state,etime,command | rg -i '(python|train_segmentation)' > audit/round8/process_before.txt\012cat audit/round8/process_before.txt
+71329 71327 R          00:00 rg -i (python|train_segmentation)

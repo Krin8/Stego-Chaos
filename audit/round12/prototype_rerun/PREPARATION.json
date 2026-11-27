@@ -1,0 +1,57 @@
+{
+  "utc": "2026-11-03T22:34:40.625722+00:00",
+  "original_round_already_scored": true,
+  "original_report": "audit/round12/ROUND12.md",
+  "original_report_sha256": "f096cea48696e76e02cd1ba66e1bc6ceb05590a8aff869e1b064720f395f89e6",
+  "new_scores": false,
+  "new_inference": false,
+  "new_labels_opened": false,
+  "external_data_accessed": false,
+  "sources": {
+    "audit/round12/DECLARED.md": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__DECLARED.md",
+      "sha256": "750a2d55801c5d0e389a8bd422c0e3d494380df5f86a470676390c904ad271e6"
+    },
+    "audit/round12/DECLARED_AMENDMENT.md": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__DECLARED_AMENDMENT.md",
+      "sha256": "ecd167884f10023c53bf93b97c87359886026c878ac7901a44e0ec76b898be47"
+    },
+    "audit/round12/common.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__common.py",
+      "sha256": "54aa0f687d3ba7ddc3cb034cefada9a95ba3fe4136e3f3aacabba09f77c07cec"
+    },
+    "audit/round12/v31_amended.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__v31_amended.py",
+      "sha256": "93c190d2a37c4af119527678e0fadce107ab75a33aa52a7140d0b6140f163226"
+    },
+    "audit/round12/stage_a_resume.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__stage_a_resume.py",
+      "sha256": "1b6edabb03be4d69c476d568af219f2dbe60fb4661e7b5d3e8ed516f9d18277a"
+    },
+    "audit/round12/stage_b_resume.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__stage_b_resume.py",
+      "sha256": "4c77cc198a2191172f29ac5548c77ade9c6a3822d966f64b02f06e71d6241649"
+    },
+    "audit/round12/calibration.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round12__calibration.py",
+      "sha256": "90032e34ee7a444d090739526b476eb462c4145f4caa229c461999351459bbe6"
+    },
+    "audit/eagle_e1/preflight/panel.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__eagle_e1__preflight__panel.py",
+      "sha256": "de65bb868f70451a75ae71d761c0a86442fa188c71ac031acaffc5aaf48eefcf"
+    },
+    "audit/eagle_e1/training/predict.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__eagle_e1__training__predict.py",
+      "sha256": "bac545f97d0e55a1a74ec8628360224aa32add5eb677bbd2ffff8d192b2623a6"
+    },
+    "audit/eagle_r2b/inherited.py": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__eagle_r2b__inherited.py",
+      "sha256": "120d96803979caaea4c2602577311289f72ddbdbe70d8191c9f49548a2003988"
+    },
+    "audit/round9/AMENDED_FOLDS.json": {
+      "copy": "audit/round12/prototype_rerun/reference_code/audit__round9__AMENDED_FOLDS.json",
+      "sha256": "e4b0f756835b0cb6580df974a4da5921cd1131c402d4afb801583ae2b34a0878"
+    }
+  },
+  "pending_question": "Refit K8/N3 teachers on each training fold, or reuse sealed all20 teachers with explicit transductive dependence? New rule excludes heldout contribution to teacher masks; existing amendment specifies all20 fit."
+}

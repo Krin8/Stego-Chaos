@@ -1,0 +1,24 @@
+--- audit/eagle_fix/common.py
++++ audit/eagle_t0/common.py
+@@ -90,8 +90,9 @@
+     name=Path(sys.argv[0]).stem
+     if name=='snapshot_readout' and '--run' in sys.argv and '--batch' in sys.argv:
+         name=sys.argv[sys.argv.index('--run')+1]+'/batch'+format(int(sys.argv[sys.argv.index('--batch')+1]),'04d')+'_readout'
+-    elif name=='train_bounded' and '--arm' in sys.argv and '--seed' in sys.argv:
++    elif name in ('train_bounded','trainer') and '--arm' in sys.argv and '--seed' in sys.argv:
+         name=sys.argv[sys.argv.index('--arm')+1]+'_seed'+sys.argv[sys.argv.index('--seed')+1]+'/trainer'
++        if '--benchmark' in sys.argv:name=name.replace('/trainer','_timing/trainer')
+         if not (OUT/name).parent.exists():name='failed_'+name.replace('/','_')
+     dump(name+'_provenance.json', dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+         script=str(Path(sys.argv[0]).resolve()), inputs=INPUTS, project_files_opened=sorted(READS),
+--- audit/eagle_fix/snapshot_readout.py
++++ audit/eagle_t0/snapshot_readout.py
+@@ -5,7 +5,7 @@
+ import argparse,time
+ 
+ p=argparse.ArgumentParser();p.add_argument('--run',required=True);p.add_argument('--batch',type=int,required=True);a=p.parse_args()
+-assert a.batch in [250,500,750,1000,1500,2000]
++assert a.batch in [0,50,100,200,250,300,500]
+ run=OUT/a.run;prefix=f'{a.run}/batch{a.batch:04d}'
+ if (OUT/(prefix+'_readout.json')).exists():raise FileExistsError(prefix)
+ plan,records,target,score_fn=context();cfg=load_config(track('src_eagle/configs/ct_seed0_full.json'))

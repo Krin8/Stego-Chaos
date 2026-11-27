@@ -1,0 +1,46 @@
+{
+  "producer": "neighbors_full.py",
+  "labels": "All train16 labels for diagnostic scoring only; no validation entries indexed.",
+  "train_slices": 1869,
+  "ordering": "Exact ordered_sample_ids; difference is within-patient row rank, not millimetres.",
+  "self_exclusion_and_unique_indices": true,
+  "patch_liver_fraction": 0.08062330068463983,
+  "results": {
+    "7": {
+      "edges": 13083,
+      "same_patient_fraction": 0.9901398761751892,
+      "same_patient_order_difference_quantiles": {
+        "0": 1.0,
+        "0.25": 1.0,
+        "0.5": 2.0,
+        "0.75": 3.0,
+        "0.95": 5.0,
+        "1": 15.0
+      },
+      "same_patient_within3_fraction_of_all_edges": 0.7742872429870825,
+      "all_patch_pairs_same_label": 0.8571877572242202,
+      "all_patch_pairs_liver_liver": 0.009323788668313284,
+      "all_patch_pairs_mixed": 0.14281224277577978,
+      "liver_anchor_target_liver_share": 0.11564632791187165,
+      "caveat": "All grid-patch combinations across the image edges, BEFORE any affinity threshold. Background padding remains in the grid. Not a patch-kNN cache."
+    },
+    "30": {
+      "edges": 56070,
+      "same_patient_fraction": 0.7336721954699483,
+      "same_patient_order_difference_quantiles": {
+        "0": 1.0,
+        "0.25": 3.0,
+        "0.5": 6.0,
+        "0.75": 10.0,
+        "0.95": 16.0,
+        "1": 32.0
+      },
+      "same_patient_within3_fraction_of_all_edges": 0.19648653468878188,
+      "all_patch_pairs_same_label": 0.8570669628163448,
+      "all_patch_pairs_liver_liver": 0.009148660866793732,
+      "all_patch_pairs_mixed": 0.1429330371836552,
+      "liver_anchor_target_liver_share": 0.11347415435866315,
+      "caveat": "All grid-patch combinations across the image edges, BEFORE any affinity threshold. Background padding remains in the grid. Not a patch-kNN cache."
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "checks": {
+    "B12": {
+      "tokens": [
+        1,
+        784,
+        768
+      ],
+      "deterministic": true,
+      "cached_max_abs": 0.00024235248565673828,
+      "cached_cosine": 1.0,
+      "projection_direction_max_abs": 5.662441253662109e-07
+    },
+    "V12": {
+      "tokens": [
+        1,
+        784,
+        768
+      ],
+      "deterministic": true,
+      "cached_max_abs": 0.00012174248695373535,
+      "cached_cosine": 1.0,
+      "projection_direction_max_abs": 5.364418029785156e-07
+    }
+  },
+  "eval": true,
+  "all_frozen": true,
+  "visual": "Sequential(\n  (drop): Dropout(p=0.0, inplace=False)\n  (proj): Linear(in_features=768, out_features=512, bias=False)\n)",
+  "pool": "token",
+  "logit_scale": 85.2322769165039,
+  "temperature": 0.011732644441490516,
+  "preprocessing": {
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ]
+  },
+  "backbone_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+  "source_functions": {
+    "body_box": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 23,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "crop_image": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 34,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "image_tensor": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 41,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "inverse_grid": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 47,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "resize224": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 58,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "largest": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 62,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "guided": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 69,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "contract": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 76,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "load_plane": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 89,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "distances": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 121,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "predict_features": {
+      "file": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/segment_ct.py",
+      "line": 125,
+      "source_sha256": "83d196b8598e51db7d5aba735cfa85a96f3fb9c755d15f9f2fc3774082b1b8a4"
+    },
+    "normalize": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "line": 52,
+      "source_sha256": "1225a74e9525e63a39cc3c6550a16e3c2922e7d3a74c98e49341bb712e8dfdc6"
+    },
+    "geometry": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "line": 70,
+      "source_sha256": "1225a74e9525e63a39cc3c6550a16e3c2922e7d3a74c98e49341bb712e8dfdc6"
+    },
+    "finish": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "line": 100,
+      "source_sha256": "1225a74e9525e63a39cc3c6550a16e3c2922e7d3a74c98e49341bb712e8dfdc6"
+    },
+    "side_components": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "line": 91,
+      "source_sha256": "1225a74e9525e63a39cc3c6550a16e3c2922e7d3a74c98e49341bb712e8dfdc6"
+    },
+    "select_n2": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/common.py",
+      "line": 82,
+      "source_sha256": "1225a74e9525e63a39cc3c6550a16e3c2922e7d3a74c98e49341bb712e8dfdc6"
+    },
+    "repaired_body": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/round3/mask_rule.py",
+      "line": 3,
+      "source_sha256": "7dce1b1ab55957cf42107f250ab26ea1216d0c245f6a2a4c8ad0067aa9df6779"
+    },
+    "normalize_repaired": {
+      "file": "/Users/navneetbavineni/STEGO/audit/mri/round3/mask_rule.py",
+      "line": 8,
+      "source_sha256": "7dce1b1ab55957cf42107f250ab26ea1216d0c245f6a2a4c8ad0067aa9df6779"
+    }
+  },
+  "verified": {
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12_features.npy": "4e3026b4fc5c7c91820eed9ac17a08b26ec863475d96d4f053fbc77e83afaa53",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12_features.npy": "c1c1cd44e9e267210d751fbd9a5b3acd4d5f32479abf4db99711d5f72d015e30",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/records.json": "270512c7b8735994124f1e515bbd3cb276a6c769dff7c116888fd92b8d385f3f",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/ledger.json": "71b72fb58a028cb808e35686f1e8f5856808bef0316ef745cef4846da9f434a0",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/N1_hard.npy": "767f676043f31301a3237c6ba7d73edd08120d40b860487d9503a5d305087430",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/centers.npy": "d0ca2f096ca4b14d527bfb52f1d1241f229619a565d04ce9dc8204af31c1464b",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/N1_soft_f1.npy": "77b5c9049ec042aefa52749db49ec0e04500ad999019854a556c220231b57381",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/fit.json": "a727dcf2f6f8c32da031eee723b523ab2bb2ca79ca2c0d702c8dd35d22f2c8e4",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/N3_hard.npy": "e454a56940ee5fc2015a6ccbfae7de1986302e6bd140a03f30b36e7267ed1f65",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/N3_soft_f1.npy": "f1b03772f0b8b7b4f58059affa1eedcae066f892a5fbb7589e22902c84af9b3c",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/V12/raw_clusters.npy": "58a2ee39e651c8c73021c6897e0bc0ce519c0f3224b62443c3161906b8caa673",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/N1_hard.npy": "5ee7057fe13497b2d738911e0d7af364499acd9638f2efe2b51223507c12860d",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/centers.npy": "b5f8efb54265d5baf4ef7dde162f7724c97e5086007b3721b0ab55f2440cd839",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/N1_soft_f1.npy": "cca42d612091304a0955ec099fb8363e94d0d76db04f52b34fc3909186d7b0c7",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/fit.json": "1eacb50a121b76abe9b190b699209e0fe672879ceb14292edc0dbfc04bc47d0a",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/N3_hard.npy": "509327feca9131afb0cdeb8c295417f166b577959b083977661ace1e9e4c1988",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/N3_soft_f1.npy": "70e9e43bd518138822c925921de945aa3082222c549a519afd2eaf20ccd346ee",
+    "/Users/navneetbavineni/STEGO/audit/round5/phaseB/mri/T1DUAL/original/B12/raw_clusters.npy": "7c2ae8293239f42e81509255835b07c290071f7d0d56ecbf3d15106317095f69"
+  },
+  "dense_seconds": 218.08934408299683
+}

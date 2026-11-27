@@ -1,0 +1,8 @@
+# Label-free Phase A calibration rules
+
+Declared before executing `phase_a.py`; fixed sample is the existing 200 train slices in `audit/eagle_diag/feature_plan.json`, seed 20261031. No labels are opened. These measurements do not start training.
+
+- Color candidate: invert BiomedCLIP channel normalization to recover the existing windowed RGB in [0,1]; no additional /255. Keep the same bilinear resize to the 28x28 color grid. Sigma is the median strictly-positive (>1e-6) Euclidean RGB distance between horizontal and vertical adjacent grid cells over these 200 images. Excluding zero-distance pairs avoids a zero bandwidth from constant background. No intensity or label mask selects pairs. All other spectral graph operations remain unchanged. This is a repair of inherited near-constant color affinities, not a claim that upstream consumes raw [0,1]: the local upstream loader actually applies ImageNet normalization before its /255 operation.
+- Negative-shift candidate: 90th percentile of the loss's own restored-mean affinity over sampled random cross-image pairs. Use the prior plan's random partners, batches of 16 (last batch 8), independent 11x11 uniform coordinates, torch seed 20261031. Frozen raw three-block keys are sampled without dropout for calibration. The threshold is fixed during training; the positive dynamic shift is unchanged. Training dropout can change the actual attraction fraction; measure it, do not retune.
+- The prior final head's codes are used only to display the inherited dynamic shift beside the affinity distribution, not to set either threshold.
+- Training protocol and ambiguous pass/gating definitions will be frozen separately before training.

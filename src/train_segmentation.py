@@ -28,7 +28,8 @@ import seaborn as sns
 from pytorch_lightning.callbacks import ModelCheckpoint
 import sys
 
-torch.multiprocessing.set_sharing_strategy('file_system')
+if sys.platform != 'win32':
+    torch.multiprocessing.set_sharing_strategy('file_system')
 
 def get_class_labels(dataset_name):
     if dataset_name == "chaos":

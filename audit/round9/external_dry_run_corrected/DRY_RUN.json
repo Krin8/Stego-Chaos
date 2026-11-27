@@ -1,0 +1,45 @@
+{
+  "status": "schema/command dry run only; no image inference",
+  "opened": [
+    "audit/round9/DRY_RUN_IMAGES.json",
+    "/Users/navneetbavineni/STEGO/audit/round9/FROZEN_V31.json"
+  ],
+  "label_files_opened": [],
+  "input_count": 3,
+  "configuration": {
+    "CT": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    },
+    "T1DUAL": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.5,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": false
+    },
+    "T2SPIR": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  },
+  "method": "V3.1-base448; normalized M1/P1/P2/P3 ensemble;15words;F1",
+  "wording": "label-free inference with label-assisted development choices",
+  "unverified": [
+    "DICOM-only input",
+    "orientation conversion",
+    "cohort",
+    "licence",
+    "slice policy",
+    "minimum sample size",
+    "external performance",
+    "end-to-end external inference"
+  ],
+  "external_data_run": false
+}

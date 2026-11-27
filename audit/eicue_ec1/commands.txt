@@ -1,0 +1,15 @@
+EC1 command ledger — project root working directory
+Inspection only: read pilot/Gate0 protocol, generator, scorer, report, readout helpers, src2 backbone loader; stat input files without hydrating online-only files. Local weight-cache lookup was metadata-only. No network.
+
+Before computation: write PROTOCOL.md, SHA-256 to PROTOCOL.sha256 and timestamp to DECLARATION.json; copy pilot_generate.py, pilot_score.py and gate0_run.py read-only from prior trees.
+python3 -u audit/eicue_ec1/first_check.py > audit/eicue_ec1/first_check.log 2>&1
+python3 -u audit/eicue_ec1/generate.py > audit/eicue_ec1/generation.log 2>&1
+# Attempt stopped on non-contiguous hash input. Preserve failed source as generate_attempt1.py, fix only byte serialization, document in IMPLEMENTATION_NOTES.md; no labels or seal yet.
+python3 -u audit/eicue_ec1/generate.py > audit/eicue_ec1/generation_attempt2.log 2>&1
+# All generated cues/stability/dictionaries sealed in stage_a_seal.json before next command.
+python3 -u audit/eicue_ec1/score.py > audit/eicue_ec1/scoring.log 2>&1
+python3 audit/eicue_ec1/report.py
+python3 audit/eicue_ec1/seal_final.py
+
+Read-only progress inspections: tail generation/scoring logs, JSON summaries of spectra/stability/results, head REPORT.md. No label reads through these inspections.
+Do not rerun output producers against sealed output directory; writers intentionally reject existing files. Copies of old scripts are provenance, not alternative declared runs.

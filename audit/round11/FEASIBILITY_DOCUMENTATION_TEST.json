@@ -1,0 +1,58 @@
+{
+  "mode": "documentation only",
+  "scope": "metadata eligibility, not licence/case/annotation completeness",
+  "pixel_arrays_opened": 0,
+  "label_files_opened": 0,
+  "counts_by_modality": {
+    "MR": 2,
+    "CT": 1
+  },
+  "counts_by_sequence": {
+    "T1DUAL": 1,
+    "T2SPIR": 1,
+    "CT": 1
+  },
+  "excluded_series": 1,
+  "records": [
+    {
+      "modality": "MR",
+      "patient": "synthetic",
+      "series_uid": "doc0",
+      "sequence": "T1DUAL",
+      "eligible": true,
+      "reason": null,
+      "instances": 1,
+      "geometry_verified": false
+    },
+    {
+      "modality": "MR",
+      "patient": "synthetic",
+      "series_uid": "doc1",
+      "sequence": "T2SPIR",
+      "eligible": true,
+      "reason": null,
+      "instances": 1,
+      "geometry_verified": false
+    },
+    {
+      "modality": "CT",
+      "patient": "synthetic",
+      "series_uid": "docCT",
+      "sequence": "CT",
+      "eligible": true,
+      "reason": null,
+      "instances": 1,
+      "geometry_verified": false
+    },
+    {
+      "modality": "MR",
+      "patient": "synthetic",
+      "series_uid": "docUnknown",
+      "sequence": null,
+      "eligible": false,
+      "reason": "Unknown or contradictory MRI sequence: no fallback prediction",
+      "instances": 1,
+      "geometry_verified": false
+    }
+  ]
+}

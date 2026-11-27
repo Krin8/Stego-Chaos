@@ -6,8 +6,9 @@ from .utils import resolve_path, sha256
 
 
 class StegoHead(nn.Module):
-    def __init__(self):
+    def __init__(self, *, clean_teacher=False):
         super().__init__()
+        self.clean_teacher = clean_teacher
         self.dropout = nn.Dropout2d(p=.1)
         self.cluster1 = nn.Sequential(nn.Conv2d(768, 70, 1))
         self.cluster2 = nn.Sequential(nn.Conv2d(768, 768, 1), nn.ReLU(), nn.Conv2d(768, 70, 1))
@@ -15,7 +16,9 @@ class StegoHead(nn.Module):
     def forward(self, features):
         code = self.cluster1(self.dropout(features))
         code = code + self.cluster2(self.dropout(features))
-        return self.dropout(features), code
+        # Draw the legacy teacher mask in both modes to preserve the sampling RNG.
+        dropped_teacher = self.dropout(features)
+        return (features if self.clean_teacher else dropped_teacher), code
 
     def embed_full(self, features):
         if self.training:

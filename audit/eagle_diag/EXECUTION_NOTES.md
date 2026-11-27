@@ -1,0 +1,5 @@
+# Execution notes
+
+- First controls.py run passed both scoring controls, then failed serializing a NumPy integer in the diagnostic active-cluster count. No pipeline computation or saved pipeline artifact changed. Fixed the diagnostic JSON serializer and reran controls.py in full. The first failed run's traceback remains in command_outputs.txt.
+- run_logged.py was changed after that command ended to stream progress as well as retain its complete output. This changes only diagnostic logging.
+- The first feature diagnostic used an untransposed label coordinate grid while EAGLE's actual sample() transposes its grid. Its near-chance AUCs are INVALID. After the script completed, the diagnostic label sampler was corrected and affinity_recheck.py reran the same fixed pairs from cached features. Original invalid numbers are preserved in affinity_results_INVALID_label_axis.json. No pipeline or training code changed and no choice used the invalid scores. affinity_alignment_verification.json records the synthetic check.

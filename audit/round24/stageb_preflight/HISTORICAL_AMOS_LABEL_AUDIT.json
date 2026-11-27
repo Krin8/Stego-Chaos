@@ -1,0 +1,60 @@
+{
+  "all_prior_candidate_log_scan": {
+    "candidate_files": 52,
+    "round15_test_roster_open_tasks_empty": true,
+    "test_ids_in_actual_label_access_events": 0,
+    "test_ids_seen_only_in_round15_roster": 80
+  },
+  "content_read": "metadata ledgers and access logs only; no label volume or prediction opened",
+  "current_round24_label_opens": {
+    "DEV": 0,
+    "MRI": 0,
+    "TEST": 0
+  },
+  "result": "PASS: no earlier TEST-label access found in the audited logs/ledgers",
+  "round14": {
+    "development_id_intersection_count": 40,
+    "file": "audit/round14/labels.log",
+    "prior_manifest_hash_comparison": "UNVERIFIED: Round14 MANIFEST.json was online-only at the last stat check; access log content was local and inspected",
+    "sha256": "39e084e9e39afcaf81797d7cd8e634a3a27cd56f33b0aad0afe5921da3858c89",
+    "test_id_intersection": [],
+    "unique_amos_ids": 40
+  },
+  "round15_opened_ledger_test_rows_with_nonempty_tasks": [],
+  "round16_preflight": {
+    "file": "audit/round16/stageB_v2/LABEL_USE_LEDGER_PREFLIGHT.json",
+    "hash_appears_in_preflight_status_manifest": true,
+    "ledger": {
+      "DEVELOPMENT_label_opens": 0,
+      "MRI_label_opens": 0,
+      "TEST_label_opens": 0,
+      "all_slice_inference_started": false,
+      "historical_audit": "incomplete",
+      "notes": "Only historical text logs/manifests and synthetic test source read. No label array opened or hashed.",
+      "selection_started": false,
+      "stage": "Stage B v2 preflight",
+      "utc": "2026-11-11T01:06:28.274850+00:00"
+    },
+    "sha256": "a63947e66a717fe797715d48819a8425c25e67a14752b238c9f9e022c89ea155",
+    "test_id_intersection": []
+  },
+  "round16_stageB": {
+    "distinct_cases_all_development": true,
+    "file": "audit/round16/stageB_v2/LABEL_ACCESS_STAGEB.jsonl",
+    "jsonl_records": 1024,
+    "manifest_match": true,
+    "manifest_sha256": "82b83e36b612b2ee1425126f635a5003b306093435436c918e6eb94cc649d49d",
+    "records_marked_TEST_or_MRI": 0,
+    "sha256": "82b83e36b612b2ee1425126f635a5003b306093435436c918e6eb94cc649d49d",
+    "test_id_intersection": [],
+    "unique_case_ids": 128
+  },
+  "round24_stageA_seal_sha256": "c858a453ba0b80b7edfad0c3e138468ee3d97166add1ad8b4fe1fd11f29ffeae",
+  "schema": "Round24 Stage B historical AMOS TEST-label access audit; metadata only",
+  "split_counts": {
+    "development": 128,
+    "test": 80
+  },
+  "split_manifest_sha256": "d73910754bc23529b1ae83b56190cff690e425eff3ec52b5fd2535f9d28919e7",
+  "utc": "2026-11-19T15:52:32.263665+00:00"
+}

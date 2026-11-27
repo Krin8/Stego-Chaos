@@ -1,0 +1,31 @@
+# Clean-teacher P1 true OOF, fold-sequential execution
+python3 audit/p1_clean_teacher_oof_20261110/prepare.py
+python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/foldN/train_config.json --output audit/p1_clean_teacher_oof_20261110/foldN/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold N
+python3 audit/p1_clean_teacher_oof_20261110/verify_and_seal.py
+python3 audit/p1_clean_teacher_oof_20261110/score_stage_b.py
+
+# fold 1: training then image-only prediction/seal
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/fold1/train_config.json --output audit/p1_clean_teacher_oof_20261110/fold1/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold 1
+
+# fold 2: training then image-only prediction/seal
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/fold2/train_config.json --output audit/p1_clean_teacher_oof_20261110/fold2/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold 2
+
+# fold 3: training then image-only prediction/seal
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/fold3/train_config.json --output audit/p1_clean_teacher_oof_20261110/fold3/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold 3
+
+# fold 4: training then image-only prediction/seal
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/fold4/train_config.json --output audit/p1_clean_teacher_oof_20261110/fold4/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold 4
+
+# fold 5: training then image-only prediction/seal
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 -m src2.train_segmentation --config audit/p1_clean_teacher_oof_20261110/fold5/train_config.json --output audit/p1_clean_teacher_oof_20261110/fold5/training --clean-teacher
+python3 audit/p1_clean_teacher_oof_20261110/run_fold_a.py --fold 5
+
+python3 audit/p1_clean_teacher_oof_20261110/verify_and_seal.py
+
+python3 audit/p1_clean_teacher_oof_20261110/score_stage_b.py
+python3 audit/p1_clean_teacher_oof_20261110/summarize.py

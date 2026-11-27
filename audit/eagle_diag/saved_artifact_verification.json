@@ -1,0 +1,40 @@
+{
+  "producer": "saved_artifact_checks.py",
+  "checkpoint_sha256": "104451f341ffda9fd418f1108173687e2d554158e3268153df40cf493fdf1aee",
+  "checkpoint_batch": 5000,
+  "config_exact_match": true,
+  "all_source_files_unchanged": true,
+  "source_checks": {
+    "backbone.py": true,
+    "__init__.py": true,
+    "fit_clusters.py": true,
+    "loss.py": true,
+    "utils.py": true,
+    "visualize_segmentation.py": true,
+    "reference.py": true,
+    "train_segmentation.py": true,
+    "modules.py": true,
+    "workflow.py": true,
+    "eval_segmentation.py": true,
+    "data.py": true,
+    "tests/real_smoke.py": true,
+    "tests/test_eagle.py": true,
+    "tests/mps_smoke.py": true,
+    "vendor/eigen_modules.py": true,
+    "vendor/modules.py": true,
+    "vendor/train_segmentation_eigen.py": true
+  },
+  "train200_cpu_vs_saved_mps_max_code_difference": 7.926300168037415e-05,
+  "train200_cluster_agreement": 1.0,
+  "eight_val_cpu_vs_saved_cluster_differing_tokens": {
+    "1916": 0,
+    "2005": 0,
+    "2095": 0,
+    "2242": 0,
+    "1922": 0,
+    "2017": 0,
+    "2122": 0,
+    "2296": 0
+  },
+  "labels_used": false
+}

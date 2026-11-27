@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-04T11:07:51.198888+00:00",
+  "real_label_file_opens": 0,
+  "real_label_members_decoded": 0,
+  "real_label_file_hashes": 0,
+  "CHAOS_ground_truth_opens": 0,
+  "external_models_run": 0,
+  "external_scores_produced": 0,
+  "archive_exception": {
+    "opaque_archive_bytes_hashed": 24234336519,
+    "contains_compressed_label_bytes": true,
+    "label_members_decompressed_or_interpreted": false,
+    "authorization": "User explicitly required current archive MD5 verification"
+  },
+  "external_image_headers_read": 360,
+  "external_image_members_decoded_for_authorized_readiness_only": {
+    "CT_intensity_all_locked_cases": 40,
+    "MRI_image_only_orientation": 3
+  },
+  "external_pixel_read_receipts": [
+    "CT_INTENSITY_CHECKS.json",
+    "MRI_ORIENTATION.json"
+  ],
+  "external_header_read_receipts": "HEADER_READ_LEDGER.json",
+  "documentation_reads": [
+    "AMOS_README_LOCAL_COPY.md",
+    "COHORT_PROVENANCE.json",
+    "LICENCE.txt"
+  ],
+  "approved_hydration": {
+    "external_document_readme": true,
+    "CHAOS_CT_image_files": 219,
+    "external_cohort_image_downloads": 0,
+    "label_downloads": 0
+  },
+  "CHAOS_prediction_checks": "timing/*/STAGE_A_SEAL.json; CONVERSION_REGRESSION.json; SAVED_REGRESSION.json",
+  "note": "Low-level access logs count direct file opens. Archive image-member pixel decodes are counted separately above. Synthetic label mapping tests use generated integers only."
+}

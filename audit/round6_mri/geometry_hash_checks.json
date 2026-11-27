@@ -1,0 +1,26 @@
+{
+  "time": "2026-10-12T15:16:23.312008+00:00",
+  "checks": [
+    {
+      "path": "audit/mri/T1DUAL/geometry.npy",
+      "sha256": "610dd6f8ad3ad00f537e091777b59724383e19b7d8c0518fff8716b06b43ad79",
+      "verified_against": "audit/mri/stageA_manifest.json"
+    },
+    {
+      "path": "audit/mri/T1DUAL/centres_xy.npy",
+      "sha256": "00936170cc7f91f19b885522f822d07e4610e2058251979731569f00a56f40aa",
+      "verified_against": "audit/mri/stageA_manifest.json"
+    },
+    {
+      "path": "audit/mri/round3/T2SPIR/repair_full_body/data/geometry.npy",
+      "sha256": "0dcdbbfeeee701537e5f7ebe0ca91365d26d9c6ed4759769ccc41d090946b69a",
+      "verified_against": "audit/mri/round3/stageA_manifest.json"
+    },
+    {
+      "path": "audit/mri/round3/T2SPIR/repair_full_body/data/centres_xy.npy",
+      "sha256": "74e5881205afe310f2e308e73873d46605f282e97cdc9d421bf4bb34809e52f6",
+      "verified_against": "audit/mri/round3/stageA_manifest.json"
+    }
+  ],
+  "note": "Initial inspection assumed files key and raised KeyError before any hash comparison/output; lookup corrected to existing manifest dictionary. No experiment script or parameters changed."
+}

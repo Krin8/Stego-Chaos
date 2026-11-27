@@ -1,0 +1,26 @@
+{
+  "stage": "Round24 label-free KMeans timing estimate",
+  "fold": 0,
+  "arm": "W batch0 B12 sample proxy",
+  "sample_ids_sha256": "60c529af975b35b10e49e642e85edb2cda8acf0e8e6d6ca0171bfff0f69a37ab",
+  "sample_features_sha256": "f4f2e0e8422dc7408c203f7749d764e869790d1a74856c66307a3952e0da2431",
+  "sample_shape": [
+    1000000,
+    768
+  ],
+  "sample_dtype": "float32",
+  "K": 16,
+  "settings": {
+    "n_init": 3,
+    "max_iter": 100,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "init": "k-means++",
+    "random_state": 20261111,
+    "threadpool_limit": 2
+  },
+  "fit_seconds": 37.87853870802792,
+  "iterations": 67,
+  "labels_opened": 0,
+  "note": "timing proxy from frozen B12 features and the exact Round16 fold0 sample IDs; trained-head feature distribution may alter iteration count"
+}

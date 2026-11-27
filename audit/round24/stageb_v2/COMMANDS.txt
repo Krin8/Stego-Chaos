@@ -1,0 +1,28 @@
+2026-11-19 16:00 UTC | Stage B Addendum 1 SHA-256 verified as da9ed9b24dd1d5c3c4ba2f9548ac23345590a578bcba4146a9d3a0c5fee61d08.
+2026-11-19 16:00 UTC | Re-verified Stage A seal SHA-256 c858a453ba0b80b7edfad0c3e138468ee3d97166add1ad8b4fe1fd11f29ffeae, 41 listed artifacts, 23,040 hard maps + 23,040 soft maps and receipts, all declaration hashes, and historical audit SHA-256 0a19353894d6105e7efeb546eb8409fa1b80ac3350537498570ead2b98ce9bab. Stage B label opens in this command: 0.
+2026-11-19 16:00 UTC | Wrote Stage B projection and preflight verification records; no label files/members opened.
+
+2026-11-19 UTC | Corrected the Stage B projection unit error; preserved STAGEB_PROJECTION_INITIAL_ERRONEOUS.json unchanged. Corrected projection SHA-256 28b1b6e6042d8f264fe9610a9ae0376cb39d302cfc5628d1c5fcd057780d3c31; no labels opened.
+
+2026-11-19T17:49:01.535228+00:00 | Parsed Stage B training-selection runner; SHA-256 10bdf88edab5f2f73413e9966f643f817e82ab449d7be659e8d42af9fa811cbc. No label files opened by this command.
+
+2026-11-19T17:49:30.233473+00:00 | Static import-path fix: use the exact already-declared base.to_canonical helper (Round24 trainer copy of Round13 transform); previous attempt failed before labels. New runner SHA-256 405f15908cf84f4cab9c678e5b96b639be937d7dc23bfa03f24aeff929dda191.
+
+2026-11-19T17:49:46.984612+00:00 | Fixed Stage B addendum lookup path; previous attempt stopped before labels. Runner SHA-256 9157feca75e44d3fd75bc7543c36e01b1c918ec3fa28dc2f1306087acbac1ecd.
+
+2026-11-19T17:50:25.578597+00:00 | Corrected flattened soft-grid indexing: stored arrays are [rows,784,2], receipt reports logical [rows,28,28,2]. First failed attempt opened only amos_0006 as fold-0 training label and stopped before any selection record; retry recorded. Runner SHA-256 3bbb61418056ea8751c9c689872b2f7393ad9117a8ceee24b785a7841158c548.
+
+2026-11-19T17:53:22.605524+00:00 | Fixed arm-specific metadata selection (W boxes vs R rectangles) and added per-case resumable training-selection count units. Previous failure stopped after one DEV training label, fold0 amos_0006; no heldout access. Runner SHA-256 c9ade26cee3b0613c62b500a40c899a363ad2cddd9ef29bdff46b4d82c62aa1c.
+
+2026-11-19T17:57:09.844354+00:00 | Added Round17 ROI nearest-resize hard inversion and per-arm selection checkpoints. Previous run stopped on ROI rectangle inversion; DEV training label amos_0006 was read once in that attempt. Runner SHA-256 ad5f2ac83d4857cb552e9f3c117921f351660c6fd9cdf26e4aa41b23efb26bb7.
+
+2026-11-19T18:04:50Z | Runtime reassessment: one complete selection unit measured 199.09 s for 33 sampled slices; projected total 110.91 h including 25% buffer, exceeding approved 72 h. Stopped before further selection; no held-out labels opened. Reassessment SHA-256 49c9b075b775fcafaebe9361821e18600f5355159763cc5b6f7515cdcd99983b.
+
+2026-11-19T18:27:55Z | User approved extending the StageB total cap to 120 h. Approval record SHA-256 4c5d12ee5ebcb3d42cc9183e79eabfa5773a2e39d96584080d5cd0b866f47717. Scratch 35 GiB; existing sealed arm caches: fold0/amos_0006 W,R; incomplete amos_0009 excluded and will be recomputed.
+2026-11-19T18:28:00Z | Launch command: caffeinate -i python3 audit/round24/stageb_v2/select_stageb.py (resume from verified per-case caches; DEV training labels only).
+
+2026-11-19T18:31:44Z | Execution-control-only runner change: cap gate now reads the hash-verified user-approved 120-hour cap record; selection logic unchanged. Runner SHA-256 a6ed4895f1e200a7c6f2596a094a92e06aaebb71f512919905449ad181b9493d. Interrupted fold0 amos_0009_R unit preserved as partial and excluded; amos_0009_W remains sealed.
+2026-11-19T18:32:00Z | Relaunch command: caffeinate -i python3 audit/round24/stageb_v2/select_stageb.py (resume from per-arm caches; DEV training labels only).
+
+2026-11-20T02:59:47.204153+00:00 | StageB training-fold selection complete fold=0, hash=3793bacdfa772207c7c0a193732a4185749f87271fa4743fd41e2c2306e3302d, train-label member opens=102, no heldout labels opened.
+2026-11-20T03:01:23Z | STOP: found selection-sidecar variable shadowing in select_stageb.py lines 250, 269, 360; fold-0 selection sidecar missing and amos_0356_R cache sidecar overwritten. Worker interrupted before any held-out label open; see BUG_STOP.md (SHA-256 5ba4519ddc91ffa4a3b4b8bb0d300fd55700febffb2832033c12847baf220dd9).

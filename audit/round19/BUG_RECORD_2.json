@@ -1,0 +1,8 @@
+{
+  "defect": "The Round 19 v2 scorer had three stale references to the non-existent key candidates_v2; score records store candidates. The third was in cached-count reuse during fold 1.",
+  "detected": "After fold 0 training labels had been scored, before any selection record or held-out scoring.",
+  "action": "No selection or score was used. The scorer was corrected and calibration will be rerun from the sealed v2 candidate outputs.",
+  "labels_used_for_selection": false,
+  "test_labels_opened": 0,
+  "mri_labels_opened": 0
+}

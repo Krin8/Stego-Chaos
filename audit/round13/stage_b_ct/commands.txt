@@ -1,0 +1,20 @@
+CT-only Stage B command record
+All execution occurs from the STEGO project root. Existing artifacts are read-only.
+
+Synthetic metric/orientation tests (before external labels):
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python3 audit/round13/stage_b_ct/test_scorers.py
+
+Synthetic archive/prediction integration and single-read/MRI denial guards:
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python3 audit/round13/stage_b_ct/test_io_guard.py
+
+Approved CT scoring, complete seal verification before first label:
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python3 -u audit/round13/stage_b_ct/run_ct.py > audit/round13/stage_b_ct/scoring.log 2>&1
+
+Read-only one-second CPU sampling (no modification to active scorer):
+/usr/bin/sample 78753 1 10 -file audit/round13/stage_b_ct/scoring_performance_sample.txt
+
+After scorer exits normally: re-verify Stage A, report, seal Stage B (no label reads):
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python3 audit/round13/stage_b_ct/finalize.py
+
+Monitor existing scorer, prevent idle sleep, then finalize automatically. No restart or label reads:
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 caffeinate -i python3 -u audit/round13/stage_b_ct/watch_completion.py 78753 > audit/round13/stage_b_ct/finalize.log 2>&1

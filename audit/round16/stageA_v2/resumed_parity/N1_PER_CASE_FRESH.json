@@ -1,0 +1,8599 @@
+{
+  "fit": "inductive",
+  "seed": 0,
+  "fit_images": 1869,
+  "fit_patient_ids": [
+    "1",
+    "2",
+    "10",
+    "14",
+    "16",
+    "18",
+    "19",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+  ],
+  "centers_source": "/Users/navneetbavineni/STEGO/audit/final_pipeline/inductive_seed0_centers.npy",
+  "centers_source_sha256": "5f288520877d4ea6349b4ba705b689ed7babc823b694e61335cbad2a3db172d7",
+  "fit_metadata_source": "/Users/navneetbavineni/STEGO/audit/final_pipeline/inductive_seed0_fit.json",
+  "temperature": 0.1253172008451645,
+  "N2": {
+    "selected_cluster": 2,
+    "clusters": [
+      {
+        "cluster": 0,
+        "body_patches": 588,
+        "area": 0.0007755803002603734,
+        "centroid_x": 0.5991291313093207,
+        "centroid_y": 0.6211832456898932,
+        "mean_HU": -692.58043202251,
+        "candidate": false
+      },
+      {
+        "cluster": 1,
+        "body_patches": 246619,
+        "area": 0.32529394229577047,
+        "centroid_x": 0.5482244534366046,
+        "centroid_y": 0.4920318097733107,
+        "mean_HU": 42.26664133075019,
+        "candidate": false
+      },
+      {
+        "cluster": 2,
+        "body_patches": 116349,
+        "area": 0.15346597339284726,
+        "centroid_x": 0.37109347239282314,
+        "centroid_y": 0.4393635630829619,
+        "mean_HU": 129.42034515607776,
+        "candidate": true
+      },
+      {
+        "cluster": 3,
+        "body_patches": 67050,
+        "area": 0.08843989648377217,
+        "centroid_x": 0.4915088670234294,
+        "centroid_y": 0.5507218027171079,
+        "mean_HU": -64.50997744983239,
+        "candidate": false
+      },
+      {
+        "cluster": 4,
+        "body_patches": 799,
+        "area": 0.0010538922787551672,
+        "centroid_x": 0.7165680914110176,
+        "centroid_y": 0.6175448641050444,
+        "mean_HU": -768.5736829879436,
+        "candidate": false
+      },
+      {
+        "cluster": 5,
+        "body_patches": 115399,
+        "area": 0.15221290998256262,
+        "centroid_x": 0.5290226410222612,
+        "centroid_y": 0.505887941560746,
+        "mean_HU": -335.9412014747307,
+        "candidate": false
+      },
+      {
+        "cluster": 6,
+        "body_patches": 13,
+        "area": 1.7147183509157916e-05,
+        "centroid_x": 0.7583416731168444,
+        "centroid_y": 0.5757462382316589,
+        "mean_HU": -151.50379885160007,
+        "candidate": false
+      },
+      {
+        "cluster": 7,
+        "body_patches": 211325,
+        "area": 0.2787406580825228,
+        "centroid_x": 0.5044180370024755,
+        "centroid_y": 0.5483640354341277,
+        "mean_HU": -19.220459880594177,
+        "candidate": false
+      }
+    ]
+  },
+  "nearest": [
+    [
+      {
+        "distance": 0.06740617752075195,
+        "image_index": 0,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.11576581001281738,
+        "image_index": 0,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.1296091079711914,
+        "image_index": 0,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.14090120792388916,
+        "image_index": 0,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.1444317102432251,
+        "image_index": 0,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.14762663841247559,
+        "image_index": 0,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.14770591259002686,
+        "image_index": 0,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.15319228172302246,
+        "image_index": 0,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.15363562107086182,
+        "image_index": 0,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.15666401386260986,
+        "image_index": 0,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.157035231590271,
+        "image_index": 0,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.1570441722869873,
+        "image_index": 0,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.15760624408721924,
+        "image_index": 0,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.1582787036895752,
+        "image_index": 0,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.15920281410217285,
+        "image_index": 0,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.15992224216461182,
+        "image_index": 0,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.1601085662841797,
+        "image_index": 0,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.1605762243270874,
+        "image_index": 0,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.16300570964813232,
+        "image_index": 0,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.16349971294403076,
+        "image_index": 0,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.16360223293304443,
+        "image_index": 0,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.1641697883605957,
+        "image_index": 0,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.16622042655944824,
+        "image_index": 0,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.16640937328338623,
+        "image_index": 0,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.16677379608154297,
+        "image_index": 0,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.16685593128204346,
+        "image_index": 0,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.16700947284698486,
+        "image_index": 0,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.1670893430709839,
+        "image_index": 0,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.1671898365020752,
+        "image_index": 0,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.16751670837402344,
+        "image_index": 0,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.1676318645477295,
+        "image_index": 0,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.16764318943023682,
+        "image_index": 0,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.1678333282470703,
+        "image_index": 0,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.1678922176361084,
+        "image_index": 0,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.1680988073348999,
+        "image_index": 0,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.1688683032989502,
+        "image_index": 0,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.1694011688232422,
+        "image_index": 0,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.16944169998168945,
+        "image_index": 0,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.16949307918548584,
+        "image_index": 0,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.16949820518493652,
+        "image_index": 0,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.16953575611114502,
+        "image_index": 0,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.16963458061218262,
+        "image_index": 0,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.169746994972229,
+        "image_index": 0,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.16975367069244385,
+        "image_index": 0,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.1698288917541504,
+        "image_index": 0,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.17065012454986572,
+        "image_index": 0,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.17118346691131592,
+        "image_index": 0,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.17138218879699707,
+        "image_index": 0,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.17138934135437012,
+        "image_index": 0,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.17151522636413574,
+        "image_index": 0,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.17159605026245117,
+        "image_index": 0,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.1716597080230713,
+        "image_index": 0,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.1718219518661499,
+        "image_index": 0,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.17198431491851807,
+        "image_index": 0,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.17204618453979492,
+        "image_index": 0,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.17231345176696777,
+        "image_index": 0,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.17235898971557617,
+        "image_index": 0,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.17258262634277344,
+        "image_index": 0,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.172599196434021,
+        "image_index": 0,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.1727151870727539,
+        "image_index": 0,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.17298996448516846,
+        "image_index": 0,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.17329561710357666,
+        "image_index": 0,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.1734154224395752,
+        "image_index": 0,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.17345786094665527,
+        "image_index": 0,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.17354893684387207,
+        "image_index": 0,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.1736994981765747,
+        "image_index": 0,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.17370223999023438,
+        "image_index": 0,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.17384803295135498,
+        "image_index": 0,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.17387104034423828,
+        "image_index": 0,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.1738818883895874,
+        "image_index": 0,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.17389845848083496,
+        "image_index": 0,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.17396092414855957,
+        "image_index": 0,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.17410016059875488,
+        "image_index": 0,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.1742790937423706,
+        "image_index": 0,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.17446935176849365,
+        "image_index": 0,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.17456066608428955,
+        "image_index": 0,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.1748896837234497,
+        "image_index": 0,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.17505109310150146,
+        "image_index": 0,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.17516231536865234,
+        "image_index": 0,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.1751941442489624,
+        "image_index": 0,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.17526817321777344,
+        "image_index": 0,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.17528438568115234,
+        "image_index": 0,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.17531514167785645,
+        "image_index": 0,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.17543470859527588,
+        "image_index": 0,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.17551517486572266,
+        "image_index": 0,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.17552149295806885,
+        "image_index": 0,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.17558443546295166,
+        "image_index": 0,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.17570090293884277,
+        "image_index": 0,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.17574822902679443,
+        "image_index": 0,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.17585909366607666,
+        "image_index": 0,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.17592084407806396,
+        "image_index": 0,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.17598390579223633,
+        "image_index": 0,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.1760009527206421,
+        "image_index": 0,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.17608380317687988,
+        "image_index": 0,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.17612028121948242,
+        "image_index": 0,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.17649471759796143,
+        "image_index": 0,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.17653954029083252,
+        "image_index": 0,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.176560640335083,
+        "image_index": 0,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.17657685279846191,
+        "image_index": 0,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.17658758163452148,
+        "image_index": 0,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.1766197681427002,
+        "image_index": 0,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.17662274837493896,
+        "image_index": 0,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.1767129898071289,
+        "image_index": 0,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.17671692371368408,
+        "image_index": 0,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.17693805694580078,
+        "image_index": 0,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.17697012424468994,
+        "image_index": 0,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.1769862174987793,
+        "image_index": 0,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.17705631256103516,
+        "image_index": 0,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.1771836280822754,
+        "image_index": 0,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.17719388008117676,
+        "image_index": 0,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.17727339267730713,
+        "image_index": 0,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.17728400230407715,
+        "image_index": 0,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.17734098434448242,
+        "image_index": 0,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.1774289608001709,
+        "image_index": 0,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.17744743824005127,
+        "image_index": 0,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.1774899959564209,
+        "image_index": 0,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.17755532264709473,
+        "image_index": 0,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.1776125431060791,
+        "image_index": 0,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.17767107486724854,
+        "image_index": 0,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.17767727375030518,
+        "image_index": 0,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.1777200698852539,
+        "image_index": 0,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.17785608768463135,
+        "image_index": 0,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.17793583869934082,
+        "image_index": 0,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.17799711227416992,
+        "image_index": 0,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.17806029319763184,
+        "image_index": 0,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.1781233549118042,
+        "image_index": 0,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.17817246913909912,
+        "image_index": 0,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.17818772792816162,
+        "image_index": 0,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.178230881690979,
+        "image_index": 0,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.17832767963409424,
+        "image_index": 0,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.1784515380859375,
+        "image_index": 0,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.17859327793121338,
+        "image_index": 0,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.17868483066558838,
+        "image_index": 0,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.17893409729003906,
+        "image_index": 0,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.17900478839874268,
+        "image_index": 0,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.1791771650314331,
+        "image_index": 0,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.17924845218658447,
+        "image_index": 0,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.179360032081604,
+        "image_index": 0,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.17936646938323975,
+        "image_index": 0,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.17938411235809326,
+        "image_index": 0,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.17943978309631348,
+        "image_index": 0,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.17944347858428955,
+        "image_index": 0,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.1794818639755249,
+        "image_index": 0,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.17971622943878174,
+        "image_index": 0,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.17981696128845215,
+        "image_index": 0,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.1798548698425293,
+        "image_index": 0,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.17993175983428955,
+        "image_index": 0,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.17997193336486816,
+        "image_index": 0,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.18012738227844238,
+        "image_index": 0,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.1801372766494751,
+        "image_index": 0,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.1801917552947998,
+        "image_index": 0,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.1802147626876831,
+        "image_index": 0,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.18022465705871582,
+        "image_index": 0,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.1802361011505127,
+        "image_index": 0,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.18040108680725098,
+        "image_index": 0,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.18040239810943604,
+        "image_index": 0,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.18043625354766846,
+        "image_index": 0,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.18051695823669434,
+        "image_index": 0,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.18053293228149414,
+        "image_index": 0,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.1805640459060669,
+        "image_index": 0,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.18059372901916504,
+        "image_index": 0,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.18064546585083008,
+        "image_index": 0,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.18069660663604736,
+        "image_index": 0,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.1807016134262085,
+        "image_index": 0,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.18070268630981445,
+        "image_index": 0,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.18074464797973633,
+        "image_index": 0,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.18089532852172852,
+        "image_index": 0,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.1809159517288208,
+        "image_index": 0,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.18096137046813965,
+        "image_index": 0,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.18100619316101074,
+        "image_index": 0,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.18102586269378662,
+        "image_index": 0,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.18106448650360107,
+        "image_index": 0,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.18108594417572021,
+        "image_index": 0,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.1812608242034912,
+        "image_index": 0,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.18131911754608154,
+        "image_index": 0,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.1813586950302124,
+        "image_index": 0,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.1813983917236328,
+        "image_index": 0,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.18183362483978271,
+        "image_index": 0,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.1818455457687378,
+        "image_index": 0,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.18188023567199707,
+        "image_index": 0,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.1818937063217163,
+        "image_index": 0,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.18201398849487305,
+        "image_index": 0,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.18201708793640137,
+        "image_index": 0,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.18208980560302734,
+        "image_index": 0,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.1821150779724121,
+        "image_index": 0,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.18217241764068604,
+        "image_index": 0,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.18224012851715088,
+        "image_index": 0,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.1823117733001709,
+        "image_index": 0,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.18242311477661133,
+        "image_index": 0,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.18245911598205566,
+        "image_index": 0,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.1825038194656372,
+        "image_index": 0,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.18256902694702148,
+        "image_index": 0,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.18257200717926025,
+        "image_index": 0,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.18257880210876465,
+        "image_index": 0,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.18263447284698486,
+        "image_index": 0,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.18266284465789795,
+        "image_index": 0,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.1826709508895874,
+        "image_index": 0,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.18272578716278076,
+        "image_index": 0,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.1829209327697754,
+        "image_index": 0,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.1830153465270996,
+        "image_index": 0,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.21455156803131104,
+        "image_index": 1,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.21723198890686035,
+        "image_index": 1,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.218847393989563,
+        "image_index": 1,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.21904873847961426,
+        "image_index": 1,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.22172105312347412,
+        "image_index": 1,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.22370553016662598,
+        "image_index": 1,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.2240830659866333,
+        "image_index": 1,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.2263425588607788,
+        "image_index": 1,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.2264399528503418,
+        "image_index": 1,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.22668719291687012,
+        "image_index": 1,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.22703313827514648,
+        "image_index": 1,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.2281118631362915,
+        "image_index": 1,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.2287294864654541,
+        "image_index": 1,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.22901248931884766,
+        "image_index": 1,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.22987663745880127,
+        "image_index": 1,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.22999250888824463,
+        "image_index": 1,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.23004090785980225,
+        "image_index": 1,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.23030197620391846,
+        "image_index": 1,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.2303694486618042,
+        "image_index": 1,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.2314009666442871,
+        "image_index": 1,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.23142802715301514,
+        "image_index": 1,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.23145484924316406,
+        "image_index": 1,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.23154985904693604,
+        "image_index": 1,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.23169326782226562,
+        "image_index": 1,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.23170924186706543,
+        "image_index": 1,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.23171281814575195,
+        "image_index": 1,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.23182928562164307,
+        "image_index": 1,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.2318485975265503,
+        "image_index": 1,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.2322922945022583,
+        "image_index": 1,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.23232340812683105,
+        "image_index": 1,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.23271691799163818,
+        "image_index": 1,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.23283183574676514,
+        "image_index": 1,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.23292028903961182,
+        "image_index": 1,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.23335444927215576,
+        "image_index": 1,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.2334272861480713,
+        "image_index": 1,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.23356091976165771,
+        "image_index": 1,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.23405468463897705,
+        "image_index": 1,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.234183669090271,
+        "image_index": 1,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.2343655824661255,
+        "image_index": 1,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.23464429378509521,
+        "image_index": 1,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.23472893238067627,
+        "image_index": 1,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.23487472534179688,
+        "image_index": 1,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.23514950275421143,
+        "image_index": 1,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.23523199558258057,
+        "image_index": 1,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.23529553413391113,
+        "image_index": 1,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.23536419868469238,
+        "image_index": 1,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.2355133295059204,
+        "image_index": 1,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.23554694652557373,
+        "image_index": 1,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.2355879545211792,
+        "image_index": 1,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.2358919382095337,
+        "image_index": 1,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.23608803749084473,
+        "image_index": 1,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.23620307445526123,
+        "image_index": 1,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.2364743947982788,
+        "image_index": 1,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.23652863502502441,
+        "image_index": 1,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.23661518096923828,
+        "image_index": 1,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.23664259910583496,
+        "image_index": 1,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.23665189743041992,
+        "image_index": 1,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.23672878742218018,
+        "image_index": 1,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.23687446117401123,
+        "image_index": 1,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.23693645000457764,
+        "image_index": 1,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.23701214790344238,
+        "image_index": 1,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.23714423179626465,
+        "image_index": 1,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.2373868227005005,
+        "image_index": 1,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.23747456073760986,
+        "image_index": 1,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.237565279006958,
+        "image_index": 1,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.2377852201461792,
+        "image_index": 1,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.23779094219207764,
+        "image_index": 1,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.23782134056091309,
+        "image_index": 1,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.23802530765533447,
+        "image_index": 1,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.2380831241607666,
+        "image_index": 1,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.2381267547607422,
+        "image_index": 1,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.23816323280334473,
+        "image_index": 1,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.23820292949676514,
+        "image_index": 1,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.23833870887756348,
+        "image_index": 1,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.2383565902709961,
+        "image_index": 1,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.2384268045425415,
+        "image_index": 1,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.2384406328201294,
+        "image_index": 1,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.2388010025024414,
+        "image_index": 1,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.23881399631500244,
+        "image_index": 1,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.2388162612915039,
+        "image_index": 1,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.23883235454559326,
+        "image_index": 1,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.23883259296417236,
+        "image_index": 1,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.23895645141601562,
+        "image_index": 1,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.23920738697052002,
+        "image_index": 1,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.2392134666442871,
+        "image_index": 1,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.23923563957214355,
+        "image_index": 1,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.23940980434417725,
+        "image_index": 1,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.23952901363372803,
+        "image_index": 1,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.23978590965270996,
+        "image_index": 1,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.23985016345977783,
+        "image_index": 1,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.23990535736083984,
+        "image_index": 1,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.23995733261108398,
+        "image_index": 1,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.23996055126190186,
+        "image_index": 1,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.23999381065368652,
+        "image_index": 1,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.24002981185913086,
+        "image_index": 1,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.2400449514389038,
+        "image_index": 1,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.24005818367004395,
+        "image_index": 1,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.24006164073944092,
+        "image_index": 1,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.240081787109375,
+        "image_index": 1,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.2400907278060913,
+        "image_index": 1,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.24016046524047852,
+        "image_index": 1,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.24017202854156494,
+        "image_index": 1,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.24023401737213135,
+        "image_index": 1,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.24033844470977783,
+        "image_index": 1,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.24034583568572998,
+        "image_index": 1,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.24039888381958008,
+        "image_index": 1,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.24052155017852783,
+        "image_index": 1,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.24055707454681396,
+        "image_index": 1,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.24061667919158936,
+        "image_index": 1,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.2406712770462036,
+        "image_index": 1,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.2407066822052002,
+        "image_index": 1,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.2409055233001709,
+        "image_index": 1,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.2409430742263794,
+        "image_index": 1,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.2409433126449585,
+        "image_index": 1,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.24114453792572021,
+        "image_index": 1,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.2411656379699707,
+        "image_index": 1,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.24119973182678223,
+        "image_index": 1,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.2412205934524536,
+        "image_index": 1,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.24141192436218262,
+        "image_index": 1,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.24143600463867188,
+        "image_index": 1,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.24159300327301025,
+        "image_index": 1,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.24163341522216797,
+        "image_index": 1,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.24166202545166016,
+        "image_index": 1,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.24177348613739014,
+        "image_index": 1,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.24182915687561035,
+        "image_index": 1,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.24185967445373535,
+        "image_index": 1,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.24190664291381836,
+        "image_index": 1,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.24196100234985352,
+        "image_index": 1,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.24197232723236084,
+        "image_index": 1,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.24199509620666504,
+        "image_index": 1,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.242048978805542,
+        "image_index": 1,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.24223041534423828,
+        "image_index": 1,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.2422412633895874,
+        "image_index": 1,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.24225950241088867,
+        "image_index": 1,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.24231863021850586,
+        "image_index": 1,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.24233543872833252,
+        "image_index": 1,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.24239277839660645,
+        "image_index": 1,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.24239635467529297,
+        "image_index": 1,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.24244427680969238,
+        "image_index": 1,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.24248433113098145,
+        "image_index": 1,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.24256467819213867,
+        "image_index": 1,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.2426232099533081,
+        "image_index": 1,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.24264025688171387,
+        "image_index": 1,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.2426910400390625,
+        "image_index": 1,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.24289321899414062,
+        "image_index": 1,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.2429218292236328,
+        "image_index": 1,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.24297213554382324,
+        "image_index": 1,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.24307489395141602,
+        "image_index": 1,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.24307787418365479,
+        "image_index": 1,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.2431429624557495,
+        "image_index": 1,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.2431555986404419,
+        "image_index": 1,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.24315714836120605,
+        "image_index": 1,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.24318397045135498,
+        "image_index": 1,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.24326372146606445,
+        "image_index": 1,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.24327480792999268,
+        "image_index": 1,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.24335360527038574,
+        "image_index": 1,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.24337613582611084,
+        "image_index": 1,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.24343454837799072,
+        "image_index": 1,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.24344682693481445,
+        "image_index": 1,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.24348652362823486,
+        "image_index": 1,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.243522047996521,
+        "image_index": 1,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.24353814125061035,
+        "image_index": 1,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.2435755729675293,
+        "image_index": 1,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.24371564388275146,
+        "image_index": 1,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.24374735355377197,
+        "image_index": 1,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.2438523769378662,
+        "image_index": 1,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.2440342903137207,
+        "image_index": 1,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.24407851696014404,
+        "image_index": 1,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.2441246509552002,
+        "image_index": 1,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.24412834644317627,
+        "image_index": 1,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.24414324760437012,
+        "image_index": 1,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.24416100978851318,
+        "image_index": 1,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.24420487880706787,
+        "image_index": 1,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.24424803256988525,
+        "image_index": 1,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.24431860446929932,
+        "image_index": 1,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.24438893795013428,
+        "image_index": 1,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.24440360069274902,
+        "image_index": 1,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.24446094036102295,
+        "image_index": 1,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.24452054500579834,
+        "image_index": 1,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.24460339546203613,
+        "image_index": 1,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.2447512149810791,
+        "image_index": 1,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.24479997158050537,
+        "image_index": 1,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.2448716163635254,
+        "image_index": 1,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.24488699436187744,
+        "image_index": 1,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.24491679668426514,
+        "image_index": 1,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.2449188232421875,
+        "image_index": 1,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.24494576454162598,
+        "image_index": 1,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.2449570894241333,
+        "image_index": 1,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.24497032165527344,
+        "image_index": 1,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.24497663974761963,
+        "image_index": 1,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.2450159788131714,
+        "image_index": 1,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.24505984783172607,
+        "image_index": 1,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.24507129192352295,
+        "image_index": 1,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.2451268434524536,
+        "image_index": 1,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.24515211582183838,
+        "image_index": 1,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.24515342712402344,
+        "image_index": 1,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.245161771774292,
+        "image_index": 1,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.2452162504196167,
+        "image_index": 1,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.24522149562835693,
+        "image_index": 1,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.24527549743652344,
+        "image_index": 1,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.055214762687683105,
+        "image_index": 2,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.05564999580383301,
+        "image_index": 2,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.055944204330444336,
+        "image_index": 2,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.0559689998626709,
+        "image_index": 2,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.056827664375305176,
+        "image_index": 2,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.057366132736206055,
+        "image_index": 2,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.05752921104431152,
+        "image_index": 2,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.05767083168029785,
+        "image_index": 2,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.05773055553436279,
+        "image_index": 2,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.057846903800964355,
+        "image_index": 2,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.05792534351348877,
+        "image_index": 2,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.058214426040649414,
+        "image_index": 2,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.05827987194061279,
+        "image_index": 2,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.05857217311859131,
+        "image_index": 2,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.05857527256011963,
+        "image_index": 2,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.05858278274536133,
+        "image_index": 2,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.058702945709228516,
+        "image_index": 2,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.05877053737640381,
+        "image_index": 2,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.058799147605895996,
+        "image_index": 2,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.05883824825286865,
+        "image_index": 2,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.059053659439086914,
+        "image_index": 2,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.05905652046203613,
+        "image_index": 2,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.05907440185546875,
+        "image_index": 2,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.059273600578308105,
+        "image_index": 2,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.05933976173400879,
+        "image_index": 2,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.059346675872802734,
+        "image_index": 2,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.059378862380981445,
+        "image_index": 2,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.059380173683166504,
+        "image_index": 2,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.059381961822509766,
+        "image_index": 2,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.05948758125305176,
+        "image_index": 2,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.05963408946990967,
+        "image_index": 2,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.05969715118408203,
+        "image_index": 2,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.059778571128845215,
+        "image_index": 2,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.060131072998046875,
+        "image_index": 2,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.060140132904052734,
+        "image_index": 2,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.06018626689910889,
+        "image_index": 2,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.06037759780883789,
+        "image_index": 2,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.0606006383895874,
+        "image_index": 2,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.060606956481933594,
+        "image_index": 2,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.06074869632720947,
+        "image_index": 2,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.060788750648498535,
+        "image_index": 2,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.06081092357635498,
+        "image_index": 2,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.060820579528808594,
+        "image_index": 2,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.06091427803039551,
+        "image_index": 2,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.0609898567199707,
+        "image_index": 2,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.06109011173248291,
+        "image_index": 2,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.0611567497253418,
+        "image_index": 2,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.06123805046081543,
+        "image_index": 2,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.06127572059631348,
+        "image_index": 2,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.06128406524658203,
+        "image_index": 2,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.06131255626678467,
+        "image_index": 2,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.06137514114379883,
+        "image_index": 2,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.06141865253448486,
+        "image_index": 2,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.06146049499511719,
+        "image_index": 2,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.06154310703277588,
+        "image_index": 2,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.061550259590148926,
+        "image_index": 2,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.06158924102783203,
+        "image_index": 2,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.06174826622009277,
+        "image_index": 2,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.06176197528839111,
+        "image_index": 2,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.06181216239929199,
+        "image_index": 2,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.06184494495391846,
+        "image_index": 2,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.061881065368652344,
+        "image_index": 2,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.0618823766708374,
+        "image_index": 2,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.061988234519958496,
+        "image_index": 2,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.06203198432922363,
+        "image_index": 2,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.06203746795654297,
+        "image_index": 2,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.06204485893249512,
+        "image_index": 2,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.062087178230285645,
+        "image_index": 2,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.06216716766357422,
+        "image_index": 2,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.062209248542785645,
+        "image_index": 2,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.0622098445892334,
+        "image_index": 2,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.0622943639755249,
+        "image_index": 2,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.06231415271759033,
+        "image_index": 2,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.062317848205566406,
+        "image_index": 2,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.062346577644348145,
+        "image_index": 2,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.06242871284484863,
+        "image_index": 2,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.062454819679260254,
+        "image_index": 2,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.0624699592590332,
+        "image_index": 2,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.0625457763671875,
+        "image_index": 2,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.06259024143218994,
+        "image_index": 2,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.06259441375732422,
+        "image_index": 2,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.06267082691192627,
+        "image_index": 2,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.06271195411682129,
+        "image_index": 2,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.06277000904083252,
+        "image_index": 2,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.06277620792388916,
+        "image_index": 2,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.06277656555175781,
+        "image_index": 2,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.06278705596923828,
+        "image_index": 2,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.0628126859664917,
+        "image_index": 2,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.06292307376861572,
+        "image_index": 2,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.06292974948883057,
+        "image_index": 2,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.0630103349685669,
+        "image_index": 2,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.06303858757019043,
+        "image_index": 2,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.06305551528930664,
+        "image_index": 2,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.06305885314941406,
+        "image_index": 2,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.06309700012207031,
+        "image_index": 2,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.06310749053955078,
+        "image_index": 2,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.06316649913787842,
+        "image_index": 2,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.06321895122528076,
+        "image_index": 2,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.06323075294494629,
+        "image_index": 2,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.06323373317718506,
+        "image_index": 2,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.06328415870666504,
+        "image_index": 2,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.06334412097930908,
+        "image_index": 2,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.06334936618804932,
+        "image_index": 2,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.06335151195526123,
+        "image_index": 2,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.06339359283447266,
+        "image_index": 2,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.06347346305847168,
+        "image_index": 2,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.06355750560760498,
+        "image_index": 2,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.06360483169555664,
+        "image_index": 2,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.06360983848571777,
+        "image_index": 2,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.06362640857696533,
+        "image_index": 2,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.06362748146057129,
+        "image_index": 2,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.06363201141357422,
+        "image_index": 2,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.06366372108459473,
+        "image_index": 2,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.06374847888946533,
+        "image_index": 2,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.06377661228179932,
+        "image_index": 2,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.06379342079162598,
+        "image_index": 2,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.06383204460144043,
+        "image_index": 2,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.06384801864624023,
+        "image_index": 2,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.06385600566864014,
+        "image_index": 2,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.06385958194732666,
+        "image_index": 2,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.06389641761779785,
+        "image_index": 2,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.06390094757080078,
+        "image_index": 2,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.06393623352050781,
+        "image_index": 2,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.06395041942596436,
+        "image_index": 2,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.06398987770080566,
+        "image_index": 2,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.06399142742156982,
+        "image_index": 2,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.06400704383850098,
+        "image_index": 2,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.06403732299804688,
+        "image_index": 2,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.06411004066467285,
+        "image_index": 2,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.06411051750183105,
+        "image_index": 2,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.0641319751739502,
+        "image_index": 2,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.0641402006149292,
+        "image_index": 2,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.06415092945098877,
+        "image_index": 2,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.06418251991271973,
+        "image_index": 2,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.06421959400177002,
+        "image_index": 2,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.0642315149307251,
+        "image_index": 2,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.06423783302307129,
+        "image_index": 2,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.06424438953399658,
+        "image_index": 2,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.06424438953399658,
+        "image_index": 2,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.06424474716186523,
+        "image_index": 2,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.06426680088043213,
+        "image_index": 2,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.0642845630645752,
+        "image_index": 2,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.06429338455200195,
+        "image_index": 2,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.06430268287658691,
+        "image_index": 2,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.0643090009689331,
+        "image_index": 2,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.06433248519897461,
+        "image_index": 2,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.06434237957000732,
+        "image_index": 2,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.06434714794158936,
+        "image_index": 2,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.06437015533447266,
+        "image_index": 2,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.06437194347381592,
+        "image_index": 2,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.06441235542297363,
+        "image_index": 2,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.06444156169891357,
+        "image_index": 2,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.06445038318634033,
+        "image_index": 2,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.06447339057922363,
+        "image_index": 2,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.06447732448577881,
+        "image_index": 2,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.06447899341583252,
+        "image_index": 2,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.06449472904205322,
+        "image_index": 2,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.06449532508850098,
+        "image_index": 2,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.06450867652893066,
+        "image_index": 2,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.06451451778411865,
+        "image_index": 2,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.0645376443862915,
+        "image_index": 2,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.06455004215240479,
+        "image_index": 2,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.06459856033325195,
+        "image_index": 2,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.06460416316986084,
+        "image_index": 2,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.0646066665649414,
+        "image_index": 2,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.06461906433105469,
+        "image_index": 2,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.06461977958679199,
+        "image_index": 2,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.06464695930480957,
+        "image_index": 2,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.06470704078674316,
+        "image_index": 2,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.06474459171295166,
+        "image_index": 2,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.06481969356536865,
+        "image_index": 2,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.06482243537902832,
+        "image_index": 2,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.06486165523529053,
+        "image_index": 2,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.06486284732818604,
+        "image_index": 2,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.06488692760467529,
+        "image_index": 2,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.06490719318389893,
+        "image_index": 2,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.06493532657623291,
+        "image_index": 2,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.06493711471557617,
+        "image_index": 2,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.06496322154998779,
+        "image_index": 2,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.06496429443359375,
+        "image_index": 2,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.0650097131729126,
+        "image_index": 2,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.0650174617767334,
+        "image_index": 2,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.06503665447235107,
+        "image_index": 2,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.0650627613067627,
+        "image_index": 2,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.0650947093963623,
+        "image_index": 2,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.0651012659072876,
+        "image_index": 2,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.06515276432037354,
+        "image_index": 2,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.06516849994659424,
+        "image_index": 2,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.06519448757171631,
+        "image_index": 2,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.0652010440826416,
+        "image_index": 2,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.06520390510559082,
+        "image_index": 2,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.06520867347717285,
+        "image_index": 2,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.06522905826568604,
+        "image_index": 2,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.06525099277496338,
+        "image_index": 2,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.06527566909790039,
+        "image_index": 2,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.06528055667877197,
+        "image_index": 2,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.06528306007385254,
+        "image_index": 2,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.06530296802520752,
+        "image_index": 2,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.06530940532684326,
+        "image_index": 2,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.06531143188476562,
+        "image_index": 2,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.04830038547515869,
+        "image_index": 3,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.04929172992706299,
+        "image_index": 3,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.05042266845703125,
+        "image_index": 3,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.050750732421875,
+        "image_index": 3,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.051455140113830566,
+        "image_index": 3,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.05233752727508545,
+        "image_index": 3,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.05247330665588379,
+        "image_index": 3,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.05251359939575195,
+        "image_index": 3,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.05364513397216797,
+        "image_index": 3,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.053881049156188965,
+        "image_index": 3,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.05390584468841553,
+        "image_index": 3,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.05417168140411377,
+        "image_index": 3,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.054341793060302734,
+        "image_index": 3,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.05457782745361328,
+        "image_index": 3,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.054924964904785156,
+        "image_index": 3,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.0550076961517334,
+        "image_index": 3,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.05536627769470215,
+        "image_index": 3,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.05537056922912598,
+        "image_index": 3,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.055854201316833496,
+        "image_index": 3,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.05623805522918701,
+        "image_index": 3,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.056355834007263184,
+        "image_index": 3,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.056807518005371094,
+        "image_index": 3,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.05696535110473633,
+        "image_index": 3,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.05707252025604248,
+        "image_index": 3,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.057105183601379395,
+        "image_index": 3,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.05739748477935791,
+        "image_index": 3,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.05743443965911865,
+        "image_index": 3,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.05767488479614258,
+        "image_index": 3,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.05791056156158447,
+        "image_index": 3,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.05795753002166748,
+        "image_index": 3,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.05818653106689453,
+        "image_index": 3,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.05822157859802246,
+        "image_index": 3,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.058283090591430664,
+        "image_index": 3,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.058472633361816406,
+        "image_index": 3,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.058545827865600586,
+        "image_index": 3,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.058582186698913574,
+        "image_index": 3,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.05859208106994629,
+        "image_index": 3,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.058644652366638184,
+        "image_index": 3,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.05866134166717529,
+        "image_index": 3,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.05867791175842285,
+        "image_index": 3,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.058922648429870605,
+        "image_index": 3,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.05905044078826904,
+        "image_index": 3,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.05914759635925293,
+        "image_index": 3,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.05926811695098877,
+        "image_index": 3,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.05940675735473633,
+        "image_index": 3,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.0594480037689209,
+        "image_index": 3,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.0595630407333374,
+        "image_index": 3,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.05975472927093506,
+        "image_index": 3,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.05975663661956787,
+        "image_index": 3,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.05976057052612305,
+        "image_index": 3,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.05982863903045654,
+        "image_index": 3,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.06002604961395264,
+        "image_index": 3,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.06006050109863281,
+        "image_index": 3,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.06030893325805664,
+        "image_index": 3,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.06032073497772217,
+        "image_index": 3,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.0603635311126709,
+        "image_index": 3,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.06045699119567871,
+        "image_index": 3,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.060523390769958496,
+        "image_index": 3,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.060694098472595215,
+        "image_index": 3,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.06076550483703613,
+        "image_index": 3,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.06076669692993164,
+        "image_index": 3,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.0608065128326416,
+        "image_index": 3,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.06083416938781738,
+        "image_index": 3,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.06085634231567383,
+        "image_index": 3,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.06095588207244873,
+        "image_index": 3,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.06101405620574951,
+        "image_index": 3,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.061051368713378906,
+        "image_index": 3,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.061073899269104004,
+        "image_index": 3,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.06108129024505615,
+        "image_index": 3,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.06109154224395752,
+        "image_index": 3,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.06109189987182617,
+        "image_index": 3,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.0611194372177124,
+        "image_index": 3,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.06113135814666748,
+        "image_index": 3,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.0611417293548584,
+        "image_index": 3,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.06121218204498291,
+        "image_index": 3,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.061281561851501465,
+        "image_index": 3,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.061327338218688965,
+        "image_index": 3,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.06142771244049072,
+        "image_index": 3,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.061452388763427734,
+        "image_index": 3,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.06158113479614258,
+        "image_index": 3,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.061604857444763184,
+        "image_index": 3,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.06163382530212402,
+        "image_index": 3,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.06163585186004639,
+        "image_index": 3,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.06163907051086426,
+        "image_index": 3,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.061684489250183105,
+        "image_index": 3,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.061713457107543945,
+        "image_index": 3,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.061728715896606445,
+        "image_index": 3,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.06173300743103027,
+        "image_index": 3,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.06175720691680908,
+        "image_index": 3,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.061894893646240234,
+        "image_index": 3,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.06193876266479492,
+        "image_index": 3,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.06199514865875244,
+        "image_index": 3,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.062007784843444824,
+        "image_index": 3,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.062097907066345215,
+        "image_index": 3,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.062117695808410645,
+        "image_index": 3,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.062125325202941895,
+        "image_index": 3,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.06212568283081055,
+        "image_index": 3,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.062140703201293945,
+        "image_index": 3,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.062227845191955566,
+        "image_index": 3,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.0622786283493042,
+        "image_index": 3,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.06234729290008545,
+        "image_index": 3,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.06235992908477783,
+        "image_index": 3,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.06240415573120117,
+        "image_index": 3,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.06241202354431152,
+        "image_index": 3,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.06241559982299805,
+        "image_index": 3,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.062416911125183105,
+        "image_index": 3,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.06242716312408447,
+        "image_index": 3,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.062444329261779785,
+        "image_index": 3,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.06249213218688965,
+        "image_index": 3,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.06251060962677002,
+        "image_index": 3,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.06256365776062012,
+        "image_index": 3,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.06259298324584961,
+        "image_index": 3,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.06259310245513916,
+        "image_index": 3,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.06260764598846436,
+        "image_index": 3,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.06265485286712646,
+        "image_index": 3,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.06266379356384277,
+        "image_index": 3,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.0627211332321167,
+        "image_index": 3,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.06272542476654053,
+        "image_index": 3,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.06273293495178223,
+        "image_index": 3,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.06274962425231934,
+        "image_index": 3,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.062782883644104,
+        "image_index": 3,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.0628821849822998,
+        "image_index": 3,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.06291341781616211,
+        "image_index": 3,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.06291460990905762,
+        "image_index": 3,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.06296920776367188,
+        "image_index": 3,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.06299805641174316,
+        "image_index": 3,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.06300985813140869,
+        "image_index": 3,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.0630117654800415,
+        "image_index": 3,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.0630263090133667,
+        "image_index": 3,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.0630570650100708,
+        "image_index": 3,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.06306755542755127,
+        "image_index": 3,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.06308019161224365,
+        "image_index": 3,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.0631718635559082,
+        "image_index": 3,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.06319272518157959,
+        "image_index": 3,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.06320774555206299,
+        "image_index": 3,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.06320834159851074,
+        "image_index": 3,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.06327569484710693,
+        "image_index": 3,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.06331026554107666,
+        "image_index": 3,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.0633244514465332,
+        "image_index": 3,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.06332981586456299,
+        "image_index": 3,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.06333780288696289,
+        "image_index": 3,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.06338119506835938,
+        "image_index": 3,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.0633845329284668,
+        "image_index": 3,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.06343138217926025,
+        "image_index": 3,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.06344234943389893,
+        "image_index": 3,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.06346046924591064,
+        "image_index": 3,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.06346416473388672,
+        "image_index": 3,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.06356370449066162,
+        "image_index": 3,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.06357443332672119,
+        "image_index": 3,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.06361138820648193,
+        "image_index": 3,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.0636831521987915,
+        "image_index": 3,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.06370246410369873,
+        "image_index": 3,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.06373441219329834,
+        "image_index": 3,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.06374251842498779,
+        "image_index": 3,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.06375682353973389,
+        "image_index": 3,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.06378984451293945,
+        "image_index": 3,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.06381630897521973,
+        "image_index": 3,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.0638723373413086,
+        "image_index": 3,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.06391656398773193,
+        "image_index": 3,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.06391668319702148,
+        "image_index": 3,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.06393134593963623,
+        "image_index": 3,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.06400299072265625,
+        "image_index": 3,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.06400370597839355,
+        "image_index": 3,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.06401801109313965,
+        "image_index": 3,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.06404602527618408,
+        "image_index": 3,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.0640561580657959,
+        "image_index": 3,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.06406426429748535,
+        "image_index": 3,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.06409978866577148,
+        "image_index": 3,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.06410634517669678,
+        "image_index": 3,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.06411075592041016,
+        "image_index": 3,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.06411147117614746,
+        "image_index": 3,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.06413125991821289,
+        "image_index": 3,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.0641627311706543,
+        "image_index": 3,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.06420183181762695,
+        "image_index": 3,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.06423795223236084,
+        "image_index": 3,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.06427192687988281,
+        "image_index": 3,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.06427323818206787,
+        "image_index": 3,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.06429672241210938,
+        "image_index": 3,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.0643310546875,
+        "image_index": 3,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.06434023380279541,
+        "image_index": 3,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.06435942649841309,
+        "image_index": 3,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.0643991231918335,
+        "image_index": 3,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.06443178653717041,
+        "image_index": 3,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.06446468830108643,
+        "image_index": 3,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.06447494029998779,
+        "image_index": 3,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.06448507308959961,
+        "image_index": 3,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.06449329853057861,
+        "image_index": 3,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.06453311443328857,
+        "image_index": 3,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.0645449161529541,
+        "image_index": 3,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.06455659866333008,
+        "image_index": 3,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.0645742416381836,
+        "image_index": 3,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.06457602977752686,
+        "image_index": 3,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.06458413600921631,
+        "image_index": 3,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.06459319591522217,
+        "image_index": 3,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.0646059513092041,
+        "image_index": 3,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.0646291971206665,
+        "image_index": 3,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.06464290618896484,
+        "image_index": 3,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.06465446949005127,
+        "image_index": 3,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.0646657943725586,
+        "image_index": 3,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.06466591358184814,
+        "image_index": 3,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.016828417778015137,
+        "image_index": 4,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.0191042423248291,
+        "image_index": 4,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.020999908447265625,
+        "image_index": 4,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.021014928817749023,
+        "image_index": 4,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.021048784255981445,
+        "image_index": 4,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.021539688110351562,
+        "image_index": 4,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.021579623222351074,
+        "image_index": 4,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.021863579750061035,
+        "image_index": 4,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.02191603183746338,
+        "image_index": 4,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.02194821834564209,
+        "image_index": 4,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.022044777870178223,
+        "image_index": 4,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.022055864334106445,
+        "image_index": 4,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.022266626358032227,
+        "image_index": 4,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.02257835865020752,
+        "image_index": 4,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.022652864456176758,
+        "image_index": 4,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.022845149040222168,
+        "image_index": 4,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.022907137870788574,
+        "image_index": 4,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.02294921875,
+        "image_index": 4,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.023181915283203125,
+        "image_index": 4,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.023209452629089355,
+        "image_index": 4,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.023242831230163574,
+        "image_index": 4,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.02333223819732666,
+        "image_index": 4,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.023346424102783203,
+        "image_index": 4,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.023374080657958984,
+        "image_index": 4,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.02341020107269287,
+        "image_index": 4,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.023440957069396973,
+        "image_index": 4,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.023488521575927734,
+        "image_index": 4,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.023520231246948242,
+        "image_index": 4,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.0235750675201416,
+        "image_index": 4,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.02375173568725586,
+        "image_index": 4,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.023816823959350586,
+        "image_index": 4,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.023847579956054688,
+        "image_index": 4,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.023946285247802734,
+        "image_index": 4,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.024068474769592285,
+        "image_index": 4,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.024099230766296387,
+        "image_index": 4,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.02411973476409912,
+        "image_index": 4,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.024140357971191406,
+        "image_index": 4,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.024260282516479492,
+        "image_index": 4,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.02426779270172119,
+        "image_index": 4,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.02432560920715332,
+        "image_index": 4,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.024492621421813965,
+        "image_index": 4,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.0245206356048584,
+        "image_index": 4,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.02453136444091797,
+        "image_index": 4,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.024534940719604492,
+        "image_index": 4,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.024619579315185547,
+        "image_index": 4,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.024634599685668945,
+        "image_index": 4,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.02466881275177002,
+        "image_index": 4,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.02468860149383545,
+        "image_index": 4,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.024715304374694824,
+        "image_index": 4,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.024724721908569336,
+        "image_index": 4,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.024764657020568848,
+        "image_index": 4,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.02477574348449707,
+        "image_index": 4,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.024833202362060547,
+        "image_index": 4,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.024953246116638184,
+        "image_index": 4,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.024986982345581055,
+        "image_index": 4,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.024987101554870605,
+        "image_index": 4,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.025074005126953125,
+        "image_index": 4,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.02510380744934082,
+        "image_index": 4,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.025133490562438965,
+        "image_index": 4,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.02517402172088623,
+        "image_index": 4,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.025200366973876953,
+        "image_index": 4,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.025237202644348145,
+        "image_index": 4,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.025244832038879395,
+        "image_index": 4,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.0252455472946167,
+        "image_index": 4,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.02528202533721924,
+        "image_index": 4,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.02534174919128418,
+        "image_index": 4,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.025395750999450684,
+        "image_index": 4,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.025414347648620605,
+        "image_index": 4,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.025454998016357422,
+        "image_index": 4,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.0255049467086792,
+        "image_index": 4,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.02557373046875,
+        "image_index": 4,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.02562892436981201,
+        "image_index": 4,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.025664091110229492,
+        "image_index": 4,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.02567124366760254,
+        "image_index": 4,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.025693416595458984,
+        "image_index": 4,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.025704026222229004,
+        "image_index": 4,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.025760650634765625,
+        "image_index": 4,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.02589714527130127,
+        "image_index": 4,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.025991320610046387,
+        "image_index": 4,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.025994420051574707,
+        "image_index": 4,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.02602839469909668,
+        "image_index": 4,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.026056885719299316,
+        "image_index": 4,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.026070356369018555,
+        "image_index": 4,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.026116251945495605,
+        "image_index": 4,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.026181697845458984,
+        "image_index": 4,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.026191234588623047,
+        "image_index": 4,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.02620553970336914,
+        "image_index": 4,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.026233553886413574,
+        "image_index": 4,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.026244521141052246,
+        "image_index": 4,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.026264429092407227,
+        "image_index": 4,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.026288747787475586,
+        "image_index": 4,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.02629411220550537,
+        "image_index": 4,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.02629697322845459,
+        "image_index": 4,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.02629852294921875,
+        "image_index": 4,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.026308059692382812,
+        "image_index": 4,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.026405692100524902,
+        "image_index": 4,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.026490092277526855,
+        "image_index": 4,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.02659451961517334,
+        "image_index": 4,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.026620864868164062,
+        "image_index": 4,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.026663780212402344,
+        "image_index": 4,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.02674424648284912,
+        "image_index": 4,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.026767969131469727,
+        "image_index": 4,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.026825428009033203,
+        "image_index": 4,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.026831865310668945,
+        "image_index": 4,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.026901960372924805,
+        "image_index": 4,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.02691471576690674,
+        "image_index": 4,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.02691936492919922,
+        "image_index": 4,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.02693641185760498,
+        "image_index": 4,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.02695775032043457,
+        "image_index": 4,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.026958703994750977,
+        "image_index": 4,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.027147889137268066,
+        "image_index": 4,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.027218103408813477,
+        "image_index": 4,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.02723109722137451,
+        "image_index": 4,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.027245163917541504,
+        "image_index": 4,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.027328968048095703,
+        "image_index": 4,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.0273435115814209,
+        "image_index": 4,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.02735769748687744,
+        "image_index": 4,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.027372360229492188,
+        "image_index": 4,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.02738356590270996,
+        "image_index": 4,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.027393221855163574,
+        "image_index": 4,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.02742588520050049,
+        "image_index": 4,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.027448296546936035,
+        "image_index": 4,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.027463555335998535,
+        "image_index": 4,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.027671456336975098,
+        "image_index": 4,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.02774345874786377,
+        "image_index": 4,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.027746081352233887,
+        "image_index": 4,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.027809977531433105,
+        "image_index": 4,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.027814269065856934,
+        "image_index": 4,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.0278775691986084,
+        "image_index": 4,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.027902960777282715,
+        "image_index": 4,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.027939438819885254,
+        "image_index": 4,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.02796792984008789,
+        "image_index": 4,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.027985572814941406,
+        "image_index": 4,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.028028368949890137,
+        "image_index": 4,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.028070807456970215,
+        "image_index": 4,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.028075218200683594,
+        "image_index": 4,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.028285503387451172,
+        "image_index": 4,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.028285741806030273,
+        "image_index": 4,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.02830350399017334,
+        "image_index": 4,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.028317570686340332,
+        "image_index": 4,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.028326749801635742,
+        "image_index": 4,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.0283280611038208,
+        "image_index": 4,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.02836000919342041,
+        "image_index": 4,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.028371334075927734,
+        "image_index": 4,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.02838277816772461,
+        "image_index": 4,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.028466105461120605,
+        "image_index": 4,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.028568148612976074,
+        "image_index": 4,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.028655529022216797,
+        "image_index": 4,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.0286790132522583,
+        "image_index": 4,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.028695225715637207,
+        "image_index": 4,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.02870917320251465,
+        "image_index": 4,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.028758645057678223,
+        "image_index": 4,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.028834939002990723,
+        "image_index": 4,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.029019713401794434,
+        "image_index": 4,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.02903735637664795,
+        "image_index": 4,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.02909255027770996,
+        "image_index": 4,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.029169678688049316,
+        "image_index": 4,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.029236555099487305,
+        "image_index": 4,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.029360532760620117,
+        "image_index": 4,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.029375314712524414,
+        "image_index": 4,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.029506206512451172,
+        "image_index": 4,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.029583454132080078,
+        "image_index": 4,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.02971363067626953,
+        "image_index": 4,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.029810428619384766,
+        "image_index": 4,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.02981555461883545,
+        "image_index": 4,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.02981865406036377,
+        "image_index": 4,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.029828548431396484,
+        "image_index": 4,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.029840469360351562,
+        "image_index": 4,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.030205368995666504,
+        "image_index": 4,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.030218005180358887,
+        "image_index": 4,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.0302426815032959,
+        "image_index": 4,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.03031325340270996,
+        "image_index": 4,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.030358195304870605,
+        "image_index": 4,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.030359387397766113,
+        "image_index": 4,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.030364274978637695,
+        "image_index": 4,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.030384063720703125,
+        "image_index": 4,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.03038465976715088,
+        "image_index": 4,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.03038966655731201,
+        "image_index": 4,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.03040182590484619,
+        "image_index": 4,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.030448555946350098,
+        "image_index": 4,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.03050673007965088,
+        "image_index": 4,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.03053915500640869,
+        "image_index": 4,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.03060781955718994,
+        "image_index": 4,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.03062260150909424,
+        "image_index": 4,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.030640721321105957,
+        "image_index": 4,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.03067934513092041,
+        "image_index": 4,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.03069603443145752,
+        "image_index": 4,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.030704259872436523,
+        "image_index": 4,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.03072035312652588,
+        "image_index": 4,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.030771613121032715,
+        "image_index": 4,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.030788660049438477,
+        "image_index": 4,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.030791282653808594,
+        "image_index": 4,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.03083038330078125,
+        "image_index": 4,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.03087007999420166,
+        "image_index": 4,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.030934453010559082,
+        "image_index": 4,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.03095066547393799,
+        "image_index": 4,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.030976176261901855,
+        "image_index": 4,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.031107544898986816,
+        "image_index": 4,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.031108617782592773,
+        "image_index": 4,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.031158804893493652,
+        "image_index": 4,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.14992129802703857,
+        "image_index": 5,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.15009546279907227,
+        "image_index": 5,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.15070271492004395,
+        "image_index": 5,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.15070748329162598,
+        "image_index": 5,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.15101778507232666,
+        "image_index": 5,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.1511155366897583,
+        "image_index": 5,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.15114688873291016,
+        "image_index": 5,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.15137922763824463,
+        "image_index": 5,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.15160536766052246,
+        "image_index": 5,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.15189266204833984,
+        "image_index": 5,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.15200495719909668,
+        "image_index": 5,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.15217280387878418,
+        "image_index": 5,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.15220820903778076,
+        "image_index": 5,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.15227532386779785,
+        "image_index": 5,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.1525334119796753,
+        "image_index": 5,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.1527574062347412,
+        "image_index": 5,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.15290319919586182,
+        "image_index": 5,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.15298855304718018,
+        "image_index": 5,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.15331053733825684,
+        "image_index": 5,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.15372896194458008,
+        "image_index": 5,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.15385568141937256,
+        "image_index": 5,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.1540982723236084,
+        "image_index": 5,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.15419673919677734,
+        "image_index": 5,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.15435075759887695,
+        "image_index": 5,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.15446007251739502,
+        "image_index": 5,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.1546396017074585,
+        "image_index": 5,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.15465736389160156,
+        "image_index": 5,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.15476250648498535,
+        "image_index": 5,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.15507102012634277,
+        "image_index": 5,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.15513920783996582,
+        "image_index": 5,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.15523993968963623,
+        "image_index": 5,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.1553255319595337,
+        "image_index": 5,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.1556692123413086,
+        "image_index": 5,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.15571808815002441,
+        "image_index": 5,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.15574824810028076,
+        "image_index": 5,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.1557941436767578,
+        "image_index": 5,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.1558074951171875,
+        "image_index": 5,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.15587234497070312,
+        "image_index": 5,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.1561429500579834,
+        "image_index": 5,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.1561805009841919,
+        "image_index": 5,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.15619385242462158,
+        "image_index": 5,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.15623891353607178,
+        "image_index": 5,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.15633761882781982,
+        "image_index": 5,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.15636742115020752,
+        "image_index": 5,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.15721142292022705,
+        "image_index": 5,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.15722966194152832,
+        "image_index": 5,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.1572873592376709,
+        "image_index": 5,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.15744304656982422,
+        "image_index": 5,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.15748023986816406,
+        "image_index": 5,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.15749108791351318,
+        "image_index": 5,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.15751278400421143,
+        "image_index": 5,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.15753984451293945,
+        "image_index": 5,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.15757429599761963,
+        "image_index": 5,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.1576850414276123,
+        "image_index": 5,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.15768778324127197,
+        "image_index": 5,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.15785479545593262,
+        "image_index": 5,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.15791356563568115,
+        "image_index": 5,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.15811491012573242,
+        "image_index": 5,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.15825021266937256,
+        "image_index": 5,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.1584315299987793,
+        "image_index": 5,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.1585216522216797,
+        "image_index": 5,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.15870463848114014,
+        "image_index": 5,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.1587669849395752,
+        "image_index": 5,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.158821702003479,
+        "image_index": 5,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.15891718864440918,
+        "image_index": 5,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.15892672538757324,
+        "image_index": 5,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.15912604331970215,
+        "image_index": 5,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.1592097282409668,
+        "image_index": 5,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.15928328037261963,
+        "image_index": 5,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.15934693813323975,
+        "image_index": 5,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.15935289859771729,
+        "image_index": 5,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.15936064720153809,
+        "image_index": 5,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.1595149040222168,
+        "image_index": 5,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.1595172882080078,
+        "image_index": 5,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.1595628261566162,
+        "image_index": 5,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.15958726406097412,
+        "image_index": 5,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.15972721576690674,
+        "image_index": 5,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.1598656177520752,
+        "image_index": 5,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.1599670648574829,
+        "image_index": 5,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.16010236740112305,
+        "image_index": 5,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.160111665725708,
+        "image_index": 5,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.16013801097869873,
+        "image_index": 5,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.16014528274536133,
+        "image_index": 5,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.16024017333984375,
+        "image_index": 5,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.16034352779388428,
+        "image_index": 5,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.16040635108947754,
+        "image_index": 5,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.16044461727142334,
+        "image_index": 5,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.16062617301940918,
+        "image_index": 5,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.16081345081329346,
+        "image_index": 5,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.160880446434021,
+        "image_index": 5,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.16095244884490967,
+        "image_index": 5,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.16110002994537354,
+        "image_index": 5,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.16114521026611328,
+        "image_index": 5,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.16118252277374268,
+        "image_index": 5,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.16119158267974854,
+        "image_index": 5,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.16119420528411865,
+        "image_index": 5,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.16122817993164062,
+        "image_index": 5,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.1613161563873291,
+        "image_index": 5,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.16134285926818848,
+        "image_index": 5,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.16136395931243896,
+        "image_index": 5,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.16136658191680908,
+        "image_index": 5,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.16139495372772217,
+        "image_index": 5,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.16148042678833008,
+        "image_index": 5,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.1617356538772583,
+        "image_index": 5,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.16175949573516846,
+        "image_index": 5,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.16193628311157227,
+        "image_index": 5,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.1619783639907837,
+        "image_index": 5,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.16202187538146973,
+        "image_index": 5,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.16202223300933838,
+        "image_index": 5,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.16207385063171387,
+        "image_index": 5,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.1620950698852539,
+        "image_index": 5,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.1621154546737671,
+        "image_index": 5,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.16230380535125732,
+        "image_index": 5,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.1624317169189453,
+        "image_index": 5,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.16244089603424072,
+        "image_index": 5,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.1624608039855957,
+        "image_index": 5,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.16246473789215088,
+        "image_index": 5,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.16247880458831787,
+        "image_index": 5,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.16248023509979248,
+        "image_index": 5,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.16281771659851074,
+        "image_index": 5,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.16285741329193115,
+        "image_index": 5,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.16289305686950684,
+        "image_index": 5,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.16295135021209717,
+        "image_index": 5,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.1630103588104248,
+        "image_index": 5,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.16301310062408447,
+        "image_index": 5,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.16308128833770752,
+        "image_index": 5,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.16310739517211914,
+        "image_index": 5,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.163130521774292,
+        "image_index": 5,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.16325533390045166,
+        "image_index": 5,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.16328060626983643,
+        "image_index": 5,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.16337120532989502,
+        "image_index": 5,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.16338908672332764,
+        "image_index": 5,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.163396954536438,
+        "image_index": 5,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.16349077224731445,
+        "image_index": 5,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.1635037660598755,
+        "image_index": 5,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.16355431079864502,
+        "image_index": 5,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.1635591983795166,
+        "image_index": 5,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.16357636451721191,
+        "image_index": 5,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.16363537311553955,
+        "image_index": 5,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.16370904445648193,
+        "image_index": 5,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.16371703147888184,
+        "image_index": 5,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.16382622718811035,
+        "image_index": 5,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.16383063793182373,
+        "image_index": 5,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.1638498306274414,
+        "image_index": 5,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.16385328769683838,
+        "image_index": 5,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.16385376453399658,
+        "image_index": 5,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.16385555267333984,
+        "image_index": 5,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.16388678550720215,
+        "image_index": 5,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.1639183759689331,
+        "image_index": 5,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.16396498680114746,
+        "image_index": 5,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.16400277614593506,
+        "image_index": 5,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.1640263795852661,
+        "image_index": 5,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.1640394926071167,
+        "image_index": 5,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.16405999660491943,
+        "image_index": 5,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.16418492794036865,
+        "image_index": 5,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.16420400142669678,
+        "image_index": 5,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.1642361879348755,
+        "image_index": 5,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.1642385721206665,
+        "image_index": 5,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.16427338123321533,
+        "image_index": 5,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.16429364681243896,
+        "image_index": 5,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.16431951522827148,
+        "image_index": 5,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.16433417797088623,
+        "image_index": 5,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.16434669494628906,
+        "image_index": 5,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.16437184810638428,
+        "image_index": 5,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.16441285610198975,
+        "image_index": 5,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.1644277572631836,
+        "image_index": 5,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.16444647312164307,
+        "image_index": 5,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.164520263671875,
+        "image_index": 5,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.16452240943908691,
+        "image_index": 5,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.16460371017456055,
+        "image_index": 5,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.1646043062210083,
+        "image_index": 5,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.16463804244995117,
+        "image_index": 5,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.16464924812316895,
+        "image_index": 5,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.1646641492843628,
+        "image_index": 5,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.1646740436553955,
+        "image_index": 5,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.16479027271270752,
+        "image_index": 5,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.1648118495941162,
+        "image_index": 5,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.16484546661376953,
+        "image_index": 5,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.16493582725524902,
+        "image_index": 5,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.16495835781097412,
+        "image_index": 5,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.1649686098098755,
+        "image_index": 5,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.16497159004211426,
+        "image_index": 5,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.16501331329345703,
+        "image_index": 5,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.16522729396820068,
+        "image_index": 5,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.16529226303100586,
+        "image_index": 5,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.1653040647506714,
+        "image_index": 5,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.16536211967468262,
+        "image_index": 5,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.16538846492767334,
+        "image_index": 5,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.16547346115112305,
+        "image_index": 5,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.16552269458770752,
+        "image_index": 5,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.16553568840026855,
+        "image_index": 5,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.16567683219909668,
+        "image_index": 5,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.16569411754608154,
+        "image_index": 5,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.16570305824279785,
+        "image_index": 5,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.16570770740509033,
+        "image_index": 5,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.16577720642089844,
+        "image_index": 5,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.16577768325805664,
+        "image_index": 5,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.16578221321105957,
+        "image_index": 5,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.1658099889755249,
+        "image_index": 5,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.16584694385528564,
+        "image_index": 5,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.2770874500274658,
+        "image_index": 6,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.2801741361618042,
+        "image_index": 6,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.28985846042633057,
+        "image_index": 6,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.29647529125213623,
+        "image_index": 6,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.296911358833313,
+        "image_index": 6,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.29910194873809814,
+        "image_index": 6,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.29931163787841797,
+        "image_index": 6,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.29957711696624756,
+        "image_index": 6,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.3002866506576538,
+        "image_index": 6,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.30126500129699707,
+        "image_index": 6,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.3025273084640503,
+        "image_index": 6,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.30269360542297363,
+        "image_index": 6,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.3050154447555542,
+        "image_index": 6,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.30514538288116455,
+        "image_index": 6,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.3065500259399414,
+        "image_index": 6,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.3108789920806885,
+        "image_index": 6,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.311678409576416,
+        "image_index": 6,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.31272923946380615,
+        "image_index": 6,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.31290340423583984,
+        "image_index": 6,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.3145393133163452,
+        "image_index": 6,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.3158128261566162,
+        "image_index": 6,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.31794440746307373,
+        "image_index": 6,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.3200852870941162,
+        "image_index": 6,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.3210303783416748,
+        "image_index": 6,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.32471954822540283,
+        "image_index": 6,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.3253960609436035,
+        "image_index": 6,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.32643043994903564,
+        "image_index": 6,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.32705891132354736,
+        "image_index": 6,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.3280538320541382,
+        "image_index": 6,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.3282003402709961,
+        "image_index": 6,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.3293132781982422,
+        "image_index": 6,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.3302342891693115,
+        "image_index": 6,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.330904483795166,
+        "image_index": 6,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.332236647605896,
+        "image_index": 6,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.3330649137496948,
+        "image_index": 6,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.33365583419799805,
+        "image_index": 6,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.33373773097991943,
+        "image_index": 6,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.33437657356262207,
+        "image_index": 6,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.33483386039733887,
+        "image_index": 6,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.33711397647857666,
+        "image_index": 6,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.3383239507675171,
+        "image_index": 6,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.3393433094024658,
+        "image_index": 6,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.33936119079589844,
+        "image_index": 6,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.34085404872894287,
+        "image_index": 6,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.3409823179244995,
+        "image_index": 6,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.3411656618118286,
+        "image_index": 6,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.3429487943649292,
+        "image_index": 6,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.344249963760376,
+        "image_index": 6,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.34441065788269043,
+        "image_index": 6,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.34467828273773193,
+        "image_index": 6,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.34489011764526367,
+        "image_index": 6,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.3451709747314453,
+        "image_index": 6,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.3452479839324951,
+        "image_index": 6,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.34549272060394287,
+        "image_index": 6,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.3459126949310303,
+        "image_index": 6,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.3461509943008423,
+        "image_index": 6,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.34636390209198,
+        "image_index": 6,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.3464202880859375,
+        "image_index": 6,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.3465886116027832,
+        "image_index": 6,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.3470025062561035,
+        "image_index": 6,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.3474959135055542,
+        "image_index": 6,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.34826362133026123,
+        "image_index": 6,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.35086047649383545,
+        "image_index": 6,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.35086143016815186,
+        "image_index": 6,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.35106563568115234,
+        "image_index": 6,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.3514697551727295,
+        "image_index": 6,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.35253846645355225,
+        "image_index": 6,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.35347557067871094,
+        "image_index": 6,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.353634238243103,
+        "image_index": 6,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.35433900356292725,
+        "image_index": 6,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.35499799251556396,
+        "image_index": 6,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.3559396266937256,
+        "image_index": 6,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.3572700023651123,
+        "image_index": 6,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.35734403133392334,
+        "image_index": 6,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.357810378074646,
+        "image_index": 6,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.35795271396636963,
+        "image_index": 6,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.3579823970794678,
+        "image_index": 6,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.3592766523361206,
+        "image_index": 6,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.35944342613220215,
+        "image_index": 6,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.3597372770309448,
+        "image_index": 6,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.3601951599121094,
+        "image_index": 6,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.36048901081085205,
+        "image_index": 6,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.36086201667785645,
+        "image_index": 6,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.36133551597595215,
+        "image_index": 6,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.3615492582321167,
+        "image_index": 6,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.36177515983581543,
+        "image_index": 6,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.3629436492919922,
+        "image_index": 6,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.363118052482605,
+        "image_index": 6,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.3634450435638428,
+        "image_index": 6,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.36476409435272217,
+        "image_index": 6,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.36486709117889404,
+        "image_index": 6,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.3651912212371826,
+        "image_index": 6,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.3671003580093384,
+        "image_index": 6,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.36714231967926025,
+        "image_index": 6,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.3674159049987793,
+        "image_index": 6,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.3698139190673828,
+        "image_index": 6,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.3700345754623413,
+        "image_index": 6,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.3700672388076782,
+        "image_index": 6,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.37052464485168457,
+        "image_index": 6,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.37097883224487305,
+        "image_index": 6,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.3711507320404053,
+        "image_index": 6,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.37154948711395264,
+        "image_index": 6,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.37258172035217285,
+        "image_index": 6,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.37273073196411133,
+        "image_index": 6,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.3728283643722534,
+        "image_index": 6,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.37313175201416016,
+        "image_index": 6,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.37531495094299316,
+        "image_index": 6,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.37533509731292725,
+        "image_index": 6,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.3759373426437378,
+        "image_index": 6,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.3765134811401367,
+        "image_index": 6,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.37688398361206055,
+        "image_index": 6,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.3776223659515381,
+        "image_index": 6,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.37809181213378906,
+        "image_index": 6,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.37812304496765137,
+        "image_index": 6,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.3784794807434082,
+        "image_index": 6,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.3792344331741333,
+        "image_index": 6,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.37940406799316406,
+        "image_index": 6,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.3795454502105713,
+        "image_index": 6,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.37996745109558105,
+        "image_index": 6,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.38108503818511963,
+        "image_index": 6,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.38222312927246094,
+        "image_index": 6,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.38326990604400635,
+        "image_index": 6,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.38429033756256104,
+        "image_index": 6,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.38458192348480225,
+        "image_index": 6,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.3848996162414551,
+        "image_index": 6,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.38552963733673096,
+        "image_index": 6,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.3866093158721924,
+        "image_index": 6,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.38788270950317383,
+        "image_index": 6,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.3886488676071167,
+        "image_index": 6,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.38867270946502686,
+        "image_index": 6,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.3894681930541992,
+        "image_index": 6,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.3894922733306885,
+        "image_index": 6,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.3904693126678467,
+        "image_index": 6,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.3909710645675659,
+        "image_index": 6,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.3912299871444702,
+        "image_index": 6,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.3913317918777466,
+        "image_index": 6,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.3915048837661743,
+        "image_index": 6,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.3915442228317261,
+        "image_index": 6,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.391632080078125,
+        "image_index": 6,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.3917425870895386,
+        "image_index": 6,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.3917851448059082,
+        "image_index": 6,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.39198267459869385,
+        "image_index": 6,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.3939598798751831,
+        "image_index": 6,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.3942369222640991,
+        "image_index": 6,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.3952263593673706,
+        "image_index": 6,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.396720290184021,
+        "image_index": 6,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.3976600170135498,
+        "image_index": 6,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.3979218006134033,
+        "image_index": 6,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.39849114418029785,
+        "image_index": 6,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.39850473403930664,
+        "image_index": 6,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.3987518548965454,
+        "image_index": 6,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.39884042739868164,
+        "image_index": 6,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.3989068269729614,
+        "image_index": 6,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.399127721786499,
+        "image_index": 6,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.39965569972991943,
+        "image_index": 6,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.4004030227661133,
+        "image_index": 6,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.40078628063201904,
+        "image_index": 6,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.4014439582824707,
+        "image_index": 6,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.4014577865600586,
+        "image_index": 6,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.4019620418548584,
+        "image_index": 6,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.402050256729126,
+        "image_index": 6,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.40273332595825195,
+        "image_index": 6,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.4030212163925171,
+        "image_index": 6,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.4033172130584717,
+        "image_index": 6,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.4033989906311035,
+        "image_index": 6,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.4036363363265991,
+        "image_index": 6,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.4036959409713745,
+        "image_index": 6,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.4040018320083618,
+        "image_index": 6,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.4046454429626465,
+        "image_index": 6,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.40479576587677,
+        "image_index": 6,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.40494585037231445,
+        "image_index": 6,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.4051511287689209,
+        "image_index": 6,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.4053621292114258,
+        "image_index": 6,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.4057410955429077,
+        "image_index": 6,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.40648746490478516,
+        "image_index": 6,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.40726375579833984,
+        "image_index": 6,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.40812063217163086,
+        "image_index": 6,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.40938615798950195,
+        "image_index": 6,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.4093865156173706,
+        "image_index": 6,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.40961384773254395,
+        "image_index": 6,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.40969181060791016,
+        "image_index": 6,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.40988171100616455,
+        "image_index": 6,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.41086268424987793,
+        "image_index": 6,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.4109930992126465,
+        "image_index": 6,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.41100645065307617,
+        "image_index": 6,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.4120757579803467,
+        "image_index": 6,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.41232407093048096,
+        "image_index": 6,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.4123249053955078,
+        "image_index": 6,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.41273534297943115,
+        "image_index": 6,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.41277432441711426,
+        "image_index": 6,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.4128226041793823,
+        "image_index": 6,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.41343069076538086,
+        "image_index": 6,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.4141892194747925,
+        "image_index": 6,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.4146463871002197,
+        "image_index": 6,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.4149460792541504,
+        "image_index": 6,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.4152393341064453,
+        "image_index": 6,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.4155151844024658,
+        "image_index": 6,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.41576433181762695,
+        "image_index": 6,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.4158567190170288,
+        "image_index": 6,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.41656947135925293,
+        "image_index": 6,
+        "patch_index": 199
+      }
+    ],
+    [
+      {
+        "distance": 0.09435713291168213,
+        "image_index": 7,
+        "patch_index": 0
+      },
+      {
+        "distance": 0.09744417667388916,
+        "image_index": 7,
+        "patch_index": 1
+      },
+      {
+        "distance": 0.09902822971343994,
+        "image_index": 7,
+        "patch_index": 2
+      },
+      {
+        "distance": 0.10024809837341309,
+        "image_index": 7,
+        "patch_index": 3
+      },
+      {
+        "distance": 0.10046017169952393,
+        "image_index": 7,
+        "patch_index": 4
+      },
+      {
+        "distance": 0.10205388069152832,
+        "image_index": 7,
+        "patch_index": 5
+      },
+      {
+        "distance": 0.10270512104034424,
+        "image_index": 7,
+        "patch_index": 6
+      },
+      {
+        "distance": 0.10309064388275146,
+        "image_index": 7,
+        "patch_index": 7
+      },
+      {
+        "distance": 0.10417413711547852,
+        "image_index": 7,
+        "patch_index": 8
+      },
+      {
+        "distance": 0.10483789443969727,
+        "image_index": 7,
+        "patch_index": 9
+      },
+      {
+        "distance": 0.1051032543182373,
+        "image_index": 7,
+        "patch_index": 10
+      },
+      {
+        "distance": 0.10534250736236572,
+        "image_index": 7,
+        "patch_index": 11
+      },
+      {
+        "distance": 0.10537660121917725,
+        "image_index": 7,
+        "patch_index": 12
+      },
+      {
+        "distance": 0.10540962219238281,
+        "image_index": 7,
+        "patch_index": 13
+      },
+      {
+        "distance": 0.10545206069946289,
+        "image_index": 7,
+        "patch_index": 14
+      },
+      {
+        "distance": 0.10571157932281494,
+        "image_index": 7,
+        "patch_index": 15
+      },
+      {
+        "distance": 0.10574722290039062,
+        "image_index": 7,
+        "patch_index": 16
+      },
+      {
+        "distance": 0.10577678680419922,
+        "image_index": 7,
+        "patch_index": 17
+      },
+      {
+        "distance": 0.10595786571502686,
+        "image_index": 7,
+        "patch_index": 18
+      },
+      {
+        "distance": 0.10613894462585449,
+        "image_index": 7,
+        "patch_index": 19
+      },
+      {
+        "distance": 0.10630154609680176,
+        "image_index": 7,
+        "patch_index": 20
+      },
+      {
+        "distance": 0.10638833045959473,
+        "image_index": 7,
+        "patch_index": 21
+      },
+      {
+        "distance": 0.10656476020812988,
+        "image_index": 7,
+        "patch_index": 22
+      },
+      {
+        "distance": 0.1066199541091919,
+        "image_index": 7,
+        "patch_index": 23
+      },
+      {
+        "distance": 0.10669815540313721,
+        "image_index": 7,
+        "patch_index": 24
+      },
+      {
+        "distance": 0.1067345142364502,
+        "image_index": 7,
+        "patch_index": 25
+      },
+      {
+        "distance": 0.10699141025543213,
+        "image_index": 7,
+        "patch_index": 26
+      },
+      {
+        "distance": 0.10723555088043213,
+        "image_index": 7,
+        "patch_index": 27
+      },
+      {
+        "distance": 0.10767674446105957,
+        "image_index": 7,
+        "patch_index": 28
+      },
+      {
+        "distance": 0.10775458812713623,
+        "image_index": 7,
+        "patch_index": 29
+      },
+      {
+        "distance": 0.10775864124298096,
+        "image_index": 7,
+        "patch_index": 30
+      },
+      {
+        "distance": 0.10777914524078369,
+        "image_index": 7,
+        "patch_index": 31
+      },
+      {
+        "distance": 0.10790467262268066,
+        "image_index": 7,
+        "patch_index": 32
+      },
+      {
+        "distance": 0.10813093185424805,
+        "image_index": 7,
+        "patch_index": 33
+      },
+      {
+        "distance": 0.10826373100280762,
+        "image_index": 7,
+        "patch_index": 34
+      },
+      {
+        "distance": 0.10831451416015625,
+        "image_index": 7,
+        "patch_index": 35
+      },
+      {
+        "distance": 0.10849833488464355,
+        "image_index": 7,
+        "patch_index": 36
+      },
+      {
+        "distance": 0.1085209846496582,
+        "image_index": 7,
+        "patch_index": 37
+      },
+      {
+        "distance": 0.10854625701904297,
+        "image_index": 7,
+        "patch_index": 38
+      },
+      {
+        "distance": 0.1085808277130127,
+        "image_index": 7,
+        "patch_index": 39
+      },
+      {
+        "distance": 0.10859763622283936,
+        "image_index": 7,
+        "patch_index": 40
+      },
+      {
+        "distance": 0.10863125324249268,
+        "image_index": 7,
+        "patch_index": 41
+      },
+      {
+        "distance": 0.10864412784576416,
+        "image_index": 7,
+        "patch_index": 42
+      },
+      {
+        "distance": 0.10876822471618652,
+        "image_index": 7,
+        "patch_index": 43
+      },
+      {
+        "distance": 0.10885083675384521,
+        "image_index": 7,
+        "patch_index": 44
+      },
+      {
+        "distance": 0.10886514186859131,
+        "image_index": 7,
+        "patch_index": 45
+      },
+      {
+        "distance": 0.10889387130737305,
+        "image_index": 7,
+        "patch_index": 46
+      },
+      {
+        "distance": 0.10891568660736084,
+        "image_index": 7,
+        "patch_index": 47
+      },
+      {
+        "distance": 0.10898399353027344,
+        "image_index": 7,
+        "patch_index": 48
+      },
+      {
+        "distance": 0.10898756980895996,
+        "image_index": 7,
+        "patch_index": 49
+      },
+      {
+        "distance": 0.10905575752258301,
+        "image_index": 7,
+        "patch_index": 50
+      },
+      {
+        "distance": 0.10906040668487549,
+        "image_index": 7,
+        "patch_index": 51
+      },
+      {
+        "distance": 0.10912048816680908,
+        "image_index": 7,
+        "patch_index": 52
+      },
+      {
+        "distance": 0.10921931266784668,
+        "image_index": 7,
+        "patch_index": 53
+      },
+      {
+        "distance": 0.10923588275909424,
+        "image_index": 7,
+        "patch_index": 54
+      },
+      {
+        "distance": 0.10929596424102783,
+        "image_index": 7,
+        "patch_index": 55
+      },
+      {
+        "distance": 0.10933148860931396,
+        "image_index": 7,
+        "patch_index": 56
+      },
+      {
+        "distance": 0.10942482948303223,
+        "image_index": 7,
+        "patch_index": 57
+      },
+      {
+        "distance": 0.1094585657119751,
+        "image_index": 7,
+        "patch_index": 58
+      },
+      {
+        "distance": 0.10967910289764404,
+        "image_index": 7,
+        "patch_index": 59
+      },
+      {
+        "distance": 0.10969436168670654,
+        "image_index": 7,
+        "patch_index": 60
+      },
+      {
+        "distance": 0.10973596572875977,
+        "image_index": 7,
+        "patch_index": 61
+      },
+      {
+        "distance": 0.10983097553253174,
+        "image_index": 7,
+        "patch_index": 62
+      },
+      {
+        "distance": 0.10985243320465088,
+        "image_index": 7,
+        "patch_index": 63
+      },
+      {
+        "distance": 0.10987341403961182,
+        "image_index": 7,
+        "patch_index": 64
+      },
+      {
+        "distance": 0.1098935604095459,
+        "image_index": 7,
+        "patch_index": 65
+      },
+      {
+        "distance": 0.10994338989257812,
+        "image_index": 7,
+        "patch_index": 66
+      },
+      {
+        "distance": 0.10994839668273926,
+        "image_index": 7,
+        "patch_index": 67
+      },
+      {
+        "distance": 0.10995852947235107,
+        "image_index": 7,
+        "patch_index": 68
+      },
+      {
+        "distance": 0.1099853515625,
+        "image_index": 7,
+        "patch_index": 69
+      },
+      {
+        "distance": 0.11015594005584717,
+        "image_index": 7,
+        "patch_index": 70
+      },
+      {
+        "distance": 0.11019861698150635,
+        "image_index": 7,
+        "patch_index": 71
+      },
+      {
+        "distance": 0.11020004749298096,
+        "image_index": 7,
+        "patch_index": 72
+      },
+      {
+        "distance": 0.11020183563232422,
+        "image_index": 7,
+        "patch_index": 73
+      },
+      {
+        "distance": 0.11032295227050781,
+        "image_index": 7,
+        "patch_index": 74
+      },
+      {
+        "distance": 0.11037206649780273,
+        "image_index": 7,
+        "patch_index": 75
+      },
+      {
+        "distance": 0.11040401458740234,
+        "image_index": 7,
+        "patch_index": 76
+      },
+      {
+        "distance": 0.11044096946716309,
+        "image_index": 7,
+        "patch_index": 77
+      },
+      {
+        "distance": 0.11051738262176514,
+        "image_index": 7,
+        "patch_index": 78
+      },
+      {
+        "distance": 0.1105191707611084,
+        "image_index": 7,
+        "patch_index": 79
+      },
+      {
+        "distance": 0.11057829856872559,
+        "image_index": 7,
+        "patch_index": 80
+      },
+      {
+        "distance": 0.11058735847473145,
+        "image_index": 7,
+        "patch_index": 81
+      },
+      {
+        "distance": 0.11060428619384766,
+        "image_index": 7,
+        "patch_index": 82
+      },
+      {
+        "distance": 0.11067700386047363,
+        "image_index": 7,
+        "patch_index": 83
+      },
+      {
+        "distance": 0.11070466041564941,
+        "image_index": 7,
+        "patch_index": 84
+      },
+      {
+        "distance": 0.11073791980743408,
+        "image_index": 7,
+        "patch_index": 85
+      },
+      {
+        "distance": 0.11077964305877686,
+        "image_index": 7,
+        "patch_index": 86
+      },
+      {
+        "distance": 0.11078166961669922,
+        "image_index": 7,
+        "patch_index": 87
+      },
+      {
+        "distance": 0.11080026626586914,
+        "image_index": 7,
+        "patch_index": 88
+      },
+      {
+        "distance": 0.11084139347076416,
+        "image_index": 7,
+        "patch_index": 89
+      },
+      {
+        "distance": 0.11092221736907959,
+        "image_index": 7,
+        "patch_index": 90
+      },
+      {
+        "distance": 0.11102545261383057,
+        "image_index": 7,
+        "patch_index": 91
+      },
+      {
+        "distance": 0.11108458042144775,
+        "image_index": 7,
+        "patch_index": 92
+      },
+      {
+        "distance": 0.11123502254486084,
+        "image_index": 7,
+        "patch_index": 93
+      },
+      {
+        "distance": 0.11128127574920654,
+        "image_index": 7,
+        "patch_index": 94
+      },
+      {
+        "distance": 0.11129379272460938,
+        "image_index": 7,
+        "patch_index": 95
+      },
+      {
+        "distance": 0.11133909225463867,
+        "image_index": 7,
+        "patch_index": 96
+      },
+      {
+        "distance": 0.111427903175354,
+        "image_index": 7,
+        "patch_index": 97
+      },
+      {
+        "distance": 0.11143064498901367,
+        "image_index": 7,
+        "patch_index": 98
+      },
+      {
+        "distance": 0.11146390438079834,
+        "image_index": 7,
+        "patch_index": 99
+      },
+      {
+        "distance": 0.11150646209716797,
+        "image_index": 7,
+        "patch_index": 100
+      },
+      {
+        "distance": 0.1115262508392334,
+        "image_index": 7,
+        "patch_index": 101
+      },
+      {
+        "distance": 0.11164438724517822,
+        "image_index": 7,
+        "patch_index": 102
+      },
+      {
+        "distance": 0.11168384552001953,
+        "image_index": 7,
+        "patch_index": 103
+      },
+      {
+        "distance": 0.11168789863586426,
+        "image_index": 7,
+        "patch_index": 104
+      },
+      {
+        "distance": 0.11168980598449707,
+        "image_index": 7,
+        "patch_index": 105
+      },
+      {
+        "distance": 0.11179649829864502,
+        "image_index": 7,
+        "patch_index": 106
+      },
+      {
+        "distance": 0.11185598373413086,
+        "image_index": 7,
+        "patch_index": 107
+      },
+      {
+        "distance": 0.11186909675598145,
+        "image_index": 7,
+        "patch_index": 108
+      },
+      {
+        "distance": 0.11186933517456055,
+        "image_index": 7,
+        "patch_index": 109
+      },
+      {
+        "distance": 0.11190223693847656,
+        "image_index": 7,
+        "patch_index": 110
+      },
+      {
+        "distance": 0.11190950870513916,
+        "image_index": 7,
+        "patch_index": 111
+      },
+      {
+        "distance": 0.1120380163192749,
+        "image_index": 7,
+        "patch_index": 112
+      },
+      {
+        "distance": 0.11208784580230713,
+        "image_index": 7,
+        "patch_index": 113
+      },
+      {
+        "distance": 0.11210906505584717,
+        "image_index": 7,
+        "patch_index": 114
+      },
+      {
+        "distance": 0.11210918426513672,
+        "image_index": 7,
+        "patch_index": 115
+      },
+      {
+        "distance": 0.11214971542358398,
+        "image_index": 7,
+        "patch_index": 116
+      },
+      {
+        "distance": 0.11215031147003174,
+        "image_index": 7,
+        "patch_index": 117
+      },
+      {
+        "distance": 0.11220669746398926,
+        "image_index": 7,
+        "patch_index": 118
+      },
+      {
+        "distance": 0.1122279167175293,
+        "image_index": 7,
+        "patch_index": 119
+      },
+      {
+        "distance": 0.11235904693603516,
+        "image_index": 7,
+        "patch_index": 120
+      },
+      {
+        "distance": 0.11236405372619629,
+        "image_index": 7,
+        "patch_index": 121
+      },
+      {
+        "distance": 0.11237049102783203,
+        "image_index": 7,
+        "patch_index": 122
+      },
+      {
+        "distance": 0.11244618892669678,
+        "image_index": 7,
+        "patch_index": 123
+      },
+      {
+        "distance": 0.11246228218078613,
+        "image_index": 7,
+        "patch_index": 124
+      },
+      {
+        "distance": 0.11246705055236816,
+        "image_index": 7,
+        "patch_index": 125
+      },
+      {
+        "distance": 0.11249613761901855,
+        "image_index": 7,
+        "patch_index": 126
+      },
+      {
+        "distance": 0.11254346370697021,
+        "image_index": 7,
+        "patch_index": 127
+      },
+      {
+        "distance": 0.11260795593261719,
+        "image_index": 7,
+        "patch_index": 128
+      },
+      {
+        "distance": 0.11269581317901611,
+        "image_index": 7,
+        "patch_index": 129
+      },
+      {
+        "distance": 0.11270630359649658,
+        "image_index": 7,
+        "patch_index": 130
+      },
+      {
+        "distance": 0.11272680759429932,
+        "image_index": 7,
+        "patch_index": 131
+      },
+      {
+        "distance": 0.11274397373199463,
+        "image_index": 7,
+        "patch_index": 132
+      },
+      {
+        "distance": 0.11275827884674072,
+        "image_index": 7,
+        "patch_index": 133
+      },
+      {
+        "distance": 0.11276054382324219,
+        "image_index": 7,
+        "patch_index": 134
+      },
+      {
+        "distance": 0.11280250549316406,
+        "image_index": 7,
+        "patch_index": 135
+      },
+      {
+        "distance": 0.11283493041992188,
+        "image_index": 7,
+        "patch_index": 136
+      },
+      {
+        "distance": 0.11284053325653076,
+        "image_index": 7,
+        "patch_index": 137
+      },
+      {
+        "distance": 0.11284172534942627,
+        "image_index": 7,
+        "patch_index": 138
+      },
+      {
+        "distance": 0.11284911632537842,
+        "image_index": 7,
+        "patch_index": 139
+      },
+      {
+        "distance": 0.11293959617614746,
+        "image_index": 7,
+        "patch_index": 140
+      },
+      {
+        "distance": 0.11295711994171143,
+        "image_index": 7,
+        "patch_index": 141
+      },
+      {
+        "distance": 0.11296939849853516,
+        "image_index": 7,
+        "patch_index": 142
+      },
+      {
+        "distance": 0.11300265789031982,
+        "image_index": 7,
+        "patch_index": 143
+      },
+      {
+        "distance": 0.11300337314605713,
+        "image_index": 7,
+        "patch_index": 144
+      },
+      {
+        "distance": 0.11302828788757324,
+        "image_index": 7,
+        "patch_index": 145
+      },
+      {
+        "distance": 0.11304020881652832,
+        "image_index": 7,
+        "patch_index": 146
+      },
+      {
+        "distance": 0.11304342746734619,
+        "image_index": 7,
+        "patch_index": 147
+      },
+      {
+        "distance": 0.11305761337280273,
+        "image_index": 7,
+        "patch_index": 148
+      },
+      {
+        "distance": 0.11309444904327393,
+        "image_index": 7,
+        "patch_index": 149
+      },
+      {
+        "distance": 0.11310935020446777,
+        "image_index": 7,
+        "patch_index": 150
+      },
+      {
+        "distance": 0.11312484741210938,
+        "image_index": 7,
+        "patch_index": 151
+      },
+      {
+        "distance": 0.11314737796783447,
+        "image_index": 7,
+        "patch_index": 152
+      },
+      {
+        "distance": 0.11315476894378662,
+        "image_index": 7,
+        "patch_index": 153
+      },
+      {
+        "distance": 0.11320686340332031,
+        "image_index": 7,
+        "patch_index": 154
+      },
+      {
+        "distance": 0.11323988437652588,
+        "image_index": 7,
+        "patch_index": 155
+      },
+      {
+        "distance": 0.11324501037597656,
+        "image_index": 7,
+        "patch_index": 156
+      },
+      {
+        "distance": 0.1132575273513794,
+        "image_index": 7,
+        "patch_index": 157
+      },
+      {
+        "distance": 0.1132650375366211,
+        "image_index": 7,
+        "patch_index": 158
+      },
+      {
+        "distance": 0.11328160762786865,
+        "image_index": 7,
+        "patch_index": 159
+      },
+      {
+        "distance": 0.11336052417755127,
+        "image_index": 7,
+        "patch_index": 160
+      },
+      {
+        "distance": 0.11337995529174805,
+        "image_index": 7,
+        "patch_index": 161
+      },
+      {
+        "distance": 0.11339700222015381,
+        "image_index": 7,
+        "patch_index": 162
+      },
+      {
+        "distance": 0.11350524425506592,
+        "image_index": 7,
+        "patch_index": 163
+      },
+      {
+        "distance": 0.1135174036026001,
+        "image_index": 7,
+        "patch_index": 164
+      },
+      {
+        "distance": 0.11355113983154297,
+        "image_index": 7,
+        "patch_index": 165
+      },
+      {
+        "distance": 0.11357295513153076,
+        "image_index": 7,
+        "patch_index": 166
+      },
+      {
+        "distance": 0.1135939359664917,
+        "image_index": 7,
+        "patch_index": 167
+      },
+      {
+        "distance": 0.11361002922058105,
+        "image_index": 7,
+        "patch_index": 168
+      },
+      {
+        "distance": 0.11377215385437012,
+        "image_index": 7,
+        "patch_index": 169
+      },
+      {
+        "distance": 0.11384975910186768,
+        "image_index": 7,
+        "patch_index": 170
+      },
+      {
+        "distance": 0.11385715007781982,
+        "image_index": 7,
+        "patch_index": 171
+      },
+      {
+        "distance": 0.11389851570129395,
+        "image_index": 7,
+        "patch_index": 172
+      },
+      {
+        "distance": 0.1139000654220581,
+        "image_index": 7,
+        "patch_index": 173
+      },
+      {
+        "distance": 0.1139296293258667,
+        "image_index": 7,
+        "patch_index": 174
+      },
+      {
+        "distance": 0.11397480964660645,
+        "image_index": 7,
+        "patch_index": 175
+      },
+      {
+        "distance": 0.11400878429412842,
+        "image_index": 7,
+        "patch_index": 176
+      },
+      {
+        "distance": 0.1141197681427002,
+        "image_index": 7,
+        "patch_index": 177
+      },
+      {
+        "distance": 0.11416113376617432,
+        "image_index": 7,
+        "patch_index": 178
+      },
+      {
+        "distance": 0.11420631408691406,
+        "image_index": 7,
+        "patch_index": 179
+      },
+      {
+        "distance": 0.1142129898071289,
+        "image_index": 7,
+        "patch_index": 180
+      },
+      {
+        "distance": 0.11421549320220947,
+        "image_index": 7,
+        "patch_index": 181
+      },
+      {
+        "distance": 0.11423921585083008,
+        "image_index": 7,
+        "patch_index": 182
+      },
+      {
+        "distance": 0.1142578125,
+        "image_index": 7,
+        "patch_index": 183
+      },
+      {
+        "distance": 0.11427080631256104,
+        "image_index": 7,
+        "patch_index": 184
+      },
+      {
+        "distance": 0.11427366733551025,
+        "image_index": 7,
+        "patch_index": 185
+      },
+      {
+        "distance": 0.11433351039886475,
+        "image_index": 7,
+        "patch_index": 186
+      },
+      {
+        "distance": 0.11433601379394531,
+        "image_index": 7,
+        "patch_index": 187
+      },
+      {
+        "distance": 0.11439037322998047,
+        "image_index": 7,
+        "patch_index": 188
+      },
+      {
+        "distance": 0.11441826820373535,
+        "image_index": 7,
+        "patch_index": 189
+      },
+      {
+        "distance": 0.11452209949493408,
+        "image_index": 7,
+        "patch_index": 190
+      },
+      {
+        "distance": 0.11452341079711914,
+        "image_index": 7,
+        "patch_index": 191
+      },
+      {
+        "distance": 0.11461007595062256,
+        "image_index": 7,
+        "patch_index": 192
+      },
+      {
+        "distance": 0.11465001106262207,
+        "image_index": 7,
+        "patch_index": 193
+      },
+      {
+        "distance": 0.1146620512008667,
+        "image_index": 7,
+        "patch_index": 194
+      },
+      {
+        "distance": 0.11466813087463379,
+        "image_index": 7,
+        "patch_index": 195
+      },
+      {
+        "distance": 0.11467087268829346,
+        "image_index": 7,
+        "patch_index": 196
+      },
+      {
+        "distance": 0.1147005558013916,
+        "image_index": 7,
+        "patch_index": 197
+      },
+      {
+        "distance": 0.11470174789428711,
+        "image_index": 7,
+        "patch_index": 198
+      },
+      {
+        "distance": 0.1147158145904541,
+        "image_index": 7,
+        "patch_index": 199
+      }
+    ]
+  ],
+  "N1": {
+    "selected_cluster": 2,
+    "cosine": [
+      [
+        0.34136414527893066,
+        0.33680737018585205,
+        0.33843299746513367,
+        0.2970046401023865,
+        0.27806171774864197,
+        0.3312108814716339,
+        0.3083623945713043,
+        0.344570130109787,
+        0.381844699382782,
+        0.43209412693977356,
+        0.29907575249671936,
+        0.3452625870704651,
+        0.3451984226703644,
+        0.42353981733322144,
+        0.3436875641345978
+      ],
+      [
+        0.3408047556877136,
+        0.3646939694881439,
+        0.3843649625778198,
+        0.367501825094223,
+        0.41630199551582336,
+        0.3897055685520172,
+        0.3983366787433624,
+        0.3724152147769928,
+        0.34083449840545654,
+        0.35584747791290283,
+        0.34685173630714417,
+        0.34491389989852905,
+        0.3630272448062897,
+        0.37833860516548157,
+        0.36486485600471497
+      ],
+      [
+        0.3887453079223633,
+        0.3672519028186798,
+        0.31656700372695923,
+        0.3347645401954651,
+        0.31541961431503296,
+        0.36103686690330505,
+        0.32209932804107666,
+        0.3366512060165405,
+        0.3368881642818451,
+        0.4008444845676422,
+        0.2801612615585327,
+        0.3793424963951111,
+        0.3771378993988037,
+        0.4313358664512634,
+        0.36119380593299866
+      ],
+      [
+        0.34203046560287476,
+        0.3297192454338074,
+        0.3274848163127899,
+        0.3277430534362793,
+        0.28173959255218506,
+        0.33322709798812866,
+        0.32600095868110657,
+        0.3445207178592682,
+        0.3968530595302582,
+        0.46434593200683594,
+        0.31590309739112854,
+        0.3636472821235657,
+        0.3515050709247589,
+        0.45196086168289185,
+        0.38663676381111145
+      ],
+      [
+        0.28788822889328003,
+        0.30066969990730286,
+        0.29151204228401184,
+        0.26331567764282227,
+        0.28272002935409546,
+        0.2799147069454193,
+        0.3277095854282379,
+        0.3296499252319336,
+        0.300004243850708,
+        0.3341389000415802,
+        0.27469494938850403,
+        0.37132400274276733,
+        0.3524143099784851,
+        0.37449541687965393,
+        0.316670298576355
+      ],
+      [
+        0.30184876918792725,
+        0.34123948216438293,
+        0.29878073930740356,
+        0.29660680890083313,
+        0.2603086233139038,
+        0.31089702248573303,
+        0.30760300159454346,
+        0.32544371485710144,
+        0.34928974509239197,
+        0.3951059877872467,
+        0.2692258656024933,
+        0.3476882576942444,
+        0.3373306691646576,
+        0.44446876645088196,
+        0.3110990524291992
+      ],
+      [
+        0.30162230134010315,
+        0.2702602446079254,
+        0.27205222845077515,
+        0.2536911070346832,
+        0.24718843400478363,
+        0.27318161725997925,
+        0.2719753086566925,
+        0.295948326587677,
+        0.30092573165893555,
+        0.33029332756996155,
+        0.231865793466568,
+        0.3071276545524597,
+        0.32274073362350464,
+        0.34440693259239197,
+        0.2528464198112488
+      ],
+      [
+        0.35920804738998413,
+        0.3545968234539032,
+        0.35304662585258484,
+        0.331076979637146,
+        0.3186268210411072,
+        0.36173999309539795,
+        0.3381385803222656,
+        0.3428702652454376,
+        0.37250325083732605,
+        0.42935943603515625,
+        0.31277671456336975,
+        0.3601618707180023,
+        0.38102224469184875,
+        0.44383934140205383,
+        0.3627708852291107
+      ]
+    ],
+    "z_scores": [
+      [
+        0.26647844910621643,
+        0.11758918315172195,
+        0.4630509614944458,
+        -0.33216920495033264,
+        -0.4442751109600067,
+        0.028738398104906082,
+        -0.4980219006538391,
+        0.39851850271224976,
+        1.037252426147461,
+        0.8589087724685669,
+        0.23612067103385925,
+        -0.3453345000743866,
+        -0.4691002666950226,
+        0.3193686902523041,
+        0.15602827072143555
+      ],
+      [
+        0.24878549575805664,
+        1.0153716802597046,
+        1.8218387365341187,
+        1.6260321140289307,
+        2.3494088649749756,
+        1.561647653579712,
+        2.1906652450561523,
+        1.775039553642273,
+        -0.19745668768882751,
+        -0.8057643175125122,
+        1.6905282735824585,
+        -0.3621264696121216,
+        0.5035524368286133,
+        -0.8844596147537231,
+        0.6875687837600708
+      ],
+      [
+        1.7650997638702393,
+        1.0977219343185425,
+        -0.18380236625671387,
+        0.7166880965232849,
+        0.3106869161128998,
+        0.8103569149971008,
+        -0.08752333372831345,
+        0.0070466841571033,
+        -0.3162704110145569,
+        0.17664353549480438,
+        -0.33967864513397217,
+        1.2958741188049316,
+        1.273360252380371,
+        0.5269981622695923,
+        0.5954270958900452
+      ],
+      [
+        0.2875535488128662,
+        -0.11060625314712524,
+        0.13917510211467743,
+        0.5216521620750427,
+        -0.3699493110179901,
+        0.08157528191804886,
+        0.029068466275930405,
+        0.3960758149623871,
+        1.48911452293396,
+        1.5630539655685425,
+        0.7483826279640198,
+        0.5400293469429016,
+        -0.12504062056541443,
+        1.0762965679168701,
+        1.2340339422225952
+      ],
+      [
+        -1.4249141216278076,
+        -1.0458287000656128,
+        -0.9249937534332275,
+        -1.267948031425476,
+        -0.3501357436180115,
+        -1.3155269622802734,
+        0.08012708276510239,
+        -0.3390614688396454,
+        -1.4267480373382568,
+        -1.279721975326538,
+        -0.5060853958129883,
+        0.9097222089767456,
+        -0.0754370167851448,
+        -0.9868139028549194,
+        -0.5220929384231567
+      ],
+      [
+        -0.9833554625511169,
+        0.26027679443359375,
+        -0.7099666595458984,
+        -0.3432197868824005,
+        -0.8030456304550171,
+        -0.5036057233810425,
+        -0.5207147598266602,
+        -0.5469954013824463,
+        0.057108502835035324,
+        0.05135643854737282,
+        -0.6725764870643616,
+        -0.22851988673210144,
+        -0.8983261585235596,
+        0.8767621517181396,
+        -0.6619287133216858
+      ],
+      [
+        -0.9905184507369995,
+        -2.024832248687744,
+        -1.5006659030914307,
+        -1.5352898836135864,
+        -1.0681902170181274,
+        -1.4919739961624146,
+        -1.5853713750839233,
+        -2.005099296569824,
+        -1.3990044593811035,
+        -1.363681435585022,
+        -1.8099004030227661,
+        -2.181823492050171,
+        -1.6942811012268066,
+        -1.7881501913070679,
+        -2.1240437030792236
+      ],
+      [
+        0.8308641910552979,
+        0.6903036832809448,
+        0.8953603506088257,
+        0.6142586469650269,
+        0.37550103664398193,
+        0.8287829756736755,
+        0.39177507162094116,
+        0.31448572874069214,
+        0.7560060024261475,
+        0.7992029786109924,
+        0.6532085537910461,
+        0.37218010425567627,
+        1.4852709770202637,
+        0.859998881816864,
+        0.6350110769271851
+      ]
+    ],
+    "cluster_prompt_ranking": [
+      {
+        "cluster": 0,
+        "top_prompt": "muscle",
+        "margin": 0.17834365367889404,
+        "prompt_order": [
+          "muscle",
+          "subcutaneous fat",
+          "kidney",
+          "vertebra",
+          "rib",
+          "liver",
+          "bowel",
+          "air",
+          "spleen",
+          "gallbladder",
+          "stomach",
+          "lung",
+          "pancreas",
+          "heart",
+          "aorta"
+        ],
+        "raw_top_prompt": "subcutaneous fat",
+        "raw_cosine_margin": 0.008554309606552124
+      },
+      {
+        "cluster": 1,
+        "top_prompt": "pancreas",
+        "margin": 0.15874361991882324,
+        "prompt_order": [
+          "pancreas",
+          "aorta",
+          "kidney",
+          "vertebra",
+          "bowel",
+          "stomach",
+          "gallbladder",
+          "spleen",
+          "air",
+          "heart",
+          "liver",
+          "muscle",
+          "lung",
+          "subcutaneous fat",
+          "rib"
+        ],
+        "raw_top_prompt": "pancreas",
+        "raw_cosine_margin": 0.017965316772460938
+      },
+      {
+        "cluster": 2,
+        "top_prompt": "liver",
+        "margin": 0.4692256450653076,
+        "prompt_order": [
+          "liver",
+          "lung",
+          "heart",
+          "spleen",
+          "gallbladder",
+          "stomach",
+          "air",
+          "rib",
+          "pancreas",
+          "subcutaneous fat",
+          "vertebra",
+          "aorta",
+          "kidney",
+          "muscle",
+          "bowel"
+        ],
+        "raw_top_prompt": "rib",
+        "raw_cosine_margin": 0.030491381883621216
+      },
+      {
+        "cluster": 3,
+        "top_prompt": "subcutaneous fat",
+        "margin": 0.07393944263458252,
+        "prompt_order": [
+          "subcutaneous fat",
+          "muscle",
+          "air",
+          "rib",
+          "bowel",
+          "lung",
+          "stomach",
+          "vertebra",
+          "liver",
+          "kidney",
+          "gallbladder",
+          "aorta",
+          "spleen",
+          "heart",
+          "pancreas"
+        ],
+        "raw_top_prompt": "subcutaneous fat",
+        "raw_cosine_margin": 0.012385070323944092
+      },
+      {
+        "cluster": 4,
+        "top_prompt": "lung",
+        "margin": 0.829595148563385,
+        "prompt_order": [
+          "lung",
+          "aorta",
+          "heart",
+          "vertebra",
+          "pancreas",
+          "bowel",
+          "air",
+          "kidney",
+          "rib",
+          "spleen",
+          "stomach",
+          "subcutaneous fat",
+          "gallbladder",
+          "liver",
+          "muscle"
+        ],
+        "raw_top_prompt": "rib",
+        "raw_cosine_margin": 0.0031714141368865967
+      },
+      {
+        "cluster": 5,
+        "top_prompt": "rib",
+        "margin": 0.6164853572845459,
+        "prompt_order": [
+          "rib",
+          "spleen",
+          "muscle",
+          "subcutaneous fat",
+          "lung",
+          "stomach",
+          "gallbladder",
+          "aorta",
+          "vertebra",
+          "air",
+          "bowel",
+          "kidney",
+          "pancreas",
+          "heart",
+          "liver"
+        ],
+        "raw_top_prompt": "rib",
+        "raw_cosine_margin": 0.049362778663635254
+      },
+      {
+        "cluster": 6,
+        "top_prompt": "liver",
+        "margin": 0.07767176628112793,
+        "prompt_order": [
+          "liver",
+          "pancreas",
+          "subcutaneous fat",
+          "muscle",
+          "gallbladder",
+          "kidney",
+          "stomach",
+          "aorta",
+          "heart",
+          "rib",
+          "bowel",
+          "vertebra",
+          "spleen",
+          "air",
+          "lung"
+        ],
+        "raw_top_prompt": "rib",
+        "raw_cosine_margin": 0.01411360502243042
+      },
+      {
+        "cluster": 7,
+        "top_prompt": "heart",
+        "margin": 0.589910626411438,
+        "prompt_order": [
+          "heart",
+          "kidney",
+          "rib",
+          "liver",
+          "gallbladder",
+          "subcutaneous fat",
+          "muscle",
+          "spleen",
+          "bowel",
+          "air",
+          "stomach",
+          "aorta",
+          "pancreas",
+          "lung",
+          "vertebra"
+        ],
+        "raw_top_prompt": "rib",
+        "raw_cosine_margin": 0.014479905366897583
+      }
+    ],
+    "liver_selection_margin": 0.9342355728149414
+  },
+  "N3": {
+    "selected_cluster": 2
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "repair_liver": {
+    "sequence": "T2SPIR",
+    "arm": "repair_full_body",
+    "k": 8,
+    "rule": "N3",
+    "organ": "liver",
+    "method": "soft_f1",
+    "scale": "native",
+    "selections": [
+      2,
+      4,
+      2
+    ],
+    "abstentions": 0,
+    "patients": [
+      {
+        "patient": "1",
+        "iou": 0.7067000631097051,
+        "dice": 0.8281477005018267
+      },
+      {
+        "patient": "2",
+        "iou": 0.6918376065852199,
+        "dice": 0.8178531487488344
+      },
+      {
+        "patient": "3",
+        "iou": 0.6024446169780263,
+        "dice": 0.7519062006296218
+      },
+      {
+        "patient": "5",
+        "iou": 0.35023792508716434,
+        "dice": 0.5187781358108269
+      },
+      {
+        "patient": "8",
+        "iou": 0.5379302606491275,
+        "dice": 0.6995504259210378
+      },
+      {
+        "patient": "10",
+        "iou": 0.40912955053901096,
+        "dice": 0.5806817397852773
+      },
+      {
+        "patient": "13",
+        "iou": 0.6112635325090582,
+        "dice": 0.7587380343918274
+      },
+      {
+        "patient": "15",
+        "iou": 0.0008411105879322765,
+        "dice": 0.001680785264811956
+      },
+      {
+        "patient": "19",
+        "iou": 0.6629083558819422,
+        "dice": 0.7972874345838977
+      },
+      {
+        "patient": "20",
+        "iou": 0.6086221563711168,
+        "dice": 0.7566994005769168
+      },
+      {
+        "patient": "21",
+        "iou": 0.559380040929724,
+        "dice": 0.7174379495060544
+      },
+      {
+        "patient": "22",
+        "iou": 0.650673252069128,
+        "dice": 0.7883722757994076
+      },
+      {
+        "patient": "31",
+        "iou": 0.5512979177294959,
+        "dice": 0.7107555891602081
+      },
+      {
+        "patient": "32",
+        "iou": 0.6839665967056928,
+        "dice": 0.8123271440917503
+      },
+      {
+        "patient": "33",
+        "iou": 0.301871010171535,
+        "dice": 0.46374847977409334
+      },
+      {
+        "patient": "34",
+        "iou": 0.630932306231199,
+        "dice": 0.7737060956170473
+      },
+      {
+        "patient": "36",
+        "iou": 0.4733483002311167,
+        "dice": 0.6425453759729928
+      },
+      {
+        "patient": "37",
+        "iou": 0.6592072161100321,
+        "dice": 0.7946044130829959
+      },
+      {
+        "patient": "38",
+        "iou": 0.6802373647005009,
+        "dice": 0.8096910723713778
+      },
+      {
+        "patient": "39",
+        "iou": 0.5883387627375514,
+        "dice": 0.7408218812016768
+      }
+    ],
+    "iou": {
+      "mean": 0.5480583972957139,
+      "seed_sd": 0.0014793812819652449,
+      "patient_sd": 0.17187505469812922,
+      "patient_min": 0.0008411105879322765,
+      "patient_max": 0.7067000631097051
+    },
+    "dice": {
+      "mean": 0.6882666641396242,
+      "seed_sd": 0.0012325592711787915,
+      "patient_sd": 0.19045012573599418,
+      "patient_min": 0.001680785264811956,
+      "patient_max": 0.8281477005018267
+    }
+  },
+  "old_fullframe_liver": {
+    "sequence": "T2SPIR",
+    "arm": "full_frame_body",
+    "k": 8,
+    "rule": "N3",
+    "organ": "liver",
+    "method": "soft_f1",
+    "scale": "native",
+    "selections": [
+      1,
+      6,
+      0
+    ],
+    "abstentions": 0,
+    "patients": [
+      {
+        "patient": "1",
+        "iou": 0.4196615199022584,
+        "dice": 0.5912115558149172
+      },
+      {
+        "patient": "2",
+        "iou": 0.2406810138589198,
+        "dice": 0.38796737707594636
+      },
+      {
+        "patient": "3",
+        "iou": 0.36468493288526477,
+        "dice": 0.5344586476759254
+      },
+      {
+        "patient": "5",
+        "iou": 0.13261247427412,
+        "dice": 0.2341657386987924
+      },
+      {
+        "patient": "8",
+        "iou": 0.12421475482179478,
+        "dice": 0.22096122657742023
+      },
+      {
+        "patient": "10",
+        "iou": 0.386663165439388,
+        "dice": 0.5576864170434382
+      },
+      {
+        "patient": "13",
+        "iou": 0.44443467240795753,
+        "dice": 0.6153713891159837
+      },
+      {
+        "patient": "15",
+        "iou": 0.0,
+        "dice": 0.0
+      },
+      {
+        "patient": "19",
+        "iou": 0.4954875634874918,
+        "dice": 0.6626429210756576
+      },
+      {
+        "patient": "20",
+        "iou": 0.26233026941371934,
+        "dice": 0.4155525519952928
+      },
+      {
+        "patient": "21",
+        "iou": 0.45856241858693664,
+        "dice": 0.6287831318764291
+      },
+      {
+        "patient": "22",
+        "iou": 0.28634318747837134,
+        "dice": 0.44520375817044083
+      },
+      {
+        "patient": "31",
+        "iou": 0.311309450480353,
+        "dice": 0.47480576582359074
+      },
+      {
+        "patient": "32",
+        "iou": 0.24931888193883525,
+        "dice": 0.39911773572387244
+      },
+      {
+        "patient": "33",
+        "iou": 0.1763752101849628,
+        "dice": 0.29986109179323717
+      },
+      {
+        "patient": "34",
+        "iou": 0.3572285130610113,
+        "dice": 0.5264060662252114
+      },
+      {
+        "patient": "36",
+        "iou": 0.12034225474416622,
+        "dice": 0.21482817587119185
+      },
+      {
+        "patient": "37",
+        "iou": 0.44076819148733976,
+        "dice": 0.6118436488932575
+      },
+      {
+        "patient": "38",
+        "iou": 0.5264635711710538,
+        "dice": 0.6897795831392234
+      },
+      {
+        "patient": "39",
+        "iou": 0.3195921895311405,
+        "dice": 0.4843748181122869
+      }
+    ],
+    "iou": {
+      "mean": 0.3058537117577543,
+      "seed_sd": 0.002841460110546702,
+      "patient_sd": 0.14301401592861832,
+      "patient_min": 0.0,
+      "patient_max": 0.5264635711710538
+    },
+    "dice": {
+      "mean": 0.44975108003510583,
+      "seed_sd": 0.003405303920092571,
+      "patient_sd": 0.18086881157799836,
+      "patient_min": 0.0,
+      "patient_max": 0.6897795831392234
+    }
+  },
+  "gain": {
+    "iou": 0.24220468553795965,
+    "dice": 0.2385155841045184
+  },
+  "patient15_score": {
+    "patient": "15",
+    "iou": 0.0008411105879322765,
+    "dice": 0.001680785264811956
+  },
+  "patient15_retention": {
+    "liver": {
+      "old_body_pixels": 0.12265324109288034,
+      "new_body_pixels": 1.0,
+      "old_eligible_pixels": 0.12628732176705665,
+      "new_eligible_pixels": 1.0
+    },
+    "right_kidney": {
+      "old_body_pixels": 0.8041099546303709,
+      "new_body_pixels": 1.0,
+      "old_eligible_pixels": 0.7639000088960057,
+      "new_eligible_pixels": 1.0
+    },
+    "left_kidney": {
+      "old_body_pixels": 0.5634974368894478,
+      "new_body_pixels": 1.0,
+      "old_eligible_pixels": 0.5150401392784602,
+      "new_eligible_pixels": 1.0
+    },
+    "spleen": {
+      "old_body_pixels": 0.34577213179833266,
+      "new_body_pixels": 1.0,
+      "old_eligible_pixels": 0.3776101627630012,
+      "new_eligible_pixels": 1.0
+    },
+    "kidney": {
+      "old_body_pixels": 0.6888322520852641,
+      "new_body_pixels": 1.0,
+      "old_eligible_pixels": 0.6446709916589435,
+      "new_eligible_pixels": 1.0
+    }
+  },
+  "oracle_diagnostics": [
+    {
+      "k": 8,
+      "organ": "liver",
+      "optimal_iou": 0.5524660869061381,
+      "optimal_precision": 0.8581141180619696,
+      "optimal_recall": 0.6080125382266828
+    },
+    {
+      "k": 8,
+      "organ": "spleen",
+      "optimal_iou": 0.1252029065171215,
+      "optimal_precision": 0.1301262715576235,
+      "optimal_recall": 0.767937841262742
+    },
+    {
+      "k": 8,
+      "organ": "kidney",
+      "optimal_iou": 0.125851933562837,
+      "optimal_precision": 0.1361081936210059,
+      "optimal_recall": 0.6254674107146906
+    },
+    {
+      "k": 16,
+      "organ": "liver",
+      "optimal_iou": 0.5135508616039393,
+      "optimal_precision": 0.9253811758307027,
+      "optimal_recall": 0.5358289933546229
+    },
+    {
+      "k": 16,
+      "organ": "spleen",
+      "optimal_iou": 0.11750419929769984,
+      "optimal_precision": 0.13839135183358967,
+      "optimal_recall": 0.4363480926557463
+    },
+    {
+      "k": 16,
+      "organ": "kidney",
+      "optimal_iou": 0.34725983369829544,
+      "optimal_precision": 0.3911031623037757,
+      "optimal_recall": 0.7560540060601278
+    }
+  ],
+  "token_majority_reduction": 0.6633380906611908,
+  "token_evidence": {
+    "original_crop": {
+      "sequence": "T2SPIR",
+      "frame": "original_crop",
+      "organ": "liver",
+      "grid": {
+        "iou": {
+          "mean": 0.8418867709993121,
+          "std": 0.04950066725100589,
+          "min": 0.762260558990515,
+          "max": 0.9064466185723227
+        },
+        "dice": {
+          "mean": 0.9134018726007049,
+          "std": 0.029578931363256466,
+          "min": 0.8650940465094047,
+          "max": 0.9509278778035042
+        }
+      },
+      "all_slices": {
+        "majority": 96.16023029062947,
+        "occupied": 118.07843864130484,
+        "equivalent": 96.95828247454659
+      },
+      "organ_present_slices_mean": {
+        "majority": 115.92633952305005,
+        "occupied": 142.50990309999597,
+        "equivalent": 116.91945570978342
+      },
+      "cohort_all_slice_mean": {
+        "majority": 97.0630081300813,
+        "occupied": 118.96138211382114,
+        "equivalent": 97.86887651124621
+      },
+      "cohort_present_slice_mean": {
+        "majority": 117.04656862745098,
+        "occupied": 143.45343137254903,
+        "equivalent": 118.01835108709102
+      }
+    },
+    "full_frame": {
+      "sequence": "T2SPIR",
+      "frame": "full_frame",
+      "organ": "liver",
+      "grid": {
+        "iou": {
+          "mean": 0.8498754155166575,
+          "std": 0.016815250260987378,
+          "min": 0.8188060605095034,
+          "max": 0.8744800313380215
+        },
+        "dice": {
+          "mean": 0.9187609894069126,
+          "std": 0.009857527772068027,
+          "min": 0.9003775369872373,
+          "max": 0.9330374468847337
+        }
+      },
+      "all_slices": {
+        "majority": 32.37348673210292,
+        "occupied": 47.08574243443546,
+        "equivalent": 32.89852868330175
+      },
+      "organ_present_slices_mean": {
+        "majority": 39.280977049910874,
+        "occupied": 57.03334816914539,
+        "equivalent": 39.89399210600044
+      },
+      "cohort_all_slice_mean": {
+        "majority": 32.520325203252035,
+        "occupied": 47.233739837398375,
+        "equivalent": 33.03797084129438
+      },
+      "cohort_present_slice_mean": {
+        "majority": 39.21568627450981,
+        "occupied": 56.958333333333336,
+        "equivalent": 39.83990601450205
+      }
+    }
+  },
+  "sources": [
+    "summary.json",
+    "naming_diagnostics.json",
+    "retention.json",
+    "token_summary.json"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "complete": true,
+  "arms": {
+    "T-B": {
+      "advances": false,
+      "checks": [
+        {
+          "seed": 0,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 0,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        }
+      ]
+    },
+    "T-A": {
+      "advances": false,
+      "checks": [
+        {
+          "seed": 0,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 0,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        }
+      ]
+    },
+    "T-C": {
+      "advances": false,
+      "checks": [
+        {
+          "seed": 0,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 0,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 300,
+          "iou_pass": false,
+          "auc_pass": false
+        },
+        {
+          "seed": 1,
+          "batch": 500,
+          "iou_pass": false,
+          "auc_pass": false
+        }
+      ]
+    }
+  },
+  "attribution": {
+    "early_deltas_pp": {
+      "T-B": [
+        16.423618546709434,
+        -0.2173584469219776
+      ],
+      "T-A": [
+        16.976039232271134,
+        -0.2173584469219776
+      ],
+      "T-C": [
+        16.423618546709434,
+        -0.2173584469219776
+      ]
+    },
+    "correspondence_phase_degrades": {
+      "T-B": false,
+      "T-A": false,
+      "T-C": false
+    },
+    "post200_deltas_pp": {
+      "T-B": {
+        "250": [
+          0.665590849520683,
+          0.7505851938171304
+        ],
+        "300": [
+          1.0641047413213585,
+          0.6961888665815508
+        ],
+        "500": [
+          0.5871643397517659,
+          0.5315809253167743
+        ]
+      },
+      "T-A": {
+        "250": [
+          -0.29813915537162927,
+          0.37536040616208766
+        ],
+        "300": [
+          0.09938379910845185,
+          0.25850159078912327
+        ],
+        "500": [
+          0.2907315984533625,
+          0.5354000338379166
+        ]
+      }
+    },
+    "ObjNCE_degrades_criterion": false,
+    "earliest_late_snapshot": null,
+    "cue_delta_pp": [
+      0.27668059166060743,
+      -35.47693417306969
+    ],
+    "cue_matters": false
+  },
+  "validation_labels_opened": 0
+}

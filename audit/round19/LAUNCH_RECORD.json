@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-13T09:50:45.490145+00:00",
+  "declaration_sha256": "9bb67a5bd7f00e0b72549290429c10c2f756e7c49d256a171ee1e75ac4b0ed7c",
+  "scripts": {
+    "prepare.py": "020408eddbf03618bd7b17ef61509be070aac493c7b5f086154665aaf97dbf93",
+    "runtime.py": "8ae5b988a0a0b177d00551dad7b43ebc8f9b6451359615a3bcd52cd6143ffbae",
+    "rendering.py": "f6dfe96963e800dad9c0677c39a5616018b00b7f6c61574a8db0037b44aeee5e"
+  },
+  "round18_teacher_manifest_sha256": "44961a7a969e2c2ebc8205cc83d2dfdc062a5778b893e35b99d1e04ce842d003",
+  "commands": [
+    "caffeinate -i python3 -u audit/round19/prepare.py --timing-only",
+    "caffeinate -i python3 -u audit/round19/prepare.py > audit/round19/PREPARE.log 2>&1"
+  ],
+  "labels_opened": 0,
+  "TEST": 0,
+  "MRI": 0
+}

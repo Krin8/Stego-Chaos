@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-11T01:28:15.606526+00:00",
+  "authorization": "Existing user approval of Round16 StageB v2; no new scientific choices",
+  "stages": [
+    "wait for five hashed training-fold selections",
+    "stream and seal all-slice DEVELOPMENT predictions/teachers",
+    "verify global seal; score heldout DEVELOPMENT with independent scorers",
+    "copy only compressed teachers; verify hashes and record space"
+  ],
+  "script_sha256": {
+    "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageB_v2/select_sampled.py": "04fbb49524e90b8513988b920481626889983b64bca5c91d77c7ff12e63e3902",
+    "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageB_v2/infer_all_slices.py": "6e3c6ae8cb0ecee4361137036cea18d11b35c6fbb98f8a51c97332d4087a7db9",
+    "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageB_v2/score_heldout.py": "f5c2bb59e65327795083c369a24f9bc2b305270659be49e2abcca1980c4bea5f",
+    "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageB_v2/continue_stageB.py": "a2ecb33499c38a42e4d5a284ca90ceffd51bd6cc5ca9d5b89f9556920faeee4d"
+  },
+  "on_failure": "stop; no automatic scientific fix or retry",
+  "TEST_labels": false,
+  "MRI_labels": false,
+  "training": false,
+  "minimum_free_GiB": 15
+}

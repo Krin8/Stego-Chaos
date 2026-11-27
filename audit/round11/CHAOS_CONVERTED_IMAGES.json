@@ -1,0 +1,76 @@
+{
+  "scope": "CHAOS_DEVELOPMENT_ONLY",
+  "images": [
+    {
+      "kind": "nifti",
+      "sequence": "CT",
+      "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/CT_patient1_three_slices.nii.gz",
+      "sha256": "cfce1d09fe61c020cb992e0f5aa1cca954e6ec92d35fdecfdd8ca5524c0a38b0",
+      "documentation": {
+        "sequence": "CT",
+        "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+        "intensity_units": "HU"
+      }
+    },
+    {
+      "kind": "dicom",
+      "sequence": "CT",
+      "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/1/DICOM_anon/i0049,0000b.dcm",
+      "sha256": "4eead02084a2d63963dded79567dde3ffb01b59db985a89a48a20f88de75e0d8"
+    },
+    {
+      "kind": "nifti",
+      "sequence": "T1DUAL",
+      "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/T1DUAL_patient1_three_slices.nii.gz",
+      "sha256": "5c2d3aa8682d011f6989215b0fa0e3d85ae351c93e5478df55b247c9b2a23724",
+      "documentation": {
+        "sequence": "T1DUAL",
+        "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+        "intensity_units": "CHAOS-compatible stored MR signal"
+      }
+    },
+    {
+      "kind": "dicom",
+      "sequence": "T1DUAL",
+      "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T1DUAL/DICOM_anon/InPhase/IMG-0004-00046.dcm",
+      "sha256": "dc0ecd61862eb0190791e1ce159c4d0f437dbd40aed0eacada37d1e614355247"
+    },
+    {
+      "kind": "nifti",
+      "sequence": "T2SPIR",
+      "path": "/Users/navneetbavineni/STEGO/audit/round11/chaos_nifti/T2SPIR_patient1_three_slices.nii.gz",
+      "sha256": "cf4949dc975dee494b19deb70f84e02cda2f2495758f526e52f4cc96e4bfa6c2",
+      "documentation": {
+        "sequence": "T2SPIR",
+        "source": "CHAOS exact DICOM signatures; conversion from recorded source SOPs",
+        "intensity_units": "CHAOS-compatible stored MR signal"
+      }
+    },
+    {
+      "kind": "dicom",
+      "sequence": "T2SPIR",
+      "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T2SPIR/DICOM_anon/IMG-0002-00025.dcm",
+      "sha256": "d5cc41e8e3f94b07e91c404006f87064f583b80b623ac6a759db39897b2fc0b8"
+    }
+  ],
+  "sequence_rules": [
+    {
+      "sequence": "T1DUAL",
+      "equals": {
+        "SeriesDescription": "",
+        "ProtocolName": "T1DUAL_InPhase",
+        "SequenceName": "",
+        "ImageType": "['ORIGINAL', 'PRIMARY', 'M_FFE', 'M', 'FFE']"
+      }
+    },
+    {
+      "sequence": "T2SPIR",
+      "equals": {
+        "SeriesDescription": "",
+        "ProtocolName": "T2SPIR",
+        "SequenceName": "",
+        "ImageType": "['ORIGINAL', 'PRIMARY', 'M_SE', 'M', 'SE']"
+      }
+    }
+  ]
+}

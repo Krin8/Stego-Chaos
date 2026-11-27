@@ -1,0 +1,16 @@
+{
+  "StageA": {
+    "raw_label_read_events": 0,
+    "prediction_seal_sha256": "1020b9c8b993048991534a97503a2a0e27e098cc0c48b69838e273ce3b00c928"
+  },
+  "StageB": {
+    "score_mask_reads": 3333,
+    "scoring_ledger": "stage_b_ledger.json",
+    "additional_hash_reads": 3333,
+    "hashing_ledger": "offline_recovery/scoring_input_reads.jsonl",
+    "additional_unique_paths": 3333,
+    "patient_cohort": "same 20 patients per modality; development scoring and inner-fold setting selection"
+  },
+  "historical": "CT_VALIDATION_LEDGER.md",
+  "external_accesses": 0
+}

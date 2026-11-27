@@ -1,0 +1,13 @@
+# Round 16 Stage A only; all commands ran CPU-only and without opening masks/labels.
+python3 ~/stego_scratch/round16/timing/timing_checks.py
+python3 ~/stego_scratch/round16/timing/time_n1_crops.py
+python3 ~/stego_scratch/round16/stagea_cache_all_dev.py
+python3 ~/stego_scratch/round16/timing/check_cached_features.py
+python3 ~/stego_scratch/round16/stageA_run.py fit
+python3 ~/stego_scratch/round16/stageA_run.py name  # first attempt stopped before reading an imagesVa member; allowlist corrected
+python3 ~/stego_scratch/round16/stageA_run.py name  # successful resumed run
+python3 ~/stego_scratch/round16/stageA_run.py scores  # first attempt stopped before writing a score archive; batch endpoint corrected
+python3 ~/stego_scratch/round16/stageA_run.py scores  # successful rerun
+python3 ~/stego_scratch/round16/stageA_run.py regression
+python3 ~/stego_scratch/round16/stageA_run.py seal
+# Post-seal: verify 4,014 output hashes and all declaration hashes; copy stageA/ and verify every digest.

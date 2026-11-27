@@ -1,0 +1,5 @@
+# A4 auxiliary naming helper — not executed or modified
+
+Evidence: audit/final_pipeline_n3/name_clusters.py:79 loads the windowed plane; :85 reconstructs `hu=im*400-150`; :88 thresholds it at greater than -500. Since the plane is clipped to [0,1], its reconstructed values lie in [-150,250], so every pixel passes that intensity threshold before morphology. This cannot recover the canonical raw-HU body eligibility or unwindowed patch-HU means in audit/naming/stage_a.py:28–40. The optional `--name-clusters` route is therefore not equivalent to the saved canonical N2 procedure.
+
+Severity: Major if artifacts are regenerated through that optional helper. The unchanged `--check` uses already-saved N3 metadata; its success does not validate this rebuild route. No label-based mapping was found in that route, but label-free does not imply implementation-equivalent. No source or saved artifact is changed. Round5 DECLARED.md explicitly pinned the canonical raw-DICOM audit/naming path before the replays/layer runs; Phase B follows that path. This finding introduces no new arm or parameter.

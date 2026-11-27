@@ -1,0 +1,27 @@
+2026-11-03T22:34:40.625722+00:00 Read-only scoped inspections of original Round12 declaration, amendment, reports and StageA/B code; copied reference source/fold metadata and hashed preparation record. No feature extraction, inference, clustering, score computation or label read.
+2026-11-03T22:38:31.996071+00:00 | Read parent input registry and E1 panel source; write/hash approved fold-local teacher amendment before new inference/scoring.
+2026-11-03T22:38:56.306348+00:00 | python3 audit/round12/prototype_rerun/check_availability.py (metadata-only; zero labels/pixels/features opened)
+2026-11-03T22:39:21.020398+00:00 | Deduplicate availability paths by resolved filename; write STATUS.md and ONLINE_ONLY.txt; stop at required input gate.
+20261103T224223Z | python3 audit/round12/prototype_rerun/hydrate_authorized.py; scoped byte-read/hash hydration of ONLINE_ONLY.txt; 900-second timeout/file; no data writes or labels
+20261103T224327Z | python3 audit/round12/prototype_rerun/check_all_inputs.py (stat only, including scoring inputs; zero label content reads)
+2026-11-03T22:44:33.324630+00:00 | Preserve initial metadata-check source and narrow registry to genuine fresh-run dependencies: exclude prior prediction outputs and unused model download metadata; no experimental change. Finder UI access attempted twice, unavailable (runtime exited).
+20261103T224434Z | python3 audit/round12/prototype_rerun/check_all_inputs.py (stat only, including scoring inputs; zero label content reads)
+20261103T224727Z | python3 audit/round12/prototype_rerun/check_all_inputs.py (stat only, including scoring inputs; zero label content reads)
+20261103T224750Z | Metadata recheck only; write remaining-input list and timestamped stopped-state record; no experiment resumed.
+20261103T225134Z | python3 audit/round12/prototype_rerun/check_all_inputs.py (stat only, including scoring inputs; zero label content reads)
+2026-11-03T22:53:46.327515+00:00 | python3 audit/round12/prototype_rerun/prepare_stage_a.py; mask paths stat only, original declarations unchanged, Stage A-only authorization recorded
+2026-11-03T22:54:16.525956+00:00 | python3 audit/round12/prototype_rerun/prepare_code.py; copy/adapt output paths only; extract exact E1 functions without executing historical scripts
+2026-11-03T22:57:12.668971+00:00 | Synthetic helper tests passed; feature headers checked only (B12 float32 and V12 float16, both 2341x784x768); launch caffeinate -i python3 -u audit/round12/prototype_rerun/run_stage_a_only.py; output stage_a_runner.log
+2026-11-03T22:57:12.712020+00:00 | Stage A guarded subprocess: dense_stage_a.py; offline, CPU 2 threads; no scoring
+2026-11-03T23:26:03.878373+00:00 | Stage A guarded subprocess: prototype_stage_a.py; offline, CPU 2 threads; no scoring
+2026-11-04T00:11:18.552115+00:00 | Read-only monitoring during Stage A: tail of dense/prototype/runner logs, counts of generated npz files, process ps/lsof inspection, df free-space checks; no label contents accessed. Prepare independent final seal verifier; no running script modified.
+2026-11-04T00:15:30.133138+00:00 | All Stage A outputs and inputs sealed; STOP before Stage B
+2026-11-04T00:16:10.553230+00:00 | python3 audit/round12/prototype_rerun/verify_stage_a_seal.py; generated outputs and image-only metadata only; all sealed hashes, row counts, fold exclusions, code/declaration hashes and zero-label ledgers checked
+
+Stage B · 2026-11-04 UTC
+Stat-only availability check of each MASKS_PENDING.txt path, with receipt STAGE_B_STAT_20261104T003903Z.json.
+python3 -B audit/round12/prototype_rerun/stage_b_integrity.py
+python3 -B audit/round12/prototype_rerun/score_stage_b.py
+python3 -B audit/round12/prototype_rerun/reduce_stage_b.py
+python3 -B audit/round12/prototype_rerun/report_stage_b.py
+python3 -B audit/round12/prototype_rerun/seal_stage_b.py

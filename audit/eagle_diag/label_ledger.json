@@ -1,0 +1,49 @@
+{
+  "note": "This includes the derived train_patch_labels.npz cache. The older per-script label_arrays_opened convenience field detects source mask paths only; it must not be interpreted as zero label use when derived labels were read. Full project_files_opened lists and explicit script labels fields are authoritative.",
+  "labels_by_script": {
+    "actual_correspondence_provenance.json": [
+      "audit/eagle_diag/train_patch_labels.npz"
+    ],
+    "actual_correspondence_trainmode_provenance.json": [
+      "audit/eagle_diag/train_patch_labels.npz"
+    ],
+    "affinity_recheck_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "build_report_provenance.json": [],
+    "check_replay_provenance.json": [],
+    "controls_provenance.json": [
+      "audit/improve/scoring_masks_224.npy",
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "cue_per_image_provenance.json": [
+      "audit/eagle_diag/train_patch_labels.npz"
+    ],
+    "eigen_figures_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "feature_tests_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "figures_and_logs_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "h2_ablation_provenance.json": [],
+    "h2_readout_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "mechanisms_provenance.json": [
+      "audit/eagle_diag/train_patch_labels.npz"
+    ],
+    "neighbors_full_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "saved_artifact_checks_provenance.json": [],
+    "train_representations_provenance.json": [
+      "audit/improve/scoring_masks_native.npy"
+    ],
+    "verify_report_provenance.json": []
+  },
+  "gradient_training_label_access": "h2_ablation.py enforced labels_closed for both runs; no source or derived label array opened",
+  "split_policy": "Train labels: mappings, purity, train readouts only. Validation labels: requested scoring/oracle diagnostics and fixed figures only; no hyperparameter/design selection."
+}

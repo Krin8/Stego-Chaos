@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-10-12T02:06:42.009961+00:00",
+  "replay3": {
+    "patients": {
+      "5": {
+        "tp": 335267,
+        "fp": 7972,
+        "fn": 81500,
+        "iou": 0.7893482821214911,
+        "dice": 0.8822746136214714
+      },
+      "6": {
+        "tp": 402076,
+        "fp": 18550,
+        "fn": 79269,
+        "iou": 0.8043209073905521,
+        "dice": 0.8915497283172076
+      },
+      "8": {
+        "tp": 281892,
+        "fp": 11713,
+        "fn": 79994,
+        "iou": 0.7545309275453093,
+        "dice": 0.8600941889362326
+      },
+      "30": {
+        "tp": 435125,
+        "fp": 8007,
+        "fn": 114659,
+        "iou": 0.7800860895926969,
+        "dice": 0.8764588343827675
+      }
+    },
+    "iou_mean": 0.7820715516625123,
+    "iou_sd": 0.020899861824752394,
+    "dice_mean": 0.8775943413144198,
+    "dice_sd": 0.013218704985957522,
+    "pooled_iou": 0.7835890053145864,
+    "pooled_dice": 0.8786654357923431
+  },
+  "replay4": {
+    "patients": {
+      "5": {
+        "tp": 335267,
+        "fp": 7972,
+        "fn": 81500,
+        "iou": 0.7893482821214911,
+        "dice": 0.8822746136214714
+      },
+      "6": {
+        "tp": 402076,
+        "fp": 18550,
+        "fn": 79269,
+        "iou": 0.8043209073905521,
+        "dice": 0.8915497283172076
+      },
+      "8": {
+        "tp": 281892,
+        "fp": 11713,
+        "fn": 79994,
+        "iou": 0.7545309275453093,
+        "dice": 0.8600941889362326
+      },
+      "30": {
+        "tp": 435125,
+        "fp": 8007,
+        "fn": 114659,
+        "iou": 0.7800860895926969,
+        "dice": 0.8764588343827675
+      }
+    },
+    "iou_mean": 0.7820715516625123,
+    "iou_sd": 0.020899861824752394,
+    "dice_mean": 0.8775943413144198,
+    "dice_sd": 0.013218704985957522,
+    "pooled_iou": 0.7835890053145864,
+    "pooled_dice": 0.8786654357923431
+  },
+  "difference_iou_points": 0.0,
+  "predictions_bit_identical": true,
+  "predictions_sha256": [
+    "ecd9c115a6662ae22af03adac3e7fe8c56bd8c57491ec46279c2bcf859657a2e",
+    "ecd9c115a6662ae22af03adac3e7fe8c56bd8c57491ec46279c2bcf859657a2e"
+  ],
+  "centers_bit_identical": true,
+  "passes": true,
+  "historical_source_identity": "UNVERIFIED",
+  "source": "control_compare.py + control_replay_stage_b_v2.py",
+  "earlier78_21": "equal patient mean of pooled-pixel IoUs",
+  "earlier78_36": "pooled pixels across all four patients"
+}

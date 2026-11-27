@@ -1,0 +1,9 @@
+# Round 12 pre-score amendment
+
+Parent declaration SHA-256: 750a2d55801c5d0e389a8bd422c0e3d494380df5f86a470676390c904ad271e6. Recorded after the incomplete image-only B12 train16 pass, before any Round 12 ground truth or score. The original declaration and partial outputs are preserved. This amendment supersedes the earlier train16-only fit restriction in B.
+
+1. Use the **transductive all-20** image cohort for both CT K8 seed-0 pipelines. Freeze one set of centres, temperature and N1/N2/N3 naming decisions per feature source on all 20 CT patients without annotations. Retain each source's original fit/naming procedure; reuse an existing sealed all20 fit when applicable. Old train16 B12 masks are preserved but do not enter the amended comparison. Both dense V3.1 arms have no clustering or naming fit and use the same 20 images. The four arms use identical patient folds and threshold grid. Threshold selection for each held-out patient uses only the training folds. The all20 setting is reported separately for freezing. The representation comparison is transductive and does not estimate fitting on unseen-patient cohorts.
+2. Include every patient and slice in the primary score. A rejected N3 fit predicts empty masks at every threshold. Report abstention counts and denominators for fits, patients and slices for each N3 arm; an empty prediction from an accepted fit is not an abstention.
+3. Flag each fold and all20 optimum at either edge of a searched dimension. A fixed scale is not a searched dimension. Never extend the grid. The selection, tie-breaking, instability veto and paired-bootstrap gate otherwise stay as declared.
+4. CT V3.1 threshold 0.40 was at the low edge of the Round 9 grid {0.4, 0.5, 0.6}. Round 12 is the first declared test of that CT setting with candidate thresholds on both sides. It does not guarantee the new optimum is interior.
+All results are exploratory. External data stay locked.

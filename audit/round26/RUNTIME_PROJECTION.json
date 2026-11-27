@@ -1,0 +1,18 @@
+{
+  "scope": "Amended shared-K full round including elapsed original work",
+  "projected_hours": [
+    9,
+    16
+  ],
+  "cap_hours": 24,
+  "reference_files": [
+    "audit/round24/TOTAL_PROJECTION.json",
+    "audit/round24/stageb_v2/STAGEB_PROJECTION.json",
+    "audit/round24/stageb_v3/CPU_BENCHMARK.json",
+    "audit/round26/PARITY.json"
+  ],
+  "sampled_slices": 6768,
+  "all_slices": 20186,
+  "native_render_seconds_historical": 0.01769604375,
+  "assumptions": "Reuse sealed K32/48 fold-calibrated outputs; replay K48 centres/maps; fit K64 and K96 in both arms; training grid on sampled slices, procedural OOF on all slices, seven global thresholds at K*. I/O, hashing, masks and distance diagnostics estimated."
+}

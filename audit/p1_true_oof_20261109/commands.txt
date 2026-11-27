@@ -1,0 +1,15 @@
+# Five-fold true OOF P1 evaluation; executed sequentially from project root.
+# Fold training runs use existing src2.train_segmentation with fold-specific records/split/geometry configs.
+python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold1/train_config.json --output audit/p1_true_oof_20261109/fold1/training
+python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold2/train_config.json --output audit/p1_true_oof_20261109/fold2/training
+python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold3/train_config.json --output audit/p1_true_oof_20261109/fold3/training
+python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold4/train_config.json --output audit/p1_true_oof_20261109/fold4/training
+python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold5/train_config.json --output audit/p1_true_oof_20261109/fold5/training
+# For each completed fold: fit K8/N2 from fit-fold only, then predict held-out masks and seal.
+# After all five fold prediction seals verify, run the label-scoring script once.
+# Completed after the initial folds were prepared:
+python3 audit/p1_true_oof_20261109/run_fold_a.py --fold 4
+caffeinate -i python3 -m src2.train_segmentation --config audit/p1_true_oof_20261109/fold5/train_config.json --output audit/p1_true_oof_20261109/fold5/training
+python3 audit/p1_true_oof_20261109/run_fold_a.py --fold 5
+python3 audit/p1_true_oof_20261109/verify_and_seal.py
+python3 audit/p1_true_oof_20261109/score_stage_b.py

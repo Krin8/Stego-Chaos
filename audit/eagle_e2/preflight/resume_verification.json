@@ -1,0 +1,51 @@
+{
+ "utc": "2026-11-03T14:58:29.056126+00:00",
+ "checks": [
+  {
+   "file": "neighbors.npy",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "panel_keys.npy",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "neighbors.json",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "prototypes.npy",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "init_checks.json",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "text_embeddings.npy",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "prepare.log",
+   "match": false,
+   "scientific": false
+  },
+  {
+   "file": "cue_summary.json",
+   "match": true,
+   "scientific": true
+  },
+  {
+   "file": "cues.npy",
+   "match": true,
+   "scientific": true
+  }
+ ],
+ "note": "prepare.log includes the post-seal printed completion line and changed by construction; all scientific artifacts and the original seal match. Preserve the seal; exclude live logs from future scientific seals."
+}

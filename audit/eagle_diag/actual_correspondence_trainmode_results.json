@@ -1,0 +1,87 @@
+{
+  "producer": "actual_correspondence_trainmode.py",
+  "labels": "Train16 diagnostic only; masks never passed to model or loss.",
+  "dropout": true,
+  "state_batch": 5000,
+  "images": 200,
+  "positive": "same partner versus its photometric augmentation",
+  "negative": "five actual super_perm batches",
+  "results": {
+    "positive": {
+      "pairs": 2928200,
+      "auc": 0.9640531907813977,
+      "average_precision": 0.8039651969377638,
+      "attraction": 0.9172836554880132,
+      "attracted": {
+        "counts_BB_BL_LB_LL": [
+          2241652,
+          201450,
+          212548,
+          30340
+        ],
+        "same_label": 0.8458676316739824,
+        "liver_target_share": 0.12491354039722012,
+        "liver_liver": 0.01129564890412846,
+        "mixed": 0.1541323683260176
+      },
+      "random_baseline": {
+        "counts_BB_BL_LB_LL": [
+          2459052,
+          217589,
+          221219,
+          30340
+        ],
+        "same_label": 0.850144115839082,
+        "liver_target_share": 0.12060788920293053,
+        "liver_liver": 0.010361314117888123,
+        "mixed": 0.14985588416091797
+      },
+      "batch_shift_min": 0.22685480117797852,
+      "batch_shift_max": 0.2816287875175476,
+      "mean_shift": 0.2606651851764092,
+      "mean_loss": -0.09766355959268716,
+      "affinity_range": [
+        -0.12027287483215332,
+        1.2852132320404053
+      ]
+    },
+    "negative": {
+      "pairs": 14641000,
+      "auc": 0.955431036420287,
+      "average_precision": 0.747203807641905,
+      "attraction": 0.0,
+      "attracted": {
+        "counts_BB_BL_LB_LL": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "same_label": 0.0,
+        "liver_target_share": 0.0,
+        "liver_liver": 0.0,
+        "mixed": 0.0
+      },
+      "random_baseline": {
+        "counts_BB_BL_LB_LL": [
+          12308670,
+          1140480,
+          1094742,
+          97108
+        ],
+        "same_label": 0.8473313298271976,
+        "liver_target_share": 0.08147669589293954,
+        "liver_liver": 0.006632607062359129,
+        "mixed": 0.15266867017280242
+      },
+      "batch_shift_min": 1.612289309501648,
+      "batch_shift_max": 2.030027151107788,
+      "mean_shift": 1.7877073324643649,
+      "mean_loss": 0.06133014023877107,
+      "affinity_range": [
+        -0.12756460905075073,
+        1.2711639404296875
+      ]
+    }
+  }
+}

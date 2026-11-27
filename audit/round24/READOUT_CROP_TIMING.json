@@ -1,0 +1,30 @@
+{
+  "case": "amos_0006",
+  "sample_crops": 512,
+  "image_weight_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+  "device": "cpu",
+  "batch_tests": [
+    {
+      "batch_size": 16,
+      "images": 512,
+      "seconds": 12.241508250008337,
+      "seconds_per_crop": 0.023909195800797534
+    },
+    {
+      "batch_size": 32,
+      "images": 512,
+      "seconds": 11.687381458003074,
+      "seconds_per_crop": 0.022826916910162254
+    },
+    {
+      "batch_size": 64,
+      "images": 512,
+      "seconds": 11.659117082948796,
+      "seconds_per_crop": 0.022771713052634368
+    }
+  ],
+  "labels_opened": 0,
+  "source_crop_rule": "112x112 around rounded frozen body-grid centre, zero pad, resize224 antialias, BiomedCLIP mean/std once",
+  "estimated_unique_crops_upper_bound": 1152000,
+  "estimated_seconds_at_rate": 26233.013436634792
+}

@@ -106,6 +106,14 @@ The first command reads/checks inputs and prints a count without writing images.
 python -m src2.train_segmentation --output src2/runs/p1_seed0_new_training
 ```
 
+For a separate experiment with the frozen teacher used during shift calibration, add
+`--clean-teacher --output <new-directory>` to the training command (provide only
+one `--output`). Student dropout, shifts and weights stay the same. On a seed-0 development comparison using 12 fit patients and four internal holdouts,
+this option scored 86.49% liver IoU versus 85.98% with the original training. See
+[the matched clean-teacher experiment](../audit/p1_clean_teacher/REPORT.md) for thresholds,
+per-patient differences and the fixed-threshold comparison.
+
+
 This creates a fresh 500-batch run, not a continuation. It checks for overlapping training processes, uses a package lock, reads no annotations, serializes optimizer and RNG state, and writes the final checkpoint only. It reports the original collapse monitors every 50 batches; it does not add a new early-stop policy. A failed/interrupted run must restart into another new directory. The first ten batches estimate runtime; a projection above 90 minutes stops the run.
 
 The shipped inference config intentionally remains pinned to the existing checkpoint digest. To evaluate a newly trained checkpoint, create a separate configuration with its path and SHA from `complete.json`, then use fresh fit/evaluation directories. Training does not silently replace the inference model. Bit-identical long-run reproduction is **not established** by this packaging task; the original loss/gradient and head computations have been checked numerically.

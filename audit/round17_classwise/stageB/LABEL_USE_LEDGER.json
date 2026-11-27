@@ -1,0 +1,14 @@
+{
+  "declaration_sha256": "935f1cc0a1004645c90e1863cb6a3c3ed4fbb0bf339c2808af61a9a83faeeda5",
+  "details_file": "stageB/LABEL_ACCESS.jsonl",
+  "heldout_scoring_reads": 128,
+  "mri_label_or_prediction_opens": 0,
+  "note": "Each outer fold reads its training target-cache masks for liver-subset selection, seals the selection record, then reads held-out target-cache masks for scoring. Two schema checks on the amos_0006 derived cache are separately logged; neither inspected mask values.",
+  "preexisting_derived_dev_target_cache_value_reads": 640,
+  "raw_archive_label_members_opened": 0,
+  "schema_check_detail": "One key-list-only NPZ check stopped before values; one subsequent bits-array shape check loaded the array but did not inspect its mask values.",
+  "schema_check_reads": 2,
+  "test_label_or_feature_opens": 0,
+  "training_selection_reads": 512,
+  "unique_dev_cases": 128
+}

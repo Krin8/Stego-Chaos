@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-10-12T02:20:16.255335+00:00",
+  "event": "Failed first StageB wrapper before any score output",
+  "source": "control_replay_stage_b.py lines1-11 and control/replay1_scoring.log",
+  "prediction_manifest": "control/replay1/stageA_manifest.json",
+  "opened_label_arrays": [
+    "audit/improve/scoring_masks_224.npy",
+    "audit/improve/scoring_masks_native.npy"
+  ],
+  "accessed_first_sample": "CT/5/1.3.6.1.4.1.9590.100.1.2.284363122012251027020073542892977381980",
+  "patient": "5",
+  "limitation": "Access reconstructed from deterministic execution order and traceback; failed process did not serialize its audit-hook reads. Exact first-open timestamp UNVERIFIED. Successful replay3/replay4 ledgers are complete. No score or rule selection occurred in failed scorer."
+}

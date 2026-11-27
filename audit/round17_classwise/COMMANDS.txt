@@ -1,0 +1,5 @@
+1. `shasum -a 256 audit/round17_classwise/DECLARED.md` — verify pre-analysis declaration.
+2. Initial `stageA` attempt stopped before data processing because fold membership was already a JSON object; corrected `stageA` run hash-checked inputs, produced fold/case maps without reading label values, and sealed Stage A.
+3. The first `stageB` attempt stopped at a metadata-only key-list check because the cache contains only `bits`; a follow-up schema inspection read the packed-array shape only. Both checks are recorded in `stageB/LABEL_ACCESS.jsonl`; no mask values were interpreted during either check.
+4. `python3 audit/round17_classwise/run_classwise.py stageB` — train-fold liver subset selection and held-out DEV scoring using pre-existing Round 18 derived target caches; per-access ledger written to `stageB/LABEL_ACCESS.jsonl`.
+5. Final integrity check: verify Stage A seal, all map hashes, selection sidecars, Round 17 spleen count parity, and report/manifest hashes.

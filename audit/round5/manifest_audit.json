@@ -1,0 +1,830 @@
+{
+  "timestamp": "2026-10-12T01:39:11.509077+00:00",
+  "search_scope": [
+    "experiments/stego_calibrated/all_predictions_sealed.json",
+    "experiments/stego_calibrated/all_predictions_sealed.sha256",
+    "experiments/stego_calibrated/D448/stage2/logs/seal_all.log",
+    "experiments/stego_calibrated/D448/stage2/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_calibrated/D448/stage2/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_calibrated/D448/stage2/predictions/seed1/prediction_manifest.json",
+    "experiments/stego_calibrated/logs/global_seal_access.json",
+    "experiments/stego_residual/all_predictions_sealed.json",
+    "experiments/stego_residual/all_predictions_sealed.sha256",
+    "experiments/stego_residual/logs/seal_all.log",
+    "experiments/stego_residual/logs/global_seal_access.json",
+    "experiments/stego_residual/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_residual/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_residual/predictions/seed1/prediction_manifest.json",
+    "experiments/stego_masked/all_predictions_sealed.json",
+    "experiments/stego_masked/all_predictions_sealed.sha256",
+    "experiments/stego_masked/logs/seal_all.log",
+    "experiments/stego_masked/logs/global_seal_access.json",
+    "experiments/stego_masked/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_masked/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_masked/predictions/seed1/prediction_manifest.json",
+    "experiments/stego_colocated/all_predictions_sealed.json",
+    "experiments/stego_colocated/all_predictions_sealed.sha256",
+    "experiments/stego_colocated/P1/stage2/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_colocated/P1/stage2/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_colocated/P1/stage2/predictions/seed1/prediction_manifest.json",
+    "experiments/stego_colocated/logs/seal_all.log",
+    "experiments/stego_colocated/logs/global_seal_access.json",
+    "experiments/stego_colocated/C448/stage2/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_colocated/C448/stage2/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_colocated/C448/stage2/predictions/seed1/prediction_manifest.json",
+    "experiments/stego_biomedclip/logs/seal_access.json",
+    "experiments/stego_biomedclip/reference/manifest.json",
+    "experiments/stego_biomedclip/predictions/stageA_manifest.json",
+    "experiments/stego_biomedclip/predictions/stageA_manifest.sha256",
+    "experiments/stego_biomedclip/predictions/seed2/prediction_manifest.json",
+    "experiments/stego_biomedclip/predictions/seed0/prediction_manifest.json",
+    "experiments/stego_biomedclip/predictions/seed1/prediction_manifest.json",
+    "src2/runs/knn_seed0_evaluation/prediction_manifest.json",
+    "audit/final_pipeline_n3/all20_seed2_ledger.json",
+    "audit/final_pipeline_n3/all20_seed1_ledger.json",
+    "audit/final_pipeline_n3/all20_seed0_ledger.json",
+    "audit/calibrated/sealed_readonly_hashes.json",
+    "audit/naming/stageA_manifest.json",
+    "audit/naming/stageA_ledger.json",
+    "audit/naming/label_use_ledger.json",
+    "audit/naming/stageA_manifest.sha256",
+    "audit/mri/stageA_manifest.json",
+    "audit/mri/stageB_ledger.json",
+    "audit/mri/seal.log",
+    "audit/mri/phase0_ledger.json",
+    "audit/mri/round4/stageA_manifest.json",
+    "audit/mri/round4/stageB_ledger.json",
+    "audit/mri/round4/stageA_ledger.json",
+    "audit/mri/round4/scoring_script_seal.json",
+    "audit/mri/round3/stageA_manifest.json",
+    "audit/mri/round3/stageB_ledger.json",
+    "audit/mri/round3/seal.log",
+    "audit/mri/round3/diagnostics_ledger.json",
+    "audit/mri/round3/T2SPIR/full_frame_all/stageA_ledger.json",
+    "audit/mri/round3/T2SPIR/full_frame_all/stageA_seal.json",
+    "audit/mri/round3/T2SPIR/full_frame_body/stageA_ledger.json",
+    "audit/mri/round3/T2SPIR/full_frame_body/stageA_seal.json",
+    "audit/mri/round3/T2SPIR/repair_full_body/stageA_ledger.json",
+    "audit/mri/round3/T2SPIR/repair_full_body/stageA_seal.json",
+    "audit/mri/round3/T2SPIR/original_crop_body/stageA_ledger.json",
+    "audit/mri/round3/T2SPIR/original_crop_body/stageA_seal.json",
+    "audit/mri/round3/T2SPIR/original_crop_all/stageA_ledger.json",
+    "audit/mri/round3/T2SPIR/original_crop_all/stageA_seal.json",
+    "audit/mri/round3/T1DUAL/full_frame_all/stageA_ledger.json",
+    "audit/mri/round3/T1DUAL/full_frame_all/stageA_seal.json",
+    "audit/mri/round3/T1DUAL/full_frame_body/stageA_ledger.json",
+    "audit/mri/round3/T1DUAL/full_frame_body/stageA_seal.json",
+    "audit/mri/round3/T1DUAL/original_crop_body/stageA_ledger.json",
+    "audit/mri/round3/T1DUAL/original_crop_body/stageA_seal.json",
+    "audit/mri/round3/T1DUAL/original_crop_all/stageA_ledger.json",
+    "audit/mri/round3/T1DUAL/original_crop_all/stageA_seal.json",
+    "audit/mri/T2SPIR/stageA_ledger.json",
+    "audit/mri/T2SPIR/stageA_seal.json",
+    "audit/mri/round2/stageA_manifest.json",
+    "audit/mri/round2/stageB_ledger.json",
+    "audit/mri/round2/seal.log",
+    "audit/mri/round2/grid_crop_ledger.json",
+    "audit/mri/round2/T2SPIR/stageA_ledger.json",
+    "audit/mri/round2/T2SPIR/stageA_seal.json",
+    "audit/mri/round2/T1DUAL/stageA_ledger.json",
+    "audit/mri/round2/T1DUAL/stageA_seal.json",
+    "audit/mri/diagnose/probe_ledger.json",
+    "audit/mri/diagnose/report_ledger.json",
+    "audit/mri/diagnose/diagnostics_ledger.json",
+    "audit/mri/diagnose/norm_seal.log",
+    "audit/mri/diagnose/normalization/stageA_manifest.json",
+    "audit/mri/diagnose/normalization/stageB_ledger.json",
+    "audit/mri/diagnose/normalization/T2SPIR/stageA_ledger.json",
+    "audit/mri/diagnose/normalization/T2SPIR/stageA_seal.json",
+    "audit/mri/diagnose/normalization/T1DUAL/stageA_ledger.json",
+    "audit/mri/diagnose/normalization/T1DUAL/stageA_seal.json",
+    "audit/mri/T1DUAL/stageA_ledger.json",
+    "audit/mri/T1DUAL/stageA_seal.json",
+    "audit/run_records/chaos_v2_ct/manifest.json",
+    "src/pytorch_data_dir/preprocessed_v2/manifest.json"
+  ],
+  "matches": [],
+  "files": [
+    {
+      "path": "audit/colocated/verify2/VERIFY2.md",
+      "size": 6937,
+      "mtime_ns": 1791195798833807558,
+      "sha256": "020c05c1a13a0edc7d8631b0b9540b03f64a80665be2503d039edd33943ad5fd"
+    },
+    {
+      "path": "audit/colocated/verify2/builder.py",
+      "size": 9786,
+      "mtime_ns": 1791195798833893392,
+      "sha256": "db5221ebc410ca852b8a9fa70c040c3fa5e52af96d484376cceef364277e7766"
+    },
+    {
+      "path": "audit/colocated/verify2/diagnostics.py",
+      "size": 3375,
+      "mtime_ns": 1791195798833954891,
+      "sha256": "a2423abedb4444578da4015315dc027f6347e3ae0a94958771d4f6cf0b47d1e6"
+    },
+    {
+      "path": "audit/colocated/verify2/frozen_results.json",
+      "size": 23677,
+      "mtime_ns": 1791195798834020599,
+      "sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2"
+    },
+    {
+      "path": "audit/colocated/verify2/run_frozen.py",
+      "size": 9929,
+      "mtime_ns": 1791195798834433889,
+      "sha256": "9088c326ac57348c0ed7d1b2ad548d7f3cd5fdd08e88d0f7bae0bd7ff64a0b80"
+    },
+    {
+      "path": "audit/colocated/verify2/run_untrained.py",
+      "size": 9938,
+      "mtime_ns": 1791195798834533597,
+      "sha256": "56685407472d1453a95cc2c0ec52f7051bf80eb016c6cb73d9b530689507f048"
+    },
+    {
+      "path": "audit/colocated/verify2/untrained_results.json",
+      "size": 23680,
+      "mtime_ns": 1791195798834623930,
+      "sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e"
+    },
+    {
+      "path": "audit/ensemble/verify4/VERIFY4.md",
+      "size": 33485,
+      "mtime_ns": 1791195798885395676,
+      "sha256": "d431e2de537f095cf05e238fea7e4bf13e1359b38d718dd69417ace414e9c77f"
+    },
+    {
+      "path": "audit/ensemble/verify4/generate_n2_viz.py",
+      "size": 7194,
+      "mtime_ns": 1791195798885473092,
+      "sha256": "e8b1d3075dbc5f69f2dff4d60afbb2b79c9691ebecae4f808a7438aaf8b9b3fe"
+    },
+    {
+      "path": "audit/ensemble/verify4/generate_p1_viz.py",
+      "size": 7381,
+      "mtime_ns": 1791195798885543009,
+      "sha256": "4ed765154ee38f5da2587026c8b575fefee39751c8331911c0f4ef2f485990d7"
+    },
+    {
+      "path": "audit/ensemble/verify4/naming_logic.py",
+      "size": 3811,
+      "mtime_ns": 1791195798885613050,
+      "sha256": "06cab0473ad8b08db8d66d7492773b5e4d0c0ad54e85088fbeadc8e7805d7c55"
+    },
+    {
+      "path": "audit/ensemble/verify4/run.py",
+      "size": 20620,
+      "mtime_ns": 1791195798885671175,
+      "sha256": "7f864cb2a9ff33c07458e79c9dee3b759f9ee2fe4c99046dcde81cb8154f1f2f"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_n2_only.py",
+      "size": 6501,
+      "mtime_ns": 1791195798885730758,
+      "sha256": "be18a52fa9d00325b97ec87ba91215956400d71c46e784ddf536c5a6a7e482ba"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_optimized.py",
+      "size": 12702,
+      "mtime_ns": 1791195798885974382,
+      "sha256": "503cc60454eb468d8e6c9f815391037e20dd99de080c4dbf32e1a7ce9674cd4b"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_optimized2.py",
+      "size": 21141,
+      "mtime_ns": 1791195798886057632,
+      "sha256": "14b2b8eb7212f9733e46bab71ca0ac58d0dc44c047b5c0c02b38f763bd995e30"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_optimized3.py",
+      "size": 12200,
+      "mtime_ns": 1791195798886157048,
+      "sha256": "9bdde41ef1355bd66b3b25a76ab5e870a0939064e2db7eac5bd96eebb4493e24"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_oracle.py",
+      "size": 4889,
+      "mtime_ns": 1791195798886252589,
+      "sha256": "bf15e0dc8772de95563b740d6308c90a827fee3bb783323120ef84060cfe149c"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_p1_crf.py",
+      "size": 8037,
+      "mtime_ns": 1791195798886347130,
+      "sha256": "212504064d5848716a9de8bd1a6782789da10d178ca52179d810e5a58b17016c"
+    },
+    {
+      "path": "audit/ensemble/verify4/run_p1_optimized.py",
+      "size": 7017,
+      "mtime_ns": 1791195798886430005,
+      "sha256": "c41a8eb909fd896b759c50f2ddff609eb93ba40443417f84097e199bbc1cead2"
+    }
+  ],
+  "reads": [
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/round5/manifest_paths.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.446373+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/all_predictions_sealed.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.446484+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/all_predictions_sealed.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.446551+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/D448/stage2/logs/seal_all.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.446618+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/D448/stage2/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.446852+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/D448/stage2/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.447425+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/D448/stage2/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.448046+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_calibrated/logs/global_seal_access.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.448647+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/all_predictions_sealed.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.449316+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/all_predictions_sealed.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.449518+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/logs/seal_all.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.449568+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/logs/global_seal_access.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.449748+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.450394+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.450974+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_residual/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.451575+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/all_predictions_sealed.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.452165+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/all_predictions_sealed.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.452383+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/logs/seal_all.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.452432+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/logs/global_seal_access.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.452601+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.453243+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.453926+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_masked/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.454546+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/all_predictions_sealed.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.455204+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/all_predictions_sealed.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.455273+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/P1/stage2/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.455337+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/P1/stage2/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.455894+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/P1/stage2/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.457012+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/logs/seal_all.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.458120+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/logs/global_seal_access.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.458584+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/C448/stage2/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.459261+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/C448/stage2/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.459884+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_colocated/C448/stage2/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.460542+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/logs/seal_access.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.463077+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/reference/manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.463789+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/predictions/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.464007+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/predictions/stageA_manifest.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.464216+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/predictions/seed2/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.464390+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/predictions/seed0/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.464916+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/experiments/stego_biomedclip/predictions/seed1/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.465492+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src2/runs/knn_seed0_evaluation/prediction_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.466068+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/all20_seed2_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.468725+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/all20_seed1_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.469700+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/final_pipeline_n3/all20_seed0_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.470697+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/calibrated/sealed_readonly_hashes.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.471624+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.471849+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.471906+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/label_use_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.473496+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/naming/stageA_manifest.sha256",
+      "label": false,
+      "time": "2026-10-12T01:39:11.473539+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.473585+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/stageB_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.474797+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/seal.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.475196+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/phase0_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.475339+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.475710+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/stageB_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.476065+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.476435+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round4/scoring_script_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.476725+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.476909+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/stageB_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.477232+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/seal.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.477639+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/diagnostics_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.477798+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/full_frame_all/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.478216+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/full_frame_all/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.478485+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/full_frame_body/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.479270+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/full_frame_body/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.481270+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/repair_full_body/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.481446+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/repair_full_body/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.481737+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/original_crop_body/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.481937+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/original_crop_body/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.482241+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/original_crop_all/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.482434+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T2SPIR/original_crop_all/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.482731+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/full_frame_all/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.482883+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/full_frame_all/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.483212+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/full_frame_body/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.483354+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/full_frame_body/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.483672+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/original_crop_body/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.483883+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/original_crop_body/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.484177+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/original_crop_all/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.484371+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round3/T1DUAL/original_crop_all/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.484699+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/T2SPIR/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.484840+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/T2SPIR/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.485142+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.487105+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/stageB_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.487524+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/seal.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.487895+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/grid_crop_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.488009+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/T2SPIR/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.488501+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/T2SPIR/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.488807+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/T1DUAL/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.488999+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/round2/T1DUAL/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.489298+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/probe_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.489514+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/report_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.489985+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/diagnostics_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.490192+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/norm_seal.log",
+      "label": false,
+      "time": "2026-10-12T01:39:11.490694+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/stageA_manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.490889+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/stageB_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.491066+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/T2SPIR/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.491439+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/T2SPIR/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.492276+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/T1DUAL/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.494146+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/diagnose/normalization/T1DUAL/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.494508+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/T1DUAL/stageA_ledger.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.494698+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/mri/T1DUAL/stageA_seal.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.494982+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/run_records/chaos_v2_ct/manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.495132+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/preprocessed_v2/manifest.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.498154+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/VERIFY2.md",
+      "label": false,
+      "time": "2026-10-12T01:39:11.503947+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/builder.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.504035+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/diagnostics.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.504272+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/frozen_results.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.504476+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/run_frozen.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.504546+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/run_untrained.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.505296+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/colocated/verify2/untrained_results.json",
+      "label": false,
+      "time": "2026-10-12T01:39:11.505365+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/VERIFY4.md",
+      "label": false,
+      "time": "2026-10-12T01:39:11.505537+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/generate_n2_viz.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.505609+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/generate_p1_viz.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.506881+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/naming_logic.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.507325+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.507468+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_n2_only.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.507678+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.507868+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized2.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.508054+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_optimized3.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.508238+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_oracle.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.508431+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_p1_crf.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.508604+00:00"
+    },
+    {
+      "path": "/Users/navneetbavineni/STEGO/audit/ensemble/verify4/run_p1_optimized.py",
+      "label": false,
+      "time": "2026-10-12T01:39:11.508795+00:00"
+    }
+  ]
+}

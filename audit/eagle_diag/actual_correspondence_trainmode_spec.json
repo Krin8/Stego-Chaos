@@ -1,0 +1,14 @@
+{
+  "producer": "actual_correspondence_trainmode.py",
+  "change": "Same frozen checkpoint and seed/sample. model.train() with gradients disabled. Pass both returned features and codes exactly as one_batch() does. No optimizer, no fitting.",
+  "source_sha256": "5674aea089582ef307fd077a999b8708384941eea369f5301d9eb23a7efec12d",
+  "changes": {
+    "model=EagleHead(cfg).eval().requires_grad_(False)": "model=EagleHead(cfg).train().requires_grad_(False)",
+    "features=[feature_batch(aa),feature_batch(bb),fa];code=[model(f)[1] for f in features]": "raw_features=[feature_batch(aa),feature_batch(bb),fa];features,code=zip(*[model(f) for f in raw_features])",
+    "dump('actual_correspondence_results.json'": "dump('actual_correspondence_trainmode_results.json'",
+    "producer='actual_correspondence.py'": "producer='actual_correspondence_trainmode.py'",
+    "dropout=False": "dropout=True"
+  },
+  "labels": "train16 diagnostic only",
+  "parameter_selection": false
+}

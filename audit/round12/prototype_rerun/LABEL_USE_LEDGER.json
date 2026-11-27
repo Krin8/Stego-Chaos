@@ -1,0 +1,28 @@
+{
+  "stage_a_label_opens": 0,
+  "stage_a_seal": "a1548e8776467358024c13ea61e51ddc3b6ea7b91c277abe056fa7167186fee9",
+  "user_report": "User made the 32 files available offline through the Drive app outside the task. No contents were inspected during download.",
+  "additional_observed_action": "On user instruction, maintenance also issued Drive materialization requests after the Stage A seal. The receipt records zero mask opens/hashes during that action. Which request supplied the bytes is unverified.",
+  "stat_only_pending_paths": 32,
+  "integrity_opens": 3333,
+  "scoring_opens": 3333,
+  "unique_masks": 3333,
+  "scoring_opens_by_sequence": {
+    "CT": 2341,
+    "T1DUAL": 500,
+    "T2SPIR": 492
+  },
+  "ct_historical_validation_opened_for_nested_cv": {
+    "5": 95,
+    "6": 82,
+    "8": 98,
+    "30": 197
+  },
+  "scoring_started": "2026-11-04T00:43:03.947383+00:00",
+  "integrity_started": "2026-11-04T00:40:19.359710+00:00",
+  "events": [
+    "mask_integrity_opens.jsonl",
+    "mask_score_opens.jsonl"
+  ],
+  "scope": "Per patient and slice, full path, UTC and purpose in the two event logs. All four historical CT validation patients participate in five-fold calibration/scoring. No new predictions, external cases or label-based prototype fits."
+}

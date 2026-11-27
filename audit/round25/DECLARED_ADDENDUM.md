@@ -1,0 +1,11 @@
+# Round 25 addendum — exact rendering and Hungarian policy
+
+This clarification is written before any Round 25 score or new label read. The original `DECLARED.md` remains unchanged.
+
+- **Binary Hungarian matrix:** for each fold/K, rows are cluster IDs `0..K-1`; columns are `non-spleen` and `spleen`. Counts are pooled native pixels over that fold's training cases and the exact Round 18 every-third rows. Run SciPy `linear_sum_assignment(..., maximize=True)` on this K-by-2 matrix. The two matched clusters receive their matched class; every unmatched cluster is assigned non-spleen. The spleen output is therefore exactly the pixels assigned to the single cluster matched to spleen. Use the SciPy implementation/version recorded in the environment receipt; no per-image mapping and no extra optimization.
+- **N1/N2:** use the stored Round 18 `N1.spleen` or `N2.spleen` cluster ID for the same fold/K. Null means empty prediction. No re-naming or label-based adjustment.
+- **Prediction rendering:** use the frozen Stage A cluster IDs and recompute each cluster's posterior using the sealed fold/K centers and temperature with the exact Round 18 distance and softmax functions. Check for every sampled patch that `argmin(distance)` equals its sealed cluster ID; stop on any mismatch. Use the chosen cluster posterior as the spleen field, the original Round 18 per-fold crop box and HU-windowed image as guide, and the unchanged Round 18 F1 renderer. Threshold is fixed at 0.30 for all arms and both K values. Primary results are F1-refined, native 512 patient-pooled IoU/Dice; no threshold selection. Raw hard IoU may be reported as a clearly secondary descriptive check only.
+- **Image access:** read only the AMOS DEV image members needed to reconstruct the sampled CT guide images for F1 rendering. Do not read archive label members. Ground truth is read only from the existing, hash-verified Round 18 derived target caches, for Hungarian training-fold mapping and held-out scoring as specified in `DECLARED.md`.
+- **Label accounting:** log the case, fold, training/held-out role, sampled slice rows and purpose every time a derived target cache is accessed. No Round 15 TEST case, feature, label, or MRI member may be accessed.
+
+No other scope, input, metric, selection, or parameter changes.

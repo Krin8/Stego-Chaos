@@ -1,0 +1,19 @@
+{
+  "stage": "Round 24 authorized timing check, before continuing training",
+  "labels_opened": 0,
+  "device": "mps",
+  "warmup_images_per_arm": 16,
+  "timed_images_per_arm": 64,
+  "batch_size": 16,
+  "W": {
+    "elapsed_seconds": 3.1756788340280764,
+    "seconds_per_image": 0.04961998178168869,
+    "source_case": "amos_0233"
+  },
+  "R": {
+    "elapsed_seconds": 3.2683671670383774,
+    "seconds_per_image": 0.05106823698497465,
+    "source_case": "amos_0233"
+  },
+  "method": "KeyExtractor plus residual head forward only; same MPS host, repeated one 16-image batch four times after warmup; no labels and no optimizer steps during this timing measurement"
+}

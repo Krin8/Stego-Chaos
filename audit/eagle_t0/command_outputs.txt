@@ -1,0 +1,921 @@
+
+2026-11-01T12:53:54.666867+00:00
+COMMAND: python3 -B audit/eagle_t0/verify.py
+T0 VERIFICATION PASSED
+
+EXIT: 0
+
+2026-11-01T12:53:57.330998+00:00
+COMMAND: python3 -B audit/eagle_t0/part1.py
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+PART1 0 16
+PART1 0 32
+PART1 0 48
+PART1 0 64
+PART1 0 80
+PART1 0 96
+PART1 0 112
+PART1 0 128
+PART1 0 144
+PART1 0 160
+PART1 0 176
+PART1 0 192
+PART1 0 200
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+PART1 1 16
+PART1 1 32
+PART1 1 48
+PART1 1 64
+PART1 1 80
+PART1 1 96
+PART1 1 112
+PART1 1 128
+PART1 1 144
+PART1 1 160
+PART1 1 176
+PART1 1 192
+PART1 1 200
+PART1 PREDICTIONS SEALED
+
+EXIT: 0
+
+2026-11-01T12:55:53.239324+00:00
+COMMAND: python3 -B audit/eagle_t0/part1_score.py
+[{"seed": 0, "cue": "control", "iou": 0.36261826411093134, "recall": 0.6012940292593583, "precision": 0.5214923928198778, "boundary_f1": 0.6452647678829782}, {"seed": 0, "cue": "control_aug", "iou": 0.3652104169701612, "recall": 0.5808066870907546, "precision": 0.571316784668563, "boundary_f1": 0.6657574590528651}, {"seed": 0, "cue": "body", "iou": 0.4131819946055144, "recall": 0.5279528384936107, "precision": 0.7257662269636587, "boundary_f1": 0.7569481107103293}, {"seed": 0, "cue": "body_aug", "iou": 0.4354701148153808, "recall": 0.5460894505252735, "precision": 0.7456960923212994, "boundary_f1": 0.7719073442885398}, {"seed": 1, "cue": "control", "iou": 0.3526673414493804, "recall": 0.5379814323257991, "precision": 0.5854610594236289, "boundary_f1": 0.665377076650039}, {"seed": 1, "cue": "control_aug", "iou": 0.4027080535018005, "recall": 0.5718298121084837, "precision": 0.6117351125457176, "boundary_f1": 0.6935213212275515}, {"seed": 1, "cue": "body", "iou": 0.4106066604843494, "recall": 0.49868999809234593, "precision": 0.7686473806022064, "boundary_f1": 0.7682612476099677}, {"seed": 1, "cue": "body_aug", "iou": 0.42254552907303916, "recall": 0.5318466072746418, "precision": 0.7480309710588686, "boundary_f1": 0.7558082878594462}, {"seed": 0, "cue": "frozen_K8_reference", "iou": 0.5849013018430342, "recall": 0.7454713916980023, "precision": 0.7725548114168463, "boundary_f1": 0.8108521284978072}]
+
+EXIT: 0
+
+2026-11-01T12:56:22.965137+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T12:56:23.737468+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run part1_seed0 --batch 0
+{"run": "part1_seed0", "batch": 0, "iou_percent": 50.974160439211744, "intra": 0.9675064845639152, "random": 0.9575883211116926, "code_std": 0.029887039214372635, "cross_image_cosine": 0.970592200756073, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T12:56:31.859643+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 0 --benchmark
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-B_seed0_timing {"batch": 10, "loss": -0.1508433073759079, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.3026828169822693, "object_nce": 0.07773882150650024, "cluster_probe": -0.06362797319889069, "mix": 0.0}
+T-B_seed0_timing {"batch": 20, "loss": -0.21220755577087402, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.3041051924228668, "object_nce": 0.12508288025856018, "cluster_probe": -0.09948981553316116, "mix": 0.0}
+
+EXIT: 0
+
+2026-11-01T12:58:58.720342+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 0 --benchmark
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-A_seed0_timing {"batch": 10, "loss": -0.15070395171642303, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.3025434613227844, "object_nce": 0.0, "cluster_probe": -0.06362797319889069, "mix": 0.0}
+T-A_seed0_timing {"batch": 20, "loss": -0.21195849776268005, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.30385613441467285, "object_nce": 0.0, "cluster_probe": -0.09948981553316116, "mix": 0.0}
+
+EXIT: 0
+
+2026-11-01T13:00:23.467464+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 0 --benchmark
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-C_seed0_timing {"batch": 10, "loss": -0.14761148393154144, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.29945099353790283, "object_nce": 0.19518597424030304, "cluster_probe": -0.06362797319889069, "mix": 0.0, "body_fraction": 0.5085299611091614}
+T-C_seed0_timing {"batch": 20, "loss": -0.2109716236591339, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.3028692603111267, "object_nce": 0.2523096203804016, "cluster_probe": -0.09948981553316116, "mix": 0.0, "body_fraction": 0.5009565949440002}
+
+EXIT: 0
+
+2026-11-01T13:02:42.193765+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:02:43.342211+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 0
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-B_seed0 {"batch": 10, "loss": -0.1508433073759079, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.3026828169822693, "object_nce": 0.07773882150650024, "cluster_probe": -0.06362797319889069, "mix": 0.0}
+T-B_seed0 {"batch": 20, "loss": -0.21220755577087402, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.3041051924228668, "object_nce": 0.12508288025856018, "cluster_probe": -0.09948981553316116, "mix": 0.0}
+T-B_seed0 {"batch": 30, "loss": -0.2911679744720459, "correspondence": 0.14598342776298523, "positive": -0.05382116511464119, "negative": 0.25307732820510864, "eigen": -0.30907660722732544, "object_nce": 0.16306805610656738, "cluster_probe": -0.1280747950077057, "mix": 0.0}
+T-B_seed0 {"batch": 40, "loss": -0.3281119465827942, "correspondence": 0.12981565296649933, "positive": -0.05431237444281578, "negative": 0.22760911285877228, "eigen": -0.3051406443119049, "object_nce": 0.1696682870388031, "cluster_probe": -0.15278694033622742, "mix": 0.0}
+T-B_seed0 {"batch": 50, "loss": -0.3418647050857544, "correspondence": 0.116495780646801, "positive": -0.049465812742710114, "negative": 0.20454323291778564, "eigen": -0.2948320806026459, "object_nce": 0.1533418446779251, "cluster_probe": -0.1635284125804901, "mix": 0.0, "code_std": 0.03963063657283783, "cross_image_cosine": 0.8585343956947327, "cluster_usage": [0.18957270681858063, 0.359375, 0.11017219722270966, 0.012834821827709675, 0.19236288964748383, 0.1356026828289032, 7.97193861217238e-05, 0.0], "cluster_entropy": 1.5707234144210815, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 60, "loss": -0.3578799366950989, "correspondence": 0.11305181682109833, "positive": -0.04978811368346214, "negative": 0.19920451939105988, "eigen": -0.3050915598869324, "object_nce": 0.13279330730438232, "cluster_probe": -0.16584017872810364, "mix": 0.0}
+T-B_seed0 {"batch": 70, "loss": -0.38686829805374146, "correspondence": 0.0930495411157608, "positive": -0.046975474804639816, "negative": 0.1663387417793274, "eigen": -0.30335116386413574, "object_nce": 0.20596012473106384, "cluster_probe": -0.1765666902065277, "mix": 0.0}
+T-B_seed0 {"batch": 80, "loss": -0.413554310798645, "correspondence": 0.07264885306358337, "positive": -0.04500230774283409, "negative": 0.13317370414733887, "eigen": -0.2987203896045685, "object_nce": 0.17257073521614075, "cluster_probe": -0.18748275935649872, "mix": 0.0}
+T-B_seed0 {"batch": 90, "loss": -0.4166143238544464, "correspondence": 0.0764092206954956, "positive": -0.04145731404423714, "negative": 0.13773579895496368, "eigen": -0.3029271066188812, "object_nce": 0.2248789370059967, "cluster_probe": -0.1900964379310608, "mix": 0.0}
+T-B_seed0 {"batch": 100, "loss": -0.41862910985946655, "correspondence": 0.07975815236568451, "positive": -0.045237526297569275, "negative": 0.14455164968967438, "eigen": -0.30218058824539185, "object_nce": 0.1905924677848816, "cluster_probe": -0.19620665907859802, "mix": 0.0, "code_std": 0.03966671973466873, "cross_image_cosine": 0.8805843591690063, "cluster_usage": [0.17657844722270966, 0.2952806055545807, 0.16055484116077423, 0.02383609674870968, 0.1919642835855484, 0.15130740404129028, 0.00047831633128225803, 0.0], "cluster_entropy": 1.655334711074829, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 110, "loss": -0.4363279342651367, "correspondence": 0.06727021187543869, "positive": -0.039905160665512085, "negative": 0.12261349707841873, "eigen": -0.28963881731033325, "object_nce": 0.18500487506389618, "cluster_probe": -0.21395933628082275, "mix": 0.0}
+T-B_seed0 {"batch": 120, "loss": -0.43633249402046204, "correspondence": 0.07012921571731567, "positive": -0.043283358216285706, "negative": 0.12849214673042297, "eigen": -0.29552507400512695, "object_nce": 0.170500248670578, "cluster_probe": -0.21093663573265076, "mix": 0.0}
+T-B_seed0 {"batch": 130, "loss": -0.4509456157684326, "correspondence": 0.062163569033145905, "positive": -0.04102490097284317, "negative": 0.11495205760002136, "eigen": -0.28995656967163086, "object_nce": 0.16774672269821167, "cluster_probe": -0.22315260767936707, "mix": 0.0}
+T-B_seed0 {"batch": 140, "loss": -0.46408870816230774, "correspondence": 0.06381647288799286, "positive": -0.03545196354389191, "negative": 0.11536423116922379, "eigen": -0.2949700951576233, "object_nce": 0.17806324362754822, "cluster_probe": -0.2329350858926773, "mix": 0.0}
+T-B_seed0 {"batch": 150, "loss": -0.4860802888870239, "correspondence": 0.055265266448259354, "positive": -0.03591429069638252, "negative": 0.10197434574365616, "eigen": -0.2983930706977844, "object_nce": 0.20015111565589905, "cluster_probe": -0.24295246601104736, "mix": 0.0, "code_std": 0.0409310907125473, "cross_image_cosine": 0.77399080991745, "cluster_usage": [0.17179527878761292, 0.22983099520206451, 0.15888074040412903, 0.09534438699483871, 0.20511798560619354, 0.12635523080825806, 0.012675382196903229, 0.0], "cluster_entropy": 1.7986114025115967, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 160, "loss": -0.490601509809494, "correspondence": 0.05453740060329437, "positive": -0.03853902220726013, "negative": 0.10186056047677994, "eigen": -0.29955559968948364, "object_nce": 0.17640243470668793, "cluster_probe": -0.24558331072330475, "mix": 0.0}
+T-B_seed0 {"batch": 170, "loss": -0.5136951208114624, "correspondence": 0.05318911001086235, "positive": -0.03884090483188629, "negative": 0.09984021633863449, "eigen": -0.3033669590950012, "object_nce": 0.1987726241350174, "cluster_probe": -0.263517290353775, "mix": 0.0}
+T-B_seed0 {"batch": 180, "loss": -0.5397486090660095, "correspondence": 0.05035853385925293, "positive": -0.036733467131853104, "negative": 0.09451095014810562, "eigen": -0.3057539165019989, "object_nce": 0.1775716096162796, "cluster_probe": -0.28435322642326355, "mix": 0.0}
+T-B_seed0 {"batch": 190, "loss": -0.5412271022796631, "correspondence": 0.05226851999759674, "positive": -0.0387052558362484, "negative": 0.09832513332366943, "eigen": -0.3043341636657715, "object_nce": 0.17673105001449585, "cluster_probe": -0.28916144371032715, "mix": 0.0}
+T-B_seed0 {"batch": 200, "loss": -0.5490307807922363, "correspondence": 0.053665027022361755, "positive": -0.0360904335975647, "negative": 0.09950418770313263, "eigen": -0.3045511841773987, "object_nce": 0.18232594430446625, "cluster_probe": -0.298144668340683, "mix": 0.0, "code_std": 0.04124028980731964, "cross_image_cosine": 0.7357021570205688, "cluster_usage": [0.15441645681858063, 0.24481824040412903, 0.15154655277729034, 0.13695791363716125, 0.21890944242477417, 0.08394451439380646, 0.00940688792616129, 0.0], "cluster_entropy": 1.7756357192993164, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 210, "loss": -0.5007355809211731, "correspondence": 0.17327621579170227, "positive": -0.06895405799150467, "negative": 0.30240434408187866, "eigen": -0.29550641775131226, "object_nce": 0.0812852531671524, "cluster_probe": -0.29571348428726196, "mix": 0.9}
+T-B_seed0 {"batch": 220, "loss": -0.5277363061904907, "correspondence": 0.08429112285375595, "positive": -0.05485055595636368, "negative": 0.15556152164936066, "eigen": -0.29836326837539673, "object_nce": 0.08373471349477768, "cluster_probe": -0.3131633698940277, "mix": 0.9}
+T-B_seed0 {"batch": 230, "loss": -0.5741512775421143, "correspondence": 0.08340764045715332, "positive": -0.04961973428726196, "negative": 0.15208345651626587, "eigen": -0.3029230237007141, "object_nce": 0.07611216604709625, "cluster_probe": -0.3480699956417084, "mix": 0.9}
+T-B_seed0 {"batch": 240, "loss": -0.5845266580581665, "correspondence": 0.06288318336009979, "positive": -0.042725272476673126, "negative": 0.11676905304193497, "eigen": -0.29840123653411865, "object_nce": 0.07653063535690308, "cluster_probe": -0.3612912893295288, "mix": 0.9}
+T-B_seed0 {"batch": 250, "loss": -0.5897467136383057, "correspondence": 0.05876907706260681, "positive": -0.040150225162506104, "negative": 0.10921688377857208, "eigen": -0.3024861812591553, "object_nce": 0.07328998297452927, "cluster_probe": -0.3590983748435974, "mix": 0.9, "code_std": 0.04026537016034126, "cross_image_cosine": 0.8252857327461243, "cluster_usage": [0.13018175959587097, 0.29671555757522583, 0.16422194242477417, 0.10459183901548386, 0.21827168762683868, 0.08274872601032257, 0.0030293366871774197, 0.00023915816564112902], "cluster_entropy": 1.7167110443115234, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 260, "loss": -0.5920069217681885, "correspondence": 0.04942994564771652, "positive": -0.039691261947155, "negative": 0.09421072900295258, "eigen": -0.30370163917541504, "object_nce": 0.07500839233398438, "cluster_probe": -0.3607558310031891, "mix": 0.9}
+T-B_seed0 {"batch": 270, "loss": -0.5980250835418701, "correspondence": 0.04919404909014702, "positive": -0.03834931179881096, "negative": 0.09330377727746964, "eigen": -0.30425482988357544, "object_nce": 0.07189083099365234, "cluster_probe": -0.3633913993835449, "mix": 0.9}
+T-B_seed0 {"batch": 280, "loss": -0.614514946937561, "correspondence": 0.04883051663637161, "positive": -0.03321235254406929, "negative": 0.09068825840950012, "eigen": -0.30491480231285095, "object_nce": 0.0731353908777237, "cluster_probe": -0.3803050220012665, "mix": 0.9}
+T-B_seed0 {"batch": 290, "loss": -0.608904242515564, "correspondence": 0.050565533339977264, "positive": -0.03482237830758095, "negative": 0.09408115595579147, "eigen": -0.2989577054977417, "object_nce": 0.07532991468906403, "cluster_probe": -0.38280004262924194, "mix": 0.9}
+T-B_seed0 {"batch": 300, "loss": -0.6260582208633423, "correspondence": 0.046118319034576416, "positive": -0.037699367851018906, "negative": 0.08816374838352203, "eigen": -0.29159849882125854, "object_nce": 0.06899142265319824, "cluster_probe": -0.40116384625434875, "mix": 0.9, "code_std": 0.0405326783657074, "cross_image_cosine": 0.7648079991340637, "cluster_usage": [0.13368941843509674, 0.2861925959587097, 0.15537308156490326, 0.11798469722270966, 0.21954719722270966, 0.07963966578245163, 0.005978954024612904, 0.0015943878097459674], "cluster_entropy": 1.7437793016433716, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 310, "loss": -0.639622151851654, "correspondence": 0.03912772983312607, "positive": -0.03974885493516922, "negative": 0.0778808668255806, "eigen": -0.3041326105594635, "object_nce": 0.06929086148738861, "cluster_probe": -0.4017640948295593, "mix": 0.9}
+T-B_seed0 {"batch": 320, "loss": -0.6327272653579712, "correspondence": 0.055661045014858246, "positive": -0.036925964057445526, "negative": 0.10300403088331223, "eigen": -0.3043152093887329, "object_nce": 0.07194754481315613, "cluster_probe": -0.39873090386390686, "mix": 0.9}
+T-B_seed0 {"batch": 330, "loss": -0.6552058458328247, "correspondence": 0.04521305859088898, "positive": -0.03870515152812004, "negative": 0.08712594956159592, "eigen": -0.3097907304763794, "object_nce": 0.06699599325656891, "cluster_probe": -0.4102327823638916, "mix": 0.9}
+T-B_seed0 {"batch": 340, "loss": -0.6607321500778198, "correspondence": 0.04083453491330147, "positive": -0.036154720932245255, "negative": 0.07916383445262909, "eigen": -0.30457958579063416, "object_nce": 0.07037361711263657, "cluster_probe": -0.423572301864624, "mix": 0.9}
+T-B_seed0 {"batch": 350, "loss": -0.6622344255447388, "correspondence": 0.04634028300642967, "positive": -0.03236670419573784, "negative": 0.08639993518590927, "eigen": -0.30995941162109375, "object_nce": 0.07285898923873901, "cluster_probe": -0.42248210310935974, "mix": 0.9, "code_std": 0.04021857678890228, "cross_image_cosine": 0.7789103388786316, "cluster_usage": [0.1316167116165161, 0.2883450388908386, 0.15864157676696777, 0.12292729318141937, 0.2130899280309677, 0.07796555757522583, 0.006776147987693548, 0.0006377550889737904], "cluster_entropy": 1.7421461343765259, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 360, "loss": -0.657943606376648, "correspondence": 0.045925408601760864, "positive": -0.038499198853969574, "negative": 0.08817493915557861, "eigen": -0.3034099340438843, "object_nce": 0.06974495202302933, "cluster_probe": -0.42189663648605347, "mix": 0.9}
+T-B_seed0 {"batch": 370, "loss": -0.6636812686920166, "correspondence": 0.05015822872519493, "positive": -0.037334341555833817, "negative": 0.09443145245313644, "eigen": -0.301015168428421, "object_nce": 0.06791907548904419, "cluster_probe": -0.42880910634994507, "mix": 0.9}
+T-B_seed0 {"batch": 380, "loss": -0.6805355548858643, "correspondence": 0.05068601295351982, "positive": -0.04157014563679695, "negative": 0.09695007652044296, "eigen": -0.30140823125839233, "object_nce": 0.07289064675569534, "cluster_probe": -0.44979751110076904, "mix": 0.9}
+T-B_seed0 {"batch": 390, "loss": -0.6922445297241211, "correspondence": 0.041717659682035446, "positive": -0.0373881570994854, "negative": 0.08105508238077164, "eigen": -0.3081643581390381, "object_nce": 0.06753775477409363, "cluster_probe": -0.4490358829498291, "mix": 0.9}
+T-B_seed0 {"batch": 400, "loss": -0.6597347259521484, "correspondence": 0.053355321288108826, "positive": -0.03517591580748558, "negative": 0.09864968806505203, "eigen": -0.2938341200351715, "object_nce": 0.08250598609447479, "cluster_probe": -0.4454915225505829, "mix": 0.9, "code_std": 0.03918010741472244, "cross_image_cosine": 0.8485872745513916, "cluster_usage": [0.12380421161651611, 0.3041294515132904, 0.15991708636283875, 0.12994259595870972, 0.20519770681858063, 0.07557398080825806, 0.00047831633128225803, 0.0009566326625645161], "cluster_entropy": 1.7094289064407349, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 410, "loss": -0.731838583946228, "correspondence": 0.06090007722377777, "positive": -0.05095981806516647, "negative": 0.11688894778490067, "eigen": -0.31151720881462097, "object_nce": 0.07397891581058502, "cluster_probe": -0.4929924011230469, "mix": 0.9}
+T-B_seed0 {"batch": 420, "loss": -0.7358766794204712, "correspondence": 0.06517839431762695, "positive": -0.044455114752054214, "negative": 0.12109868973493576, "eigen": -0.3022126257419586, "object_nce": 0.08020941913127899, "cluster_probe": -0.5123703479766846, "mix": 0.9}
+T-B_seed0 {"batch": 430, "loss": -0.7368186712265015, "correspondence": 0.06058786064386368, "positive": -0.04318735748529434, "negative": 0.11330904066562653, "eigen": -0.30922842025756836, "object_nce": 0.08200433850288391, "cluster_probe": -0.5074529051780701, "mix": 0.9}
+T-B_seed0 {"batch": 440, "loss": -0.7162814140319824, "correspondence": 0.06706174463033676, "positive": -0.0412929467856884, "negative": 0.12283330410718918, "eigen": -0.3057705760002136, "object_nce": 0.07791568338871002, "cluster_probe": -0.48734110593795776, "mix": 0.9}
+T-B_seed0 {"batch": 450, "loss": -0.7289772033691406, "correspondence": 0.04965255409479141, "positive": -0.03587256371974945, "negative": 0.09304872155189514, "eigen": -0.3017021715641022, "object_nce": 0.07111959159374237, "cluster_probe": -0.49624788761138916, "mix": 0.9, "code_std": 0.0397760309278965, "cross_image_cosine": 0.7766035795211792, "cluster_usage": [0.12699298560619354, 0.3030931055545807, 0.15943877398967743, 0.12603634595870972, 0.20854592323303223, 0.07453762739896774, 0.0006377550889737904, 0.000717474496923387], "cluster_entropy": 1.7079976797103882, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed0 {"batch": 460, "loss": -0.7189656496047974, "correspondence": 0.04593609273433685, "positive": -0.03703613951802254, "negative": 0.08761131018400192, "eigen": -0.3104168772697449, "object_nce": 0.06960763037204742, "cluster_probe": -0.47578924894332886, "mix": 0.9}
+T-B_seed0 {"batch": 470, "loss": -0.7266296148300171, "correspondence": 0.04209860414266586, "positive": -0.038122765719890594, "negative": 0.08195126056671143, "eigen": -0.3037933111190796, "object_nce": 0.06642007827758789, "cluster_probe": -0.4868242144584656, "mix": 0.9}
+T-B_seed0 {"batch": 480, "loss": -0.7266269326210022, "correspondence": 0.04310695827007294, "positive": -0.03478442132472992, "negative": 0.08222708851099014, "eigen": -0.30650484561920166, "object_nce": 0.07071857899427414, "cluster_probe": -0.4880795180797577, "mix": 0.9}
+T-B_seed0 {"batch": 490, "loss": -0.7358189225196838, "correspondence": 0.041854701936244965, "positive": -0.037755586206912994, "negative": 0.08141840994358063, "eigen": -0.31359899044036865, "object_nce": 0.0700540542602539, "cluster_probe": -0.489454060792923, "mix": 0.9}
+T-B_seed0 {"batch": 500, "loss": -0.7253061532974243, "correspondence": 0.052185531705617905, "positive": -0.036412227898836136, "negative": 0.09728347510099411, "eigen": -0.3024022579193115, "object_nce": 0.06598704308271408, "cluster_probe": -0.4875108301639557, "mix": 0.9, "code_std": 0.03967973589897156, "cross_image_cosine": 0.7834044098854065, "cluster_usage": [0.1265943944454193, 0.2975924611091614, 0.15760523080825806, 0.13592155277729034, 0.20735013484954834, 0.07326211780309677, 0.0012755101779475808, 0.00039859695243649185], "cluster_entropy": 1.714129090309143, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T13:46:26.150639+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 0
+{"run": "T-B_seed0", "batch": 0, "iou_percent": 50.974160439211744, "intra": 0.9675064845639152, "random": 0.9575883211116926, "code_std": 0.029887039214372635, "cross_image_cosine": 0.970592200756073, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:46:35.417087+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:46:36.189619+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 50
+{"run": "T-B_seed0", "batch": 50, "iou_percent": 67.39127358021769, "intra": 0.9723276081791605, "random": 0.9707348908313268, "code_std": 0.04022097587585449, "cross_image_cosine": 0.1796957552433014, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:46:43.967257+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:46:44.744736+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 100
+{"run": "T-B_seed0", "batch": 100, "iou_percent": 64.56756571822551, "intra": 0.9751235071478926, "random": 0.9654294655189417, "code_std": 0.04050259664654732, "cross_image_cosine": 0.17996464669704437, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:46:52.448290+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:46:53.238774+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 200
+{"run": "T-B_seed0", "batch": 200, "iou_percent": 67.39777898592118, "intra": 0.9651372598426262, "random": 0.9382091538157213, "code_std": 0.041180115193128586, "cross_image_cosine": 0.25495004653930664, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:47:01.152710+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:47:01.919269+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 250
+{"run": "T-B_seed0", "batch": 250, "iou_percent": 68.06336983544186, "intra": 0.9722710320754923, "random": 0.9508325954560903, "code_std": 0.04043349623680115, "cross_image_cosine": 0.43764761090278625, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:47:09.687907+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:47:10.457662+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 300
+{"run": "T-B_seed0", "batch": 300, "iou_percent": 68.46188372724254, "intra": 0.9706188371359965, "random": 0.9417964965372259, "code_std": 0.040693026036024094, "cross_image_cosine": 0.2607588768005371, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:47:19.344140+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:47:20.116066+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed0 --batch 500
+{"run": "T-B_seed0", "batch": 500, "iou_percent": 67.98494332567294, "intra": 0.9680381785375753, "random": 0.9290045078421122, "code_std": 0.04016680642962456, "cross_image_cosine": 0.31044384837150574, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T13:47:28.042659+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T13:47:28.819307+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 1
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-B_seed1 {"batch": 10, "loss": -0.16779965162277222, "correspondence": 0.2190033197402954, "positive": -0.06759093701839447, "negative": 0.3744461238384247, "eigen": -0.32080143690109253, "object_nce": 0.08282817900180817, "cluster_probe": -0.0660015419125557, "mix": 0.0}
+T-B_seed1 {"batch": 20, "loss": -0.2215954065322876, "correspondence": 0.1796400249004364, "positive": -0.05605659261345863, "negative": 0.3073875904083252, "eigen": -0.31138521432876587, "object_nce": 0.16277548670768738, "cluster_probe": -0.08985020965337753, "mix": 0.0}
+T-B_seed1 {"batch": 30, "loss": -0.2846710681915283, "correspondence": 0.15160810947418213, "positive": -0.05347104370594025, "negative": 0.2618664503097534, "eigen": -0.3145700693130493, "object_nce": 0.18080666661262512, "cluster_probe": -0.12170910835266113, "mix": 0.0}
+T-B_seed1 {"batch": 40, "loss": -0.34416091442108154, "correspondence": 0.13670995831489563, "positive": -0.05262146517634392, "negative": 0.23788148164749146, "eigen": -0.32621121406555176, "object_nce": 0.1723295897245407, "cluster_probe": -0.15465964376926422, "mix": 0.0}
+T-B_seed1 {"batch": 50, "loss": -0.3560645580291748, "correspondence": 0.12860694527626038, "positive": -0.051538027822971344, "negative": 0.22458961606025696, "eigen": -0.30660971999168396, "object_nce": 0.15216600894927979, "cluster_probe": -0.17806179821491241, "mix": 0.0, "code_std": 0.03932587057352066, "cross_image_cosine": 0.882522702217102, "cluster_usage": [0.34853315353393555, 0.11367984861135483, 0.026147959753870964, 0.22417092323303223, 0.0, 0.01602359674870968, 0.27144452929496765, 0.0], "cluster_entropy": 1.4652390480041504, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 60, "loss": -0.3761734068393707, "correspondence": 0.11027003824710846, "positive": -0.049555372446775436, "negative": 0.19469663500785828, "eigen": -0.29625922441482544, "object_nce": 0.15063980221748352, "cluster_probe": -0.19018422067165375, "mix": 0.0}
+T-B_seed1 {"batch": 70, "loss": -0.42210209369659424, "correspondence": 0.08398520201444626, "positive": -0.04838293790817261, "negative": 0.1525094211101532, "eigen": -0.309570848941803, "object_nce": 0.17855337262153625, "cluster_probe": -0.19651643931865692, "mix": 0.0}
+T-B_seed1 {"batch": 80, "loss": -0.4390227496623993, "correspondence": 0.07911688834428787, "positive": -0.04506398364901543, "negative": 0.14346489310264587, "eigen": -0.31383955478668213, "object_nce": 0.20724520087242126, "cluster_probe": -0.20430007576942444, "mix": 0.0}
+T-B_seed1 {"batch": 90, "loss": -0.4678274095058441, "correspondence": 0.07762192189693451, "positive": -0.0404677651822567, "negative": 0.13926804065704346, "eigen": -0.31610697507858276, "object_nce": 0.21045434474945068, "cluster_probe": -0.22934235632419586, "mix": 0.0}
+T-B_seed1 {"batch": 100, "loss": -0.4824722409248352, "correspondence": 0.07296121120452881, "positive": -0.03781231492757797, "negative": 0.13081634044647217, "eigen": -0.3136709928512573, "object_nce": 0.19596615433692932, "cluster_probe": -0.24176247417926788, "mix": 0.0, "code_std": 0.04019790515303612, "cross_image_cosine": 0.8415287137031555, "cluster_usage": [0.2925701439380646, 0.1701211780309677, 0.0016741071594879031, 0.19013074040412903, 0.0012755101779475808, 0.013073979876935482, 0.33107462525367737, 7.97193861217238e-05], "cluster_entropy": 1.4191668033599854, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 110, "loss": -0.4857288599014282, "correspondence": 0.07074189186096191, "positive": -0.038056787103414536, "negative": 0.12739062309265137, "eigen": -0.3105618357658386, "object_nce": 0.1869213879108429, "cluster_probe": -0.2459089308977127, "mix": 0.0}
+T-B_seed1 {"batch": 120, "loss": -0.5007676482200623, "correspondence": 0.07577826827764511, "positive": -0.04271750524640083, "negative": 0.13723435997962952, "eigen": -0.3079548180103302, "object_nce": 0.21003903448581696, "cluster_probe": -0.26859110593795776, "mix": 0.0}
+T-B_seed1 {"batch": 130, "loss": -0.5274456143379211, "correspondence": 0.06589015573263168, "positive": -0.0410829558968544, "negative": 0.1208903044462204, "eigen": -0.3101745843887329, "object_nce": 0.19747664034366608, "cluster_probe": -0.2831611931324005, "mix": 0.0}
+T-B_seed1 {"batch": 140, "loss": -0.5426537394523621, "correspondence": 0.06688390672206879, "positive": -0.033594969660043716, "negative": 0.11949627101421356, "eigen": -0.3098103404045105, "object_nce": 0.1906188726425171, "cluster_probe": -0.29972729086875916, "mix": 0.0}
+T-B_seed1 {"batch": 150, "loss": -0.5456218719482422, "correspondence": 0.05471471697092056, "positive": -0.03490925207734108, "negative": 0.10070163756608963, "eigen": -0.3039485812187195, "object_nce": 0.1771416962146759, "cluster_probe": -0.29638803005218506, "mix": 0.0, "code_std": 0.04049763083457947, "cross_image_cosine": 0.7962741851806641, "cluster_usage": [0.2621970772743225, 0.17777423560619354, 0.0001594387722434476, 0.2169961780309677, 0.00390625, 0.014269770123064518, 0.3163265287876129, 0.00837053544819355], "cluster_entropy": 1.4774127006530762, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 160, "loss": -0.5521478652954102, "correspondence": 0.05548263341188431, "positive": -0.03802821412682533, "negative": 0.10315823554992676, "eigen": -0.30866768956184387, "object_nce": 0.19437184929847717, "cluster_probe": -0.2989627718925476, "mix": 0.0}
+T-B_seed1 {"batch": 170, "loss": -0.5661122798919678, "correspondence": 0.05089709907770157, "positive": -0.03645244985818863, "negative": 0.09525430202484131, "eigen": -0.30008000135421753, "object_nce": 0.17069178819656372, "cluster_probe": -0.3169293999671936, "mix": 0.0}
+T-B_seed1 {"batch": 180, "loss": -0.5523438453674316, "correspondence": 0.06007900834083557, "positive": -0.03507516533136368, "negative": 0.10928221791982651, "eigen": -0.2946707010269165, "object_nce": 0.19587132334709167, "cluster_probe": -0.3177521824836731, "mix": 0.0}
+T-B_seed1 {"batch": 190, "loss": -0.5628561973571777, "correspondence": 0.05147985368967056, "positive": -0.03443288803100586, "negative": 0.09537789970636368, "eigen": -0.30069637298583984, "object_nce": 0.18315884470939636, "cluster_probe": -0.31363970041275024, "mix": 0.0}
+T-B_seed1 {"batch": 200, "loss": -0.5763343572616577, "correspondence": 0.04818931967020035, "positive": -0.0348990298807621, "negative": 0.09033980220556259, "eigen": -0.2948036193847656, "object_nce": 0.18623745441436768, "cluster_probe": -0.32972007989883423, "mix": 0.0, "code_std": 0.04068300127983093, "cross_image_cosine": 0.792497992515564, "cluster_usage": [0.24816645681858063, 0.18375319242477417, 0.0, 0.22743941843509674, 0.004703443963080645, 0.011399872601032257, 0.3014190196990967, 0.023118622601032257], "cluster_entropy": 1.5187559127807617, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 210, "loss": -0.5367230176925659, "correspondence": 0.17045241594314575, "positive": -0.0772767961025238, "negative": 0.30122479796409607, "eigen": -0.30836957693099976, "object_nce": 0.08518218249082565, "cluster_probe": -0.3220626413822174, "mix": 0.9}
+T-B_seed1 {"batch": 220, "loss": -0.5818188786506653, "correspondence": 0.08879473805427551, "positive": -0.05055120587348938, "negative": 0.16100403666496277, "eigen": -0.3144216239452362, "object_nce": 0.08233579248189926, "cluster_probe": -0.35037896037101746, "mix": 0.9}
+T-B_seed1 {"batch": 230, "loss": -0.5807803869247437, "correspondence": 0.08068981021642685, "positive": -0.04585642367601395, "negative": 0.14627605676651, "eigen": -0.29805612564086914, "object_nce": 0.07765117287635803, "cluster_probe": -0.3606792986392975, "mix": 0.9}
+T-B_seed1 {"batch": 240, "loss": -0.5901729464530945, "correspondence": 0.05953378975391388, "positive": -0.0404583215713501, "negative": 0.11055296659469604, "eigen": -0.3080916404724121, "object_nce": 0.07764527946710587, "cluster_probe": -0.3579154312610626, "mix": 0.9}
+T-B_seed1 {"batch": 250, "loss": -0.6012484431266785, "correspondence": 0.05627702176570892, "positive": -0.036805249750614166, "negative": 0.10393385589122772, "eigen": -0.3094196319580078, "object_nce": 0.07402601838111877, "cluster_probe": -0.36407992243766785, "mix": 0.9, "code_std": 0.04012376815080643, "cross_image_cosine": 0.824252724647522, "cluster_usage": [0.2729591727256775, 0.17099808156490326, 0.0016741071594879031, 0.21739476919174194, 0.008609693497419357, 0.014987245202064514, 0.31066644191741943, 0.0027104592882096767], "cluster_entropy": 1.4819676876068115, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 260, "loss": -0.6077277660369873, "correspondence": 0.05571964383125305, "positive": -0.03617959842085838, "negative": 0.10280086100101471, "eigen": -0.30989980697631836, "object_nce": 0.07399865984916687, "cluster_probe": -0.3699986934661865, "mix": 0.9}
+T-B_seed1 {"batch": 270, "loss": -0.6042482256889343, "correspondence": 0.046339135617017746, "positive": -0.03629922866821289, "negative": 0.08795864135026932, "eigen": -0.30843812227249146, "object_nce": 0.07710357010364532, "cluster_probe": -0.36983722448349, "mix": 0.9}
+T-B_seed1 {"batch": 280, "loss": -0.6232494115829468, "correspondence": 0.05011911690235138, "positive": -0.03511464223265648, "negative": 0.09348853677511215, "eigen": -0.30973654985427856, "object_nce": 0.0724499374628067, "cluster_probe": -0.3837297260761261, "mix": 0.9}
+
+2026-11-01T16:54:30.286402+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-B --seed 1
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-B_seed1 {"batch": 10, "loss": -0.16779965162277222, "correspondence": 0.2190033197402954, "positive": -0.06759093701839447, "negative": 0.3744461238384247, "eigen": -0.32080143690109253, "object_nce": 0.08282817900180817, "cluster_probe": -0.0660015419125557, "mix": 0.0}
+T-B_seed1 {"batch": 20, "loss": -0.2215954065322876, "correspondence": 0.1796400249004364, "positive": -0.05605659261345863, "negative": 0.3073875904083252, "eigen": -0.31138521432876587, "object_nce": 0.16277548670768738, "cluster_probe": -0.08985020965337753, "mix": 0.0}
+T-B_seed1 {"batch": 30, "loss": -0.2846710681915283, "correspondence": 0.15160810947418213, "positive": -0.05347104370594025, "negative": 0.2618664503097534, "eigen": -0.3145700693130493, "object_nce": 0.18080666661262512, "cluster_probe": -0.12170910835266113, "mix": 0.0}
+T-B_seed1 {"batch": 40, "loss": -0.34416091442108154, "correspondence": 0.13670995831489563, "positive": -0.05262146517634392, "negative": 0.23788148164749146, "eigen": -0.32621121406555176, "object_nce": 0.1723295897245407, "cluster_probe": -0.15465964376926422, "mix": 0.0}
+T-B_seed1 {"batch": 50, "loss": -0.3560645580291748, "correspondence": 0.12860694527626038, "positive": -0.051538027822971344, "negative": 0.22458961606025696, "eigen": -0.30660971999168396, "object_nce": 0.15216600894927979, "cluster_probe": -0.17806179821491241, "mix": 0.0, "code_std": 0.03932587057352066, "cross_image_cosine": 0.882522702217102, "cluster_usage": [0.34853315353393555, 0.11367984861135483, 0.026147959753870964, 0.22417092323303223, 0.0, 0.01602359674870968, 0.27144452929496765, 0.0], "cluster_entropy": 1.4652390480041504, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 60, "loss": -0.3761734068393707, "correspondence": 0.11027003824710846, "positive": -0.049555372446775436, "negative": 0.19469663500785828, "eigen": -0.29625922441482544, "object_nce": 0.15063980221748352, "cluster_probe": -0.19018422067165375, "mix": 0.0}
+T-B_seed1 {"batch": 70, "loss": -0.42210209369659424, "correspondence": 0.08398520201444626, "positive": -0.04838293790817261, "negative": 0.1525094211101532, "eigen": -0.309570848941803, "object_nce": 0.17855337262153625, "cluster_probe": -0.19651643931865692, "mix": 0.0}
+T-B_seed1 {"batch": 80, "loss": -0.4390227496623993, "correspondence": 0.07911688834428787, "positive": -0.04506398364901543, "negative": 0.14346489310264587, "eigen": -0.31383955478668213, "object_nce": 0.20724520087242126, "cluster_probe": -0.20430007576942444, "mix": 0.0}
+T-B_seed1 {"batch": 90, "loss": -0.4678274095058441, "correspondence": 0.07762192189693451, "positive": -0.0404677651822567, "negative": 0.13926804065704346, "eigen": -0.31610697507858276, "object_nce": 0.21045434474945068, "cluster_probe": -0.22934235632419586, "mix": 0.0}
+T-B_seed1 {"batch": 100, "loss": -0.4824722409248352, "correspondence": 0.07296121120452881, "positive": -0.03781231492757797, "negative": 0.13081634044647217, "eigen": -0.3136709928512573, "object_nce": 0.19596615433692932, "cluster_probe": -0.24176247417926788, "mix": 0.0, "code_std": 0.04019790515303612, "cross_image_cosine": 0.8415287137031555, "cluster_usage": [0.2925701439380646, 0.1701211780309677, 0.0016741071594879031, 0.19013074040412903, 0.0012755101779475808, 0.013073979876935482, 0.33107462525367737, 7.97193861217238e-05], "cluster_entropy": 1.4191668033599854, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 110, "loss": -0.4857288599014282, "correspondence": 0.07074189186096191, "positive": -0.038056787103414536, "negative": 0.12739062309265137, "eigen": -0.3105618357658386, "object_nce": 0.1869213879108429, "cluster_probe": -0.2459089308977127, "mix": 0.0}
+T-B_seed1 {"batch": 120, "loss": -0.5007676482200623, "correspondence": 0.07577826827764511, "positive": -0.04271750524640083, "negative": 0.13723435997962952, "eigen": -0.3079548180103302, "object_nce": 0.21003903448581696, "cluster_probe": -0.26859110593795776, "mix": 0.0}
+T-B_seed1 {"batch": 130, "loss": -0.5274456143379211, "correspondence": 0.06589015573263168, "positive": -0.0410829558968544, "negative": 0.1208903044462204, "eigen": -0.3101745843887329, "object_nce": 0.19747664034366608, "cluster_probe": -0.2831611931324005, "mix": 0.0}
+T-B_seed1 {"batch": 140, "loss": -0.5426537394523621, "correspondence": 0.06688390672206879, "positive": -0.033594969660043716, "negative": 0.11949627101421356, "eigen": -0.3098103404045105, "object_nce": 0.1906188726425171, "cluster_probe": -0.29972729086875916, "mix": 0.0}
+T-B_seed1 {"batch": 150, "loss": -0.5456218719482422, "correspondence": 0.05471471697092056, "positive": -0.03490925207734108, "negative": 0.10070163756608963, "eigen": -0.3039485812187195, "object_nce": 0.1771416962146759, "cluster_probe": -0.29638803005218506, "mix": 0.0, "code_std": 0.04049763083457947, "cross_image_cosine": 0.7962741851806641, "cluster_usage": [0.2621970772743225, 0.17777423560619354, 0.0001594387722434476, 0.2169961780309677, 0.00390625, 0.014269770123064518, 0.3163265287876129, 0.00837053544819355], "cluster_entropy": 1.4774127006530762, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 160, "loss": -0.5521478652954102, "correspondence": 0.05548263341188431, "positive": -0.03802821412682533, "negative": 0.10315823554992676, "eigen": -0.30866768956184387, "object_nce": 0.19437184929847717, "cluster_probe": -0.2989627718925476, "mix": 0.0}
+T-B_seed1 {"batch": 170, "loss": -0.5661122798919678, "correspondence": 0.05089709907770157, "positive": -0.03645244985818863, "negative": 0.09525430202484131, "eigen": -0.30008000135421753, "object_nce": 0.17069178819656372, "cluster_probe": -0.3169293999671936, "mix": 0.0}
+T-B_seed1 {"batch": 180, "loss": -0.5523438453674316, "correspondence": 0.06007900834083557, "positive": -0.03507516533136368, "negative": 0.10928221791982651, "eigen": -0.2946707010269165, "object_nce": 0.19587132334709167, "cluster_probe": -0.3177521824836731, "mix": 0.0}
+T-B_seed1 {"batch": 190, "loss": -0.5628561973571777, "correspondence": 0.05147985368967056, "positive": -0.03443288803100586, "negative": 0.09537789970636368, "eigen": -0.30069637298583984, "object_nce": 0.18315884470939636, "cluster_probe": -0.31363970041275024, "mix": 0.0}
+T-B_seed1 {"batch": 200, "loss": -0.5763343572616577, "correspondence": 0.04818931967020035, "positive": -0.0348990298807621, "negative": 0.09033980220556259, "eigen": -0.2948036193847656, "object_nce": 0.18623745441436768, "cluster_probe": -0.32972007989883423, "mix": 0.0, "code_std": 0.04068300127983093, "cross_image_cosine": 0.792497992515564, "cluster_usage": [0.24816645681858063, 0.18375319242477417, 0.0, 0.22743941843509674, 0.004703443963080645, 0.011399872601032257, 0.3014190196990967, 0.023118622601032257], "cluster_entropy": 1.5187559127807617, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 210, "loss": -0.5367230176925659, "correspondence": 0.17045241594314575, "positive": -0.0772767961025238, "negative": 0.30122479796409607, "eigen": -0.30836957693099976, "object_nce": 0.08518218249082565, "cluster_probe": -0.3220626413822174, "mix": 0.9}
+T-B_seed1 {"batch": 220, "loss": -0.5818188786506653, "correspondence": 0.08879473805427551, "positive": -0.05055120587348938, "negative": 0.16100403666496277, "eigen": -0.3144216239452362, "object_nce": 0.08233579248189926, "cluster_probe": -0.35037896037101746, "mix": 0.9}
+T-B_seed1 {"batch": 230, "loss": -0.5807803869247437, "correspondence": 0.08068981021642685, "positive": -0.04585642367601395, "negative": 0.14627605676651, "eigen": -0.29805612564086914, "object_nce": 0.07765117287635803, "cluster_probe": -0.3606792986392975, "mix": 0.9}
+T-B_seed1 {"batch": 240, "loss": -0.5901729464530945, "correspondence": 0.05953378975391388, "positive": -0.0404583215713501, "negative": 0.11055296659469604, "eigen": -0.3080916404724121, "object_nce": 0.07764527946710587, "cluster_probe": -0.3579154312610626, "mix": 0.9}
+T-B_seed1 {"batch": 250, "loss": -0.6012484431266785, "correspondence": 0.05627702176570892, "positive": -0.036805249750614166, "negative": 0.10393385589122772, "eigen": -0.3094196319580078, "object_nce": 0.07402601838111877, "cluster_probe": -0.36407992243766785, "mix": 0.9, "code_std": 0.04012376815080643, "cross_image_cosine": 0.824252724647522, "cluster_usage": [0.2729591727256775, 0.17099808156490326, 0.0016741071594879031, 0.21739476919174194, 0.008609693497419357, 0.014987245202064514, 0.31066644191741943, 0.0027104592882096767], "cluster_entropy": 1.4819676876068115, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 260, "loss": -0.6077277660369873, "correspondence": 0.05571964383125305, "positive": -0.03617959842085838, "negative": 0.10280086100101471, "eigen": -0.30989980697631836, "object_nce": 0.07399865984916687, "cluster_probe": -0.3699986934661865, "mix": 0.9}
+T-B_seed1 {"batch": 270, "loss": -0.6042482256889343, "correspondence": 0.046339135617017746, "positive": -0.03629922866821289, "negative": 0.08795864135026932, "eigen": -0.30843812227249146, "object_nce": 0.07710357010364532, "cluster_probe": -0.36983722448349, "mix": 0.9}
+T-B_seed1 {"batch": 280, "loss": -0.6232494115829468, "correspondence": 0.05011911690235138, "positive": -0.03511464223265648, "negative": 0.09348853677511215, "eigen": -0.30973654985427856, "object_nce": 0.0724499374628067, "cluster_probe": -0.3837297260761261, "mix": 0.9}
+T-B_seed1 {"batch": 290, "loss": -0.6291569471359253, "correspondence": 0.04689149931073189, "positive": -0.0358407087624073, "negative": 0.08865345269441605, "eigen": -0.31161999702453613, "object_nce": 0.07253310084342957, "cluster_probe": -0.3875058889389038, "mix": 0.9}
+T-B_seed1 {"batch": 300, "loss": -0.6235057711601257, "correspondence": 0.046903885900974274, "positive": -0.03433594852685928, "negative": 0.08807599544525146, "eigen": -0.3082627058029175, "object_nce": 0.07348807901144028, "cluster_probe": -0.38607269525527954, "mix": 0.9, "code_std": 0.04017128422856331, "cross_image_cosine": 0.7873504161834717, "cluster_usage": [0.24920280277729034, 0.1858258992433548, 0.0026307397056370974, 0.22632333636283875, 0.009167729876935482, 0.012834821827709675, 0.3029336631298065, 0.011080995202064514], "cluster_entropy": 1.5214834213256836, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 310, "loss": -0.6301678419113159, "correspondence": 0.04852188751101494, "positive": -0.038609787821769714, "negative": 0.09234021604061127, "eigen": -0.3057464361190796, "object_nce": 0.07274088263511658, "cluster_probe": -0.39474034309387207, "mix": 0.9}
+T-B_seed1 {"batch": 320, "loss": -0.642973780632019, "correspondence": 0.049980469048023224, "positive": -0.03373252972960472, "negative": 0.09272000193595886, "eigen": -0.3097725510597229, "object_nce": 0.07069122791290283, "cluster_probe": -0.4018213748931885, "mix": 0.9}
+T-B_seed1 {"batch": 330, "loss": -0.6660449504852295, "correspondence": 0.053098052740097046, "positive": -0.0384540893137455, "negative": 0.09954218566417694, "eigen": -0.3177926540374756, "object_nce": 0.07166311889886856, "cluster_probe": -0.4180589020252228, "mix": 0.9}
+T-B_seed1 {"batch": 340, "loss": -0.6570798754692078, "correspondence": 0.04917612671852112, "positive": -0.03864883631467819, "negative": 0.0933941900730133, "eigen": -0.31878629326820374, "object_nce": 0.07242022454738617, "cluster_probe": -0.4083894193172455, "mix": 0.9}
+T-B_seed1 {"batch": 350, "loss": -0.6552118062973022, "correspondence": 0.05122125521302223, "positive": -0.03810340166091919, "negative": 0.09642397612333298, "eigen": -0.3075088858604431, "object_nce": 0.07207389175891876, "cluster_probe": -0.41769152879714966, "mix": 0.9, "code_std": 0.03998345509171486, "cross_image_cosine": 0.7876414060592651, "cluster_usage": [0.2640306055545807, 0.1814413219690323, 0.004145408049225807, 0.2209821492433548, 0.011957908049225807, 0.012834821827709675, 0.2979113459587097, 0.0066964286379516125], "cluster_entropy": 1.5207619667053223, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 360, "loss": -0.6755220293998718, "correspondence": 0.05250168591737747, "positive": -0.04002344608306885, "negative": 0.09921833127737045, "eigen": -0.3100128173828125, "object_nce": 0.07496646046638489, "cluster_probe": -0.43822917342185974, "mix": 0.9}
+T-B_seed1 {"batch": 370, "loss": -0.6753087043762207, "correspondence": 0.04747569561004639, "positive": -0.03831461817026138, "negative": 0.09056246280670166, "eigen": -0.29460597038269043, "object_nce": 0.07282256335020065, "cluster_probe": -0.45099058747291565, "mix": 0.9}
+T-B_seed1 {"batch": 380, "loss": -0.6876499652862549, "correspondence": 0.055631496012210846, "positive": -0.03522903472185135, "negative": 0.10228373855352402, "eigen": -0.3175789713859558, "object_nce": 0.07179713994264603, "cluster_probe": -0.44025155901908875, "mix": 0.9}
+T-B_seed1 {"batch": 390, "loss": -0.6787927150726318, "correspondence": 0.05257202684879303, "positive": -0.04053453356027603, "negative": 0.09953279048204422, "eigen": -0.3069591522216797, "object_nce": 0.06963272392749786, "cluster_probe": -0.4397602081298828, "mix": 0.9}
+T-B_seed1 {"batch": 400, "loss": -0.6883058547973633, "correspondence": 0.050893981009721756, "positive": -0.04453765228390694, "negative": 0.09845776855945587, "eigen": -0.309856653213501, "object_nce": 0.06752021610736847, "cluster_probe": -0.4443068206310272, "mix": 0.9, "code_std": 0.03970721364021301, "cross_image_cosine": 0.7960748076438904, "cluster_usage": [0.27479273080825806, 0.17841199040412903, 0.005660076625645161, 0.2181919664144516, 0.011639030650258064, 0.010841837152838707, 0.2984693944454193, 0.001992984674870968], "cluster_entropy": 1.498093605041504, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 410, "loss": -0.6836246252059937, "correspondence": 0.05350420996546745, "positive": -0.039168134331703186, "negative": 0.10047022998332977, "eigen": -0.2982372045516968, "object_nce": 0.06939718127250671, "cluster_probe": -0.4531953036785126, "mix": 0.9}
+T-B_seed1 {"batch": 420, "loss": -0.6995431184768677, "correspondence": 0.04978962987661362, "positive": -0.03876862674951553, "negative": 0.09441553056240082, "eigen": -0.3152899146080017, "object_nce": 0.06563040614128113, "cluster_probe": -0.4482995271682739, "mix": 0.9}
+T-B_seed1 {"batch": 430, "loss": -0.6969823837280273, "correspondence": 0.04617004096508026, "positive": -0.03714628517627716, "negative": 0.08802636712789536, "eigen": -0.3172711730003357, "object_nce": 0.06640851497650146, "cluster_probe": -0.4440959095954895, "mix": 0.9}
+T-B_seed1 {"batch": 440, "loss": -0.7206751108169556, "correspondence": 0.05783485248684883, "positive": -0.03746293485164642, "negative": 0.10666759312152863, "eigen": -0.3098998963832855, "object_nce": 0.06895831972360611, "cluster_probe": -0.4786212146282196, "mix": 0.9}
+T-B_seed1 {"batch": 450, "loss": -0.71583491563797, "correspondence": 0.05258261412382126, "positive": -0.040987107902765274, "negative": 0.09972919523715973, "eigen": -0.31107276678085327, "object_nce": 0.07574708759784698, "cluster_probe": -0.4781927764415741, "mix": 0.9, "code_std": 0.039540767669677734, "cross_image_cosine": 0.7986357808113098, "cluster_usage": [0.2671396732330322, 0.1796875, 0.0063775512389838696, 0.22951211035251617, 0.01291454117745161, 0.009725765325129032, 0.2878667116165161, 0.006776147987693548], "cluster_entropy": 1.524634599685669, "healthy": true, "consecutive_bad_checks": 0}
+T-B_seed1 {"batch": 460, "loss": -0.7408663034439087, "correspondence": 0.04937717318534851, "positive": -0.04407033324241638, "negative": 0.0958646908402443, "eigen": -0.31091034412384033, "object_nce": 0.06917355209589005, "cluster_probe": -0.49714982509613037, "mix": 0.9}
+T-B_seed1 {"batch": 470, "loss": -0.7195852994918823, "correspondence": 0.04697431996464729, "positive": -0.03883501514792442, "negative": 0.08997313678264618, "eigen": -0.31878387928009033, "object_nce": 0.06763091683387756, "cluster_probe": -0.46636664867401123, "mix": 0.9}
+T-B_seed1 {"batch": 480, "loss": -0.7302519083023071, "correspondence": 0.053983159363269806, "positive": -0.04083350673317909, "negative": 0.10189133137464523, "eigen": -0.3176952600479126, "object_nce": 0.06821978092193604, "cluster_probe": -0.479352742433548, "mix": 0.9}
+T-B_seed1 {"batch": 490, "loss": -0.7253572940826416, "correspondence": 0.046188581734895706, "positive": -0.035149604082107544, "negative": 0.08726346492767334, "eigen": -0.3076997995376587, "object_nce": 0.06942539662122726, "cluster_probe": -0.4847591817378998, "mix": 0.9}
+T-B_seed1 {"batch": 500, "loss": -0.7019718885421753, "correspondence": 0.05433647334575653, "positive": -0.037435807287693024, "negative": 0.10110384225845337, "eigen": -0.3180983066558838, "object_nce": 0.06629647314548492, "cluster_probe": -0.44897401332855225, "mix": 0.9, "code_std": 0.039471741765737534, "cross_image_cosine": 0.7814117670059204, "cluster_usage": [0.27869898080825806, 0.17705675959587097, 0.006536989938467741, 0.22807717323303223, 0.009327168576419353, 0.009805484674870968, 0.28938138484954834, 0.0011160714784637094], "cluster_entropy": 1.4879792928695679, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T18:01:35.441024+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 0
+{"run": "T-B_seed1", "batch": 0, "iou_percent": 68.08977006805118, "intra": 0.9662611346619545, "random": 0.9579502730637391, "code_std": 0.029181882739067078, "cross_image_cosine": 0.9722412824630737, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:01:45.142386+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:01:46.004628+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 50
+{"run": "T-B_seed1", "batch": 50, "iou_percent": 66.72934698709281, "intra": 0.9720034768979613, "random": 0.970619582666145, "code_std": 0.04017087444663048, "cross_image_cosine": 0.23718363046646118, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:01:54.403944+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:01:55.251893+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 100
+{"run": "T-B_seed1", "batch": 100, "iou_percent": 66.09979842834393, "intra": 0.9746236355815225, "random": 0.9657979789619593, "code_std": 0.04074297845363617, "cross_image_cosine": 0.19332149624824524, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:02:03.323225+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:02:04.149864+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 200
+{"run": "T-B_seed1", "batch": 200, "iou_percent": 67.8724116211292, "intra": 0.9652159009792161, "random": 0.937627991717607, "code_std": 0.04092138260602951, "cross_image_cosine": 0.24100205302238464, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:02:12.140742+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:02:12.967547+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 250
+{"run": "T-B_seed1", "batch": 250, "iou_percent": 68.62299681494633, "intra": 0.9692354000960024, "random": 0.9480631769944681, "code_std": 0.04050343856215477, "cross_image_cosine": 0.41072937846183777, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:02:21.478431+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:02:22.315979+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 300
+{"run": "T-B_seed1", "batch": 300, "iou_percent": 68.56860048771075, "intra": 0.9702835472676226, "random": 0.9470013194332275, "code_std": 0.040615472942590714, "cross_image_cosine": 0.26218459010124207, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:02:30.771994+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:02:31.727858+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-B_seed1 --batch 500
+{"run": "T-B_seed1", "batch": 500, "iou_percent": 68.40399254644598, "intra": 0.9680148802770867, "random": 0.9371326320825801, "code_std": 0.04001729190349579, "cross_image_cosine": 0.3193632960319519, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:02:40.267956+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:02:41.200662+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 0
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-A_seed0 {"batch": 10, "loss": -0.15070395171642303, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.3025434613227844, "object_nce": 0.0, "cluster_probe": -0.06362797319889069, "mix": 0.0}
+T-A_seed0 {"batch": 20, "loss": -0.21195849776268005, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.30385613441467285, "object_nce": 0.0, "cluster_probe": -0.09948981553316116, "mix": 0.0}
+T-A_seed0 {"batch": 30, "loss": -0.28893280029296875, "correspondence": 0.14598342776298523, "positive": -0.05382116511464119, "negative": 0.25307732820510864, "eigen": -0.3068414628505707, "object_nce": 0.0, "cluster_probe": -0.1280747801065445, "mix": 0.0}
+T-A_seed0 {"batch": 40, "loss": -0.32632356882095337, "correspondence": 0.12981565296649933, "positive": -0.054312366992235184, "negative": 0.22760911285877228, "eigen": -0.3033522963523865, "object_nce": 0.0, "cluster_probe": -0.15278694033622742, "mix": 0.0}
+T-A_seed0 {"batch": 50, "loss": -0.34135672450065613, "correspondence": 0.11649587750434875, "positive": -0.049465831369161606, "negative": 0.20454338192939758, "eigen": -0.29432404041290283, "object_nce": 0.0, "cluster_probe": -0.16352856159210205, "mix": 0.0, "code_std": 0.03963062912225723, "cross_image_cosine": 0.8585348129272461, "cluster_usage": [0.18957270681858063, 0.359375, 0.11017219722270966, 0.012834821827709675, 0.19236288964748383, 0.1356026828289032, 7.97193861217238e-05, 0.0], "cluster_entropy": 1.5707234144210815, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 60, "loss": -0.3571572005748749, "correspondence": 0.1130521148443222, "positive": -0.04978829249739647, "negative": 0.19920507073402405, "eigen": -0.30436933040618896, "object_nce": 0.0, "cluster_probe": -0.16583998501300812, "mix": 0.0}
+T-A_seed0 {"batch": 70, "loss": -0.3886292576789856, "correspondence": 0.09304989129304886, "positive": -0.046975765377283096, "negative": 0.16633941233158112, "eigen": -0.30511319637298584, "object_nce": 0.0, "cluster_probe": -0.17656593024730682, "mix": 0.0}
+T-A_seed0 {"batch": 80, "loss": -0.4142600893974304, "correspondence": 0.07264834642410278, "positive": -0.04500241205096245, "negative": 0.1331729292869568, "eigen": -0.29942643642425537, "object_nce": 0.0, "cluster_probe": -0.18748201429843903, "mix": 0.0}
+T-A_seed0 {"batch": 90, "loss": -0.4153512716293335, "correspondence": 0.0764097049832344, "positive": -0.041457414627075195, "negative": 0.13773660361766815, "eigen": -0.3016643524169922, "object_nce": 0.0, "cluster_probe": -0.1900966316461563, "mix": 0.0}
+T-A_seed0 {"batch": 100, "loss": -0.41947847604751587, "correspondence": 0.0797567367553711, "positive": -0.04523728787899017, "negative": 0.14454929530620575, "eigen": -0.3030281066894531, "object_nce": 0.0, "cluster_probe": -0.19620710611343384, "mix": 0.0, "code_std": 0.03966681659221649, "cross_image_cosine": 0.8805809020996094, "cluster_usage": [0.17649872601032257, 0.2952806055545807, 0.16055484116077423, 0.02383609674870968, 0.1919642835855484, 0.15130740404129028, 0.0005580357392318547, 0.0], "cluster_entropy": 1.6557997465133667, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 110, "loss": -0.4415856897830963, "correspondence": 0.06727023422718048, "positive": -0.03990529850125313, "negative": 0.12261359393596649, "eigen": -0.2948957681655884, "object_nce": 0.0, "cluster_probe": -0.21396015584468842, "mix": 0.0}
+T-A_seed0 {"batch": 120, "loss": -0.43503108620643616, "correspondence": 0.07012951374053955, "positive": -0.04328377544879913, "negative": 0.1284928023815155, "eigen": -0.29422056674957275, "object_nce": 0.0, "cluster_probe": -0.21094003319740295, "mix": 0.0}
+T-A_seed0 {"batch": 130, "loss": -0.45400792360305786, "correspondence": 0.06216312572360039, "positive": -0.04102485254406929, "negative": 0.11495132744312286, "eigen": -0.29301726818084717, "object_nce": 0.0, "cluster_probe": -0.22315378487110138, "mix": 0.0}
+T-A_seed0 {"batch": 140, "loss": -0.46178919076919556, "correspondence": 0.06381598860025406, "positive": -0.03545254096388817, "negative": 0.1153636947274208, "eigen": -0.2926681637763977, "object_nce": 0.0, "cluster_probe": -0.2329370081424713, "mix": 0.0}
+T-A_seed0 {"batch": 150, "loss": -0.4861817955970764, "correspondence": 0.055265676230192184, "positive": -0.03591509163379669, "negative": 0.10197532176971436, "eigen": -0.2984950542449951, "object_nce": 0.0, "cluster_probe": -0.2429524064064026, "mix": 0.0, "code_std": 0.04093116521835327, "cross_image_cosine": 0.773987889289856, "cluster_usage": [0.17179527878761292, 0.22983099520206451, 0.15888074040412903, 0.09526466578245163, 0.20511798560619354, 0.12643495202064514, 0.012675382196903229, 0.0], "cluster_entropy": 1.798588752746582, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 160, "loss": -0.4907281994819641, "correspondence": 0.054537683725357056, "positive": -0.03853956609964371, "negative": 0.10186122357845306, "eigen": -0.29969412088394165, "object_nce": 0.0, "cluster_probe": -0.2455717772245407, "mix": 0.0}
+T-A_seed0 {"batch": 170, "loss": -0.5054890513420105, "correspondence": 0.053189367055892944, "positive": -0.03884214162826538, "negative": 0.09984111785888672, "eigen": -0.2951703369617462, "object_nce": 0.0, "cluster_probe": -0.2635080814361572, "mix": 0.0}
+T-A_seed0 {"batch": 180, "loss": -0.5380251407623291, "correspondence": 0.0503581278026104, "positive": -0.036733370274305344, "negative": 0.0945102721452713, "eigen": -0.30403292179107666, "object_nce": 0.0, "cluster_probe": -0.28435033559799194, "mix": 0.0}
+T-A_seed0 {"batch": 190, "loss": -0.5384052991867065, "correspondence": 0.05227130278944969, "positive": -0.03870655223727226, "negative": 0.0983300656080246, "eigen": -0.30150508880615234, "object_nce": 0.0, "cluster_probe": -0.2891714870929718, "mix": 0.0}
+T-A_seed0 {"batch": 200, "loss": -0.5492629408836365, "correspondence": 0.05366414040327072, "positive": -0.03609064593911171, "negative": 0.09950285404920578, "eigen": -0.30477550625801086, "object_nce": 0.0, "cluster_probe": -0.29815158247947693, "mix": 0.0, "code_std": 0.04124022275209427, "cross_image_cosine": 0.7356958985328674, "cluster_usage": [0.15441645681858063, 0.24481824040412903, 0.15154655277729034, 0.13695791363716125, 0.21890944242477417, 0.08394451439380646, 0.00940688792616129, 0.0], "cluster_entropy": 1.7756357192993164, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 210, "loss": -0.6041535139083862, "correspondence": 0.06318724155426025, "positive": -0.03573887050151825, "negative": 0.11447930335998535, "eigen": -0.3015645146369934, "object_nce": 0.0, "cluster_probe": -0.30890774726867676, "mix": 0.9}
+T-A_seed0 {"batch": 220, "loss": -0.6122251749038696, "correspondence": 0.04755965620279312, "positive": -0.038749851286411285, "negative": 0.09086844325065613, "eigen": -0.29392385482788086, "object_nce": 0.0, "cluster_probe": -0.3230573236942291, "mix": 0.9}
+T-A_seed0 {"batch": 230, "loss": -0.6385336518287659, "correspondence": 0.046390824019908905, "positive": -0.032572779804468155, "negative": 0.08656193315982819, "eigen": -0.30130577087402344, "object_nce": 0.0, "cluster_probe": -0.34186697006225586, "mix": 0.9}
+T-A_seed0 {"batch": 240, "loss": -0.6470075845718384, "correspondence": 0.04454997181892395, "positive": -0.031989194452762604, "negative": 0.08340836316347122, "eigen": -0.2994679808616638, "object_nce": 0.0, "cluster_probe": -0.3519946336746216, "mix": 0.9}
+T-A_seed0 {"batch": 250, "loss": -0.6581237316131592, "correspondence": 0.04305918142199516, "positive": -0.031623587012290955, "negative": 0.08089695125818253, "eigen": -0.30284279584884644, "object_nce": 0.0, "cluster_probe": -0.35958683490753174, "mix": 0.9, "code_std": 0.041198477149009705, "cross_image_cosine": 0.7333898544311523, "cluster_usage": [0.14405293762683868, 0.21133609116077423, 0.14939413964748383, 0.15497449040412903, 0.22903379797935486, 0.08059629797935486, 0.030452806502580643, 0.0001594387722434476], "cluster_entropy": 1.828824520111084, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 260, "loss": -0.6712719798088074, "correspondence": 0.04060518741607666, "positive": -0.034276433289051056, "negative": 0.07805444300174713, "eigen": -0.30441245436668396, "object_nce": 0.0, "cluster_probe": -0.3709200322628021, "mix": 0.9}
+T-A_seed0 {"batch": 270, "loss": -0.6822680830955505, "correspondence": 0.04071905091404915, "positive": -0.03352677449584007, "negative": 0.07793769240379333, "eigen": -0.30422425270080566, "object_nce": 0.0, "cluster_probe": -0.3821157217025757, "mix": 0.9}
+T-A_seed0 {"batch": 280, "loss": -0.6933148503303528, "correspondence": 0.04272419214248657, "positive": -0.02927088923752308, "negative": 0.07943160831928253, "eigen": -0.2995346784591675, "object_nce": 0.0, "cluster_probe": -0.3980526030063629, "mix": 0.9}
+T-A_seed0 {"batch": 290, "loss": -0.7133294939994812, "correspondence": 0.04416137561202049, "positive": -0.031086783856153488, "negative": 0.08243344724178314, "eigen": -0.3069658875465393, "object_nce": 0.0, "cluster_probe": -0.410779744386673, "mix": 0.9}
+T-A_seed0 {"batch": 300, "loss": -0.7275152206420898, "correspondence": 0.0400240533053875, "positive": -0.03283378854393959, "negative": 0.07655952125787735, "eigen": -0.3073921501636505, "object_nce": 0.0, "cluster_probe": -0.42412546277046204, "mix": 0.9, "code_std": 0.04106370359659195, "cross_image_cosine": 0.7568655610084534, "cluster_usage": [0.13217474520206451, 0.17657844722270966, 0.1473214328289032, 0.1863042116165161, 0.2281568944454193, 0.07748724520206451, 0.050143495202064514, 0.0018335459753870964], "cluster_entropy": 1.8658238649368286, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 310, "loss": -0.7318474054336548, "correspondence": 0.0319804847240448, "positive": -0.03354106470942497, "negative": 0.0640726238489151, "eigen": -0.3067057728767395, "object_nce": 0.0, "cluster_probe": -0.4283396601676941, "mix": 0.9}
+T-A_seed0 {"batch": 320, "loss": -0.7297539114952087, "correspondence": 0.04434436932206154, "positive": -0.03069351613521576, "negative": 0.08256785571575165, "eigen": -0.3041815161705017, "object_nce": 0.0, "cluster_probe": -0.43000683188438416, "mix": 0.9}
+T-A_seed0 {"batch": 330, "loss": -0.7459095120429993, "correspondence": 0.03824979066848755, "positive": -0.03312842175364494, "negative": 0.07386015355587006, "eigen": -0.3078033924102783, "object_nce": 0.0, "cluster_probe": -0.4419310986995697, "mix": 0.9}
+T-A_seed0 {"batch": 340, "loss": -0.7531391382217407, "correspondence": 0.036630600690841675, "positive": -0.03171360865235329, "negative": 0.07072857767343521, "eigen": -0.2992633581161499, "object_nce": 0.0, "cluster_probe": -0.4575388729572296, "mix": 0.9}
+T-A_seed0 {"batch": 350, "loss": -0.7514389753341675, "correspondence": 0.04180270433425903, "positive": -0.028283359482884407, "negative": 0.07757705450057983, "eigen": -0.2920851707458496, "object_nce": 0.0, "cluster_probe": -0.46353405714035034, "mix": 0.9, "code_std": 0.04106806218624115, "cross_image_cosine": 0.7508592009544373, "cluster_usage": [0.12484055757522583, 0.1540178507566452, 0.14923469722270966, 0.19515305757522583, 0.22576530277729034, 0.07669004797935486, 0.07166773080825806, 0.0026307397056370974], "cluster_entropy": 1.88809072971344, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 360, "loss": -0.7669174075126648, "correspondence": 0.03978964686393738, "positive": -0.032918281853199005, "negative": 0.07622098177671432, "eigen": -0.3043168783187866, "object_nce": 0.0, "cluster_probe": -0.46657949686050415, "mix": 0.9}
+T-A_seed0 {"batch": 370, "loss": -0.7775883674621582, "correspondence": 0.04151025041937828, "positive": -0.03136875107884407, "negative": 0.07833719998598099, "eigen": -0.305955171585083, "object_nce": 0.0, "cluster_probe": -0.47578421235084534, "mix": 0.9}
+T-A_seed0 {"batch": 380, "loss": -0.783873438835144, "correspondence": 0.042951345443725586, "positive": -0.03499068692326546, "negative": 0.08206193149089813, "eigen": -0.30009013414382935, "object_nce": 0.0, "cluster_probe": -0.48807844519615173, "mix": 0.9}
+T-A_seed0 {"batch": 390, "loss": -0.7892098426818848, "correspondence": 0.03773292154073715, "positive": -0.03263433277606964, "negative": 0.07284365594387054, "eigen": -0.3019087314605713, "object_nce": 0.0, "cluster_probe": -0.49107444286346436, "mix": 0.9}
+T-A_seed0 {"batch": 400, "loss": -0.785285234451294, "correspondence": 0.04820740595459938, "positive": -0.030583757907152176, "negative": 0.08865610510110855, "eigen": -0.3004686236381531, "object_nce": 0.0, "cluster_probe": -0.4896373748779297, "mix": 0.9, "code_std": 0.041211821138858795, "cross_image_cosine": 0.7220004796981812, "cluster_usage": [0.12189094722270966, 0.14429208636283875, 0.14803890883922577, 0.19547194242477417, 0.2248086780309677, 0.07597257941961288, 0.08609694242477417, 0.003427933668717742], "cluster_entropy": 1.8996734619140625, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 410, "loss": -0.8046992421150208, "correspondence": 0.03819655999541283, "positive": -0.03522542491555214, "negative": 0.07460780441761017, "eigen": -0.30581873655319214, "object_nce": 0.0, "cluster_probe": -0.50270015001297, "mix": 0.9}
+T-A_seed0 {"batch": 420, "loss": -0.8033226728439331, "correspondence": 0.03819110617041588, "positive": -0.028020082041621208, "negative": 0.07173988223075867, "eigen": -0.30608540773391724, "object_nce": 0.0, "cluster_probe": -0.5010563731193542, "mix": 0.9}
+T-A_seed0 {"batch": 430, "loss": -0.8006196618080139, "correspondence": 0.03743817284703255, "positive": -0.02922620065510273, "negative": 0.0710233673453331, "eigen": -0.29928869009017944, "object_nce": 0.0, "cluster_probe": -0.5050747990608215, "mix": 0.9}
+T-A_seed0 {"batch": 440, "loss": -0.8011242151260376, "correspondence": 0.045108865946531296, "positive": -0.02935636043548584, "negative": 0.08325072377920151, "eigen": -0.30525293946266174, "object_nce": 0.0, "cluster_probe": -0.5003821849822998, "mix": 0.9}
+T-A_seed0 {"batch": 450, "loss": -0.8113260865211487, "correspondence": 0.039357688277959824, "positive": -0.02857406996190548, "negative": 0.07381143420934677, "eigen": -0.29980677366256714, "object_nce": 0.0, "cluster_probe": -0.5154550671577454, "mix": 0.9, "code_std": 0.04096631705760956, "cross_image_cosine": 0.761039674282074, "cluster_usage": [0.1116071417927742, 0.13472576439380646, 0.14987245202064514, 0.1930803507566452, 0.2281568944454193, 0.07493622601032257, 0.10530930757522583, 0.0023118623066693544], "cluster_entropy": 1.89918053150177, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed0 {"batch": 460, "loss": -0.813848614692688, "correspondence": 0.03971673920750618, "positive": -0.030795130878686905, "negative": 0.07526273280382156, "eigen": -0.30885761976242065, "object_nce": 0.0, "cluster_probe": -0.5089626908302307, "mix": 0.9}
+T-A_seed0 {"batch": 470, "loss": -0.818449854850769, "correspondence": 0.03515445441007614, "positive": -0.030886683613061905, "negative": 0.0680573433637619, "eigen": -0.30517667531967163, "object_nce": 0.0, "cluster_probe": -0.51678866147995, "mix": 0.9}
+T-A_seed0 {"batch": 480, "loss": -0.8373382091522217, "correspondence": 0.03778672590851784, "positive": -0.02965010702610016, "negative": 0.07174484431743622, "eigen": -0.3094930052757263, "object_nce": 0.0, "cluster_probe": -0.5316238403320312, "mix": 0.9}
+T-A_seed0 {"batch": 490, "loss": -0.8210680484771729, "correspondence": 0.03631660342216492, "positive": -0.03219820186495781, "negative": 0.0704224705696106, "eigen": -0.2957642376422882, "object_nce": 0.0, "cluster_probe": -0.5289354920387268, "mix": 0.9}
+T-A_seed0 {"batch": 500, "loss": -0.8271432518959045, "correspondence": 0.04326118156313896, "positive": -0.02912111021578312, "negative": 0.08022454380989075, "eigen": -0.30487293004989624, "object_nce": 0.0, "cluster_probe": -0.5265964269638062, "mix": 0.9, "code_std": 0.04093092679977417, "cross_image_cosine": 0.763015627861023, "cluster_usage": [0.1004464253783226, 0.12691326439380646, 0.15138711035251617, 0.18941326439380646, 0.23309949040412903, 0.07453762739896774, 0.12181122601032257, 0.00239158165641129], "cluster_entropy": 1.8976521492004395, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T18:35:22.173968+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 0
+{"run": "T-A_seed0", "batch": 0, "iou_percent": 50.974160439211744, "intra": 0.9675064845639152, "random": 0.9575883211116926, "code_std": 0.029887039214372635, "cross_image_cosine": 0.970592200756073, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:35:31.228353+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:35:32.076754+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 50
+{"run": "T-A_seed0", "batch": 50, "iou_percent": 67.39127358021769, "intra": 0.9723276235546352, "random": 0.9707349587767311, "code_std": 0.04022097587585449, "cross_image_cosine": 0.17969492077827454, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:35:40.025035+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:35:40.835946+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 100
+{"run": "T-A_seed0", "batch": 100, "iou_percent": 64.56756571822551, "intra": 0.975123661556915, "random": 0.9654300489084674, "code_std": 0.04050267115235329, "cross_image_cosine": 0.17994704842567444, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:35:48.740380+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:35:49.549198+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 200
+{"run": "T-A_seed0", "batch": 200, "iou_percent": 67.95019967148288, "intra": 0.9651400101715505, "random": 0.9382191436501653, "code_std": 0.041180096566677094, "cross_image_cosine": 0.254934161901474, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:35:57.452233+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:35:58.284053+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 250
+{"run": "T-A_seed0", "batch": 250, "iou_percent": 67.65206051611125, "intra": 0.9671004023298496, "random": 0.9376718498742806, "code_std": 0.04138520732522011, "cross_image_cosine": 0.07413255423307419, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:36:06.232178+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:36:07.038283+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 300
+{"run": "T-A_seed0", "batch": 300, "iou_percent": 68.04958347059133, "intra": 0.9649785591819077, "random": 0.9318106362975244, "code_std": 0.041401006281375885, "cross_image_cosine": 0.06241482123732567, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:36:15.309865+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:36:16.114516+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed0 --batch 500
+{"run": "T-A_seed0", "batch": 500, "iou_percent": 68.24093126993624, "intra": 0.9587636838731275, "random": 0.9162190411399165, "code_std": 0.04147611930966377, "cross_image_cosine": 0.07117615640163422, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T18:36:24.072965+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T18:36:24.896854+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-A --seed 1
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-A_seed1 {"batch": 10, "loss": -0.16779962182044983, "correspondence": 0.2190033197402954, "positive": -0.06759093701839447, "negative": 0.3744461238384247, "eigen": -0.32080143690109253, "object_nce": 0.0, "cluster_probe": -0.06600150465965271, "mix": 0.0}
+T-A_seed1 {"batch": 20, "loss": -0.22054310142993927, "correspondence": 0.17964008450508118, "positive": -0.05605659261345863, "negative": 0.30738767981529236, "eigen": -0.31033268570899963, "object_nce": 0.0, "cluster_probe": -0.08985050022602081, "mix": 0.0}
+T-A_seed1 {"batch": 30, "loss": -0.2838512361049652, "correspondence": 0.15160804986953735, "positive": -0.053471021354198456, "negative": 0.26186636090278625, "eigen": -0.3137498199939728, "object_nce": 0.0, "cluster_probe": -0.12170947343111038, "mix": 0.0}
+T-A_seed1 {"batch": 40, "loss": -0.3436448276042938, "correspondence": 0.1367095708847046, "positive": -0.052621349692344666, "negative": 0.23788081109523773, "eigen": -0.3256944417953491, "object_nce": 0.0, "cluster_probe": -0.1546599566936493, "mix": 0.0}
+T-A_seed1 {"batch": 50, "loss": -0.354470819234848, "correspondence": 0.12860704958438873, "positive": -0.05153796821832657, "negative": 0.2245897650718689, "eigen": -0.3050154149532318, "object_nce": 0.0, "cluster_probe": -0.17806245386600494, "mix": 0.0, "code_std": 0.03932587057352066, "cross_image_cosine": 0.8825231194496155, "cluster_usage": [0.34853315353393555, 0.11367984861135483, 0.026147959753870964, 0.22417092323303223, 0.0, 0.01602359674870968, 0.27144452929496765, 0.0], "cluster_entropy": 1.4652390480041504, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 60, "loss": -0.3751383423805237, "correspondence": 0.11026985943317413, "positive": -0.049555450677871704, "negative": 0.19469638168811798, "eigen": -0.29522353410720825, "object_nce": 0.0, "cluster_probe": -0.19018465280532837, "mix": 0.0}
+T-A_seed1 {"batch": 70, "loss": -0.4225497841835022, "correspondence": 0.08398400247097015, "positive": -0.04838231950998306, "negative": 0.15250727534294128, "eigen": -0.3100161850452423, "object_nce": 0.0, "cluster_probe": -0.19651758670806885, "mix": 0.0}
+T-A_seed1 {"batch": 80, "loss": -0.4391612410545349, "correspondence": 0.07911655306816101, "positive": -0.045063868165016174, "negative": 0.14346431195735931, "eigen": -0.31397539377212524, "object_nce": 0.0, "cluster_probe": -0.20430240035057068, "mix": 0.0}
+T-A_seed1 {"batch": 90, "loss": -0.4695334732532501, "correspondence": 0.07762263715267181, "positive": -0.040467895567417145, "negative": 0.13926921784877777, "eigen": -0.31781262159347534, "object_nce": 0.0, "cluster_probe": -0.2293434888124466, "mix": 0.0}
+T-A_seed1 {"batch": 100, "loss": -0.4826837182044983, "correspondence": 0.07296065241098404, "positive": -0.03781217336654663, "negative": 0.13081538677215576, "eigen": -0.3138824701309204, "object_nce": 0.0, "cluster_probe": -0.24176187813282013, "mix": 0.0, "code_std": 0.040198057889938354, "cross_image_cosine": 0.8415199518203735, "cluster_usage": [0.2925701439380646, 0.1701211780309677, 0.0016741071594879031, 0.19013074040412903, 0.0012755101779475808, 0.013073979876935482, 0.33107462525367737, 7.97193861217238e-05], "cluster_entropy": 1.4191668033599854, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 110, "loss": -0.4906110167503357, "correspondence": 0.07074198871850967, "positive": -0.038056712597608566, "negative": 0.12739074230194092, "eigen": -0.31544995307922363, "object_nce": 0.0, "cluster_probe": -0.24590303003787994, "mix": 0.0}
+T-A_seed1 {"batch": 120, "loss": -0.4984745979309082, "correspondence": 0.07577770203351974, "positive": -0.042717237025499344, "negative": 0.13723336160182953, "eigen": -0.3056657016277313, "object_nce": 0.0, "cluster_probe": -0.2685866057872772, "mix": 0.0}
+T-A_seed1 {"batch": 130, "loss": -0.5275470614433289, "correspondence": 0.06589023768901825, "positive": -0.0410839207470417, "negative": 0.12089082598686218, "eigen": -0.31027787923812866, "object_nce": 0.0, "cluster_probe": -0.28315943479537964, "mix": 0.0}
+T-A_seed1 {"batch": 140, "loss": -0.5399542450904846, "correspondence": 0.06688457727432251, "positive": -0.03359555825591087, "negative": 0.11949756741523743, "eigen": -0.3071095049381256, "object_nce": 0.0, "cluster_probe": -0.2997293174266815, "mix": 0.0}
+T-A_seed1 {"batch": 150, "loss": -0.5483627319335938, "correspondence": 0.05471351370215416, "positive": -0.03490929678082466, "negative": 0.10069974511861801, "eigen": -0.30669325590133667, "object_nce": 0.0, "cluster_probe": -0.29638296365737915, "mix": 0.0, "code_std": 0.04049767926335335, "cross_image_cosine": 0.7962713241577148, "cluster_usage": [0.2621970772743225, 0.17777423560619354, 0.0001594387722434476, 0.2169961780309677, 0.00390625, 0.014269770123064518, 0.3163265287876129, 0.00837053544819355], "cluster_entropy": 1.4774127006530762, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 160, "loss": -0.5511879920959473, "correspondence": 0.0554821640253067, "positive": -0.038028739392757416, "negative": 0.10315769910812378, "eigen": -0.30771392583847046, "object_nce": 0.0, "cluster_probe": -0.2989562153816223, "mix": 0.0}
+T-A_seed1 {"batch": 170, "loss": -0.5678984522819519, "correspondence": 0.05089757964015007, "positive": -0.03645290061831474, "negative": 0.09525524824857712, "eigen": -0.3018733859062195, "object_nce": 0.0, "cluster_probe": -0.3169226348400116, "mix": 0.0}
+T-A_seed1 {"batch": 180, "loss": -0.5536067485809326, "correspondence": 0.06008153408765793, "positive": -0.035075780004262924, "negative": 0.10928647965192795, "eigen": -0.2959408760070801, "object_nce": 0.0, "cluster_probe": -0.3177473843097687, "mix": 0.0}
+T-A_seed1 {"batch": 190, "loss": -0.5663138031959534, "correspondence": 0.05148037150502205, "positive": -0.034432750195264816, "negative": 0.09537866711616516, "eigen": -0.304166316986084, "object_nce": 0.0, "cluster_probe": -0.31362786889076233, "mix": 0.0}
+T-A_seed1 {"batch": 200, "loss": -0.574619472026825, "correspondence": 0.04819071292877197, "positive": -0.034898724406957626, "negative": 0.09034189581871033, "eigen": -0.2931009531021118, "object_nce": 0.0, "cluster_probe": -0.3297092318534851, "mix": 0.0, "code_std": 0.0406830869615078, "cross_image_cosine": 0.7924960255622864, "cluster_usage": [0.24808673560619354, 0.18375319242477417, 0.0, 0.22743941843509674, 0.004703443963080645, 0.011399872601032257, 0.3014190196990967, 0.023198341950774193], "cluster_entropy": 1.5189449787139893, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 210, "loss": -0.6472864151000977, "correspondence": 0.05833736062049866, "positive": -0.0382559634745121, "negative": 0.10777992755174637, "eigen": -0.308885395526886, "object_nce": 0.0, "cluster_probe": -0.34423473477363586, "mix": 0.9}
+T-A_seed1 {"batch": 220, "loss": -0.6583844423294067, "correspondence": 0.049819089472293854, "positive": -0.03399529680609703, "negative": 0.09256812185049057, "eigen": -0.30460941791534424, "object_nce": 0.0, "cluster_probe": -0.3587569296360016, "mix": 0.9}
+T-A_seed1 {"batch": 230, "loss": -0.6467475891113281, "correspondence": 0.04973993077874184, "positive": -0.0317719429731369, "negative": 0.09156018495559692, "eigen": -0.29054322838783264, "object_nce": 0.0, "cluster_probe": -0.3611783981323242, "mix": 0.9}
+T-A_seed1 {"batch": 240, "loss": -0.6606436967849731, "correspondence": 0.04303683713078499, "positive": -0.032524194568395615, "negative": 0.08121886849403381, "eigen": -0.3085674047470093, "object_nce": 0.0, "cluster_probe": -0.35637998580932617, "mix": 0.9}
+T-A_seed1 {"batch": 250, "loss": -0.6768496036529541, "correspondence": 0.04377824068069458, "positive": -0.031260568648576736, "negative": 0.08189425617456436, "eigen": -0.30867236852645874, "object_nce": 0.0, "cluster_probe": -0.37255507707595825, "mix": 0.9, "code_std": 0.0407678559422493, "cross_image_cosine": 0.7697346806526184, "cluster_usage": [0.24242666363716125, 0.1863042116165161, 7.97193861217238e-05, 0.23413583636283875, 0.0062978314235806465, 0.011479591950774193, 0.2889827787876129, 0.03029336780309677], "cluster_entropy": 1.5451427698135376, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 260, "loss": -0.672758936882019, "correspondence": 0.04535418748855591, "positive": -0.031753722578287125, "negative": 0.08459145575761795, "eigen": -0.29801222681999207, "object_nce": 0.0, "cluster_probe": -0.3792821168899536, "mix": 0.9}
+T-A_seed1 {"batch": 270, "loss": -0.6801201105117798, "correspondence": 0.03792012482881546, "positive": -0.03177795559167862, "negative": 0.07280097901821136, "eigen": -0.3002203106880188, "object_nce": 0.0, "cluster_probe": -0.38369181752204895, "mix": 0.9}
+T-A_seed1 {"batch": 280, "loss": -0.6930258870124817, "correspondence": 0.04167744144797325, "positive": -0.03055311180651188, "negative": 0.07827892154455185, "eigen": -0.3054860234260559, "object_nce": 0.0, "cluster_probe": -0.3917075991630554, "mix": 0.9}
+T-A_seed1 {"batch": 290, "loss": -0.6940439939498901, "correspondence": 0.03973982110619545, "positive": -0.03153439238667488, "negative": 0.07559272646903992, "eigen": -0.29546862840652466, "object_nce": 0.0, "cluster_probe": -0.4025493860244751, "mix": 0.9}
+T-A_seed1 {"batch": 300, "loss": -0.7088159322738647, "correspondence": 0.03984067216515541, "positive": -0.03017786704003811, "negative": 0.07521450519561768, "eigen": -0.30442291498184204, "object_nce": 0.0, "cluster_probe": -0.40837711095809937, "mix": 0.9, "code_std": 0.04072245582938194, "cross_image_cosine": 0.7792568206787109, "cluster_usage": [0.2093431055545807, 0.1775350719690323, 0.0003188775444868952, 0.23341836035251617, 0.007732780650258064, 0.010602678172290325, 0.2845982015132904, 0.0764508917927742], "cluster_entropy": 1.6164414882659912, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 310, "loss": -0.7153958082199097, "correspondence": 0.040349602699279785, "positive": -0.03374388813972473, "negative": 0.07743742316961288, "eigen": -0.3037935495376587, "object_nce": 0.0, "cluster_probe": -0.41563719511032104, "mix": 0.9}
+T-A_seed1 {"batch": 320, "loss": -0.7177939414978027, "correspondence": 0.04289925470948219, "positive": -0.029454991221427917, "negative": 0.07978254556655884, "eigen": -0.30146533250808716, "object_nce": 0.0, "cluster_probe": -0.42061856389045715, "mix": 0.9}
+T-A_seed1 {"batch": 330, "loss": -0.7440617680549622, "correspondence": 0.041694965213537216, "positive": -0.03160708025097847, "negative": 0.07872497290372849, "eigen": -0.3146904706954956, "object_nce": 0.0, "cluster_probe": -0.43354079127311707, "mix": 0.9}
+T-A_seed1 {"batch": 340, "loss": -0.7397462129592896, "correspondence": 0.039103031158447266, "positive": -0.03262307122349739, "negative": 0.07501396536827087, "eigen": -0.3095862865447998, "object_nce": 0.0, "cluster_probe": -0.43407025933265686, "mix": 0.9}
+T-A_seed1 {"batch": 350, "loss": -0.7410337924957275, "correspondence": 0.04168997332453728, "positive": -0.03158605471253395, "negative": 0.0787087082862854, "eigen": -0.30360591411590576, "object_nce": 0.0, "cluster_probe": -0.4415968954563141, "mix": 0.9, "code_std": 0.04091658443212509, "cross_image_cosine": 0.7445160150527954, "cluster_usage": [0.17450574040412903, 0.16342474520206451, 0.0015943878097459674, 0.2316645383834839, 0.008211096748709679, 0.010762117803096771, 0.2824457883834839, 0.12739157676696777], "cluster_entropy": 1.6575300693511963, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 360, "loss": -0.7546539306640625, "correspondence": 0.03868470340967178, "positive": -0.031729720532894135, "negative": 0.07399545609951019, "eigen": -0.298096239566803, "object_nce": 0.0, "cluster_probe": -0.4604261517524719, "mix": 0.9}
+T-A_seed1 {"batch": 370, "loss": -0.7701715230941772, "correspondence": 0.03679276257753372, "positive": -0.030784083530306816, "negative": 0.07061711698770523, "eigen": -0.2969646751880646, "object_nce": 0.0, "cluster_probe": -0.476886123418808, "mix": 0.9}
+T-A_seed1 {"batch": 380, "loss": -0.772730827331543, "correspondence": 0.04698631167411804, "positive": -0.02976970747113228, "negative": 0.08639482408761978, "eigen": -0.3119744062423706, "object_nce": 0.0, "cluster_probe": -0.465455025434494, "mix": 0.9}
+T-A_seed1 {"batch": 390, "loss": -0.7693685293197632, "correspondence": 0.03947470337152481, "positive": -0.03168270364403725, "negative": 0.07523076236248016, "eigen": -0.30556610226631165, "object_nce": 0.0, "cluster_probe": -0.46774986386299133, "mix": 0.9}
+T-A_seed1 {"batch": 400, "loss": -0.7819985151290894, "correspondence": 0.04169329255819321, "positive": -0.03679955378174782, "negative": 0.08078282326459885, "eigen": -0.3056451976299286, "object_nce": 0.0, "cluster_probe": -0.48052260279655457, "mix": 0.9, "code_std": 0.0407756045460701, "cross_image_cosine": 0.7677392363548279, "cluster_usage": [0.15489476919174194, 0.15625, 0.0022321429569274187, 0.22951211035251617, 0.008051658049225807, 0.009486607275903225, 0.2834821343421936, 0.15609055757522583], "cluster_entropy": 1.660630226135254, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 410, "loss": -0.7968190312385559, "correspondence": 0.04631747677922249, "positive": -0.033904463052749634, "negative": 0.08697395771741867, "eigen": -0.2999035120010376, "object_nce": 0.0, "cluster_probe": -0.5015472769737244, "mix": 0.9}
+T-A_seed1 {"batch": 420, "loss": -0.8041051030158997, "correspondence": 0.03993014991283417, "positive": -0.03103656880557537, "negative": 0.07569728791713715, "eigen": -0.3162752389907837, "object_nce": 0.0, "cluster_probe": -0.49182286858558655, "mix": 0.9}
+T-A_seed1 {"batch": 430, "loss": -0.7900662422180176, "correspondence": 0.03849392384290695, "positive": -0.03070632740855217, "negative": 0.0732865184545517, "eigen": -0.3072783052921295, "object_nce": 0.0, "cluster_probe": -0.48663729429244995, "mix": 0.9}
+T-A_seed1 {"batch": 440, "loss": -0.8174586296081543, "correspondence": 0.04568875581026077, "positive": -0.03028913214802742, "negative": 0.08454132825136185, "eigen": -0.3056565523147583, "object_nce": 0.0, "cluster_probe": -0.516370952129364, "mix": 0.9}
+T-A_seed1 {"batch": 450, "loss": -0.8202030658721924, "correspondence": 0.039181388914585114, "positive": -0.03146689757704735, "negative": 0.07467954605817795, "eigen": -0.30979061126708984, "object_nce": 0.0, "cluster_probe": -0.5143305659294128, "mix": 0.9, "code_std": 0.04103302210569382, "cross_image_cosine": 0.7190915942192078, "cluster_usage": [0.14453125, 0.15760523080825806, 0.00390625, 0.22472895681858063, 0.008689412847161293, 0.009486607275903225, 0.2807716727256775, 0.1702806055545807], "cluster_entropy": 1.671425223350525, "healthy": true, "consecutive_bad_checks": 0}
+T-A_seed1 {"batch": 460, "loss": -0.8167773485183716, "correspondence": 0.034073606133461, "positive": -0.03223336115479469, "negative": 0.06687610596418381, "eigen": -0.30417749285697937, "object_nce": 0.0, "cluster_probe": -0.5160072445869446, "mix": 0.9}
+T-A_seed1 {"batch": 470, "loss": -0.8258371353149414, "correspondence": 0.037933602929115295, "positive": -0.03134183958172798, "negative": 0.07264930754899979, "eigen": -0.317458838224411, "object_nce": 0.0, "cluster_probe": -0.5121716260910034, "mix": 0.9}
+T-A_seed1 {"batch": 480, "loss": -0.8115363121032715, "correspondence": 0.04037708044052124, "positive": -0.03113645128905773, "negative": 0.07644633948802948, "eigen": -0.30293089151382446, "object_nce": 0.0, "cluster_probe": -0.5126431584358215, "mix": 0.9}
+T-A_seed1 {"batch": 490, "loss": -0.8265247941017151, "correspondence": 0.03953464329242706, "positive": -0.02901405841112137, "negative": 0.07426691800355911, "eigen": -0.3014987111091614, "object_nce": 0.0, "cluster_probe": -0.5289795398712158, "mix": 0.9}
+T-A_seed1 {"batch": 500, "loss": -0.8071109056472778, "correspondence": 0.046895042061805725, "positive": -0.030178245157003403, "negative": 0.08641207218170166, "eigen": -0.3102753460407257, "object_nce": 0.0, "cluster_probe": -0.5015251040458679, "mix": 0.9, "code_std": 0.04090879485011101, "cross_image_cosine": 0.744509756565094, "cluster_usage": [0.13767538964748383, 0.15361925959587097, 0.004225127398967743, 0.22361288964748383, 0.007174744736403227, 0.00837053544819355, 0.2822863459587097, 0.1830357164144516], "cluster_entropy": 1.6621086597442627, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T19:09:08.967423+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 0
+{"run": "T-A_seed1", "batch": 0, "iou_percent": 68.08977006805118, "intra": 0.9662611346619545, "random": 0.9579502730637391, "code_std": 0.029181882739067078, "cross_image_cosine": 0.9722412824630737, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:09:18.379478+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:09:19.238766+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 50
+{"run": "T-A_seed1", "batch": 50, "iou_percent": 66.7363596902078, "intra": 0.9720035238422297, "random": 0.9706196418585182, "code_std": 0.04017088562250137, "cross_image_cosine": 0.23719139397144318, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:09:27.666091+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:09:28.491591+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 100
+{"run": "T-A_seed1", "batch": 100, "iou_percent": 66.09979842834393, "intra": 0.9746235066074611, "random": 0.9657980182411865, "code_std": 0.04074304550886154, "cross_image_cosine": 0.19330994784832, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:09:36.361932+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:09:37.176899+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 200
+{"run": "T-A_seed1", "batch": 200, "iou_percent": 67.8724116211292, "intra": 0.9652181058877116, "random": 0.9376291874910743, "code_std": 0.040921468287706375, "cross_image_cosine": 0.2410081923007965, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:09:45.502515+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:09:46.335640+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 250
+{"run": "T-A_seed1", "batch": 250, "iou_percent": 68.24777202729129, "intra": 0.9642506264710985, "random": 0.9342135635945621, "code_std": 0.04115414619445801, "cross_image_cosine": 0.08588750660419464, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:09:54.469905+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:09:55.310726+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 300
+{"run": "T-A_seed1", "batch": 300, "iou_percent": 68.13091321191833, "intra": 0.9635817628172497, "random": 0.9322416624666013, "code_std": 0.041169870644807816, "cross_image_cosine": 0.07762617617845535, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:10:03.535544+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:10:04.510311+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-A_seed1 --batch 500
+{"run": "T-A_seed1", "batch": 500, "iou_percent": 68.40781165496712, "intra": 0.9609586041986542, "random": 0.9252598099103089, "code_std": 0.041287459433078766, "cross_image_cosine": 0.07175935804843903, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:10:12.738155+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:10:13.890439+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 0
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-C_seed0 {"batch": 10, "loss": -0.14761148393154144, "correspondence": 0.21546748280525208, "positive": -0.06714610755443573, "negative": 0.3686571717262268, "eigen": -0.29945099353790283, "object_nce": 0.19518597424030304, "cluster_probe": -0.06362797319889069, "mix": 0.0, "body_fraction": 0.5085299611091614}
+T-C_seed0 {"batch": 20, "loss": -0.2109716236591339, "correspondence": 0.19138744473457336, "positive": -0.06181679293513298, "negative": 0.32832008600234985, "eigen": -0.3028692603111267, "object_nce": 0.2523096203804016, "cluster_probe": -0.09948981553316116, "mix": 0.0, "body_fraction": 0.5009565949440002}
+T-C_seed0 {"batch": 30, "loss": -0.2856307029724121, "correspondence": 0.14598342776298523, "positive": -0.05382116511464119, "negative": 0.25307732820510864, "eigen": -0.30353933572769165, "object_nce": 0.15239131450653076, "cluster_probe": -0.1280747950077057, "mix": 0.0, "body_fraction": 0.518574595451355}
+T-C_seed0 {"batch": 40, "loss": -0.33286815881729126, "correspondence": 0.12981565296649933, "positive": -0.05431237444281578, "negative": 0.22760911285877228, "eigen": -0.30989688634872437, "object_nce": 0.18721972405910492, "cluster_probe": -0.15278694033622742, "mix": 0.0, "body_fraction": 0.5095663070678711}
+T-C_seed0 {"batch": 50, "loss": -0.35126200318336487, "correspondence": 0.116495780646801, "positive": -0.049465812742710114, "negative": 0.20454323291778564, "eigen": -0.30422937870025635, "object_nce": 0.2543746829032898, "cluster_probe": -0.1635284125804901, "mix": 0.0, "body_fraction": 0.5176180005073547, "code_std": 0.03963063657283783, "cross_image_cosine": 0.8585343956947327, "cluster_usage": [0.18957270681858063, 0.359375, 0.11017219722270966, 0.012834821827709675, 0.19236288964748383, 0.1356026828289032, 7.97193861217238e-05, 0.0], "cluster_entropy": 1.5707234144210815, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 60, "loss": -0.3547864556312561, "correspondence": 0.11305181682109833, "positive": -0.04978811368346214, "negative": 0.19920451939105988, "eigen": -0.3019980788230896, "object_nce": 0.23580792546272278, "cluster_probe": -0.16584017872810364, "mix": 0.0, "body_fraction": 0.539461076259613}
+T-C_seed0 {"batch": 70, "loss": -0.38773518800735474, "correspondence": 0.0930495411157608, "positive": -0.046975474804639816, "negative": 0.1663387417793274, "eigen": -0.304218053817749, "object_nce": 0.2851487398147583, "cluster_probe": -0.1765666902065277, "mix": 0.0, "body_fraction": 0.5226402878761292}
+T-C_seed0 {"batch": 80, "loss": -0.41454076766967773, "correspondence": 0.07264885306358337, "positive": -0.04500230774283409, "negative": 0.13317370414733887, "eigen": -0.2997068762779236, "object_nce": 0.2900952696800232, "cluster_probe": -0.18748275935649872, "mix": 0.0, "body_fraction": 0.5082908272743225}
+T-C_seed0 {"batch": 90, "loss": -0.4161689579486847, "correspondence": 0.0764092206954956, "positive": -0.04145731404423714, "negative": 0.13773579895496368, "eigen": -0.3024817407131195, "object_nce": 0.26844027638435364, "cluster_probe": -0.1900964379310608, "mix": 0.0, "body_fraction": 0.5257493257522583}
+T-C_seed0 {"batch": 100, "loss": -0.41725993156433105, "correspondence": 0.07975815236568451, "positive": -0.045237526297569275, "negative": 0.14455164968967438, "eigen": -0.30081140995025635, "object_nce": 0.2713053226470947, "cluster_probe": -0.19620665907859802, "mix": 0.0, "body_fraction": 0.5159438848495483, "code_std": 0.03966671973466873, "cross_image_cosine": 0.8805843591690063, "cluster_usage": [0.17657844722270966, 0.2952806055545807, 0.16055484116077423, 0.02383609674870968, 0.1919642835855484, 0.15130740404129028, 0.00047831633128225803, 0.0], "cluster_entropy": 1.655334711074829, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 110, "loss": -0.44696614146232605, "correspondence": 0.06727021187543869, "positive": -0.039905160665512085, "negative": 0.12261349707841873, "eigen": -0.3002770245075226, "object_nce": 0.26760730147361755, "cluster_probe": -0.21395933628082275, "mix": 0.0, "body_fraction": 0.5198501348495483}
+T-C_seed0 {"batch": 120, "loss": -0.4482084810733795, "correspondence": 0.07012921571731567, "positive": -0.043283358216285706, "negative": 0.12849214673042297, "eigen": -0.30740106105804443, "object_nce": 0.3063070774078369, "cluster_probe": -0.21093663573265076, "mix": 0.0, "body_fraction": 0.5003188848495483}
+T-C_seed0 {"batch": 130, "loss": -0.4659028649330139, "correspondence": 0.062163569033145905, "positive": -0.04102490097284317, "negative": 0.11495205760002136, "eigen": -0.30491381883621216, "object_nce": 0.27053558826446533, "cluster_probe": -0.22315260767936707, "mix": 0.0, "body_fraction": 0.5327646732330322}
+T-C_seed0 {"batch": 140, "loss": -0.47599971294403076, "correspondence": 0.06381647288799286, "positive": -0.03545196354389191, "negative": 0.11536423116922379, "eigen": -0.3068810999393463, "object_nce": 0.2637888789176941, "cluster_probe": -0.2329350858926773, "mix": 0.0, "body_fraction": 0.5289381146430969}
+T-C_seed0 {"batch": 150, "loss": -0.4849608540534973, "correspondence": 0.055265266448259354, "positive": -0.03591429069638252, "negative": 0.10197434574365616, "eigen": -0.2972736358642578, "object_nce": 0.2641712725162506, "cluster_probe": -0.24295246601104736, "mix": 0.0, "body_fraction": 0.5077327489852905, "code_std": 0.0409310907125473, "cross_image_cosine": 0.77399080991745, "cluster_usage": [0.17179527878761292, 0.22983099520206451, 0.15888074040412903, 0.09534438699483871, 0.20511798560619354, 0.12635523080825806, 0.012675382196903229, 0.0], "cluster_entropy": 1.7986114025115967, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 160, "loss": -0.49449673295021057, "correspondence": 0.05453740060329437, "positive": -0.03853902220726013, "negative": 0.10186056047677994, "eigen": -0.3034508228302002, "object_nce": 0.24541527032852173, "cluster_probe": -0.24558331072330475, "mix": 0.0, "body_fraction": 0.5254305005073547}
+T-C_seed0 {"batch": 170, "loss": -0.5092840194702148, "correspondence": 0.05318911001086235, "positive": -0.03884090483188629, "negative": 0.09984021633863449, "eigen": -0.29895585775375366, "object_nce": 0.2921609878540039, "cluster_probe": -0.263517290353775, "mix": 0.0, "body_fraction": 0.5060586333274841}
+T-C_seed0 {"batch": 180, "loss": -0.5370337963104248, "correspondence": 0.05035853385925293, "positive": -0.036733467131853104, "negative": 0.09451095014810562, "eigen": -0.3030391037464142, "object_nce": 0.2494194507598877, "cluster_probe": -0.28435322642326355, "mix": 0.0, "body_fraction": 0.5152263641357422}
+T-C_seed0 {"batch": 190, "loss": -0.5397911071777344, "correspondence": 0.05226851999759674, "positive": -0.0387052558362484, "negative": 0.09832513332366943, "eigen": -0.3028981685638428, "object_nce": 0.2419137954711914, "cluster_probe": -0.28916144371032715, "mix": 0.0, "body_fraction": 0.5250318646430969}
+T-C_seed0 {"batch": 200, "loss": -0.5528354644775391, "correspondence": 0.053665027022361755, "positive": -0.0360904335975647, "negative": 0.09950418770313263, "eigen": -0.30835577845573425, "object_nce": 0.243681862950325, "cluster_probe": -0.298144668340683, "mix": 0.0, "body_fraction": 0.5055803656578064, "code_std": 0.04124028980731964, "cross_image_cosine": 0.7357021570205688, "cluster_usage": [0.15441645681858063, 0.24481824040412903, 0.15154655277729034, 0.13695791363716125, 0.21890944242477417, 0.08394451439380646, 0.00940688792616129, 0.0], "cluster_entropy": 1.7756357192993164, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 210, "loss": -0.4862678050994873, "correspondence": 0.14873459935188293, "positive": -0.05788828060030937, "negative": 0.2590582072734833, "eigen": -0.30116763710975647, "object_nce": 0.1262640357017517, "cluster_probe": -0.3136112689971924, "mix": 0.9, "body_fraction": 0.523836076259613}
+T-C_seed0 {"batch": 220, "loss": -0.5147334337234497, "correspondence": 0.09354729950428009, "positive": -0.05227883160114288, "negative": 0.16923335194587708, "eigen": -0.3015891909599304, "object_nce": 0.13173747062683105, "cluster_probe": -0.34106266498565674, "mix": 0.9, "body_fraction": 0.4984853267669678}
+T-C_seed0 {"batch": 230, "loss": -0.5509026646614075, "correspondence": 0.08307485282421112, "positive": -0.04404715076088905, "negative": 0.14934387803077698, "eigen": -0.3032500445842743, "object_nce": 0.12615752220153809, "cluster_probe": -0.36950185894966125, "mix": 0.9, "body_fraction": 0.5171396732330322}
+T-C_seed0 {"batch": 240, "loss": -0.5551310777664185, "correspondence": 0.06897255778312683, "positive": -0.04055725038051605, "negative": 0.12557440996170044, "eigen": -0.30005738139152527, "object_nce": 0.12920579314231873, "cluster_probe": -0.3782561123371124, "mix": 0.9, "body_fraction": 0.5155452489852905}
+T-C_seed0 {"batch": 250, "loss": -0.5672464370727539, "correspondence": 0.05788778141140938, "positive": -0.03702642396092415, "negative": 0.10657839477062225, "eigen": -0.2998025417327881, "object_nce": 0.12451305240392685, "cluster_probe": -0.3852943778038025, "mix": 0.9, "body_fraction": 0.5226402878761292, "code_std": 0.041125498712062836, "cross_image_cosine": 0.7703298926353455, "cluster_usage": [0.1656568944454193, 0.2691326439380646, 0.14150191843509674, 0.11878188699483871, 0.22704081237316132, 0.07485650479793549, 0.0030293366871774197, 0.0], "cluster_entropy": 1.7290605306625366, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 260, "loss": -0.5782632231712341, "correspondence": 0.05144141986966133, "positive": -0.039955317974090576, "negative": 0.09750833362340927, "eigen": -0.30151641368865967, "object_nce": 0.12442604452371597, "cluster_probe": -0.3938744068145752, "mix": 0.9, "body_fraction": 0.49864476919174194}
+T-C_seed0 {"batch": 270, "loss": -0.5716933012008667, "correspondence": 0.049234334379434586, "positive": -0.03752170875668526, "negative": 0.09303930401802063, "eigen": -0.29936400055885315, "object_nce": 0.12038823217153549, "cluster_probe": -0.38560211658477783, "mix": 0.9, "body_fraction": 0.5144292116165161}
+T-C_seed0 {"batch": 280, "loss": -0.5895813703536987, "correspondence": 0.049431413412094116, "positive": -0.033148180693387985, "negative": 0.09161660075187683, "eigen": -0.29696252942085266, "object_nce": 0.1160123273730278, "cluster_probe": -0.40197309851646423, "mix": 0.9, "body_fraction": 0.5187340378761292}
+T-C_seed0 {"batch": 290, "loss": -0.5860208868980408, "correspondence": 0.048808008432388306, "positive": -0.033584531396627426, "negative": 0.0908002257347107, "eigen": -0.299740195274353, "object_nce": 0.12544460594654083, "cluster_probe": -0.40406161546707153, "mix": 0.9, "body_fraction": 0.5164222121238708}
+T-C_seed0 {"batch": 300, "loss": -0.5890530943870544, "correspondence": 0.0433802604675293, "positive": -0.03535208851099014, "negative": 0.08288615942001343, "eigen": -0.2996131181716919, "object_nce": 0.12122679501771927, "cluster_probe": -0.4028821289539337, "mix": 0.9, "body_fraction": 0.5150669813156128, "code_std": 0.040885329246520996, "cross_image_cosine": 0.7872912287712097, "cluster_usage": [0.1511479616165161, 0.2533482015132904, 0.12420280277729034, 0.14389349520206451, 0.2248086780309677, 0.0747767835855484, 0.027822066098451614, 0.0], "cluster_entropy": 1.8005684614181519, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 310, "loss": -0.5916237831115723, "correspondence": 0.034676361829042435, "positive": -0.03619639202952385, "negative": 0.06940549612045288, "eigen": -0.2984265089035034, "object_nce": 0.11888501048088074, "cluster_probe": -0.40366145968437195, "mix": 0.9, "body_fraction": 0.5053411722183228}
+T-C_seed0 {"batch": 320, "loss": -0.5931646227836609, "correspondence": 0.04668007045984268, "positive": -0.03269920125603676, "negative": 0.08707122504711151, "eigen": -0.3014446496963501, "object_nce": 0.121480792760849, "cluster_probe": -0.40572068095207214, "mix": 0.9, "body_fraction": 0.5181760191917419}
+T-C_seed0 {"batch": 330, "loss": -0.5983361005783081, "correspondence": 0.04083354398608208, "positive": -0.034942299127578735, "negative": 0.07868114113807678, "eigen": -0.3020087480545044, "object_nce": 0.11567568778991699, "cluster_probe": -0.40451881289482117, "mix": 0.9, "body_fraction": 0.5193718075752258}
+T-C_seed0 {"batch": 340, "loss": -0.6084938049316406, "correspondence": 0.03935234248638153, "positive": -0.03372570127248764, "negative": 0.07584724575281143, "eigen": -0.30075201392173767, "object_nce": 0.11703809350728989, "cluster_probe": -0.4170113205909729, "mix": 0.9, "body_fraction": 0.5110809803009033}
+T-C_seed0 {"batch": 350, "loss": -0.6144993305206299, "correspondence": 0.04433697089552879, "positive": -0.030814070254564285, "negative": 0.08260394632816315, "eigen": -0.2985959053039551, "object_nce": 0.1146353930234909, "cluster_probe": -0.42350900173187256, "mix": 0.9, "body_fraction": 0.5371492505073547, "code_std": 0.040973786264657974, "cross_image_cosine": 0.7548761963844299, "cluster_usage": [0.14253826439380646, 0.2292729616165161, 0.11822385340929031, 0.15377870202064514, 0.22233736515045166, 0.07405930757522583, 0.059789542108774185, 0.0], "cluster_entropy": 1.8511955738067627, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 360, "loss": -0.6212807893753052, "correspondence": 0.04645836353302002, "positive": -0.036596812307834625, "negative": 0.08826597779989243, "eigen": -0.30434030294418335, "object_nce": 0.1232144683599472, "cluster_probe": -0.43247929215431213, "mix": 0.9, "body_fraction": 0.5081313848495483}
+T-C_seed0 {"batch": 370, "loss": -0.6254510879516602, "correspondence": 0.04359597712755203, "positive": -0.03381713479757309, "negative": 0.08261945843696594, "eigen": -0.3036634027957916, "object_nce": 0.1239396184682846, "cluster_probe": -0.4376929700374603, "mix": 0.9, "body_fraction": 0.5055803656578064}
+T-C_seed0 {"batch": 380, "loss": -0.619722843170166, "correspondence": 0.04591798782348633, "positive": -0.03764937072992325, "negative": 0.08782592415809631, "eigen": -0.2978101372718811, "object_nce": 0.12001371383666992, "cluster_probe": -0.4345168173313141, "mix": 0.9, "body_fraction": 0.5094866156578064}
+T-C_seed0 {"batch": 390, "loss": -0.6283755302429199, "correspondence": 0.044732362031936646, "positive": -0.03660646080970764, "negative": 0.085530124604702, "eigen": -0.3038696050643921, "object_nce": 0.12386561185121536, "cluster_probe": -0.4404582381248474, "mix": 0.9, "body_fraction": 0.5284597873687744}
+T-C_seed0 {"batch": 400, "loss": -0.660109281539917, "correspondence": 0.0529792383313179, "positive": -0.03333810344338417, "negative": 0.09732343256473541, "eigen": -0.3034211993217468, "object_nce": 0.11799594759941101, "cluster_probe": -0.4681823253631592, "mix": 0.9, "body_fraction": 0.5034279227256775, "code_std": 0.041189923882484436, "cross_image_cosine": 0.7137386202812195, "cluster_usage": [0.1384725719690323, 0.2120535671710968, 0.11798469722270966, 0.16470025479793549, 0.21085777878761292, 0.07278379797935486, 0.0831473246216774, 0.0], "cluster_entropy": 1.8775910139083862, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 410, "loss": -0.6376296877861023, "correspondence": 0.040140554308891296, "positive": -0.03754226118326187, "negative": 0.07861288636922836, "eigen": -0.2957381010055542, "object_nce": 0.11230414360761642, "cluster_probe": -0.4469793438911438, "mix": 0.9, "body_fraction": 0.51953125}
+T-C_seed0 {"batch": 420, "loss": -0.6561559438705444, "correspondence": 0.04141717776656151, "positive": -0.03105798363685608, "negative": 0.0780661478638649, "eigen": -0.29317009449005127, "object_nce": 0.11222533881664276, "cluster_probe": -0.4681303799152374, "mix": 0.9, "body_fraction": 0.5080516338348389}
+T-C_seed0 {"batch": 430, "loss": -0.6520968675613403, "correspondence": 0.041091471910476685, "positive": -0.03256330266594887, "negative": 0.07814650237560272, "eigen": -0.295832097530365, "object_nce": 0.11969169229269028, "cluster_probe": -0.46809640526771545, "mix": 0.9, "body_fraction": 0.5113998651504517}
+T-C_seed0 {"batch": 440, "loss": -0.6671339273452759, "correspondence": 0.05295528471469879, "positive": -0.03363698348402977, "negative": 0.09740401804447174, "eigen": -0.3015766143798828, "object_nce": 0.1168699860572815, "cluster_probe": -0.47603583335876465, "mix": 0.9, "body_fraction": 0.50390625}
+T-C_seed0 {"batch": 450, "loss": -0.6628658771514893, "correspondence": 0.044077690690755844, "positive": -0.03190183266997337, "negative": 0.08262404799461365, "eigen": -0.294975608587265, "object_nce": 0.11518122255802155, "cluster_probe": -0.4759611189365387, "mix": 0.9, "body_fraction": 0.5339604616165161, "code_std": 0.04106220602989197, "cross_image_cosine": 0.7255781888961792, "cluster_usage": [0.12571747601032257, 0.1892538219690323, 0.12308673560619354, 0.16047513484954834, 0.21388711035251617, 0.0725446417927742, 0.11503507941961288, 0.0], "cluster_entropy": 1.8961749076843262, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed0 {"batch": 460, "loss": -0.6768983602523804, "correspondence": 0.04501733183860779, "positive": -0.0337970033288002, "negative": 0.08486758917570114, "eigen": -0.2980046272277832, "object_nce": 0.12054798007011414, "cluster_probe": -0.4918886125087738, "mix": 0.9, "body_fraction": 0.4993622303009033}
+T-C_seed0 {"batch": 470, "loss": -0.6621705889701843, "correspondence": 0.03661385551095009, "positive": -0.03401283919811249, "negative": 0.07161439210176468, "eigen": -0.2972966432571411, "object_nce": 0.11253991723060608, "cluster_probe": -0.4698212444782257, "mix": 0.9, "body_fraction": 0.5216836333274841}
+T-C_seed0 {"batch": 480, "loss": -0.677017092704773, "correspondence": 0.04313168674707413, "positive": -0.032899416983127594, "negative": 0.08151831477880478, "eigen": -0.2986316680908203, "object_nce": 0.11434202641248703, "cluster_probe": -0.4856064021587372, "mix": 0.9, "body_fraction": 0.5215242505073547}
+T-C_seed0 {"batch": 490, "loss": -0.7050452828407288, "correspondence": 0.039543282240629196, "positive": -0.03564336895942688, "negative": 0.0769113078713417, "eigen": -0.30496716499328613, "object_nce": 0.10983581840991974, "cluster_probe": -0.5028846859931946, "mix": 0.9, "body_fraction": 0.5155452489852905}
+T-C_seed0 {"batch": 500, "loss": -0.6825475096702576, "correspondence": 0.048796284943819046, "positive": -0.03265020251274109, "negative": 0.09041085094213486, "eigen": -0.29740869998931885, "object_nce": 0.11138558387756348, "cluster_probe": -0.49026545882225037, "mix": 0.9, "body_fraction": 0.5180962681770325, "code_std": 0.04072501137852669, "cross_image_cosine": 0.7651256322860718, "cluster_usage": [0.10610650479793549, 0.17897002398967743, 0.12157206982374191, 0.16039541363716125, 0.21588009595870972, 0.07190688699483871, 0.1450892835855484, 7.97193861217238e-05], "cluster_entropy": 1.8967499732971191, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T19:53:54.392059+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 0
+{"run": "T-C_seed0", "batch": 0, "iou_percent": 50.974160439211744, "intra": 0.9675064845639152, "random": 0.9575883211116926, "code_std": 0.029887039214372635, "cross_image_cosine": 0.970592200756073, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:03.760020+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:04.585941+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 50
+{"run": "T-C_seed0", "batch": 50, "iou_percent": 67.39127358021769, "intra": 0.9723276081791605, "random": 0.9707348908313268, "code_std": 0.04022097587585449, "cross_image_cosine": 0.1796957552433014, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:12.323714+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:13.155048+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 100
+{"run": "T-C_seed0", "batch": 100, "iou_percent": 64.56756571822551, "intra": 0.9751235071478926, "random": 0.9654294655189417, "code_std": 0.04050259664654732, "cross_image_cosine": 0.17996464669704437, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:20.885251+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:21.688373+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 200
+{"run": "T-C_seed0", "batch": 200, "iou_percent": 67.39777898592118, "intra": 0.9651372598426262, "random": 0.9382091538157213, "code_std": 0.041180115193128586, "cross_image_cosine": 0.25495004653930664, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:29.461380+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:30.278955+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 250
+{"run": "T-C_seed0", "batch": 250, "iou_percent": 68.69239416515519, "intra": 0.9682894415186486, "random": 0.9535078621570432, "code_std": 0.04152427613735199, "cross_image_cosine": 0.08217570930719376, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:37.988492+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:38.802537+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 300
+{"run": "T-C_seed0", "batch": 300, "iou_percent": 43.06923053680231, "intra": 0.9677563172169216, "random": 0.9309681189742769, "code_std": 0.04137122631072998, "cross_image_cosine": 0.0612749345600605, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:46.620571+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:47.426876+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed0 --batch 500
+{"run": "T-C_seed0", "batch": 500, "iou_percent": 68.26162391733355, "intra": 0.9621374562358541, "random": 0.9080727601587086, "code_std": 0.04122467339038849, "cross_image_cosine": 0.11737606674432755, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T19:54:55.257715+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T19:54:56.055613+00:00
+COMMAND: python3 -B audit/eagle_t0/trainer.py --arm T-C --seed 1
+WARNING:root:No pretrained weights loaded for model 'src2_biomedclip_local'. Model initialized randomly.
+T-C_seed1 {"batch": 10, "loss": -0.1572389006614685, "correspondence": 0.2190033197402954, "positive": -0.06759093701839447, "negative": 0.3744461238384247, "eigen": -0.3102406859397888, "object_nce": 0.20070163905620575, "cluster_probe": -0.0660015419125557, "mix": 0.0, "body_fraction": 0.5097257494926453}
+T-C_seed1 {"batch": 20, "loss": -0.22174543142318726, "correspondence": 0.1796400249004364, "positive": -0.05605659261345863, "negative": 0.3073875904083252, "eigen": -0.3115352392196655, "object_nce": 0.2140885889530182, "cluster_probe": -0.08985020965337753, "mix": 0.0, "body_fraction": 0.5052614808082581}
+T-C_seed1 {"batch": 30, "loss": -0.28294360637664795, "correspondence": 0.15160810947418213, "positive": -0.05347104370594025, "negative": 0.2618664503097534, "eigen": -0.31284260749816895, "object_nce": 0.216338112950325, "cluster_probe": -0.12170910835266113, "mix": 0.0, "body_fraction": 0.4999202787876129}
+T-C_seed1 {"batch": 40, "loss": -0.331315815448761, "correspondence": 0.13670995831489563, "positive": -0.05262146517634392, "negative": 0.23788148164749146, "eigen": -0.3133661448955536, "object_nce": 0.22530223429203033, "cluster_probe": -0.15465964376926422, "mix": 0.0, "body_fraction": 0.506855845451355}
+T-C_seed1 {"batch": 50, "loss": -0.36468857526779175, "correspondence": 0.12860694527626038, "positive": -0.051538027822971344, "negative": 0.22458961606025696, "eigen": -0.3152337074279785, "object_nce": 0.2571054697036743, "cluster_probe": -0.17806179821491241, "mix": 0.0, "body_fraction": 0.504304826259613, "code_std": 0.03932587057352066, "cross_image_cosine": 0.882522702217102, "cluster_usage": [0.34853315353393555, 0.11367984861135483, 0.026147959753870964, 0.22417092323303223, 0.0, 0.01602359674870968, 0.27144452929496765, 0.0], "cluster_entropy": 1.4652390480041504, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 60, "loss": -0.3962081968784332, "correspondence": 0.11027003824710846, "positive": -0.049555372446775436, "negative": 0.19469663500785828, "eigen": -0.31629401445388794, "object_nce": 0.2678956091403961, "cluster_probe": -0.19018422067165375, "mix": 0.0, "body_fraction": 0.5008769035339355}
+T-C_seed1 {"batch": 70, "loss": -0.419053852558136, "correspondence": 0.08398520201444626, "positive": -0.04838293790817261, "negative": 0.1525094211101532, "eigen": -0.3065226078033447, "object_nce": 0.30169758200645447, "cluster_probe": -0.19651643931865692, "mix": 0.0, "body_fraction": 0.49689093232154846}
+T-C_seed1 {"batch": 80, "loss": -0.4297627806663513, "correspondence": 0.07911688834428787, "positive": -0.04506398364901543, "negative": 0.14346489310264587, "eigen": -0.30457958579063416, "object_nce": 0.28595221042633057, "cluster_probe": -0.20430007576942444, "mix": 0.0, "body_fraction": 0.5220025181770325}
+T-C_seed1 {"batch": 90, "loss": -0.46023622155189514, "correspondence": 0.07762192189693451, "positive": -0.0404677651822567, "negative": 0.13926804065704346, "eigen": -0.3085157871246338, "object_nce": 0.26496416330337524, "cluster_probe": -0.22934235632419586, "mix": 0.0, "body_fraction": 0.5084502696990967}
+T-C_seed1 {"batch": 100, "loss": -0.4820868968963623, "correspondence": 0.07296121120452881, "positive": -0.03781231492757797, "negative": 0.13081634044647217, "eigen": -0.31328561902046204, "object_nce": 0.22862747311592102, "cluster_probe": -0.24176247417926788, "mix": 0.0, "body_fraction": 0.5073341727256775, "code_std": 0.04019790515303612, "cross_image_cosine": 0.8415287137031555, "cluster_usage": [0.2925701439380646, 0.1701211780309677, 0.0016741071594879031, 0.19013074040412903, 0.0012755101779475808, 0.013073979876935482, 0.33107462525367737, 7.97193861217238e-05], "cluster_entropy": 1.4191668033599854, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 110, "loss": -0.4797744154930115, "correspondence": 0.07074189186096191, "positive": -0.038056787103414536, "negative": 0.12739062309265137, "eigen": -0.3046073913574219, "object_nce": 0.2538062334060669, "cluster_probe": -0.2459089308977127, "mix": 0.0, "body_fraction": 0.5216039419174194}
+T-C_seed1 {"batch": 120, "loss": -0.5018221139907837, "correspondence": 0.07577826827764511, "positive": -0.04271750524640083, "negative": 0.13723435997962952, "eigen": -0.309009313583374, "object_nce": 0.28095006942749023, "cluster_probe": -0.26859110593795776, "mix": 0.0, "body_fraction": 0.5051817297935486}
+T-C_seed1 {"batch": 130, "loss": -0.5317234992980957, "correspondence": 0.06589015573263168, "positive": -0.0410829558968544, "negative": 0.1208903044462204, "eigen": -0.31445246934890747, "object_nce": 0.27853190898895264, "cluster_probe": -0.2831611931324005, "mix": 0.0, "body_fraction": 0.5118781924247742}
+T-C_seed1 {"batch": 140, "loss": -0.5413175821304321, "correspondence": 0.06688390672206879, "positive": -0.033594969660043716, "negative": 0.11949627101421356, "eigen": -0.30847418308258057, "object_nce": 0.20694997906684875, "cluster_probe": -0.29972729086875916, "mix": 0.0, "body_fraction": 0.5110012888908386}
+T-C_seed1 {"batch": 150, "loss": -0.5466946363449097, "correspondence": 0.05471471697092056, "positive": -0.03490925207734108, "negative": 0.10070163756608963, "eigen": -0.30502134561538696, "object_nce": 0.2378593534231186, "cluster_probe": -0.29638803005218506, "mix": 0.0, "body_fraction": 0.5289381146430969, "code_std": 0.04049763083457947, "cross_image_cosine": 0.7962741851806641, "cluster_usage": [0.2621970772743225, 0.17777423560619354, 0.0001594387722434476, 0.2169961780309677, 0.00390625, 0.014269770123064518, 0.3163265287876129, 0.00837053544819355], "cluster_entropy": 1.4774127006530762, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 160, "loss": -0.5539214611053467, "correspondence": 0.05548263341188431, "positive": -0.03802821412682533, "negative": 0.10315823554992676, "eigen": -0.31044134497642517, "object_nce": 0.29154253005981445, "cluster_probe": -0.2989627718925476, "mix": 0.0, "body_fraction": 0.5037468075752258}
+T-C_seed1 {"batch": 170, "loss": -0.5728476047515869, "correspondence": 0.05089709907770157, "positive": -0.03645244985818863, "negative": 0.09525430202484131, "eigen": -0.30681532621383667, "object_nce": 0.2833631634712219, "cluster_probe": -0.3169293999671936, "mix": 0.0, "body_fraction": 0.5112404227256775}
+T-C_seed1 {"batch": 180, "loss": -0.5611982345581055, "correspondence": 0.06007900834083557, "positive": -0.03507516533136368, "negative": 0.10928221791982651, "eigen": -0.30352509021759033, "object_nce": 0.24364717304706573, "cluster_probe": -0.3177521824836731, "mix": 0.0, "body_fraction": 0.5145886540412903}
+T-C_seed1 {"batch": 190, "loss": -0.5583925247192383, "correspondence": 0.05147985368967056, "positive": -0.03443288803100586, "negative": 0.09537789970636368, "eigen": -0.2962327003479004, "object_nce": 0.25136440992355347, "cluster_probe": -0.31363970041275024, "mix": 0.0, "body_fraction": 0.5158641338348389}
+T-C_seed1 {"batch": 200, "loss": -0.5814132690429688, "correspondence": 0.04818931967020035, "positive": -0.0348990298807621, "negative": 0.09033980220556259, "eigen": -0.2998824715614319, "object_nce": 0.2647707462310791, "cluster_probe": -0.32972007989883423, "mix": 0.0, "body_fraction": 0.5290975570678711, "code_std": 0.04068300127983093, "cross_image_cosine": 0.792497992515564, "cluster_usage": [0.24816645681858063, 0.18375319242477417, 0.0, 0.22743941843509674, 0.004703443963080645, 0.011399872601032257, 0.3014190196990967, 0.023118622601032257], "cluster_entropy": 1.5187559127807617, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 210, "loss": -0.5111177563667297, "correspondence": 0.1467389166355133, "positive": -0.06261610239744186, "negative": 0.25776657462120056, "eigen": -0.3031022250652313, "object_nce": 0.13362005352973938, "cluster_probe": -0.34294745326042175, "mix": 0.9, "body_fraction": 0.5059789419174194}
+T-C_seed1 {"batch": 220, "loss": -0.5707179307937622, "correspondence": 0.10814894735813141, "positive": -0.048104748129844666, "negative": 0.19075417518615723, "eigen": -0.3095380961894989, "object_nce": 0.1286432147026062, "cluster_probe": -0.38777366280555725, "mix": 0.9, "body_fraction": 0.5182557106018066}
+T-C_seed1 {"batch": 230, "loss": -0.572945237159729, "correspondence": 0.10041069239377975, "positive": -0.044941358268260956, "negative": 0.17721593379974365, "eigen": -0.3064035475254059, "object_nce": 0.1267540156841278, "cluster_probe": -0.3906613886356354, "mix": 0.9, "body_fraction": 0.5135523080825806}
+T-C_seed1 {"batch": 240, "loss": -0.5975450277328491, "correspondence": 0.07556097209453583, "positive": -0.04139086604118347, "negative": 0.13636299967765808, "eigen": -0.3114820122718811, "object_nce": 0.12454649060964584, "cluster_probe": -0.40571099519729614, "mix": 0.9, "body_fraction": 0.5092474222183228}
+T-C_seed1 {"batch": 250, "loss": -0.6157774925231934, "correspondence": 0.0663025826215744, "positive": -0.03851141780614853, "negative": 0.12052450329065323, "eigen": -0.3201650381088257, "object_nce": 0.1288127303123474, "cluster_probe": -0.418174147605896, "mix": 0.9, "body_fraction": 0.5180962681770325, "code_std": 0.0411384291946888, "cross_image_cosine": 0.7241377234458923, "cluster_usage": [0.24370217323303223, 0.20009566843509674, 0.001434948993846774, 0.24242666363716125, 0.007493622601032257, 0.01116071455180645, 0.29105547070503235, 0.0026307397056370974], "cluster_entropy": 1.480636477470398, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 260, "loss": -0.6243984699249268, "correspondence": 0.059041351079940796, "positive": -0.03678131476044655, "negative": 0.10831218957901001, "eigen": -0.3196526765823364, "object_nce": 0.11856724321842194, "cluster_probe": -0.41736048460006714, "mix": 0.9, "body_fraction": 0.5255898833274841}
+T-C_seed1 {"batch": 270, "loss": -0.6183611154556274, "correspondence": 0.04548482224345207, "positive": -0.03534206375479698, "negative": 0.08622276037931442, "eigen": -0.3131994903087616, "object_nce": 0.12134785950183868, "cluster_probe": -0.41892319917678833, "mix": 0.9, "body_fraction": 0.5085299611091614}
+T-C_seed1 {"batch": 280, "loss": -0.6184265613555908, "correspondence": 0.04753884673118591, "positive": -0.03347621113061905, "negative": 0.088742695748806, "eigen": -0.311597615480423, "object_nce": 0.11673809587955475, "cluster_probe": -0.41664713621139526, "mix": 0.9, "body_fraction": 0.5078921914100647}
+T-C_seed1 {"batch": 290, "loss": -0.6162582039833069, "correspondence": 0.04310330003499985, "positive": -0.03385345637798309, "negative": 0.08185184746980667, "eigen": -0.3134583532810211, "object_nce": 0.1209355890750885, "cluster_probe": -0.415952205657959, "mix": 0.9, "body_fraction": 0.5008769035339355}
+T-C_seed1 {"batch": 300, "loss": -0.6280701160430908, "correspondence": 0.04353296384215355, "positive": -0.03250410780310631, "negative": 0.08199840039014816, "eigen": -0.31572863459587097, "object_nce": 0.11609160155057907, "cluster_probe": -0.4211772084236145, "mix": 0.9, "body_fraction": 0.5086894035339355, "code_std": 0.040868811309337616, "cross_image_cosine": 0.7594425082206726, "cluster_usage": [0.2327806055545807, 0.2019292116165161, 0.0012755101779475808, 0.2554209232330322, 0.006457270588725805, 0.009885204024612904, 0.2856345772743225, 0.006616709288209677], "cluster_entropy": 1.4887926578521729, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 310, "loss": -0.6207454204559326, "correspondence": 0.04324708878993988, "positive": -0.03589946776628494, "negative": 0.08289199322462082, "eigen": -0.3175917863845825, "object_nce": 0.1189776137471199, "cluster_probe": -0.41455817222595215, "mix": 0.9, "body_fraction": 0.52734375}
+T-C_seed1 {"batch": 320, "loss": -0.6235675811767578, "correspondence": 0.046722162514925, "positive": -0.031733304262161255, "negative": 0.08675474673509598, "eigen": -0.31244170665740967, "object_nce": 0.11676713079214096, "cluster_probe": -0.4208885431289673, "mix": 0.9, "body_fraction": 0.5128347873687744}
+T-C_seed1 {"batch": 330, "loss": -0.6351264715194702, "correspondence": 0.04446355253458023, "positive": -0.0333826057612896, "negative": 0.08382413536310196, "eigen": -0.31286901235580444, "object_nce": 0.11759611964225769, "cluster_probe": -0.43254032731056213, "mix": 0.9, "body_fraction": 0.5176180005073547}
+T-C_seed1 {"batch": 340, "loss": -0.626586377620697, "correspondence": 0.042202483862638474, "positive": -0.034647390246391296, "negative": 0.08073703199625015, "eigen": -0.3106781244277954, "object_nce": 0.11622995138168335, "cluster_probe": -0.4247354567050934, "mix": 0.9, "body_fraction": 0.5125159621238708}
+T-C_seed1 {"batch": 350, "loss": -0.6299268007278442, "correspondence": 0.04406718909740448, "positive": -0.03402501717209816, "negative": 0.08344990760087967, "eigen": -0.3044562339782715, "object_nce": 0.11324930936098099, "cluster_probe": -0.4318016767501831, "mix": 0.9, "body_fraction": 0.5198501348495483, "code_std": 0.040792617946863174, "cross_image_cosine": 0.7649319767951965, "cluster_usage": [0.2242506444454193, 0.203125, 0.002869897987693548, 0.26084184646606445, 0.008131377398967743, 0.008769132196903229, 0.28140944242477417, 0.010602678172290325], "cluster_entropy": 1.512031078338623, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 360, "loss": -0.6471418738365173, "correspondence": 0.04000706970691681, "positive": -0.03380454704165459, "negative": 0.07691778987646103, "eigen": -0.31681710481643677, "object_nce": 0.11959873884916306, "cluster_probe": -0.441964328289032, "mix": 0.9, "body_fraction": 0.5196906924247742}
+T-C_seed1 {"batch": 370, "loss": -0.6639453768730164, "correspondence": 0.040329642593860626, "positive": -0.03319207578897476, "negative": 0.07718676328659058, "eigen": -0.31599366664886475, "object_nce": 0.11707589030265808, "cluster_probe": -0.45735299587249756, "mix": 0.9, "body_fraction": 0.5152263641357422}
+T-C_seed1 {"batch": 380, "loss": -0.6364548206329346, "correspondence": 0.05115457996726036, "positive": -0.03220251575112343, "negative": 0.09397652000188828, "eigen": -0.3093617558479309, "object_nce": 0.12370715290307999, "cluster_probe": -0.4435449540615082, "mix": 0.9, "body_fraction": 0.5188934803009033}
+T-C_seed1 {"batch": 390, "loss": -0.6454773545265198, "correspondence": 0.043074049055576324, "positive": -0.03458045423030853, "negative": 0.08209390938282013, "eigen": -0.3119078278541565, "object_nce": 0.11921426653862, "cluster_probe": -0.4451697766780853, "mix": 0.9, "body_fraction": 0.5105229616165161}
+T-C_seed1 {"batch": 400, "loss": -0.654491662979126, "correspondence": 0.04392007738351822, "positive": -0.03870376572012901, "negative": 0.08507304638624191, "eigen": -0.31311267614364624, "object_nce": 0.1217050552368164, "cluster_probe": -0.4553055167198181, "mix": 0.9, "body_fraction": 0.49816644191741943, "code_std": 0.04080162197351456, "cross_image_cosine": 0.7596051692962646, "cluster_usage": [0.2091836780309677, 0.1941964328289032, 0.004623724613338709, 0.2621970772743225, 0.007573341950774193, 0.008051658049225807, 0.2862723171710968, 0.02790178544819355], "cluster_entropy": 1.5551352500915527, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 410, "loss": -0.6652575731277466, "correspondence": 0.04980017989873886, "positive": -0.03659512847661972, "negative": 0.0935697853565216, "eigen": -0.30810362100601196, "object_nce": 0.12250323593616486, "cluster_probe": -0.4723868668079376, "mix": 0.9, "body_fraction": 0.5184151530265808}
+T-C_seed1 {"batch": 420, "loss": -0.6544721126556396, "correspondence": 0.042841583490371704, "positive": -0.03420976176857948, "negative": 0.08157781511545181, "eigen": -0.3090030550956726, "object_nce": 0.11884245276451111, "cluster_probe": -0.45671144127845764, "mix": 0.9, "body_fraction": 0.5150669813156128}
+T-C_seed1 {"batch": 430, "loss": -0.6544939279556274, "correspondence": 0.041207827627658844, "positive": -0.03362387791275978, "negative": 0.0787520557641983, "eigen": -0.3107842803001404, "object_nce": 0.12181350588798523, "cluster_probe": -0.4574626088142395, "mix": 0.9, "body_fraction": 0.5011957883834839}
+T-C_seed1 {"batch": 440, "loss": -0.6726500988006592, "correspondence": 0.051509708166122437, "positive": -0.03386074677109718, "negative": 0.09519824385643005, "eigen": -0.3081985414028168, "object_nce": 0.12174719572067261, "cluster_probe": -0.47917497158050537, "mix": 0.9, "body_fraction": 0.5163424611091614}
+T-C_seed1 {"batch": 450, "loss": -0.6794030070304871, "correspondence": 0.04212487116456032, "positive": -0.0353376567363739, "negative": 0.08088775724172592, "eigen": -0.3104749917984009, "object_nce": 0.11726291477680206, "cluster_probe": -0.4786771237850189, "mix": 0.9, "body_fraction": 0.5326052308082581, "code_std": 0.04093678668141365, "cross_image_cosine": 0.734649121761322, "cluster_usage": [0.19658800959587097, 0.19188456237316132, 0.010283800773322582, 0.2566964328289032, 0.0076530613005161285, 0.007573341950774193, 0.28491708636283875, 0.04440369829535484], "cluster_entropy": 1.6029903888702393, "healthy": true, "consecutive_bad_checks": 0}
+T-C_seed1 {"batch": 460, "loss": -0.6788568496704102, "correspondence": 0.03831370174884796, "positive": -0.03561372309923172, "negative": 0.07494782656431198, "eigen": -0.30838099122047424, "object_nce": 0.11941669881343842, "cluster_probe": -0.4817822277545929, "mix": 0.9, "body_fraction": 0.5245535373687744}
+T-C_seed1 {"batch": 470, "loss": -0.6743606925010681, "correspondence": 0.041254885494709015, "positive": -0.03451492264866829, "negative": 0.07918034493923187, "eigen": -0.31267401576042175, "object_nce": 0.12600359320640564, "cluster_probe": -0.4792153835296631, "mix": 0.9, "body_fraction": 0.5149872303009033}
+T-C_seed1 {"batch": 480, "loss": -0.6800202131271362, "correspondence": 0.04409351944923401, "positive": -0.03496275469660759, "negative": 0.08386382460594177, "eigen": -0.31152111291885376, "object_nce": 0.12250502407550812, "cluster_probe": -0.4831629991531372, "mix": 0.9, "body_fraction": 0.5071747303009033}
+T-C_seed1 {"batch": 490, "loss": -0.6991258859634399, "correspondence": 0.04451746121048927, "positive": -0.03322502598166466, "negative": 0.08384717255830765, "eigen": -0.3094291687011719, "object_nce": 0.11674059927463531, "cluster_probe": -0.4992149770259857, "mix": 0.9, "body_fraction": 0.5208067297935486}
+T-C_seed1 {"batch": 500, "loss": -0.669292688369751, "correspondence": 0.053400423377752304, "positive": -0.03525766730308533, "negative": 0.09875371307134628, "eigen": -0.31480443477630615, "object_nce": 0.12035256624221802, "cluster_probe": -0.4681456387042999, "mix": 0.9, "body_fraction": 0.5125956535339355, "code_std": 0.040651362389326096, "cross_image_cosine": 0.7718585729598999, "cluster_usage": [0.1773756444454193, 0.18231824040412903, 0.010682397522032261, 0.25757333636283875, 0.0066964286379516125, 0.0066964286379516125, 0.28427934646606445, 0.07437819242477417], "cluster_entropy": 1.632840871810913, "healthy": true, "consecutive_bad_checks": 0}
+
+EXIT: 0
+
+2026-11-01T20:37:10.222486+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 0
+{"run": "T-C_seed1", "batch": 0, "iou_percent": 68.08977006805118, "intra": 0.9662611346619545, "random": 0.9579502730637391, "code_std": 0.029181882739067078, "cross_image_cosine": 0.9722412824630737, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:37:19.370157+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:37:20.197833+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 50
+{"run": "T-C_seed1", "batch": 50, "iou_percent": 66.72934698709281, "intra": 0.9720034768979613, "random": 0.970619582666145, "code_std": 0.04017087444663048, "cross_image_cosine": 0.23718363046646118, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:37:28.234085+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:37:29.046851+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 100
+{"run": "T-C_seed1", "batch": 100, "iou_percent": 66.09979842834393, "intra": 0.9746236355815225, "random": 0.9657979789619593, "code_std": 0.04074297845363617, "cross_image_cosine": 0.19332149624824524, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:37:36.702876+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:37:37.495657+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 200
+{"run": "T-C_seed1", "batch": 200, "iou_percent": 67.8724116211292, "intra": 0.9652159009792161, "random": 0.937627991717607, "code_std": 0.04092138260602951, "cross_image_cosine": 0.24100205302238464, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:37:45.219920+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:37:46.044976+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 250
+{"run": "T-C_seed1", "batch": 250, "iou_percent": 68.297416611967, "intra": 0.9654917563777524, "random": 0.9534042315201228, "code_std": 0.04129530116915703, "cross_image_cosine": 0.1305125504732132, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:37:53.744374+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:37:54.530189+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 300
+{"run": "T-C_seed1", "batch": 300, "iou_percent": 68.47903378012708, "intra": 0.9656100390047788, "random": 0.933626162992326, "code_std": 0.041190166026353836, "cross_image_cosine": 0.05734404921531677, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:38:02.042162+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:38:02.846337+00:00
+COMMAND: python3 -B audit/eagle_t0/snapshot_readout.py --run T-C_seed1 --batch 500
+{"run": "T-C_seed1", "batch": 500, "iou_percent": 32.92705837337629, "intra": 0.9621098080245843, "random": 0.9170880909794049, "code_std": 0.04109324887394905, "cross_image_cosine": 0.1099490374326706, "active_clusters": 8}
+
+EXIT: 0
+
+2026-11-01T20:38:10.412222+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0
+
+2026-11-01T20:38:11.237449+00:00
+COMMAND: python3 -B audit/eagle_t0/report.py
+
+EXIT: 0

@@ -1,0 +1,29 @@
+Round 24 Amendment 2 command/action record; no labels opened. Working directory:
+`/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO`.
+
+1. Read-only inventory and resource checks:
+   - `pwd`
+   - `ls -la audit/round24`
+   - `df -h "$HOME/stego_scratch/round24"`
+   - `shasum -a 256 audit/round24/DECLARED.md audit/round24/DECLARED_AMENDMENT_1.md audit/round24/DECLARED_ADDENDUM_5.md audit/round24/cluster_map_readout.py audit/round24/generate_ndense_soft_scores.py audit/round24/SOFT_ARGMIN_DIAGNOSIS.json audit/round24/SOFT_ARGMIN_FULL_CHUNK_DIAGNOSIS.json audit/round24/ROUND24_PARITY_FOLLOWUP_20261119.md`
+   - Inspected the stop manifest, diagnosis scripts, assignment helper, map generation loop, and soft-score loop with `cat`, `sed`, and `nl -ba`; no label paths were read.
+2. Created `DECLARED_AMENDMENT_2.md` and its SHA-256 sidecar before creating the new diagnosis script or changing the helper/scorer. Verified with `shasum -a 256 -c audit/round24/DECLARED_AMENDMENT_2.md.sha256`.
+3. Repeated read-only free-space check, then ran:
+   - `python3 audit/round24/diagnose_ndense_parity_amend2.py`
+   - This replayed the named failing map, the full case, and 64 deterministic full K32 batch-0 maps (seed 20261119); sample maps were compared in both the prior soft batch-of-4 and hard batch-of-8 grouping. It wrote `NDENSE_PARITY_AMENDMENT_2_DIAGNOSIS_BATCH_COMPARE.json` only.
+4. Read-only sample receipt check via an inline Python command:
+   - Loaded the 64-row diagnostic JSON, the corresponding cluster-map indexes, feature caches, center files, and map arrays.
+   - Verified feature, center, and map receipt hashes for all sampled maps; all 64 matched their receipts.
+5. Read-only verification of old partial soft-score files via an inline Python command:
+   - Iterated the 1,224 entries in `NDENSE_SOFT_SCORES_STOP_MANIFEST.json` and recomputed each file SHA-256.
+   - Result: 1,224/1,224 matched; the 18 incomplete `.partial` files were left untouched and excluded.
+6. Code correction after the declaration hash:
+   - Added optional `return_distances=True` to the imported `kmeans_assign` implementation, preserving the default return and arithmetic.
+   - Replaced the soft runner's local distance expression with one imported call returning assignments and distances.
+   - Re-ran `python3 audit/round24/diagnose_ndense_parity_amend2.py` on the 64 full maps. The parity failures remained 5/64, so no soft-score runner was launched.
+7. Final read-only checks:
+   - `shasum -a 256 audit/round24/ROUND24_AMENDMENT_2_MANIFEST.json audit/round24/ROUND24_AMENDMENT_2_REPORT.md audit/round24/ROUND24_AMENDMENT_2_COMMANDS.txt audit/round24/DECLARED_AMENDMENT_2.md`
+   - `shasum -a 256 -c audit/round24/ROUND24_AMENDMENT_2_MANIFEST.json.sha256 audit/round24/ROUND24_AMENDMENT_2_REPORT.md.sha256 audit/round24/DECLARED_AMENDMENT_2.md.sha256`
+   - `git status --short -- audit/round24` (status inspection only; no git state change)
+
+Last recorded elapsed session time: 27.81 h; scratch free: 43.87 GiB. Effective cap from user authorization: 48 h. Stage A label opens: 0; TEST/MRI opens: 0.

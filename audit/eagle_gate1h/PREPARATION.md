@@ -1,0 +1,13 @@
+# Gate 1H preparation — no predictions or scoring performed
+
+The run is pending clarification of the voted soft score. A binary segment vote does not uniquely specify an F1 probability field. Existing F1 uses softmax(-squared K8 distances / saved temperature), sums probabilities of the named liver cluster, bilinearly inverts the crop, applies guided filtering (size17, epsilon.01), thresholds at.5, keeps largest8-connected component, fills holes, closes with disk radius3. Sources: audit/final_pipeline/segment_ct.py:125 and audit/naming/stage_b.py.
+
+Located inductive seed0 naming: audit/naming/inductive_s0_naming.json, N2 cluster2, saved temperature0.1253172008451645, train16 fit1869 images. This is the proposed fixed seed for Gate1H; no seed selection. Its centers and assignments are audit/naming/inductive_s0_centers.npy and inductive_s0_grids.npy. Verify against stageA_manifest.json / stageA_manifest.sha256 before use. Final-block token cache: audit/improve/B2_448_features.npy.
+
+The EAGLE config's refinement threshold.3 and guided size25 are not the frozen reference F1 contract and must not be used here. Reuse the final_pipeline function bodies rather than its module startup, which redirects writable paths to the earlier directory.
+
+Cue definitions and calibration are frozen in audit/eagle_gate0/PROTOCOL.md and calibration.json. V2_8 and V5_4 require last-three-block frozen keys (2304 channels), not the final-block768 token cache. Prior sample_keys.npy covers feature_plan.json extraction_ids only; full train16 coverage must be checked. Missing keys can be computed using src_eagle/backbone.py KeyExtractor with frozen local weights; only new outputs in this directory. No head training.
+
+Gate: tau.5 alone eligible for selection; .3/.7 sensitivities never selected. Train16 patient-pooled224 IoU/Dice, paired deltas, boundaryF1 and improved-patient count. Need declare pooled-global versus mean patient-pooled interpretation explicitly; default consistent with reported reference is equal-weight patient mean of patient-pooled IoUs. Report both aggregations and require the declared1pp improvement on the patient-mean metric and at least12 improved patients. Validation remains closed unless the fixed gate passes; then score only the frozen winner once. Ties resolved without validation.
+
+Open clarification: retain original soft probabilities by averaging within a voted-positive segment (zero voted-negative segments), or pass the binary voted field through refinement (bypasses temperature/soft weights). Neither choice has been computed or scored. PROTOCOL.md must record the confirmed interpretation and be timestamped/hashed before computation.

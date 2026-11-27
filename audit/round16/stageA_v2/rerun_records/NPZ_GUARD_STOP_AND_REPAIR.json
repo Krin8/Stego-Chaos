@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-11T00:37:25.170616+00:00",
+  "event": "pre-v2-seal output guard error; first NPZ write rejected",
+  "scientific_outputs_affected": "none; no completed score unit",
+  "change": "allow only cluster_ids.npy, liver_soft.npy, spleen_soft.npy read/write members in new stageA/scores NPZ files; external image archive remains DEV-image allowlisted",
+  "source_before_sha256": "b96b809459101a3b48dd18bc2a3d6c4b3c06272e8d03a7945716738e24d0f6f4",
+  "source_after_sha256": "413acaf5ed19671d718e433937330cc748a911918312ff0a41bee08f9a211df8",
+  "backup": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/round16/stageA_v2/rerun_records/rerun_v2_before_npz_guard_fix.py",
+  "partial_excluded_from_seal": [
+    {
+      "source": "/Users/navneetbavineni/stego_scratch/round16_v2/stageA/scores/fold_0/K8/amos_0006.npz.partial",
+      "preserved": "/Users/navneetbavineni/stego_scratch/round16_v2/failed_partial_npz/amos_0006.npz.partial",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    }
+  ],
+  "parameters_changed": false,
+  "labels_opened": 0,
+  "v2_seal_exists": false,
+  "resume": "restart scores phase only; extraction/fits/naming retained"
+}

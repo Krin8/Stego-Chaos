@@ -1,0 +1,69 @@
+{
+  "fold": 0,
+  "K": 48,
+  "trained_batch": 1000,
+  "unequal_words": 36864,
+  "total_words": 36864,
+  "maximum_abs_delta": 0.5199590660631657,
+  "mean_abs_delta": 0.031221817045515386,
+  "affected_centres": 48,
+  "sample_indices_match": true,
+  "fit_receipts": [
+    {
+      "K": 48,
+      "arm": "W",
+      "centers_sha256": "56c31c86697989e1484118137a810329bd51884cd23707e31f0318b9048dedc1",
+      "fit_seconds": 93.00793054205133,
+      "fold": 0,
+      "head_checkpoint_sha256": "4bf86a1f60a8a72351194f2c9bf9e962d37a3a44afb92301138adcff7d5bd305",
+      "iterations": 82,
+      "kmeans": {
+        "algorithm": "lloyd",
+        "copy_x": false,
+        "init": "k-means++",
+        "max_iter": 100,
+        "n_init": 3,
+        "random_state": 20261111,
+        "threadpool_limit": 2,
+        "tol": 0.0001
+      },
+      "labels_opened": 0,
+      "sample_dtype": "float32",
+      "sample_ids_sha256": "bc1d2104f9f4ee646832e5ba2c2bdebc92ef884a43b84859fe7339f7d4554e65",
+      "sample_patches": 1000000,
+      "sample_sha256": "f31ba9ba32518e0e22e7f2c0bcd917a1159d2c441ae636b8c995a7ee25b1ad8f",
+      "seed": 20261111,
+      "snapshot": 0,
+      "temperature": 0.04776646145063647,
+      "temperature_rule": "median nearest-vs-second-nearest squared-distance gap / log(4), floor 1e-6"
+    },
+    {
+      "K": 48,
+      "arm": "W",
+      "centers_sha256": "4971d589ba0b6ea6a092e46e653cf5c7ff71d40a724cc1689e02bdbea46e6c5e",
+      "fit_seconds": 90.41381429095054,
+      "fold": 0,
+      "head_checkpoint_sha256": "c330867e25a6be204a94c663d3a621bf1431d6caba19446d0ed59a22a5c2c80f",
+      "iterations": 100,
+      "kmeans": {
+        "algorithm": "lloyd",
+        "copy_x": false,
+        "init": "k-means++",
+        "max_iter": 100,
+        "n_init": 3,
+        "random_state": 20261111,
+        "threadpool_limit": 2,
+        "tol": 0.0001
+      },
+      "labels_opened": 0,
+      "sample_dtype": "float32",
+      "sample_ids_sha256": "bc1d2104f9f4ee646832e5ba2c2bdebc92ef884a43b84859fe7339f7d4554e65",
+      "sample_patches": 1000000,
+      "sample_sha256": "59c85fe24bd8a35d6c1427e8d87c74b92a3763283aaf0c6833035e741c364c60",
+      "seed": 20261111,
+      "snapshot": 1000,
+      "temperature": 0.11934903739709196,
+      "temperature_rule": "median nearest-vs-second-nearest squared-distance gap / log(4), floor 1e-6"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "hours": {
+    "U2_all_slice_alignment_and_scoring": 14.144045132257613,
+    "P1_fresh_five_folds_historical_proxy": 0.7430090254735356,
+    "B12_parity_replays_estimate": 0.6,
+    "new_Kmeans_fits_B11_V12_P1_using_768D_timing_as_upper_proxy": 0.7868839039906257,
+    "one_streamed_backbone_pass": 0.2782303666666666,
+    "trained_code_and_ID_assignment_three_residual_features": 0.13174951564030835,
+    "archive_IO_and_fold_selection_allowance": 1.5,
+    "sealing_scoring_reporting_allowance": 1.0,
+    "U1_nearest_render_confusions_and_streaming_fold_buffers_allowance": 0.75
+  },
+  "nominal_hours": 19.93391794402875,
+  "planning_projection_hours": 24.917397430035937,
+  "uncertainty_allowance_fraction": 0.25,
+  "cap_hours": 24,
+  "DEV_label_opens_this_amendment": 0,
+  "optimizer_steps_this_amendment": 0,
+  "note": "Planning allowance follows Round24 stageb_v2/STAGEB_PROJECTION.json. U1 and I/O are allowances, not measured Round27 durations. Whole-frame trained B12 checkpoints reused; no fresh residual training time charged. P1 is a fresh AMOS fit, not transfer."
+}

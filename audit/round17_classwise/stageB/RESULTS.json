@@ -1,0 +1,7436 @@
+{
+  "background_definition": "all non-liver and non-spleen AMOS labels",
+  "cases": {
+    "amos_0006": {
+      "classes": {
+        "background": {
+          "dice": 0.9852213923948249,
+          "fn": 31538,
+          "fp": 218965,
+          "iou": 0.9708732377793186,
+          "tp": 8349938
+        },
+        "liver": {
+          "dice": 0.05120381864913538,
+          "fn": 209428,
+          "fp": 7630,
+          "iou": 0.026274588968889488,
+          "tp": 5857
+        },
+        "spleen": {
+          "dice": 0.721290037841328,
+          "fn": 9865,
+          "fp": 24236,
+          "iou": 0.5640763419279788,
+          "tp": 44126
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5857,
+          328,
+          209100
+        ],
+        [
+          0,
+          44126,
+          9865
+        ],
+        [
+          7630,
+          23908,
+          8349938
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.5640763419279788,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5640763419279788,
+      "sampled_slices": 33,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0009": {
+      "classes": {
+        "background": {
+          "dice": 0.9869977997312042,
+          "fn": 42351,
+          "fp": 158538,
+          "iou": 0.9743293740816242,
+          "tp": 7624748
+        },
+        "liver": {
+          "dice": 0.11739273927392739,
+          "fn": 151903,
+          "fp": 8555,
+          "iou": 0.06235646792770366,
+          "tp": 10671
+        },
+        "spleen": {
+          "dice": 0.5529210512674304,
+          "fn": 7981,
+          "fp": 35142,
+          "iou": 0.3820945994354411,
+          "tp": 26666
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10671,
+          434,
+          151469
+        ],
+        [
+          912,
+          26666,
+          7069
+        ],
+        [
+          7643,
+          34708,
+          7624748
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3820945994354411,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3820945994354411,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0010": {
+      "classes": {
+        "background": {
+          "dice": 0.9936924969670805,
+          "fn": 33064,
+          "fp": 111375,
+          "iou": 0.9874640643860665,
+          "tp": 11377557
+        },
+        "liver": {
+          "dice": 0.0854471349796212,
+          "fn": 109141,
+          "fp": 5297,
+          "iou": 0.04463033460228411,
+          "tp": 5346
+        },
+        "spleen": {
+          "dice": 0.304576144036009,
+          "fn": 2529,
+          "fp": 28062,
+          "iou": 0.17964601769911503,
+          "tp": 6699
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5346,
+          295,
+          108846
+        ],
+        [
+          0,
+          6699,
+          2529
+        ],
+        [
+          5297,
+          27767,
+          11377557
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.17964601769911503,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.17964601769911503,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0014": {
+      "classes": {
+        "background": {
+          "dice": 0.9937008255871937,
+          "fn": 5402,
+          "fp": 96173,
+          "iou": 0.9874805136027625,
+          "tp": 8011777
+        },
+        "liver": {
+          "dice": 0.08084706348028302,
+          "fn": 90118,
+          "fp": 2767,
+          "iou": 0.04212643085490358,
+          "tp": 4085
+        },
+        "spleen": {
+          "dice": 0.6750673048160335,
+          "fn": 6055,
+          "fp": 2635,
+          "iou": 0.5095106394987865,
+          "tp": 9027
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4085,
+          0,
+          90118
+        ],
+        [
+          0,
+          9027,
+          6055
+        ],
+        [
+          2767,
+          2635,
+          8011777
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5095106394987865,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5095106394987865,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0016": {
+      "classes": {
+        "background": {
+          "dice": 0.9904272431660441,
+          "fn": 17580,
+          "fp": 136047,
+          "iou": 0.9810360238642408,
+          "tp": 7947364
+        },
+        "liver": {
+          "dice": 0.11754923469550924,
+          "fn": 126103,
+          "fp": 11862,
+          "iou": 0.06244478573467252,
+          "tp": 9189
+        },
+        "spleen": {
+          "dice": 0.6728177482894464,
+          "fn": 10003,
+          "fp": 5777,
+          "iou": 0.5069520387439462,
+          "tp": 16225
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          9189,
+          11,
+          126092
+        ],
+        [
+          48,
+          16225,
+          9955
+        ],
+        [
+          11814,
+          5766,
+          7947364
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5069520387439462,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5069520387439462,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0018": {
+      "classes": {
+        "background": {
+          "dice": 0.9907180652438845,
+          "fn": 31780,
+          "fp": 136526,
+          "iou": 0.9816068544645884,
+          "tp": 8982168
+        },
+        "liver": {
+          "dice": 0.09696742792961438,
+          "fn": 130340,
+          "fp": 19204,
+          "iou": 0.05095416092858548,
+          "tp": 8029
+        },
+        "spleen": {
+          "dice": 0.6304884636160197,
+          "fn": 6382,
+          "fp": 12772,
+          "iou": 0.4603747006620651,
+          "tp": 16341
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8029,
+          0,
+          130340
+        ],
+        [
+          196,
+          16341,
+          6186
+        ],
+        [
+          19008,
+          12772,
+          8982168
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4603747006620651,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4603747006620651,
+      "sampled_slices": 35,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0021": {
+      "classes": {
+        "background": {
+          "dice": 0.9924040143760172,
+          "fn": 42739,
+          "fp": 122483,
+          "iou": 0.9849225567938746,
+          "tp": 10793002
+        },
+        "liver": {
+          "dice": 0.049993259157632614,
+          "fn": 103074,
+          "fp": 16719,
+          "iou": 0.02563748017406157,
+          "tp": 3152
+        },
+        "spleen": {
+          "dice": 0.6313238497475013,
+          "fn": 23013,
+          "fp": 29624,
+          "iou": 0.4612660559848524,
+          "tp": 45068
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3152,
+          184,
+          102890
+        ],
+        [
+          3420,
+          45068,
+          19593
+        ],
+        [
+          13299,
+          29440,
+          10793002
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.4612660559848524,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4612660559848524,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0023": {
+      "classes": {
+        "background": {
+          "dice": 0.9898596071687132,
+          "fn": 29404,
+          "fp": 122792,
+          "iou": 0.9799228049818608,
+          "tp": 7428345
+        },
+        "liver": {
+          "dice": 0.09829853629541571,
+          "fn": 118362,
+          "fp": 2998,
+          "iou": 0.05168978316077359,
+          "tp": 6615
+        },
+        "spleen": {
+          "dice": 0.4901438990735265,
+          "fn": 4531,
+          "fp": 26507,
+          "iou": 0.3246295450094654,
+          "tp": 14919
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          6615,
+          101,
+          118261
+        ],
+        [
+          0,
+          14919,
+          4531
+        ],
+        [
+          2998,
+          26406,
+          7428345
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3246295450094654,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3246295450094654,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0024": {
+      "classes": {
+        "background": {
+          "dice": 0.9892018087352366,
+          "fn": 34112,
+          "fp": 127721,
+          "iou": 0.9786343280823401,
+          "tp": 7412607
+        },
+        "liver": {
+          "dice": 0.11070022506522909,
+          "fn": 120376,
+          "fp": 13573,
+          "iou": 0.05859325583683567,
+          "tp": 8337
+        },
+        "spleen": {
+          "dice": 0.5786869020125371,
+          "fn": 7450,
+          "fp": 20644,
+          "iou": 0.40714948932219125,
+          "tp": 19294
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8337,
+          0,
+          120376
+        ],
+        [
+          105,
+          19294,
+          7345
+        ],
+        [
+          13468,
+          20644,
+          7412607
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.40714948932219125,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.40714948932219125,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0025": {
+      "classes": {
+        "background": {
+          "dice": 0.9915578045865573,
+          "fn": 25698,
+          "fp": 92552,
+          "iou": 0.9832569572121453,
+          "tp": 6944385
+        },
+        "liver": {
+          "dice": 0.10674781998010183,
+          "fn": 89600,
+          "fp": 1978,
+          "iou": 0.05638330757341577,
+          "tp": 5472
+        },
+        "spleen": {
+          "dice": 0.3857334429207942,
+          "fn": 3816,
+          "fp": 24584,
+          "iou": 0.23895275611651526,
+          "tp": 8917
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5472,
+          864,
+          88736
+        ],
+        [
+          0,
+          8917,
+          3816
+        ],
+        [
+          1978,
+          23720,
+          6944385
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.23895275611651526,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.23895275611651526,
+      "sampled_slices": 27,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0027": {
+      "classes": {
+        "background": {
+          "dice": 0.9930015675990462,
+          "fn": 44088,
+          "fp": 108774,
+          "iou": 0.9861004105353618,
+          "tp": 10844729
+        },
+        "liver": {
+          "dice": 0.08091808914177336,
+          "fn": 107332,
+          "fp": 16722,
+          "iou": 0.04216500019302784,
+          "tp": 5461
+        },
+        "spleen": {
+          "dice": 0.30677570093457945,
+          "fn": 1873,
+          "fp": 27797,
+          "iou": 0.18117841865599557,
+          "tp": 6565
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5461,
+          389,
+          106943
+        ],
+        [
+          42,
+          6565,
+          1831
+        ],
+        [
+          16680,
+          27408,
+          10844729
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.18117841865599557,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.18117841865599557,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0035": {
+      "classes": {
+        "background": {
+          "dice": 0.9932793042225854,
+          "fn": 15474,
+          "fp": 92821,
+          "iou": 0.9866483408842116,
+          "tp": 8002682
+        },
+        "liver": {
+          "dice": 0.13876579823094298,
+          "fn": 85076,
+          "fp": 14822,
+          "iou": 0.07455579641672688,
+          "tp": 8048
+        },
+        "spleen": {
+          "dice": 0.6385392051557465,
+          "fn": 7753,
+          "fp": 660,
+          "iou": 0.46901035092148446,
+          "tp": 7431
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8048,
+          8,
+          85068
+        ],
+        [
+          0,
+          7431,
+          7753
+        ],
+        [
+          14822,
+          652,
+          8002682
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.46901035092148446,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.46901035092148446,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0036": {
+      "classes": {
+        "background": {
+          "dice": 0.9929965947375683,
+          "fn": 24587,
+          "fp": 128240,
+          "iou": 0.9860906026219315,
+          "tp": 10834493
+        },
+        "liver": {
+          "dice": 0.13183108468016533,
+          "fn": 123819,
+          "fp": 4940,
+          "iou": 0.07056700472804707,
+          "tp": 9776
+        },
+        "spleen": {
+          "dice": 0.5065636756583687,
+          "fn": 4716,
+          "fp": 19942,
+          "iou": 0.33919335387913707,
+          "tp": 12657
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          9776,
+          0,
+          123819
+        ],
+        [
+          295,
+          12657,
+          4421
+        ],
+        [
+          4645,
+          19942,
+          10834493
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.33919335387913707,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.33919335387913707,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0038": {
+      "classes": {
+        "background": {
+          "dice": 0.9926262880440813,
+          "fn": 43749,
+          "fp": 117154,
+          "iou": 0.9853605233720028,
+          "tp": 10830132
+        },
+        "liver": {
+          "dice": 0.08659581083754982,
+          "fn": 113062,
+          "fp": 16192,
+          "iou": 0.045257458579859806,
+          "tp": 6127
+        },
+        "spleen": {
+          "dice": 0.4468051758067606,
+          "fn": 4150,
+          "fp": 27615,
+          "iou": 0.28766846814522457,
+          "tp": 12828
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          6127,
+          58,
+          113004
+        ],
+        [
+          0,
+          12828,
+          4150
+        ],
+        [
+          16192,
+          27557,
+          10830132
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.28766846814522457,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.28766846814522457,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0040": {
+      "classes": {
+        "background": {
+          "dice": 0.98859907035654,
+          "fn": 26414,
+          "fp": 173635,
+          "iou": 0.9774551727029179,
+          "tp": 8673339
+        },
+        "liver": {
+          "dice": 0.10253245841109306,
+          "fn": 155438,
+          "fp": 23456,
+          "iou": 0.05403647554636646,
+          "tp": 10219
+        },
+        "spleen": {
+          "dice": 0.7132554901985376,
+          "fn": 19051,
+          "fp": 3812,
+          "iou": 0.5543101095559281,
+          "tp": 28435
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10219,
+          144,
+          155294
+        ],
+        [
+          710,
+          28435,
+          18341
+        ],
+        [
+          22746,
+          3668,
+          8673339
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.5543101095559281,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5543101095559281,
+      "sampled_slices": 34,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0043": {
+      "classes": {
+        "background": {
+          "dice": 0.990424692366841,
+          "fn": 8012,
+          "fp": 135792,
+          "iou": 0.9810310185663964,
+          "tp": 7437204
+        },
+        "liver": {
+          "dice": 0.1029710947728875,
+          "fn": 129084,
+          "fp": 4515,
+          "iou": 0.054280192826350104,
+          "tp": 7668
+        },
+        "spleen": {
+          "dice": 0.7200645074586749,
+          "fn": 6813,
+          "fp": 3602,
+          "iou": 0.5625787484250315,
+          "tp": 13395
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7668,
+          0,
+          129084
+        ],
+        [
+          105,
+          13395,
+          6708
+        ],
+        [
+          4410,
+          3602,
+          7437204
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.5625787484250315,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5625787484250315,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0051": {
+      "classes": {
+        "background": {
+          "dice": 0.9893299056522138,
+          "fn": 5863,
+          "fp": 159736,
+          "iou": 0.9788851091816031,
+          "tp": 7677160
+        },
+        "liver": {
+          "dice": 0.0990620618304088,
+          "fn": 128805,
+          "fp": 3559,
+          "iou": 0.052112202003709515,
+          "tp": 7277
+        },
+        "spleen": {
+          "dice": 0.44117599469281427,
+          "fn": 31582,
+          "fp": 2955,
+          "iou": 0.2830184762300187,
+          "tp": 13633
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7277,
+          0,
+          128805
+        ],
+        [
+          651,
+          13633,
+          30931
+        ],
+        [
+          2908,
+          2955,
+          7677160
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.2830184762300187,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2830184762300187,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0059": {
+      "classes": {
+        "background": {
+          "dice": 0.9907889248143188,
+          "fn": 16722,
+          "fp": 107464,
+          "iou": 0.9817459886991698,
+          "tp": 6679031
+        },
+        "liver": {
+          "dice": 0.030752184258805153,
+          "fn": 104325,
+          "fp": 2395,
+          "iou": 0.015616208388292916,
+          "tp": 1693
+        },
+        "spleen": {
+          "dice": 0.5536873307098686,
+          "fn": 3139,
+          "fp": 14327,
+          "iou": 0.3828268551236749,
+          "tp": 10834
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          1693,
+          0,
+          104325
+        ],
+        [
+          0,
+          10834,
+          3139
+        ],
+        [
+          2395,
+          14327,
+          6679031
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.3828268551236749,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3828268551236749,
+      "sampled_slices": 26,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0063": {
+      "classes": {
+        "background": {
+          "dice": 0.9911394646436499,
+          "fn": 58222,
+          "fp": 116218,
+          "iou": 0.9824345684149091,
+          "tp": 9756429
+        },
+        "liver": {
+          "dice": 0.21980249386186634,
+          "fn": 111247,
+          "fp": 18084,
+          "iou": 0.12347084697287003,
+          "tp": 18218
+        },
+        "spleen": {
+          "dice": 0.3528384779404399,
+          "fn": 5028,
+          "fp": 40195,
+          "iou": 0.2142100050390089,
+          "tp": 12328
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          18218,
+          12,
+          111235
+        ],
+        [
+          45,
+          12328,
+          4983
+        ],
+        [
+          18039,
+          40183,
+          9756429
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.2142100050390089,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2142100050390089,
+      "sampled_slices": 38,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0064": {
+      "classes": {
+        "background": {
+          "dice": 0.9827017296842193,
+          "fn": 16875,
+          "fp": 249602,
+          "iou": 0.9659917433843446,
+          "tp": 7569179
+        },
+        "liver": {
+          "dice": 0.17680224221092425,
+          "fn": 249741,
+          "fp": 2849,
+          "iou": 0.09697370537868902,
+          "tp": 27125
+        },
+        "spleen": {
+          "dice": 0.13510167992926614,
+          "fn": 254,
+          "fp": 14419,
+          "iou": 0.07244452873127252,
+          "tp": 1146
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          27125,
+          393,
+          249348
+        ],
+        [
+          0,
+          1146,
+          254
+        ],
+        [
+          2849,
+          14026,
+          7569179
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.07244452873127252,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.07244452873127252,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0067": {
+      "classes": {
+        "background": {
+          "dice": 0.9943121862831715,
+          "fn": 30746,
+          "fp": 90679,
+          "iou": 0.9886887090819815,
+          "tp": 10613424
+        },
+        "liver": {
+          "dice": 0.08481856331769934,
+          "fn": 89120,
+          "fp": 3565,
+          "iou": 0.04428748195504228,
+          "tp": 4295
+        },
+        "spleen": {
+          "dice": 0.3780371811500216,
+          "fn": 1575,
+          "fp": 27197,
+          "iou": 0.23307388847425098,
+          "tp": 8744
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4295,
+          16,
+          89104
+        ],
+        [
+          0,
+          8744,
+          1575
+        ],
+        [
+          3565,
+          27181,
+          10613424
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.23307388847425098,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.23307388847425098,
+      "sampled_slices": 41,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0071": {
+      "classes": {
+        "background": {
+          "dice": 0.9940282263810992,
+          "fn": 25655,
+          "fp": 114135,
+          "iou": 0.9881273535192387,
+          "tp": 11634333
+        },
+        "liver": {
+          "dice": 0.13810617436622208,
+          "fn": 111555,
+          "fp": 5535,
+          "iou": 0.07417510733685984,
+          "tp": 9381
+        },
+        "spleen": {
+          "dice": 0.5240072350571405,
+          "fn": 2809,
+          "fp": 20349,
+          "iou": 0.35502019217379194,
+          "tp": 12747
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          9381,
+          229,
+          111326
+        ],
+        [
+          0,
+          12747,
+          2809
+        ],
+        [
+          5535,
+          20120,
+          11634333
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.35502019217379194,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35502019217379194,
+      "sampled_slices": 45,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0073": {
+      "classes": {
+        "background": {
+          "dice": 0.9906397261158422,
+          "fn": 27374,
+          "fp": 122965,
+          "iou": 0.98145305670068,
+          "tp": 7955525
+        },
+        "liver": {
+          "dice": 0.049697710114964135,
+          "fn": 119160,
+          "fp": 2186,
+          "iou": 0.02548205494743774,
+          "tp": 3173
+        },
+        "spleen": {
+          "dice": 0.5419518536501323,
+          "fn": 3931,
+          "fp": 25314,
+          "iou": 0.37169681605293686,
+          "tp": 17301
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3173,
+          62,
+          119098
+        ],
+        [
+          64,
+          17301,
+          3867
+        ],
+        [
+          2122,
+          25252,
+          7955525
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.37169681605293686,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.37169681605293686,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0075": {
+      "classes": {
+        "background": {
+          "dice": 0.9905775925834404,
+          "fn": 35353,
+          "fp": 101535,
+          "iou": 0.9813310912313218,
+          "tp": 7195517
+        },
+        "liver": {
+          "dice": 0.06848010527409357,
+          "fn": 99777,
+          "fp": 7821,
+          "iou": 0.03545399944421038,
+          "tp": 3955
+        },
+        "spleen": {
+          "dice": 0.19948681552656003,
+          "fn": 1776,
+          "fp": 27550,
+          "iou": 0.11079442086112795,
+          "tp": 3654
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3955,
+          18,
+          99759
+        ],
+        [
+          0,
+          3654,
+          1776
+        ],
+        [
+          7821,
+          27532,
+          7195517
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.11079442086112795,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.11079442086112795,
+      "sampled_slices": 28,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0078": {
+      "classes": {
+        "background": {
+          "dice": 0.9889574633692361,
+          "fn": 14539,
+          "fp": 162728,
+          "iou": 0.978156138380562,
+          "tp": 7937919
+        },
+        "liver": {
+          "dice": 0.066658309397023,
+          "fn": 158934,
+          "fp": 12309,
+          "iou": 0.034478286854835984,
+          "tp": 6115
+        },
+        "spleen": {
+          "dice": 0.6315596330275229,
+          "fn": 3794,
+          "fp": 2230,
+          "iou": 0.4615178331992491,
+          "tp": 5163
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          6115,
+          0,
+          158934
+        ],
+        [
+          0,
+          5163,
+          3794
+        ],
+        [
+          12309,
+          2230,
+          7937919
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4615178331992491,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4615178331992491,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0083": {
+      "classes": {
+        "background": {
+          "dice": 0.9832142018811629,
+          "fn": 39190,
+          "fp": 253716,
+          "iou": 0.9669826267245419,
+          "tp": 8578363
+        },
+        "liver": {
+          "dice": 0.11632162154113906,
+          "fn": 244249,
+          "fp": 22826,
+          "iou": 0.06175237921258515,
+          "tp": 17578
+        },
+        "spleen": {
+          "dice": 0.6171056013201855,
+          "fn": 10705,
+          "fp": 17602,
+          "iou": 0.4462420282483665,
+          "tp": 22811
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          17578,
+          1133,
+          243116
+        ],
+        [
+          105,
+          22811,
+          10600
+        ],
+        [
+          22721,
+          16469,
+          8578363
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4462420282483665,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4462420282483665,
+      "sampled_slices": 34,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0084": {
+      "classes": {
+        "background": {
+          "dice": 0.9891650481417724,
+          "fn": 7158,
+          "fp": 149880,
+          "iou": 0.9785623719514059,
+          "tp": 7168306
+        },
+        "liver": {
+          "dice": 0.10079951802994741,
+          "fn": 137082,
+          "fp": 6202,
+          "iou": 0.05307471169414797,
+          "tp": 8031
+        },
+        "spleen": {
+          "dice": 0.48714349046844985,
+          "fn": 12862,
+          "fp": 1020,
+          "iou": 0.322002442002442,
+          "tp": 6593
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8031,
+          64,
+          137018
+        ],
+        [
+          0,
+          6593,
+          12862
+        ],
+        [
+          6202,
+          956,
+          7168306
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.322002442002442,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.322002442002442,
+      "sampled_slices": 28,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0085": {
+      "classes": {
+        "background": {
+          "dice": 0.9928837128060329,
+          "fn": 17513,
+          "fp": 137426,
+          "iou": 0.9858679930322755,
+          "tp": 10808755
+        },
+        "liver": {
+          "dice": 0.08076825130821237,
+          "fn": 108607,
+          "fp": 3292,
+          "iou": 0.042083636519282624,
+          "tp": 4916
+        },
+        "spleen": {
+          "dice": 0.6268782362845071,
+          "fn": 30790,
+          "fp": 16192,
+          "iou": 0.4565350669180673,
+          "tp": 39467
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4916,
+          0,
+          108607
+        ],
+        [
+          1971,
+          39467,
+          28819
+        ],
+        [
+          1321,
+          16192,
+          10808755
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4565350669180673,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4565350669180673,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0086": {
+      "classes": {
+        "background": {
+          "dice": 0.9900030848980685,
+          "fn": 21900,
+          "fp": 117867,
+          "iou": 0.9802040680472325,
+          "tp": 6920623
+        },
+        "liver": {
+          "dice": 0.07751888869529407,
+          "fn": 114235,
+          "fp": 2243,
+          "iou": 0.040322314866690835,
+          "tp": 4894
+        },
+        "spleen": {
+          "dice": 0.5197847289523063,
+          "fn": 3632,
+          "fp": 19657,
+          "iou": 0.35115482127434317,
+          "tp": 12604
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4894,
+          0,
+          114235
+        ],
+        [
+          0,
+          12604,
+          3632
+        ],
+        [
+          2243,
+          19657,
+          6920623
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.35115482127434317,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35115482127434317,
+      "sampled_slices": 27,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0087": {
+      "classes": {
+        "background": {
+          "dice": 0.991932189657965,
+          "fn": 7363,
+          "fp": 113926,
+          "iou": 0.9839935165883382,
+          "tp": 7456203
+        },
+        "liver": {
+          "dice": 0.11372977138453634,
+          "fn": 104812,
+          "fp": 5596,
+          "iou": 0.0602934667892282,
+          "tp": 7084
+        },
+        "spleen": {
+          "dice": 0.7398710965473839,
+          "fn": 9667,
+          "fp": 2320,
+          "iou": 0.587139216091479,
+          "tp": 17047
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7084,
+          0,
+          104812
+        ],
+        [
+          553,
+          17047,
+          9114
+        ],
+        [
+          5043,
+          2320,
+          7456203
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.587139216091479,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.587139216091479,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0092": {
+      "classes": {
+        "background": {
+          "dice": 0.9938111920170172,
+          "fn": 14414,
+          "fp": 127200,
+          "iou": 0.9876985155591445,
+          "tp": 11370330
+        },
+        "liver": {
+          "dice": 0.07074537157273773,
+          "fn": 122885,
+          "fp": 2346,
+          "iou": 0.036669794919921846,
+          "tp": 4767
+        },
+        "spleen": {
+          "dice": 0.6810760560106909,
+          "fn": 4357,
+          "fp": 12110,
+          "iou": 0.5163876651982379,
+          "tp": 17583
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4767,
+          0,
+          122885
+        ],
+        [
+          42,
+          17583,
+          4315
+        ],
+        [
+          2304,
+          12110,
+          11370330
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.5163876651982379,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5163876651982379,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0094": {
+      "classes": {
+        "background": {
+          "dice": 0.9922417286297436,
+          "fn": 14647,
+          "fp": 110225,
+          "iou": 0.9846029120461449,
+          "tp": 7985233
+        },
+        "liver": {
+          "dice": 0.04197918878742833,
+          "fn": 103810,
+          "fp": 8973,
+          "iou": 0.021439602963888454,
+          "tp": 2471
+        },
+        "spleen": {
+          "dice": 0.6946444249341528,
+          "fn": 6457,
+          "fp": 5716,
+          "iou": 0.5321495829970406,
+          "tp": 13846
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2471,
+          42,
+          103768
+        ],
+        [
+          0,
+          13846,
+          6457
+        ],
+        [
+          8973,
+          5674,
+          7985233
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5321495829970406,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5321495829970406,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0097": {
+      "classes": {
+        "background": {
+          "dice": 0.9962744749417414,
+          "fn": 21292,
+          "fp": 60344,
+          "iou": 0.9925766059241297,
+          "tp": 10915490
+        },
+        "liver": {
+          "dice": 0.15506708992450716,
+          "fn": 58149,
+          "fp": 5199,
+          "iou": 0.08405025953933576,
+          "tp": 5813
+        },
+        "spleen": {
+          "dice": 0.3601796591398511,
+          "fn": 3450,
+          "fp": 17348,
+          "iou": 0.21964580519285606,
+          "tp": 5854
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5813,
+          1210,
+          56939
+        ],
+        [
+          45,
+          5854,
+          3405
+        ],
+        [
+          5154,
+          16138,
+          10915490
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.21964580519285606,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.21964580519285606,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0098": {
+      "classes": {
+        "background": {
+          "dice": 0.9904927463192968,
+          "fn": 29075,
+          "fp": 133313,
+          "iou": 0.9811645658888744,
+          "tp": 8459022
+        },
+        "liver": {
+          "dice": 0.1712128890209167,
+          "fn": 125875,
+          "fp": 16412,
+          "iou": 0.09362100596239108,
+          "tp": 14697
+        },
+        "spleen": {
+          "dice": 0.5930230203883299,
+          "fn": 7438,
+          "fp": 12663,
+          "iou": 0.4214873654521384,
+          "tp": 14645
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          14697,
+          0,
+          125875
+        ],
+        [
+          0,
+          14645,
+          7438
+        ],
+        [
+          16412,
+          12663,
+          8459022
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4214873654521384,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4214873654521384,
+      "sampled_slices": 33,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0104": {
+      "classes": {
+        "background": {
+          "dice": 0.9864674211363914,
+          "fn": 14491,
+          "fp": 195015,
+          "iou": 0.9732962133712928,
+          "tp": 7636048
+        },
+        "liver": {
+          "dice": 0.07522045609036139,
+          "fn": 185795,
+          "fp": 12831,
+          "iou": 0.03908003715457853,
+          "tp": 8078
+        },
+        "spleen": {
+          "dice": 0.6626984126984127,
+          "fn": 9220,
+          "fp": 1660,
+          "iou": 0.49554896142433236,
+          "tp": 10688
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8078,
+          0,
+          185795
+        ],
+        [
+          0,
+          10688,
+          9220
+        ],
+        [
+          12831,
+          1660,
+          7636048
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.49554896142433236,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.49554896142433236,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0111": {
+      "classes": {
+        "background": {
+          "dice": 0.9898455124235257,
+          "fn": 75260,
+          "fp": 113745,
+          "iou": 0.9798951790021018,
+          "tp": 9211974
+        },
+        "liver": {
+          "dice": 0.25647446152419373,
+          "fn": 111435,
+          "fp": 16841,
+          "iou": 0.14710106382978724,
+          "tp": 22124
+        },
+        "spleen": {
+          "dice": 0.29080559336715756,
+          "fn": 3466,
+          "fp": 59575,
+          "iou": 0.1701419055893426,
+          "tp": 12925
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          22124,
+          987,
+          110448
+        ],
+        [
+          169,
+          12925,
+          3297
+        ],
+        [
+          16672,
+          58588,
+          9211974
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.1701419055893426,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.1701419055893426,
+      "sampled_slices": 36,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0120": {
+      "classes": {
+        "background": {
+          "dice": 0.9860143730865486,
+          "fn": 11649,
+          "fp": 196551,
+          "iou": 0.9724145460404141,
+          "tp": 7339256
+        },
+        "liver": {
+          "dice": 0.027275105224359737,
+          "fn": 153243,
+          "fp": 10381,
+          "iou": 0.013826106872069335,
+          "tp": 2294
+        },
+        "spleen": {
+          "dice": 0.6753620472736034,
+          "fn": 45275,
+          "fp": 3235,
+          "iou": 0.5098465175964191,
+          "tp": 50459
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2294,
+          1,
+          153242
+        ],
+        [
+          1966,
+          50459,
+          43309
+        ],
+        [
+          8415,
+          3234,
+          7339256
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.5098465175964191,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5098465175964191,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0121": {
+      "classes": {
+        "background": {
+          "dice": 0.9956758342612053,
+          "fn": 14944,
+          "fp": 75229,
+          "iou": 0.9913889043272921,
+          "tp": 10381549
+        },
+        "liver": {
+          "dice": 0.07782812043262204,
+          "fn": 73842,
+          "fp": 1872,
+          "iou": 0.04048967798349998,
+          "tp": 3195
+        },
+        "spleen": {
+          "dice": 0.5998616682805368,
+          "fn": 1389,
+          "fp": 13074,
+          "iou": 0.4284302877015492,
+          "tp": 10841
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3195,
+          2,
+          73840
+        ],
+        [
+          0,
+          10841,
+          1389
+        ],
+        [
+          1872,
+          13072,
+          10381549
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4284302877015492,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4284302877015492,
+      "sampled_slices": 40,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0123": {
+      "classes": {
+        "background": {
+          "dice": 0.9912262839368611,
+          "fn": 40638,
+          "fp": 132095,
+          "iou": 0.9826051850411419,
+          "tp": 9757410
+        },
+        "liver": {
+          "dice": 0.06844218845375398,
+          "fn": 125866,
+          "fp": 19117,
+          "iou": 0.03543367329966935,
+          "tp": 5326
+        },
+        "spleen": {
+          "dice": 0.6205175786147751,
+          "fn": 7487,
+          "fp": 22779,
+          "iou": 0.44981912708367416,
+          "tp": 24745
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5326,
+          0,
+          125866
+        ],
+        [
+          1258,
+          24745,
+          6229
+        ],
+        [
+          17859,
+          22779,
+          9757410
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.44981912708367416,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.44981912708367416,
+      "sampled_slices": 38,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0127": {
+      "classes": {
+        "background": {
+          "dice": 0.9922582914479835,
+          "fn": 12563,
+          "fp": 91982,
+          "iou": 0.984635530143651,
+          "tp": 6699790
+        },
+        "liver": {
+          "dice": 0.07448704663212435,
+          "fn": 87234,
+          "fp": 2078,
+          "iou": 0.03868426151163542,
+          "tp": 3594
+        },
+        "spleen": {
+          "dice": 0.4980073226841201,
+          "fn": 4878,
+          "fp": 10615,
+          "iou": 0.3315644145310208,
+          "tp": 7685
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3594,
+          30,
+          87204
+        ],
+        [
+          100,
+          7685,
+          4778
+        ],
+        [
+          1978,
+          10585,
+          6699790
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.3315644145310208,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3315644145310208,
+      "sampled_slices": 26,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0129": {
+      "classes": {
+        "background": {
+          "dice": 0.9923782939504078,
+          "fn": 40729,
+          "fp": 125513,
+          "iou": 0.984871889909015,
+          "tp": 10822705
+        },
+        "liver": {
+          "dice": 0.12210473463678803,
+          "fn": 121206,
+          "fp": 25665,
+          "iou": 0.06502212178120126,
+          "tp": 10214
+        },
+        "spleen": {
+          "dice": 0.5225908372827804,
+          "fn": 4443,
+          "fp": 15200,
+          "iou": 0.35372112917023096,
+          "tp": 10751
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10214,
+          0,
+          121206
+        ],
+        [
+          136,
+          10751,
+          4307
+        ],
+        [
+          25529,
+          15200,
+          10822705
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.35372112917023096,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35372112917023096,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0132": {
+      "classes": {
+        "background": {
+          "dice": 0.9964210431849821,
+          "fn": 12277,
+          "fp": 69956,
+          "iou": 0.992867612875471,
+          "tp": 11447287
+        },
+        "liver": {
+          "dice": 0.021540041653590483,
+          "fn": 65742,
+          "fp": 2850,
+          "iou": 0.010887277027124461,
+          "tp": 755
+        },
+        "spleen": {
+          "dice": 0.34241602720213205,
+          "fn": 4549,
+          "fp": 9762,
+          "iou": 0.2065753728447081,
+          "tp": 3726
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          755,
+          0,
+          65742
+        ],
+        [
+          335,
+          3726,
+          4214
+        ],
+        [
+          2515,
+          9762,
+          11447287
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.2065753728447081,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2065753728447081,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0137": {
+      "classes": {
+        "background": {
+          "dice": 0.9957735065809765,
+          "fn": 16167,
+          "fp": 83032,
+          "iou": 0.9915825892929117,
+          "tp": 11685779
+        },
+        "liver": {
+          "dice": 0.055741283244298924,
+          "fn": 80924,
+          "fp": 1269,
+          "iou": 0.02866968411349697,
+          "tp": 2426
+        },
+        "spleen": {
+          "dice": 0.5162978553956425,
+          "fn": 2108,
+          "fp": 14898,
+          "iou": 0.3479794494287248,
+          "tp": 9076
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2426,
+          0,
+          80924
+        ],
+        [
+          0,
+          9076,
+          2108
+        ],
+        [
+          1269,
+          14898,
+          11685779
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3479794494287248,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3479794494287248,
+      "sampled_slices": 45,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0141": {
+      "classes": {
+        "background": {
+          "dice": 0.9928771953979314,
+          "fn": 4300,
+          "fp": 106824,
+          "iou": 0.9858551418565425,
+          "tp": 7745017
+        },
+        "liver": {
+          "dice": 0.0896611945511701,
+          "fn": 100927,
+          "fp": 3325,
+          "iou": 0.04693470828076719,
+          "tp": 5134
+        },
+        "spleen": {
+          "dice": 0.4619657460268477,
+          "fn": 5948,
+          "fp": 1026,
+          "iou": 0.30036115569823435,
+          "tp": 2994
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5134,
+          51,
+          100876
+        ],
+        [
+          0,
+          2994,
+          5948
+        ],
+        [
+          3325,
+          975,
+          7745017
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.30036115569823435,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.30036115569823435,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0144": {
+      "classes": {
+        "background": {
+          "dice": 0.9951781564414289,
+          "fn": 18709,
+          "fp": 94363,
+          "iou": 0.9904025900920018,
+          "tp": 11668440
+        },
+        "liver": {
+          "dice": 0.06325690295494914,
+          "fn": 89271,
+          "fp": 3549,
+          "iou": 0.03266148362757154,
+          "tp": 3134
+        },
+        "spleen": {
+          "dice": 0.5354280510018214,
+          "fn": 5168,
+          "fp": 15236,
+          "iou": 0.3655867172439525,
+          "tp": 11758
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3134,
+          0,
+          89271
+        ],
+        [
+          76,
+          11758,
+          5092
+        ],
+        [
+          3473,
+          15236,
+          11668440
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3655867172439525,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3655867172439525,
+      "sampled_slices": 45,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0147": {
+      "classes": {
+        "background": {
+          "dice": 0.9901693565786454,
+          "fn": 8596,
+          "fp": 154115,
+          "iou": 0.980530114657547,
+          "tp": 8194349
+        },
+        "liver": {
+          "dice": 0.06428298970107005,
+          "fn": 132284,
+          "fp": 7543,
+          "iou": 0.03320887782617714,
+          "tp": 4803
+        },
+        "spleen": {
+          "dice": 0.6724801634063948,
+          "fn": 22896,
+          "fp": 2118,
+          "iou": 0.5065688247129838,
+          "tp": 25680
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4803,
+          0,
+          132284
+        ],
+        [
+          1065,
+          25680,
+          21831
+        ],
+        [
+          6478,
+          2118,
+          8194349
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5065688247129838,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5065688247129838,
+      "sampled_slices": 32,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0152": {
+      "classes": {
+        "background": {
+          "dice": 0.9905957989021492,
+          "fn": 25178,
+          "fp": 106497,
+          "iou": 0.9813668279018009,
+          "tp": 6935023
+        },
+        "liver": {
+          "dice": 0.11525034827501435,
+          "fn": 104777,
+          "fp": 3189,
+          "iou": 0.061148889545905145,
+          "tp": 7032
+        },
+        "spleen": {
+          "dice": 0.2368774395003903,
+          "fn": 2085,
+          "fp": 22354,
+          "iou": 0.13435109096061207,
+          "tp": 3793
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7032,
+          328,
+          104449
+        ],
+        [
+          37,
+          3793,
+          2048
+        ],
+        [
+          3152,
+          22026,
+          6935023
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.13435109096061207,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.13435109096061207,
+      "sampled_slices": 27,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0154": {
+      "classes": {
+        "background": {
+          "dice": 0.9878526214165194,
+          "fn": 25588,
+          "fp": 162669,
+          "iou": 0.9759968185651362,
+          "tp": 7654745
+        },
+        "liver": {
+          "dice": 0.08776341063218551,
+          "fn": 157717,
+          "fp": 5182,
+          "iou": 0.04589568629747855,
+          "tp": 7836
+        },
+        "spleen": {
+          "dice": 0.42043499866213063,
+          "fn": 7435,
+          "fp": 22889,
+          "iou": 0.2661713815550662,
+          "tp": 10999
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7836,
+          378,
+          157339
+        ],
+        [
+          2105,
+          10999,
+          5330
+        ],
+        [
+          3077,
+          22511,
+          7654745
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.2661713815550662,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2661713815550662,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0155": {
+      "classes": {
+        "background": {
+          "dice": 0.9911953062670233,
+          "fn": 36320,
+          "fp": 164578,
+          "iou": 0.9825443045860626,
+          "tp": 11308125
+        },
+        "liver": {
+          "dice": 0.1318332845211525,
+          "fn": 160227,
+          "fp": 11703,
+          "iou": 0.0705682653634909,
+          "tp": 13054
+        },
+        "spleen": {
+          "dice": 0.452380062072318,
+          "fn": 4512,
+          "fp": 24778,
+          "iou": 0.29230694887406977,
+          "tp": 12098
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          13054,
+          56,
+          160171
+        ],
+        [
+          105,
+          12098,
+          4407
+        ],
+        [
+          11598,
+          24722,
+          11308125
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.29230694887406977,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.29230694887406977,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0157": {
+      "classes": {
+        "background": {
+          "dice": 0.9927304645896291,
+          "fn": 20788,
+          "fp": 100078,
+          "iou": 0.9855658586806971,
+          "tp": 8252753
+        },
+        "liver": {
+          "dice": 0.052625620318131214,
+          "fn": 98384,
+          "fp": 2032,
+          "iou": 0.02702388450171988,
+          "tp": 2789
+        },
+        "spleen": {
+          "dice": 0.5412263099219621,
+          "fn": 1757,
+          "fp": 18819,
+          "iou": 0.3710145813590927,
+          "tp": 12137
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2789,
+          63,
+          98321
+        ],
+        [
+          0,
+          12137,
+          1757
+        ],
+        [
+          2032,
+          18756,
+          8252753
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.3710145813590927,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3710145813590927,
+      "sampled_slices": 32,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0158": {
+      "classes": {
+        "background": {
+          "dice": 0.9857883767793018,
+          "fn": 37544,
+          "fp": 181953,
+          "iou": 0.9719750338187443,
+          "tp": 7612698
+        },
+        "liver": {
+          "dice": 0.11256490925792834,
+          "fn": 173241,
+          "fp": 13210,
+          "iou": 0.05963908894672073,
+          "tp": 11825
+        },
+        "spleen": {
+          "dice": 0.5451484126768595,
+          "fn": 8938,
+          "fp": 24560,
+          "iou": 0.374710669752856,
+          "tp": 20074
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          11825,
+          114,
+          173127
+        ],
+        [
+          112,
+          20074,
+          8826
+        ],
+        [
+          13098,
+          24446,
+          7612698
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.374710669752856,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.374710669752856,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0159": {
+      "classes": {
+        "background": {
+          "dice": 0.9889491668917448,
+          "fn": 40024,
+          "fp": 216389,
+          "iou": 0.9781399060336428,
+          "tp": 11473317
+        },
+        "liver": {
+          "dice": 0.13756185370493376,
+          "fn": 193986,
+          "fp": 25445,
+          "iou": 0.07386116633112594,
+          "tp": 17500
+        },
+        "spleen": {
+          "dice": 0.6770936360549741,
+          "fn": 25786,
+          "fp": 17962,
+          "iou": 0.5118227975227362,
+          "tp": 45867
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          17500,
+          12,
+          193974
+        ],
+        [
+          3371,
+          45867,
+          22415
+        ],
+        [
+          22074,
+          17950,
+          11473317
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5118227975227362,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5118227975227362,
+      "sampled_slices": 45,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0160": {
+      "classes": {
+        "background": {
+          "dice": 0.9932575179480326,
+          "fn": 6057,
+          "fp": 95652,
+          "iou": 0.9866053490894221,
+          "tp": 7491546
+        },
+        "liver": {
+          "dice": 0.0707770038157853,
+          "fn": 85827,
+          "fp": 2084,
+          "iou": 0.03668679253553074,
+          "tp": 3348
+        },
+        "spleen": {
+          "dice": 0.4372193713919179,
+          "fn": 9945,
+          "fp": 4093,
+          "iou": 0.2797701503257914,
+          "tp": 5453
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3348,
+          66,
+          85761
+        ],
+        [
+          54,
+          5453,
+          9891
+        ],
+        [
+          2030,
+          4027,
+          7491546
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.2797701503257914,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2797701503257914,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0161": {
+      "classes": {
+        "background": {
+          "dice": 0.9943536211238214,
+          "fn": 16092,
+          "fp": 95586,
+          "iou": 0.9887706474268053,
+          "tp": 9833508
+        },
+        "liver": {
+          "dice": 0.0459877117855148,
+          "fn": 87983,
+          "fp": 4249,
+          "iou": 0.023535016674606956,
+          "tp": 2223
+        },
+        "spleen": {
+          "dice": 0.5130749180190027,
+          "fn": 9462,
+          "fp": 13702,
+          "iou": 0.3450576792580864,
+          "tp": 12204
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2223,
+          51,
+          87932
+        ],
+        [
+          1808,
+          12204,
+          7654
+        ],
+        [
+          2441,
+          13651,
+          9833508
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.3450576792580864,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3450576792580864,
+      "sampled_slices": 38,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0167": {
+      "classes": {
+        "background": {
+          "dice": 0.981854860844088,
+          "fn": 19054,
+          "fp": 260263,
+          "iou": 0.9643564783485484,
+          "tp": 7557086
+        },
+        "liver": {
+          "dice": 0.16449224581822613,
+          "fn": 259671,
+          "fp": 14551,
+          "iou": 0.08961675342611282,
+          "tp": 26994
+        },
+        "spleen": {
+          "dice": 0.1472410315516496,
+          "fn": 1004,
+          "fp": 4915,
+          "iou": 0.07947122861586314,
+          "tp": 511
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          26994,
+          412,
+          259259
+        ],
+        [
+          0,
+          511,
+          1004
+        ],
+        [
+          14551,
+          4503,
+          7557086
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.07947122861586314,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.07947122861586314,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0170": {
+      "classes": {
+        "background": {
+          "dice": 0.9952399435755822,
+          "fn": 26315,
+          "fp": 77875,
+          "iou": 0.990524988739387,
+          "tp": 10892103
+        },
+        "liver": {
+          "dice": 0.1015737087517934,
+          "fn": 75120,
+          "fp": 5034,
+          "iou": 0.053504162484501384,
+          "tp": 4531
+        },
+        "spleen": {
+          "dice": 0.42962056303549573,
+          "fn": 2853,
+          "fp": 21379,
+          "iou": 0.2735775526110678,
+          "tp": 9126
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4531,
+          0,
+          75120
+        ],
+        [
+          98,
+          9126,
+          2755
+        ],
+        [
+          4936,
+          21379,
+          10892103
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.2735775526110678,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2735775526110678,
+      "sampled_slices": 42,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0174": {
+      "classes": {
+        "background": {
+          "dice": 0.9938813777243442,
+          "fn": 32514,
+          "fp": 107477,
+          "iou": 0.9878371751795696,
+          "tp": 11369753
+        },
+        "liver": {
+          "dice": 0.0707923376571222,
+          "fn": 98997,
+          "fp": 16694,
+          "iou": 0.036695032390214655,
+          "tp": 4407
+        },
+        "spleen": {
+          "dice": 0.6081954538425854,
+          "fn": 8999,
+          "fp": 16339,
+          "iou": 0.43698337925517733,
+          "tp": 19666
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4407,
+          233,
+          98764
+        ],
+        [
+          286,
+          19666,
+          8713
+        ],
+        [
+          16408,
+          16106,
+          11369753
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.43698337925517733,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.43698337925517733,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0181": {
+      "classes": {
+        "background": {
+          "dice": 0.9932117855632754,
+          "fn": 21136,
+          "fp": 119933,
+          "iou": 0.9865151094552246,
+          "tp": 10320195
+        },
+        "liver": {
+          "dice": 0.13212807795028322,
+          "fn": 114748,
+          "fp": 3536,
+          "iou": 0.07073722581861605,
+          "tp": 9004
+        },
+        "spleen": {
+          "dice": 0.5762428164927746,
+          "fn": 5185,
+          "fp": 17600,
+          "iou": 0.4047339133160906,
+          "tp": 15492
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          9004,
+          0,
+          114748
+        ],
+        [
+          0,
+          15492,
+          5185
+        ],
+        [
+          3536,
+          17600,
+          10320195
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4047339133160906,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4047339133160906,
+      "sampled_slices": 40,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0184": {
+      "classes": {
+        "background": {
+          "dice": 0.9930988506012469,
+          "fn": 29232,
+          "fp": 89151,
+          "iou": 0.9862923000875033,
+          "tp": 8517858
+        },
+        "liver": {
+          "dice": 0.045772229188246194,
+          "fn": 85081,
+          "fp": 2436,
+          "iou": 0.023422156757721836,
+          "tp": 2099
+        },
+        "spleen": {
+          "dice": 0.44252109894056385,
+          "fn": 4160,
+          "fp": 26886,
+          "iou": 0.28412654491791184,
+          "tp": 12322
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2099,
+          48,
+          85033
+        ],
+        [
+          42,
+          12322,
+          4118
+        ],
+        [
+          2394,
+          26838,
+          8517858
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.28412654491791184,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.28412654491791184,
+      "sampled_slices": 33,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0185": {
+      "classes": {
+        "background": {
+          "dice": 0.994765568008839,
+          "fn": 17037,
+          "fp": 91966,
+          "iou": 0.9895856492285232,
+          "tp": 10357612
+        },
+        "liver": {
+          "dice": 0.020480936271372405,
+          "fn": 81593,
+          "fp": 4111,
+          "iou": 0.010346420323325636,
+          "tp": 896
+        },
+        "spleen": {
+          "dice": 0.5255782062645283,
+          "fn": 12908,
+          "fp": 15461,
+          "iou": 0.35646394301658235,
+          "tp": 15714
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          896,
+          96,
+          81497
+        ],
+        [
+          2439,
+          15714,
+          10469
+        ],
+        [
+          1672,
+          15365,
+          10357612
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.35646394301658235,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35646394301658235,
+      "sampled_slices": 40,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0188": {
+      "classes": {
+        "background": {
+          "dice": 0.9918456965659046,
+          "fn": 39861,
+          "fp": 133690,
+          "iou": 0.9838233028291021,
+          "tp": 10554906
+        },
+        "liver": {
+          "dice": 0.1318594188992755,
+          "fn": 130925,
+          "fp": 20174,
+          "iou": 0.07058324209283157,
+          "tp": 11475
+        },
+        "spleen": {
+          "dice": 0.41207417439316596,
+          "fn": 2826,
+          "fp": 19748,
+          "iou": 0.25950467443004754,
+          "tp": 7911
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          11475,
+          61,
+          130864
+        ],
+        [
+          0,
+          7911,
+          2826
+        ],
+        [
+          20174,
+          19687,
+          10554906
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.25950467443004754,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.25950467443004754,
+      "sampled_slices": 41,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0190": {
+      "classes": {
+        "background": {
+          "dice": 0.9929750202610759,
+          "fn": 32525,
+          "fp": 131787,
+          "iou": 0.9860480526694673,
+          "tp": 11612682
+        },
+        "liver": {
+          "dice": 0.06509126927975095,
+          "fn": 128568,
+          "fp": 3572,
+          "iou": 0.03364048559309639,
+          "tp": 4600
+        },
+        "spleen": {
+          "dice": 0.479594472426708,
+          "fn": 3251,
+          "fp": 28985,
+          "iou": 0.3154385219791888,
+          "tp": 14854
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4600,
+          32,
+          128536
+        ],
+        [
+          0,
+          14854,
+          3251
+        ],
+        [
+          3572,
+          28953,
+          11612682
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.3154385219791888,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3154385219791888,
+      "sampled_slices": 45,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0192": {
+      "classes": {
+        "background": {
+          "dice": 0.9957530987763948,
+          "fn": 14164,
+          "fp": 76673,
+          "iou": 0.9915421173449863,
+          "tp": 10649085
+        },
+        "liver": {
+          "dice": 0.07627520073941424,
+          "fn": 75355,
+          "fp": 4598,
+          "iou": 0.03964974655872391,
+          "tp": 3301
+        },
+        "spleen": {
+          "dice": 0.46241232836115775,
+          "fn": 1318,
+          "fp": 9566,
+          "iou": 0.30073883713459687,
+          "tp": 4681
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3301,
+          0,
+          75355
+        ],
+        [
+          0,
+          4681,
+          1318
+        ],
+        [
+          4598,
+          9566,
+          10649085
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.30073883713459687,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.30073883713459687,
+      "sampled_slices": 41,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0196": {
+      "classes": {
+        "background": {
+          "dice": 0.9898470347652473,
+          "fn": 31417,
+          "fp": 126382,
+          "iou": 0.9798981627848941,
+          "tp": 7692180
+        },
+        "liver": {
+          "dice": 0.07664270733644193,
+          "fn": 121855,
+          "fp": 14186,
+          "iou": 0.03984839822990112,
+          "tp": 5646
+        },
+        "spleen": {
+          "dice": 0.4356288954735874,
+          "fn": 4695,
+          "fp": 17399,
+          "iou": 0.2784690245256523,
+          "tp": 8527
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5646,
+          56,
+          121799
+        ],
+        [
+          112,
+          8527,
+          4583
+        ],
+        [
+          14074,
+          17343,
+          7692180
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.2784690245256523,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2784690245256523,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0197": {
+      "classes": {
+        "background": {
+          "dice": 0.9811837564516253,
+          "fn": 43129,
+          "fp": 400848,
+          "iou": 0.9630625371993663,
+          "tp": 11575717
+        },
+        "liver": {
+          "dice": 0.06921145129852782,
+          "fn": 395688,
+          "fp": 4969,
+          "iou": 0.03584620974941825,
+          "tp": 14896
+        },
+        "spleen": {
+          "dice": 0.5239856436293605,
+          "fn": 5251,
+          "fp": 38251,
+          "iou": 0.35500037067239976,
+          "tp": 23943
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          14896,
+          91,
+          395597
+        ],
+        [
+          0,
+          23943,
+          5251
+        ],
+        [
+          4969,
+          38160,
+          11575717
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.35500037067239976,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35500037067239976,
+      "sampled_slices": 46,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0200": {
+      "classes": {
+        "background": {
+          "dice": 0.9937437149365799,
+          "fn": 23431,
+          "fp": 116463,
+          "iou": 0.9875652253679571,
+          "tp": 11110330
+        },
+        "liver": {
+          "dice": 0.12427918515619808,
+          "fn": 109339,
+          "fp": 9266,
+          "iou": 0.06625676069311373,
+          "tp": 8416
+        },
+        "spleen": {
+          "dice": 0.5453268034633109,
+          "fn": 7481,
+          "fp": 14522,
+          "iou": 0.3748792545030968,
+          "tp": 13195
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8416,
+          0,
+          109339
+        ],
+        [
+          357,
+          13195,
+          7124
+        ],
+        [
+          8909,
+          14522,
+          11110330
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3748792545030968,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3748792545030968,
+      "sampled_slices": 43,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0203": {
+      "classes": {
+        "background": {
+          "dice": 0.9889608050540697,
+          "fn": 118678,
+          "fp": 332676,
+          "iou": 0.9781626765784868,
+          "tp": 20217571
+        },
+        "liver": {
+          "dice": 0.05443102401973259,
+          "fn": 320981,
+          "fp": 65439,
+          "iou": 0.02797691816210614,
+          "tp": 11122
+        },
+        "spleen": {
+          "dice": 0.4498187584956955,
+          "fn": 13227,
+          "fp": 54771,
+          "iou": 0.29017172086225795,
+          "tp": 27797
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          11122,
+          274,
+          320707
+        ],
+        [
+          1258,
+          27797,
+          11969
+        ],
+        [
+          64181,
+          54497,
+          20217571
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.29017172086225795,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.29017172086225795,
+      "sampled_slices": 79,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0204": {
+      "classes": {
+        "background": {
+          "dice": 0.9823044074600071,
+          "fn": 91253,
+          "fp": 545764,
+          "iou": 0.9652241934234427,
+          "tp": 17680804
+        },
+        "liver": {
+          "dice": 0.010217841792440913,
+          "fn": 502119,
+          "fp": 77733,
+          "iou": 0.005135156002024552,
+          "tp": 2993
+        },
+        "spleen": {
+          "dice": 0.4989066267923974,
+          "fn": 44050,
+          "fp": 13925,
+          "iou": 0.3323621539453683,
+          "tp": 28861
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2993,
+          0,
+          502119
+        ],
+        [
+          405,
+          28861,
+          43645
+        ],
+        [
+          77328,
+          13925,
+          17680804
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.3323621539453683,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3323621539453683,
+      "sampled_slices": 70,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0206": {
+      "classes": {
+        "background": {
+          "dice": 0.9867255892183172,
+          "fn": 153762,
+          "fp": 537685,
+          "iou": 0.9737989815188517,
+          "tp": 25698634
+        },
+        "liver": {
+          "dice": 0.09230351567802361,
+          "fn": 527024,
+          "fp": 34684,
+          "iou": 0.04838480148000569,
+          "tp": 28560
+        },
+        "spleen": {
+          "dice": 0.40286709157180967,
+          "fn": 19103,
+          "fp": 127520,
+          "iou": 0.25224393627220987,
+          "tp": 49461
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          28560,
+          0,
+          527024
+        ],
+        [
+          8442,
+          49461,
+          10661
+        ],
+        [
+          26242,
+          127520,
+          25698634
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.25224393627220987,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.25224393627220987,
+      "sampled_slices": 101,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0212": {
+      "classes": {
+        "background": {
+          "dice": 0.9799306874707536,
+          "fn": 148137,
+          "fp": 591560,
+          "iou": 0.9606510807006147,
+          "tp": 18058710
+        },
+        "liver": {
+          "dice": 0.08633769256344896,
+          "fn": 527220,
+          "fp": 132298,
+          "iou": 0.04511647234098619,
+          "tp": 31161
+        },
+        "spleen": {
+          "dice": 0.4971404001672763,
+          "fn": 66938,
+          "fp": 18437,
+          "iou": 0.3307963034089217,
+          "tp": 42202
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          31161,
+          776,
+          526444
+        ],
+        [
+          1822,
+          42202,
+          65116
+        ],
+        [
+          130476,
+          17661,
+          18058710
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3307963034089217,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3307963034089217,
+      "sampled_slices": 72,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0214": {
+      "classes": {
+        "background": {
+          "dice": 0.9921754167168441,
+          "fn": 68325,
+          "fp": 382727,
+          "iou": 0.9844723309731818,
+          "tp": 28597223
+        },
+        "liver": {
+          "dice": 0.06547749271959123,
+          "fn": 373005,
+          "fp": 11437,
+          "iou": 0.03384684979015355,
+          "tp": 13468
+        },
+        "spleen": {
+          "dice": 0.5190665171253559,
+          "fn": 9864,
+          "fp": 57030,
+          "iou": 0.35049954851300574,
+          "tp": 36099
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          13468,
+          142,
+          372863
+        ],
+        [
+          0,
+          36099,
+          9864
+        ],
+        [
+          11437,
+          56888,
+          28597223
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.35049954851300574,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.35049954851300574,
+      "sampled_slices": 111,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0215": {
+      "classes": {
+        "background": {
+          "dice": 0.9854068452594904,
+          "fn": 76125,
+          "fp": 479890,
+          "iou": 0.9712334847276948,
+          "tp": 18772534
+        },
+        "liver": {
+          "dice": 0.06813340105986976,
+          "fn": 471709,
+          "fp": 19955,
+          "iou": 0.03526817074080033,
+          "tp": 17974
+        },
+        "spleen": {
+          "dice": 0.6136391941500561,
+          "fn": 8579,
+          "fp": 56568,
+          "iou": 0.4426258962030082,
+          "tp": 51735
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          17974,
+          398,
+          471311
+        ],
+        [
+          0,
+          51735,
+          8579
+        ],
+        [
+          19955,
+          56170,
+          18772534
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.4426258962030082,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4426258962030082,
+      "sampled_slices": 74,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0218": {
+      "classes": {
+        "background": {
+          "dice": 0.987213510591523,
+          "fn": 28209,
+          "fp": 354876,
+          "iou": 0.9747498815551043,
+          "tp": 14788527
+        },
+        "liver": {
+          "dice": 0.08647915220798665,
+          "fn": 327928,
+          "fp": 23519,
+          "iou": 0.04519373400492282,
+          "tp": 16635
+        },
+        "spleen": {
+          "dice": 0.477070542538529,
+          "fn": 27823,
+          "fp": 5565,
+          "iou": 0.31325846394339546,
+          "tp": 15230
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          16635,
+          0,
+          327928
+        ],
+        [
+          875,
+          15230,
+          26948
+        ],
+        [
+          22644,
+          5565,
+          14788527
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.31325846394339546,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.31325846394339546,
+      "sampled_slices": 58,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0219": {
+      "classes": {
+        "background": {
+          "dice": 0.9868111182235768,
+          "fn": 54626,
+          "fp": 408298,
+          "iou": 0.973965601056934,
+          "tp": 17318320
+        },
+        "liver": {
+          "dice": 0.045312338401075604,
+          "fn": 394389,
+          "fp": 48693,
+          "iou": 0.023181370247157718,
+          "tp": 10515
+        },
+        "spleen": {
+          "dice": 0.7742867543340766,
+          "fn": 13909,
+          "fp": 5933,
+          "iou": 0.6317030162412993,
+          "tp": 34033
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10515,
+          0,
+          394389
+        ],
+        [
+          0,
+          34033,
+          13909
+        ],
+        [
+          48693,
+          5933,
+          17318320
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.6317030162412993,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.6317030162412993,
+      "sampled_slices": 68,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0223": {
+      "classes": {
+        "background": {
+          "dice": 0.9847144983544124,
+          "fn": 96498,
+          "fp": 445428,
+          "iou": 0.9698892545578308,
+          "tp": 17455835
+        },
+        "liver": {
+          "dice": 0.12238637645201308,
+          "fn": 433600,
+          "fp": 33308,
+          "iou": 0.0651818749699678,
+          "tp": 32556
+        },
+        "spleen": {
+          "dice": 0.5892061222773526,
+          "fn": 13397,
+          "fp": 64759,
+          "iou": 0.4176415361459249,
+          "tp": 56050
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          32556,
+          799,
+          432801
+        ],
+        [
+          770,
+          56050,
+          12627
+        ],
+        [
+          32538,
+          63960,
+          17455835
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4176415361459249,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4176415361459249,
+      "sampled_slices": 69,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0225": {
+      "classes": {
+        "background": {
+          "dice": 0.9866614979793865,
+          "fn": 162502,
+          "fp": 332292,
+          "iou": 0.9736741434495654,
+          "tp": 18300188
+        },
+        "liver": {
+          "dice": 0.19651079748342118,
+          "fn": 324356,
+          "fp": 30043,
+          "iou": 0.10896144939998038,
+          "tp": 43338
+        },
+        "spleen": {
+          "dice": 0.31712401937023216,
+          "fn": 10291,
+          "fp": 134814,
+          "iou": 0.1884417051644873,
+          "tp": 33693
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          43338,
+          439,
+          323917
+        ],
+        [
+          1916,
+          33693,
+          8375
+        ],
+        [
+          28127,
+          134375,
+          18300188
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.1884417051644873,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.1884417051644873,
+      "sampled_slices": 72,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0226": {
+      "classes": {
+        "background": {
+          "dice": 0.9897634763728121,
+          "fn": 99509,
+          "fp": 434988,
+          "iou": 0.9797344020181843,
+          "tp": 25840101
+        },
+        "liver": {
+          "dice": 0.12494155755766814,
+          "fn": 429523,
+          "fp": 14052,
+          "iou": 0.06663342044684603,
+          "tp": 31667
+        },
+        "spleen": {
+          "dice": 0.601270088128564,
+          "fn": 6153,
+          "fp": 86145,
+          "iou": 0.42986861367974355,
+          "tp": 69591
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          31667,
+          588,
+          428935
+        ],
+        [
+          100,
+          69591,
+          6053
+        ],
+        [
+          13952,
+          85557,
+          25840101
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.42986861367974355,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.42986861367974355,
+      "sampled_slices": 101,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0228": {
+      "classes": {
+        "background": {
+          "dice": 0.9890270735950362,
+          "fn": 122819,
+          "fp": 439285,
+          "iou": 0.9782923437050214,
+          "tp": 25332170
+        },
+        "liver": {
+          "dice": 0.051833586457568984,
+          "fn": 420135,
+          "fp": 24373,
+          "iou": 0.02660634435398044,
+          "tp": 12150
+        },
+        "spleen": {
+          "dice": 0.4294657364044729,
+          "fn": 20047,
+          "fp": 99343,
+          "iou": 0.2734520006085501,
+          "tp": 44935
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          12150,
+          663,
+          419472
+        ],
+        [
+          234,
+          44935,
+          19813
+        ],
+        [
+          24139,
+          98680,
+          25332170
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.2734520006085501,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2734520006085501,
+      "sampled_slices": 99,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0230": {
+      "classes": {
+        "background": {
+          "dice": 0.9875621761647705,
+          "fn": 39865,
+          "fp": 396991,
+          "iou": 0.9754299502795862,
+          "tp": 17343165
+        },
+        "liver": {
+          "dice": 0.057768476163856865,
+          "fn": 380436,
+          "fp": 34209,
+          "iou": 0.029743352146688006,
+          "tp": 12711
+        },
+        "spleen": {
+          "dice": 0.7396270844890243,
+          "fn": 16949,
+          "fp": 6050,
+          "iou": 0.5868319410760802,
+          "tp": 32666
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          12711,
+          394,
+          380042
+        ],
+        [
+          0,
+          32666,
+          16949
+        ],
+        [
+          34209,
+          5656,
+          17343165
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.5868319410760802,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5868319410760802,
+      "sampled_slices": 68,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0231": {
+      "classes": {
+        "background": {
+          "dice": 0.9884304742689584,
+          "fn": 19184,
+          "fp": 165851,
+          "iou": 0.9771255945602344,
+          "tp": 7904137
+        },
+        "liver": {
+          "dice": 0.21448192212332554,
+          "fn": 157616,
+          "fp": 18538,
+          "iou": 0.12012307507879502,
+          "tp": 24049
+        },
+        "spleen": {
+          "dice": 0.6948285124551136,
+          "fn": 9191,
+          "fp": 1602,
+          "iou": 0.5323656845753899,
+          "tp": 12287
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          24049,
+          0,
+          157616
+        ],
+        [
+          956,
+          12287,
+          8235
+        ],
+        [
+          17582,
+          1602,
+          7904137
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.5323656845753899,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5323656845753899,
+      "sampled_slices": 31,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0233": {
+      "classes": {
+        "background": {
+          "dice": 0.9902419251974588,
+          "fn": 81821,
+          "fp": 438782,
+          "iou": 0.9806724500728565,
+          "tp": 26415196
+        },
+        "liver": {
+          "dice": 0.06386331998503683,
+          "fn": 426381,
+          "fp": 31578,
+          "iou": 0.03298492334980362,
+          "tp": 15621
+        },
+        "spleen": {
+          "dice": 0.6120345827036936,
+          "fn": 12401,
+          "fp": 50243,
+          "iou": 0.44095809238238026,
+          "tp": 49412
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          15621,
+          0,
+          426381
+        ],
+        [
+          0,
+          49412,
+          12401
+        ],
+        [
+          31578,
+          50243,
+          26415196
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.44095809238238026,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.44095809238238026,
+      "sampled_slices": 103,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0235": {
+      "classes": {
+        "background": {
+          "dice": 0.9864696479879571,
+          "fn": 76214,
+          "fp": 384408,
+          "iou": 0.9733005489471871,
+          "tp": 16791493
+        },
+        "liver": {
+          "dice": 0.01292261843592642,
+          "fn": 375009,
+          "fp": 9201,
+          "iou": 0.006503329239123408,
+          "tp": 2515
+        },
+        "spleen": {
+          "dice": 0.5496238834038552,
+          "fn": 9511,
+          "fp": 67125,
+          "iou": 0.378952657255385,
+          "tp": 46762
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2515,
+          0,
+          375009
+        ],
+        [
+          112,
+          46762,
+          9399
+        ],
+        [
+          9089,
+          67125,
+          16791493
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.378952657255385,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.378952657255385,
+      "sampled_slices": 66,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0237": {
+      "classes": {
+        "background": {
+          "dice": 0.9865226926416613,
+          "fn": 86849,
+          "fp": 593753,
+          "iou": 0.9734038300404224,
+          "tp": 24909624
+        },
+        "liver": {
+          "dice": 0.08246411752214158,
+          "fn": 578203,
+          "fp": 9409,
+          "iou": 0.04300525391763759,
+          "tp": 26406
+        },
+        "spleen": {
+          "dice": 0.609660345905397,
+          "fn": 15886,
+          "fp": 77776,
+          "iou": 0.4384974161600902,
+          "tp": 73144
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          26406,
+          255,
+          577948
+        ],
+        [
+          81,
+          73144,
+          15805
+        ],
+        [
+          9328,
+          77521,
+          24909624
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4384974161600902,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4384974161600902,
+      "sampled_slices": 98,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0238": {
+      "classes": {
+        "background": {
+          "dice": 0.9743836068841177,
+          "fn": 40385,
+          "fp": 883190,
+          "iou": 0.9500468337132206,
+          "tp": 17565243
+        },
+        "liver": {
+          "dice": 0.11561500993859647,
+          "fn": 809733,
+          "fp": 38738,
+          "iou": 0.061354240533846055,
+          "tp": 55460
+        },
+        "spleen": {
+          "dice": 0.6160495933572201,
+          "fn": 76411,
+          "fp": 4601,
+          "iou": 0.445138489356456,
+          "tp": 64992
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          55460,
+          242,
+          809491
+        ],
+        [
+          2712,
+          64992,
+          73699
+        ],
+        [
+          36026,
+          4359,
+          17565243
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.445138489356456,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.445138489356456,
+      "sampled_slices": 71,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0242": {
+      "classes": {
+        "background": {
+          "dice": 0.9859353313912317,
+          "fn": 178853,
+          "fp": 407767,
+          "iou": 0.9722608053625138,
+          "tp": 20561074
+        },
+        "liver": {
+          "dice": 0.08972140639241856,
+          "fn": 395235,
+          "fp": 27208,
+          "iou": 0.046967707586032637,
+          "tp": 20819
+        },
+        "spleen": {
+          "dice": 0.43999741917080676,
+          "fn": 12898,
+          "fp": 152011,
+          "iou": 0.2820491610577551,
+          "tp": 64785
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          20819,
+          285,
+          394950
+        ],
+        [
+          81,
+          64785,
+          12817
+        ],
+        [
+          27127,
+          151726,
+          20561074
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.2820491610577551,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2820491610577551,
+      "sampled_slices": 81,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0245": {
+      "classes": {
+        "background": {
+          "dice": 0.9938270718410682,
+          "fn": 64044,
+          "fp": 173645,
+          "iou": 0.9877298862130451,
+          "tp": 19133688
+        },
+        "liver": {
+          "dice": 0.06433384993121702,
+          "fn": 160964,
+          "fp": 53966,
+          "iou": 0.03323602571080295,
+          "tp": 7389
+        },
+        "spleen": {
+          "dice": 0.6013847359247829,
+          "fn": 13766,
+          "fp": 11163,
+          "iou": 0.4299858233868386,
+          "tp": 18805
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          7389,
+          0,
+          160964
+        ],
+        [
+          1085,
+          18805,
+          12681
+        ],
+        [
+          52881,
+          11163,
+          19133688
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.4299858233868386,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4299858233868386,
+      "sampled_slices": 74,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0248": {
+      "classes": {
+        "background": {
+          "dice": 0.9887281171885077,
+          "fn": 69794,
+          "fp": 407235,
+          "iou": 0.9777075126816447,
+          "tp": 20921615
+        },
+        "liver": {
+          "dice": 0.13739917168884871,
+          "fn": 395198,
+          "fp": 6573,
+          "iou": 0.07376737387872347,
+          "tp": 31998
+        },
+        "spleen": {
+          "dice": 0.6329977138965903,
+          "fn": 12134,
+          "fp": 63318,
+          "iou": 0.46305534404110416,
+          "tp": 65069
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          31998,
+          97,
+          395101
+        ],
+        [
+          0,
+          65069,
+          12134
+        ],
+        [
+          6573,
+          63221,
+          20921615
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.46305534404110416,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.46305534404110416,
+      "sampled_slices": 82,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0250": {
+      "classes": {
+        "background": {
+          "dice": 0.9889612478976402,
+          "fn": 170191,
+          "fp": 372411,
+          "iou": 0.9781635430305599,
+          "tp": 24305843
+        },
+        "liver": {
+          "dice": 0.09294256733602906,
+          "fn": 362011,
+          "fp": 61505,
+          "iou": 0.04873611341961394,
+          "tp": 21698
+        },
+        "spleen": {
+          "dice": 0.3505586592178771,
+          "fn": 11307,
+          "fp": 109593,
+          "iou": 0.21253175275190517,
+          "tp": 32630
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          21698,
+          712,
+          361299
+        ],
+        [
+          195,
+          32630,
+          11112
+        ],
+        [
+          61310,
+          108881,
+          24305843
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.21253175275190517,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.21253175275190517,
+      "sampled_slices": 95,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0255": {
+      "classes": {
+        "background": {
+          "dice": 0.9892626221676288,
+          "fn": 67849,
+          "fp": 443508,
+          "iou": 0.9787533773503092,
+          "tp": 23556327
+        },
+        "liver": {
+          "dice": 0.03665130218374286,
+          "fn": 430553,
+          "fp": 9181,
+          "iou": 0.01866774976065557,
+          "tp": 8365
+        },
+        "spleen": {
+          "dice": 0.5273826296414126,
+          "fn": 13540,
+          "fp": 59253,
+          "iou": 0.3581260416023702,
+          "tp": 40614
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          8365,
+          0,
+          430553
+        ],
+        [
+          585,
+          40614,
+          12955
+        ],
+        [
+          8596,
+          59253,
+          23556327
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3581260416023702,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3581260416023702,
+      "sampled_slices": 92,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0257": {
+      "classes": {
+        "background": {
+          "dice": 0.9827742550618006,
+          "fn": 29707,
+          "fp": 270036,
+          "iou": 0.9661319131492373,
+          "tp": 8550565
+        },
+        "liver": {
+          "dice": 0.14984666796935753,
+          "fn": 192068,
+          "fp": 21119,
+          "iou": 0.08099148615152495,
+          "tp": 18788
+        },
+        "spleen": {
+          "dice": 0.5008612967684145,
+          "fn": 78154,
+          "fp": 8774,
+          "iou": 0.33409937031759895,
+          "tp": 43614
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          18788,
+          0,
+          192068
+        ],
+        [
+          186,
+          43614,
+          77968
+        ],
+        [
+          20933,
+          8774,
+          8550565
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.33409937031759895,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.33409937031759895,
+      "sampled_slices": 34,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0263": {
+      "classes": {
+        "background": {
+          "dice": 0.9832285453390334,
+          "fn": 41360,
+          "fp": 311193,
+          "iou": 0.9670103746833472,
+          "tp": 10334231
+        },
+        "liver": {
+          "dice": 0.10591053781568527,
+          "fn": 300305,
+          "fp": 22143,
+          "iou": 0.05591633337822724,
+          "tp": 19098
+        },
+        "spleen": {
+          "dice": 0.7306940928085222,
+          "fn": 11206,
+          "fp": 19535,
+          "iou": 0.5756642970529368,
+          "tp": 41704
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          19098,
+          251,
+          300054
+        ],
+        [
+          67,
+          41704,
+          11139
+        ],
+        [
+          22076,
+          19284,
+          10334231
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.5756642970529368,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5756642970529368,
+      "sampled_slices": 41,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0268": {
+      "classes": {
+        "background": {
+          "dice": 0.9753038029374765,
+          "fn": 133788,
+          "fp": 668097,
+          "iou": 0.951798011677374,
+          "tp": 15834047
+        },
+        "liver": {
+          "dice": 0.15254475245596216,
+          "fn": 637847,
+          "fp": 32174,
+          "iou": 0.08257020171868924,
+          "tp": 60303
+        },
+        "spleen": {
+          "dice": 0.5314233594031842,
+          "fn": 33158,
+          "fp": 104522,
+          "iou": 0.3618628709681905,
+          "tp": 78073
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          60303,
+          635,
+          637212
+        ],
+        [
+          2273,
+          78073,
+          30885
+        ],
+        [
+          29901,
+          103887,
+          15834047
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3618628709681905,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3618628709681905,
+      "sampled_slices": 64,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0272": {
+      "classes": {
+        "background": {
+          "dice": 0.983026392715231,
+          "fn": 86754,
+          "fp": 471053,
+          "iou": 0.9666193750492953,
+          "tp": 16152695
+        },
+        "liver": {
+          "dice": 0.08855705776974782,
+          "fn": 452359,
+          "fp": 23859,
+          "iou": 0.04632995095653776,
+          "tp": 23135
+        },
+        "spleen": {
+          "dice": 0.49805922475658826,
+          "fn": 20250,
+          "fp": 64451,
+          "iou": 0.3316104289637322,
+          "tp": 42023
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          23135,
+          0,
+          452359
+        ],
+        [
+          1556,
+          42023,
+          18694
+        ],
+        [
+          22303,
+          64451,
+          16152695
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.3316104289637322,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3316104289637322,
+      "sampled_slices": 64,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0273": {
+      "classes": {
+        "background": {
+          "dice": 0.9875487993002074,
+          "fn": 81394,
+          "fp": 445270,
+          "iou": 0.9754038501980412,
+          "tp": 20885793
+        },
+        "liver": {
+          "dice": 0.08138762338648443,
+          "fn": 429604,
+          "fp": 34964,
+          "iou": 0.04242004501719063,
+          "tp": 20580
+        },
+        "spleen": {
+          "dice": 0.6665707372707022,
+          "fn": 15900,
+          "fp": 46664,
+          "iou": 0.4998920871935476,
+          "tp": 62537
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          20580,
+          0,
+          429604
+        ],
+        [
+          234,
+          62537,
+          15666
+        ],
+        [
+          34730,
+          46664,
+          20885793
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.4998920871935476,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4998920871935476,
+      "sampled_slices": 82,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0276": {
+      "classes": {
+        "background": {
+          "dice": 0.9860333711633511,
+          "fn": 65996,
+          "fp": 394094,
+          "iou": 0.9724515019736434,
+          "tp": 16241002
+        },
+        "liver": {
+          "dice": 0.05240589842455788,
+          "fn": 381051,
+          "fp": 13639,
+          "iou": 0.02690801865859311,
+          "tp": 10914
+        },
+        "spleen": {
+          "dice": 0.6440812991522827,
+          "fn": 15191,
+          "fp": 54505,
+          "iou": 0.47501468838036126,
+          "tp": 63062
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10914,
+          115,
+          380936
+        ],
+        [
+          2033,
+          63062,
+          13158
+        ],
+        [
+          11606,
+          54390,
+          16241002
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.47501468838036126,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.47501468838036126,
+      "sampled_slices": 64,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0278": {
+      "classes": {
+        "background": {
+          "dice": 0.9827903681655806,
+          "fn": 182772,
+          "fp": 504696,
+          "iou": 0.9661630576513834,
+          "tp": 19629616
+        },
+        "liver": {
+          "dice": 0.14187970967592806,
+          "fn": 487124,
+          "fp": 69736,
+          "iou": 0.07635657950389371,
+          "tp": 46035
+        },
+        "spleen": {
+          "dice": 0.5068164934378283,
+          "fn": 25958,
+          "fp": 121422,
+          "iou": 0.3394200988763239,
+          "tp": 75727
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          46035,
+          972,
+          486152
+        ],
+        [
+          7414,
+          75727,
+          18544
+        ],
+        [
+          62322,
+          120450,
+          19629616
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.3394200988763239,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3394200988763239,
+      "sampled_slices": 78,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0279": {
+      "classes": {
+        "background": {
+          "dice": 0.9859993450415129,
+          "fn": 164161,
+          "fp": 686748,
+          "iou": 0.9723853137766262,
+          "tp": 29962731
+        },
+        "liver": {
+          "dice": 0.07776820138541872,
+          "fn": 653074,
+          "fp": 151588,
+          "iou": 0.04045724425195179,
+          "tp": 33927
+        },
+        "spleen": {
+          "dice": 0.745657471084354,
+          "fn": 38159,
+          "fp": 17058,
+          "iou": 0.5944608062751089,
+          "tp": 80940
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          33927,
+          56,
+          653018
+        ],
+        [
+          4429,
+          80940,
+          33730
+        ],
+        [
+          147159,
+          17002,
+          29962731
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.5944608062751089,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5944608062751089,
+      "sampled_slices": 118,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0281": {
+      "classes": {
+        "background": {
+          "dice": 0.9830378391475202,
+          "fn": 107459,
+          "fp": 494744,
+          "iou": 0.9666415103620747,
+          "tp": 17450263
+        },
+        "liver": {
+          "dice": 0.09787265855380654,
+          "fn": 442345,
+          "fp": 100668,
+          "iou": 0.05145431455677076,
+          "tp": 29456
+        },
+        "spleen": {
+          "dice": 0.16636243646269203,
+          "fn": 52489,
+          "fp": 6881,
+          "iou": 0.09072809140196648,
+          "tp": 5924
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          29456,
+          0,
+          442345
+        ],
+        [
+          90,
+          5924,
+          52399
+        ],
+        [
+          100578,
+          6881,
+          17450263
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.09072809140196648,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.09072809140196648,
+      "sampled_slices": 69,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0284": {
+      "classes": {
+        "background": {
+          "dice": 0.9869847739314274,
+          "fn": 36160,
+          "fp": 393897,
+          "iou": 0.974303987277499,
+          "tp": 16306275
+        },
+        "liver": {
+          "dice": 0.10306772952537224,
+          "fn": 376798,
+          "fp": 27705,
+          "iou": 0.05433390065085659,
+          "tp": 23241
+        },
+        "spleen": {
+          "dice": 0.5799802761341223,
+          "fn": 17099,
+          "fp": 8455,
+          "iou": 0.4084311410514619,
+          "tp": 17643
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          23241,
+          0,
+          376798
+        ],
+        [
+          0,
+          17643,
+          17099
+        ],
+        [
+          27705,
+          8455,
+          16306275
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4084311410514619,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4084311410514619,
+      "sampled_slices": 64,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0286": {
+      "classes": {
+        "background": {
+          "dice": 0.9875404677993852,
+          "fn": 30279,
+          "fp": 465089,
+          "iou": 0.9753875946556925,
+          "tp": 19631393
+        },
+        "liver": {
+          "dice": 0.07892139345766411,
+          "fn": 449722,
+          "fp": 27125,
+          "iou": 0.04108181372115284,
+          "tp": 20429
+        },
+        "spleen": {
+          "dice": 0.8036303105484696,
+          "fn": 15367,
+          "fp": 3154,
+          "iou": 0.6717240645881707,
+          "tp": 37898
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          20429,
+          0,
+          449722
+        ],
+        [
+          0,
+          37898,
+          15367
+        ],
+        [
+          27125,
+          3154,
+          19631393
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.6717240645881707,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.6717240645881707,
+      "sampled_slices": 77,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0288": {
+      "classes": {
+        "background": {
+          "dice": 0.9896063749392885,
+          "fn": 42759,
+          "fp": 194049,
+          "iou": 0.9794265822686935,
+          "tp": 11273579
+        },
+        "liver": {
+          "dice": 0.12766963383220842,
+          "fn": 191478,
+          "fp": 22550,
+          "iou": 0.06818755714223519,
+          "tp": 15662
+        },
+        "spleen": {
+          "dice": 0.401179041520557,
+          "fn": 2964,
+          "fp": 20602,
+          "iou": 0.25092180546726,
+          "tp": 7894
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          15662,
+          249,
+          191229
+        ],
+        [
+          144,
+          7894,
+          2820
+        ],
+        [
+          22406,
+          20353,
+          11273579
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.25092180546726,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.25092180546726,
+      "sampled_slices": 44,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0289": {
+      "classes": {
+        "background": {
+          "dice": 0.9861924404258419,
+          "fn": 102774,
+          "fp": 416273,
+          "iou": 0.9727609851716674,
+          "tp": 18536231
+        },
+        "liver": {
+          "dice": 0.13116138573608638,
+          "fn": 394324,
+          "fp": 48053,
+          "iou": 0.07018336668292109,
+          "tp": 33391
+        },
+        "spleen": {
+          "dice": 0.5471930191000023,
+          "fn": 22636,
+          "fp": 55408,
+          "iou": 0.37664536741214055,
+          "tp": 47156
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          33391,
+          47,
+          394277
+        ],
+        [
+          640,
+          47156,
+          21996
+        ],
+        [
+          47413,
+          55361,
+          18536231
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.37664536741214055,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.37664536741214055,
+      "sampled_slices": 73,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0290": {
+      "classes": {
+        "background": {
+          "dice": 0.9863573263030342,
+          "fn": 70082,
+          "fp": 414984,
+          "iou": 0.973081887629675,
+          "tp": 17534994
+        },
+        "liver": {
+          "dice": 0.08758161053556675,
+          "fn": 410132,
+          "fp": 6189,
+          "iou": 0.04579626038844654,
+          "tp": 19981
+        },
+        "spleen": {
+          "dice": 0.5630169872671468,
+          "fn": 6429,
+          "fp": 65470,
+          "iou": 0.3918049011563481,
+          "tp": 46318
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          19981,
+          1577,
+          408555
+        ],
+        [
+          0,
+          46318,
+          6429
+        ],
+        [
+          6189,
+          63893,
+          17534994
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3918049011563481,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3918049011563481,
+      "sampled_slices": 69,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0292": {
+      "classes": {
+        "background": {
+          "dice": 0.9879020965529083,
+          "fn": 6665,
+          "fp": 174552,
+          "iou": 0.9760934126908324,
+          "tp": 7398995
+        },
+        "liver": {
+          "dice": 0.0528224816410348,
+          "fn": 166162,
+          "fp": 3576,
+          "iou": 0.02712771750032957,
+          "tp": 4733
+        },
+        "spleen": {
+          "dice": 0.743910668030735,
+          "fn": 8533,
+          "fp": 3232,
+          "iou": 0.5922434408900288,
+          "tp": 17088
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4733,
+          71,
+          166091
+        ],
+        [
+          72,
+          17088,
+          8461
+        ],
+        [
+          3504,
+          3161,
+          7398995
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.5922434408900288,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5922434408900288,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0293": {
+      "classes": {
+        "background": {
+          "dice": 0.9755148947411372,
+          "fn": 145589,
+          "fp": 902155,
+          "iou": 0.9522001732710871,
+          "tp": 20871666
+        },
+        "liver": {
+          "dice": 0.10178454360082649,
+          "fn": 858921,
+          "fp": 134402,
+          "iou": 0.053621175224179786,
+          "tp": 56281
+        },
+        "spleen": {
+          "dice": 0.6105661483896643,
+          "fn": 43913,
+          "fp": 11866,
+          "iou": 0.4394352042610924,
+          "tp": 43726
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          56281,
+          11,
+          858910
+        ],
+        [
+          668,
+          43726,
+          43245
+        ],
+        [
+          133734,
+          11855,
+          20871666
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.4394352042610924,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4394352042610924,
+      "sampled_slices": 84,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0299": {
+      "classes": {
+        "background": {
+          "dice": 0.9907450667714073,
+          "fn": 49507,
+          "fp": 214585,
+          "iou": 0.9816598702193382,
+          "tp": 14135588
+        },
+        "liver": {
+          "dice": 0.04522230419910123,
+          "fn": 195289,
+          "fp": 46708,
+          "iou": 0.02313424400955887,
+          "tp": 5731
+        },
+        "spleen": {
+          "dice": 0.45159510113981277,
+          "fn": 21167,
+          "fp": 4670,
+          "iou": 0.29165181631254283,
+          "tp": 10638
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          5731,
+          0,
+          195289
+        ],
+        [
+          1871,
+          10638,
+          19296
+        ],
+        [
+          44837,
+          4670,
+          14135588
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.29165181631254283,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.29165181631254283,
+      "sampled_slices": 55,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0302": {
+      "classes": {
+        "background": {
+          "dice": 0.985799758184555,
+          "fn": 47155,
+          "fp": 164778,
+          "iou": 0.9719971634200634,
+          "tp": 7356336
+        },
+        "liver": {
+          "dice": 0.12842552022106532,
+          "fn": 161180,
+          "fp": 10087,
+          "iou": 0.0686189738151562,
+          "tp": 12618
+        },
+        "spleen": {
+          "dice": 0.4507472009994714,
+          "fn": 6126,
+          "fp": 39596,
+          "iou": 0.2909449002062559,
+          "tp": 18761
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          12618,
+          1548,
+          159632
+        ],
+        [
+          980,
+          18761,
+          5146
+        ],
+        [
+          9107,
+          38048,
+          7356336
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.2909449002062559,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2909449002062559,
+      "sampled_slices": 29,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0304": {
+      "classes": {
+        "background": {
+          "dice": 0.9884890838221465,
+          "fn": 34687,
+          "fp": 316173,
+          "iou": 0.9772401543201348,
+          "tp": 15064886
+        },
+        "liver": {
+          "dice": 0.04323335002813383,
+          "fn": 304352,
+          "fp": 5118,
+          "iou": 0.02209427988194475,
+          "tp": 6992
+        },
+        "spleen": {
+          "dice": 0.6525685383147409,
+          "fn": 13519,
+          "fp": 31267,
+          "iou": 0.4843055523570458,
+          "tp": 42060
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          6992,
+          243,
+          304109
+        ],
+        [
+          1455,
+          42060,
+          12064
+        ],
+        [
+          3663,
+          31024,
+          15064886
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.4843055523570458,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4843055523570458,
+      "sampled_slices": 59,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0307": {
+      "classes": {
+        "background": {
+          "dice": 0.9855624967703294,
+          "fn": 131852,
+          "fp": 492589,
+          "iou": 0.9715359434490428,
+          "tp": 21313437
+        },
+        "liver": {
+          "dice": 0.1046388946756537,
+          "fn": 484799,
+          "fp": 48145,
+          "iou": 0.05520789383179161,
+          "tp": 31142
+        },
+        "spleen": {
+          "dice": 0.5133101642662756,
+          "fn": 9165,
+          "fp": 85082,
+          "iou": 0.345270514352405,
+          "tp": 49701
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          31142,
+          1285,
+          483514
+        ],
+        [
+          90,
+          49701,
+          9075
+        ],
+        [
+          48055,
+          83797,
+          21313437
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.345270514352405,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.345270514352405,
+      "sampled_slices": 84,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0309": {
+      "classes": {
+        "background": {
+          "dice": 0.9894720617537596,
+          "fn": 84749,
+          "fp": 344747,
+          "iou": 0.9791634890085047,
+          "tp": 20183168
+        },
+        "liver": {
+          "dice": 0.08962646371883888,
+          "fn": 330719,
+          "fp": 13069,
+          "iou": 0.04691567487545431,
+          "tp": 16923
+        },
+        "spleen": {
+          "dice": 0.6500085614344072,
+          "fn": 14098,
+          "fp": 71750,
+          "iou": 0.48149087680516045,
+          "tp": 79719
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          16923,
+          70,
+          330649
+        ],
+        [
+          0,
+          79719,
+          14098
+        ],
+        [
+          13069,
+          71680,
+          20183168
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.48149087680516045,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.48149087680516045,
+      "sampled_slices": 79,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0310": {
+      "classes": {
+        "background": {
+          "dice": 0.9891361454155152,
+          "fn": 92717,
+          "fp": 435672,
+          "iou": 0.9785058006867792,
+          "tp": 24054476
+        },
+        "liver": {
+          "dice": 0.07790880586142461,
+          "fn": 427255,
+          "fp": 9452,
+          "iou": 0.04053335559676243,
+          "tp": 18449
+        },
+        "spleen": {
+          "dice": 0.465507825662596,
+          "fn": 8576,
+          "fp": 83424,
+          "iou": 0.3033627889719301,
+          "tp": 40063
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          18449,
+          159,
+          427096
+        ],
+        [
+          0,
+          40063,
+          8576
+        ],
+        [
+          9452,
+          83265,
+          24054476
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3033627889719301,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3033627889719301,
+      "sampled_slices": 94,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0316": {
+      "classes": {
+        "background": {
+          "dice": 0.9881797344021213,
+          "fn": 31019,
+          "fp": 427222,
+          "iou": 0.9766356417245821,
+          "tp": 19154581
+        },
+        "liver": {
+          "dice": 0.06448683015440508,
+          "fn": 404266,
+          "fp": 26274,
+          "iou": 0.0333176912247771,
+          "tp": 14839
+        },
+        "spleen": {
+          "dice": 0.703710403387991,
+          "fn": 23028,
+          "fp": 4817,
+          "iou": 0.5428651168899395,
+          "tp": 33067
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          14839,
+          72,
+          404194
+        ],
+        [
+          0,
+          33067,
+          23028
+        ],
+        [
+          26274,
+          4745,
+          19154581
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.5428651168899395,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5428651168899395,
+      "sampled_slices": 75,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0321": {
+      "classes": {
+        "background": {
+          "dice": 0.9878230306274411,
+          "fn": 64289,
+          "fp": 338730,
+          "iou": 0.9759390506976122,
+          "tp": 16346902
+        },
+        "liver": {
+          "dice": 0.05762971949621776,
+          "fn": 333887,
+          "fp": 6336,
+          "iou": 0.029669790603092754,
+          "tp": 10403
+        },
+        "spleen": {
+          "dice": 0.34543383723338167,
+          "fn": 5054,
+          "fp": 58164,
+          "iou": 0.20877607980074844,
+          "tp": 16681
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          10403,
+          211,
+          333676
+        ],
+        [
+          0,
+          16681,
+          5054
+        ],
+        [
+          6336,
+          57953,
+          16346902
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.20877607980074844,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.20877607980074844,
+      "sampled_slices": 64,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0323": {
+      "classes": {
+        "background": {
+          "dice": 0.9861315625809727,
+          "fn": 130371,
+          "fp": 397899,
+          "iou": 0.972642530515435,
+          "tp": 18781630
+        },
+        "liver": {
+          "dice": 0.06590249988878556,
+          "fn": 384727,
+          "fp": 56224,
+          "iou": 0.03407403188567072,
+          "tp": 15555
+        },
+        "spleen": {
+          "dice": 0.6176081738483064,
+          "fn": 14199,
+          "fp": 75174,
+          "iou": 0.4467678137012758,
+          "tp": 72174
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          15555,
+          379,
+          384348
+        ],
+        [
+          648,
+          72174,
+          13551
+        ],
+        [
+          55576,
+          74795,
+          18781630
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4467678137012758,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4467678137012758,
+      "sampled_slices": 74,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0325": {
+      "classes": {
+        "background": {
+          "dice": 0.9890205781150178,
+          "fn": 37641,
+          "fp": 354197,
+          "iou": 0.9782796332995365,
+          "tp": 17648281
+        },
+        "liver": {
+          "dice": 0.1141661615101389,
+          "fn": 344462,
+          "fp": 31097,
+          "iou": 0.06053882329397638,
+          "tp": 24201
+        },
+        "spleen": {
+          "dice": 0.7367857536489741,
+          "fn": 9954,
+          "fp": 6763,
+          "iou": 0.5832627013012913,
+          "tp": 23397
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          24201,
+          219,
+          344243
+        ],
+        [
+          0,
+          23397,
+          9954
+        ],
+        [
+          31097,
+          6544,
+          17648281
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.5832627013012913,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5832627013012913,
+      "sampled_slices": 69,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0326": {
+      "classes": {
+        "background": {
+          "dice": 0.9859342077788956,
+          "fn": 81646,
+          "fp": 201416,
+          "iou": 0.9722586200441765,
+          "tp": 9920540
+        },
+        "liver": {
+          "dice": 0.05191255719369598,
+          "fn": 194053,
+          "fp": 39058,
+          "iou": 0.0266479604831874,
+          "tp": 6382
+        },
+        "spleen": {
+          "dice": 0.3507608625267111,
+          "fn": 7453,
+          "fp": 42678,
+          "iou": 0.21268041399023133,
+          "tp": 13542
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          6382,
+          0,
+          194053
+        ],
+        [
+          90,
+          13542,
+          7363
+        ],
+        [
+          38968,
+          42678,
+          9920540
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.21268041399023133,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.21268041399023133,
+      "sampled_slices": 39,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0332": {
+      "classes": {
+        "background": {
+          "dice": 0.9875877355175136,
+          "fn": 33123,
+          "fp": 453534,
+          "iou": 0.9754798219698945,
+          "tp": 19360548
+        },
+        "liver": {
+          "dice": 0.11541017499815402,
+          "fn": 432360,
+          "fp": 22880,
+          "iou": 0.06123888257649963,
+          "tp": 29697
+        },
+        "spleen": {
+          "dice": 0.7321074323284832,
+          "fn": 22008,
+          "fp": 11077,
+          "iou": 0.5774207144955488,
+          "tp": 45208
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          29697,
+          834,
+          431526
+        ],
+        [
+          0,
+          45208,
+          22008
+        ],
+        [
+          22880,
+          10243,
+          19360548
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.5774207144955488,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5774207144955488,
+      "sampled_slices": 76,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0333": {
+      "classes": {
+        "background": {
+          "dice": 0.9864379859382923,
+          "fn": 72030,
+          "fp": 403013,
+          "iou": 0.9732389062069132,
+          "tp": 17276212
+        },
+        "liver": {
+          "dice": 0.08493022777696874,
+          "fn": 373461,
+          "fp": 53829,
+          "iou": 0.04434837258090128,
+          "tp": 19829
+        },
+        "spleen": {
+          "dice": 0.6937754900775598,
+          "fn": 29740,
+          "fp": 18389,
+          "iou": 0.5311303568471198,
+          "tp": 54520
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          19829,
+          124,
+          373337
+        ],
+        [
+          64,
+          54520,
+          29676
+        ],
+        [
+          53765,
+          18265,
+          17276212
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.5311303568471198,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5311303568471198,
+      "sampled_slices": 68,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0336": {
+      "classes": {
+        "background": {
+          "dice": 0.9931904364670253,
+          "fn": 55176,
+          "fp": 316431,
+          "iou": 0.9864729859953268,
+          "tp": 27099866
+        },
+        "liver": {
+          "dice": 0.12078622349985983,
+          "fn": 310069,
+          "fp": 9847,
+          "iou": 0.06427487123088937,
+          "tp": 21975
+        },
+        "spleen": {
+          "dice": 0.5506498022341026,
+          "fn": 6362,
+          "fp": 45329,
+          "iou": 0.37992874536664945,
+          "tp": 31672
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          21975,
+          0,
+          310069
+        ],
+        [
+          0,
+          31672,
+          6362
+        ],
+        [
+          9847,
+          45329,
+          27099866
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.37992874536664945,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.37992874536664945,
+      "sampled_slices": 105,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0342": {
+      "classes": {
+        "background": {
+          "dice": 0.9882085067093415,
+          "fn": 71868,
+          "fp": 177268,
+          "iou": 0.9766918512977236,
+          "tp": 10439658
+        },
+        "liver": {
+          "dice": 0.024336494146315623,
+          "fn": 152172,
+          "fp": 32004,
+          "iou": 0.01231813721021274,
+          "tp": 2297
+        },
+        "spleen": {
+          "dice": 0.6362536816995733,
+          "fn": 25096,
+          "fp": 39864,
+          "iou": 0.4665484138520033,
+          "tp": 56813
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          2297,
+          0,
+          152172
+        ],
+        [
+          0,
+          56813,
+          25096
+        ],
+        [
+          32004,
+          39864,
+          10439658
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.4665484138520033,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4665484138520033,
+      "sampled_slices": 41,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0344": {
+      "classes": {
+        "background": {
+          "dice": 0.9879900612740005,
+          "fn": 103043,
+          "fp": 474349,
+          "iou": 0.9762651763259982,
+          "tp": 23749395
+        },
+        "liver": {
+          "dice": 0.06736044254954997,
+          "fn": 463530,
+          "fp": 24718,
+          "iou": 0.03485411560053768,
+          "tp": 17632
+        },
+        "spleen": {
+          "dice": 0.41276007291470235,
+          "fn": 12959,
+          "fp": 80465,
+          "iou": 0.26004894778111315,
+          "tp": 32833
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          17632,
+          402,
+          463128
+        ],
+        [
+          1738,
+          32833,
+          11221
+        ],
+        [
+          22980,
+          80063,
+          23749395
+        ]
+      ],
+      "fixed_spleen_subset": [
+        22
+      ],
+      "fold": 3,
+      "reproduced_spleen_iou": 0.26004894778111315,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.26004894778111315,
+      "sampled_slices": 93,
+      "selected_liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb"
+    },
+    "amos_0346": {
+      "classes": {
+        "background": {
+          "dice": 0.9836152501091638,
+          "fn": 36849,
+          "fp": 180561,
+          "iou": 0.9677587647933601,
+          "tp": 6525818
+        },
+        "liver": {
+          "dice": 0.0604608748516342,
+          "fn": 117338,
+          "fp": 12480,
+          "iou": 0.031172804955408785,
+          "tp": 4177
+        },
+        "spleen": {
+          "dice": 0.5819770811967717,
+          "fn": 66302,
+          "fp": 27448,
+          "iou": 0.4104144393434375,
+          "tp": 65260
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          4177,
+          0,
+          117338
+        ],
+        [
+          3079,
+          65260,
+          63223
+        ],
+        [
+          9401,
+          27448,
+          6525818
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4104144393434375,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4104144393434375,
+      "sampled_slices": 26,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0349": {
+      "classes": {
+        "background": {
+          "dice": 0.9866147237809351,
+          "fn": 40040,
+          "fp": 193704,
+          "iou": 0.9735830457908263,
+          "tp": 8614513
+        },
+        "liver": {
+          "dice": 0.12368871882264598,
+          "fn": 174975,
+          "fp": 19914,
+          "iou": 0.06592121470646031,
+          "tp": 13754
+        },
+        "spleen": {
+          "dice": 0.7025208888888889,
+          "fn": 20218,
+          "fp": 21615,
+          "iou": 0.5414506352146795,
+          "tp": 49396
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          13754,
+          1489,
+          173486
+        ],
+        [
+          0,
+          49396,
+          20218
+        ],
+        [
+          19914,
+          20126,
+          8614513
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.5414506352146795,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.5414506352146795,
+      "sampled_slices": 34,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0351": {
+      "classes": {
+        "background": {
+          "dice": 0.9881243294425807,
+          "fn": 75187,
+          "fp": 622947,
+          "iou": 0.9765274116119873,
+          "tp": 29044389
+        },
+        "liver": {
+          "dice": 0.16067163024745354,
+          "fn": 544788,
+          "fp": 68359,
+          "iou": 0.08735342361357121,
+          "tp": 58687
+        },
+        "spleen": {
+          "dice": 0.621808360415117,
+          "fn": 83204,
+          "fp": 11873,
+          "iou": 0.4511769935002713,
+          "tp": 78161
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          58687,
+          72,
+          544716
+        ],
+        [
+          4973,
+          78161,
+          78231
+        ],
+        [
+          63386,
+          11801,
+          29044389
+        ]
+      ],
+      "fixed_spleen_subset": [
+        20
+      ],
+      "fold": 4,
+      "reproduced_spleen_iou": 0.4511769935002713,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.4511769935002713,
+      "sampled_slices": 114,
+      "selected_liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001"
+    },
+    "amos_0352": {
+      "classes": {
+        "background": {
+          "dice": 0.9847028377771606,
+          "fn": 38747,
+          "fp": 197382,
+          "iou": 0.9698666305944388,
+          "tp": 7600001
+        },
+        "liver": {
+          "dice": 0.10236080810230759,
+          "fn": 193951,
+          "fp": 8481,
+          "iou": 0.053941133034854705,
+          "tp": 11542
+        },
+        "spleen": {
+          "dice": 0.4968578806741003,
+          "fn": 3436,
+          "fp": 30271,
+          "iou": 0.33054617676266135,
+          "tp": 16643
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          11542,
+          5,
+          193946
+        ],
+        [
+          0,
+          16643,
+          3436
+        ],
+        [
+          8481,
+          30266,
+          7600001
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.33054617676266135,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.33054617676266135,
+      "sampled_slices": 30,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    },
+    "amos_0353": {
+      "classes": {
+        "background": {
+          "dice": 0.9735790114524939,
+          "fn": 211069,
+          "fp": 767612,
+          "iou": 0.9485182223623572,
+          "tp": 18031560
+        },
+        "liver": {
+          "dice": 0.1365464440084531,
+          "fn": 750558,
+          "fp": 105431,
+          "iou": 0.07327601139798544,
+          "tp": 67683
+        },
+        "spleen": {
+          "dice": 0.4811979922290593,
+          "fn": 17930,
+          "fp": 106514,
+          "iou": 0.31682733481191944,
+          "tp": 57712
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          67683,
+          676,
+          749882
+        ],
+        [
+          200,
+          57712,
+          17730
+        ],
+        [
+          105231,
+          105838,
+          18031560
+        ]
+      ],
+      "fixed_spleen_subset": [
+        31
+      ],
+      "fold": 2,
+      "reproduced_spleen_iou": 0.31682733481191944,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.31682733481191944,
+      "sampled_slices": 73,
+      "selected_liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be"
+    },
+    "amos_0356": {
+      "classes": {
+        "background": {
+          "dice": 0.990848679673348,
+          "fn": 35700,
+          "fp": 192177,
+          "iou": 0.9818633337888518,
+          "tp": 12336560
+        },
+        "liver": {
+          "dice": 0.030826647131904195,
+          "fn": 164985,
+          "fp": 30820,
+          "iou": 0.01565461318426093,
+          "tp": 3114
+        },
+        "spleen": {
+          "dice": 0.4714144663502882,
+          "fn": 27752,
+          "fp": 5440,
+          "iou": 0.3083991415414748,
+          "tp": 14801
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          3114,
+          0,
+          164985
+        ],
+        [
+          560,
+          14801,
+          27192
+        ],
+        [
+          30260,
+          5440,
+          12336560
+        ]
+      ],
+      "fixed_spleen_subset": [
+        6
+      ],
+      "fold": 1,
+      "reproduced_spleen_iou": 0.3083991415414748,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.3083991415414748,
+      "sampled_slices": 48,
+      "selected_liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b"
+    },
+    "amos_0357": {
+      "classes": {
+        "background": {
+          "dice": 0.9869221218851449,
+          "fn": 180233,
+          "fp": 508385,
+          "iou": 0.9741818898677552,
+          "tp": 25983280
+        },
+        "liver": {
+          "dice": 0.08052803625548079,
+          "fn": 499085,
+          "fp": 87665,
+          "iou": 0.04195322347839149,
+          "tp": 25694
+        },
+        "spleen": {
+          "dice": 0.4091057263935673,
+          "fn": 12746,
+          "fp": 96014,
+          "iou": 0.2571545659449491,
+          "tp": 37650
+        }
+      },
+      "confusion_gt_rows_pred_cols_liver_spleen_background": [
+        [
+          25694,
+          1279,
+          497806
+        ],
+        [
+          2167,
+          37650,
+          10579
+        ],
+        [
+          85498,
+          94735,
+          25983280
+        ]
+      ],
+      "fixed_spleen_subset": [
+        15
+      ],
+      "fold": 0,
+      "reproduced_spleen_iou": 0.2571545659449491,
+      "round17_spleen_exact_tolerance_match": true,
+      "round17_spleen_iou": 0.2571545659449491,
+      "sampled_slices": 102,
+      "selected_liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8"
+    }
+  },
+  "class_order": [
+    "liver",
+    "spleen",
+    "background"
+  ],
+  "folds": [
+    {
+      "case_mean_metrics": {
+        "background": {
+          "mean_dice": 0.9889015113237076,
+          "mean_iou": 0.9780853810219104,
+          "n": 26,
+          "sample_sd_dice": 0.004569649739080587,
+          "sample_sd_iou": 0.008907844055405312
+        },
+        "liver": {
+          "mean_dice": 0.09310675281440867,
+          "mean_iou": 0.04955484452483304,
+          "n": 26,
+          "sample_sd_dice": 0.05048372710308049,
+          "sample_sd_iou": 0.028650852954519787
+        },
+        "spleen": {
+          "mean_dice": 0.5206787433323279,
+          "mean_iou": 0.36428098165154493,
+          "n": 26,
+          "sample_sd_dice": 0.14361922385724216,
+          "sample_sd_iou": 0.13261250476181002
+        }
+      },
+      "classes": {
+        "background": {
+          "dice": 0.9882438978270198,
+          "fn": 1887055,
+          "fp": 7685456,
+          "iou": 0.9767609957622568,
+          "tp": 402343202
+        },
+        "liver": {
+          "dice": 0.08971695487240396,
+          "fn": 7386028,
+          "fp": 796144,
+          "iou": 0.046965267844070395,
+          "tp": 403215
+        },
+        "spleen": {
+          "dice": 0.517277257471115,
+          "fn": 335673,
+          "fp": 1127156,
+          "iou": 0.3488698477699635,
+          "tp": 783771
+        }
+      },
+      "confusion": [
+        [
+          403215,
+          10570,
+          7375458
+        ],
+        [
+          25675,
+          783771,
+          309998
+        ],
+        [
+          770469,
+          1116586,
+          402343202
+        ]
+      ],
+      "fold": 0,
+      "heldout_n": 26,
+      "liver_subset": [
+        16
+      ],
+      "selection_sha256": "7e8f6db602117fc331c6544f2a4f04b2d2bfe8d63dcc6b05999e5339913b8dc8",
+      "spleen_subset": [
+        15
+      ]
+    },
+    {
+      "case_mean_metrics": {
+        "background": {
+          "mean_dice": 0.9889164942077568,
+          "mean_iou": 0.9780993292544947,
+          "n": 26,
+          "sample_sd_dice": 0.0035422930837759395,
+          "sample_sd_iou": 0.006930249691348057
+        },
+        "liver": {
+          "mean_dice": 0.08248793560468982,
+          "mean_iou": 0.043255273625777496,
+          "n": 26,
+          "sample_sd_dice": 0.029504750601411948,
+          "sample_sd_iou": 0.01602634762940091
+        },
+        "spleen": {
+          "mean_dice": 0.5081340261374078,
+          "mean_iou": 0.353394752799766,
+          "n": 26,
+          "sample_sd_dice": 0.1476764428641482,
+          "sample_sd_iou": 0.13535028501402155
+        }
+      },
+      "classes": {
+        "background": {
+          "dice": 0.9885148521444697,
+          "fn": 1203636,
+          "fp": 6109170,
+          "iou": 0.9772905259560554,
+          "tp": 314702842
+        },
+        "liver": {
+          "dice": 0.08103198749837737,
+          "fn": 5733018,
+          "fp": 539264,
+          "iou": 0.042226856815993356,
+          "tp": 276536
+        },
+        "spleen": {
+          "dice": 0.5519619398631005,
+          "fn": 388825,
+          "fp": 677045,
+          "iou": 0.38117916583692374,
+          "tp": 656551
+        }
+      },
+      "confusion": [
+        [
+          276536,
+          5233,
+          5727785
+        ],
+        [
+          7440,
+          656551,
+          381385
+        ],
+        [
+          531824,
+          671812,
+          314702842
+        ]
+      ],
+      "fold": 1,
+      "heldout_n": 26,
+      "liver_subset": [
+        22
+      ],
+      "selection_sha256": "bde20c5c452cb30f0239c238ee366f4c1ab053a612aacd841d99b855f82e509b",
+      "spleen_subset": [
+        6
+      ]
+    },
+    {
+      "case_mean_metrics": {
+        "background": {
+          "mean_dice": 0.9887337805961711,
+          "mean_iou": 0.9777775690008926,
+          "n": 25,
+          "sample_sd_dice": 0.005658176977385882,
+          "sample_sd_iou": 0.010980846256066882
+        },
+        "liver": {
+          "mean_dice": 0.09504346653493576,
+          "mean_iou": 0.05027283966736804,
+          "n": 25,
+          "sample_sd_dice": 0.036997467854497715,
+          "sample_sd_iou": 0.020391848329064023
+        },
+        "spleen": {
+          "mean_dice": 0.5478912192457946,
+          "mean_iou": 0.38523946938880455,
+          "n": 25,
+          "sample_sd_dice": 0.11563479763357533,
+          "sample_sd_iou": 0.10421133144241097
+        }
+      },
+      "classes": {
+        "background": {
+          "dice": 0.9881731599268988,
+          "fn": 1300724,
+          "fp": 7214976,
+          "iou": 0.9766227982798978,
+          "tp": 355758010
+        },
+        "liver": {
+          "dice": 0.09905628827878797,
+          "fn": 6921322,
+          "fp": 460272,
+          "iou": 0.05210900652555215,
+          "tp": 405793
+        },
+        "spleen": {
+          "dice": 0.5584242330314233,
+          "fn": 307841,
+          "fp": 854639,
+          "iou": 0.3873707132339689,
+          "tp": 735046
+        }
+      },
+      "confusion": [
+        [
+          405793,
+          4695,
+          6916627
+        ],
+        [
+          9492,
+          735046,
+          298349
+        ],
+        [
+          450780,
+          849944,
+          355758010
+        ]
+      ],
+      "fold": 2,
+      "heldout_n": 25,
+      "liver_subset": [
+        30
+      ],
+      "selection_sha256": "d141f367bddf8ee336db7381858ea491e8738770d09074f2d9c0ab6c5c1563be",
+      "spleen_subset": [
+        31
+      ]
+    },
+    {
+      "case_mean_metrics": {
+        "background": {
+          "mean_dice": 0.9882924788703095,
+          "mean_iou": 0.9768970266142564,
+          "n": 25,
+          "sample_sd_dice": 0.004715731241830333,
+          "sample_sd_iou": 0.009187183379199214
+        },
+        "liver": {
+          "mean_dice": 0.09460209077954676,
+          "mean_iou": 0.05028933249497479,
+          "n": 25,
+          "sample_sd_dice": 0.047439474661086965,
+          "sample_sd_iou": 0.02678058929561055
+        },
+        "spleen": {
+          "mean_dice": 0.5392715797137049,
+          "mean_iou": 0.3789616774576297,
+          "n": 25,
+          "sample_sd_dice": 0.1224722466622874,
+          "sample_sd_iou": 0.12216495360012349
+        }
+      },
+      "classes": {
+        "background": {
+          "dice": 0.98765483792847,
+          "fn": 1585980,
+          "fp": 7157484,
+          "iou": 0.9756107649168423,
+          "tp": 349753388
+        },
+        "liver": {
+          "dice": 0.09805443270927666,
+          "fn": 6795635,
+          "fp": 724954,
+          "iou": 0.05155480493006584,
+          "tp": 408798
+        },
+        "spleen": {
+          "dice": 0.5318902070456439,
+          "fn": 390484,
+          "fp": 889661,
+          "iou": 0.36229593290519013,
+          "tp": 727283
+        }
+      },
+      "confusion": [
+        [
+          408798,
+          5248,
+          6790387
+        ],
+        [
+          23387,
+          727283,
+          367097
+        ],
+        [
+          701567,
+          884413,
+          349753388
+        ]
+      ],
+      "fold": 3,
+      "heldout_n": 25,
+      "liver_subset": [
+        3
+      ],
+      "selection_sha256": "61aec5e1b6c06562eabd21f32bd54cfd6ac5cf72216cfd744ce8c7a3e47973bb",
+      "spleen_subset": [
+        22
+      ]
+    },
+    {
+      "case_mean_metrics": {
+        "background": {
+          "mean_dice": 0.9891793359147601,
+          "mean_iou": 0.9786146876408387,
+          "n": 26,
+          "sample_sd_dice": 0.0036165776654205426,
+          "sample_sd_iou": 0.007077765587052219
+        },
+        "liver": {
+          "mean_dice": 0.09609734183359388,
+          "mean_iou": 0.05107952948402746,
+          "n": 26,
+          "sample_sd_dice": 0.046043657167995494,
+          "sample_sd_iou": 0.02605632609653985
+        },
+        "spleen": {
+          "mean_dice": 0.5556610094343349,
+          "mean_iou": 0.39769301103848176,
+          "n": 26,
+          "sample_sd_dice": 0.15197575944985262,
+          "sample_sd_iou": 0.12915750912080012
+        }
+      },
+      "classes": {
+        "background": {
+          "dice": 0.9889083106759744,
+          "fn": 872116,
+          "fp": 5971102,
+          "iou": 0.978059973311736,
+          "tp": 305062419
+        },
+        "liver": {
+          "dice": 0.10745325840794283,
+          "fn": 5574375,
+          "fp": 382656,
+          "iou": 0.056777069779291416,
+          "tp": 358582
+        },
+        "spleen": {
+          "dice": 0.6061101423850568,
+          "fn": 417955,
+          "fp": 510688,
+          "iou": 0.4348335982745148,
+          "tp": 714489
+        }
+      },
+      "confusion": [
+        [
+          358582,
+          2532,
+          5571843
+        ],
+        [
+          18696,
+          714489,
+          399259
+        ],
+        [
+          363960,
+          508156,
+          305062419
+        ]
+      ],
+      "fold": 4,
+      "heldout_n": 26,
+      "liver_subset": [
+        31
+      ],
+      "selection_sha256": "60a64f3005a4f2bffe68ceac361ded0634d02bbbcb295fc49f83c53e030cd001",
+      "spleen_subset": [
+        20
+      ]
+    }
+  ],
+  "scope": "every-third sampled slices; native 512x512; 128 DEV cases",
+  "spleen_reproduction": {
+    "all_128_match": true,
+    "maximum_absolute_iou_difference": 0.0
+  },
+  "summary": {
+    "background": {
+      "case_mean_dice": 0.9888092762833113,
+      "case_mean_iou": 0.977903509658024,
+      "case_sample_sd_dice": 0.0044151702855515,
+      "case_sample_sd_iou": 0.008601935735866057,
+      "folds": {
+        "0": {
+          "dice": 0.9882438978270198,
+          "fn": 1887055,
+          "fp": 7685456,
+          "iou": 0.9767609957622568,
+          "tp": 402343202
+        },
+        "1": {
+          "dice": 0.9885148521444697,
+          "fn": 1203636,
+          "fp": 6109170,
+          "iou": 0.9772905259560554,
+          "tp": 314702842
+        },
+        "2": {
+          "dice": 0.9881731599268988,
+          "fn": 1300724,
+          "fp": 7214976,
+          "iou": 0.9766227982798978,
+          "tp": 355758010
+        },
+        "3": {
+          "dice": 0.98765483792847,
+          "fn": 1585980,
+          "fp": 7157484,
+          "iou": 0.9756107649168423,
+          "tp": 349753388
+        },
+        "4": {
+          "dice": 0.9889083106759744,
+          "fn": 872116,
+          "fp": 5971102,
+          "iou": 0.978059973311736,
+          "tp": 305062419
+        }
+      },
+      "micro_dice": 0.9882765924339451,
+      "micro_iou": 0.9768248762885532
+    },
+    "liver": {
+      "case_mean_dice": 0.09222759155806301,
+      "case_mean_iou": 0.048868633926243424,
+      "case_sample_sd_dice": 0.04242246202468379,
+      "case_sample_sd_iou": 0.023837901374991307,
+      "folds": {
+        "0": {
+          "dice": 0.08971695487240396,
+          "fn": 7386028,
+          "fp": 796144,
+          "iou": 0.046965267844070395,
+          "tp": 403215
+        },
+        "1": {
+          "dice": 0.08103198749837737,
+          "fn": 5733018,
+          "fp": 539264,
+          "iou": 0.042226856815993356,
+          "tp": 276536
+        },
+        "2": {
+          "dice": 0.09905628827878797,
+          "fn": 6921322,
+          "fp": 460272,
+          "iou": 0.05210900652555215,
+          "tp": 405793
+        },
+        "3": {
+          "dice": 0.09805443270927666,
+          "fn": 6795635,
+          "fp": 724954,
+          "iou": 0.05155480493006584,
+          "tp": 408798
+        },
+        "4": {
+          "dice": 0.10745325840794283,
+          "fn": 5574375,
+          "fp": 382656,
+          "iou": 0.056777069779291416,
+          "tp": 358582
+        }
+      },
+      "micro_dice": 0.09497421751720345,
+      "micro_iou": 0.04985455755534433
+    },
+    "spleen": {
+      "case_mean_dice": 0.5341827205116665,
+      "case_mean_iou": 0.37581731292105836,
+      "case_sample_sd_dice": 0.13628679851962527,
+      "case_sample_sd_iou": 0.12438667578032218,
+      "folds": {
+        "0": {
+          "dice": 0.517277257471115,
+          "fn": 335673,
+          "fp": 1127156,
+          "iou": 0.3488698477699635,
+          "tp": 783771
+        },
+        "1": {
+          "dice": 0.5519619398631005,
+          "fn": 388825,
+          "fp": 677045,
+          "iou": 0.38117916583692374,
+          "tp": 656551
+        },
+        "2": {
+          "dice": 0.5584242330314233,
+          "fn": 307841,
+          "fp": 854639,
+          "iou": 0.3873707132339689,
+          "tp": 735046
+        },
+        "3": {
+          "dice": 0.5318902070456439,
+          "fn": 390484,
+          "fp": 889661,
+          "iou": 0.36229593290519013,
+          "tp": 727283
+        },
+        "4": {
+          "dice": 0.6061101423850568,
+          "fn": 417955,
+          "fp": 510688,
+          "iou": 0.4348335982745148,
+          "tp": 714489
+        }
+      },
+      "micro_dice": 0.5507951845278987,
+      "micro_iou": 0.38006717797750933
+    }
+  }
+}

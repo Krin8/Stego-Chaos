@@ -1,0 +1,2 @@
+# Earlier documentation stop superseded
+The user authorized the restrictive licence working assumption and sequence-unknown MRI stress test. The README was hydrated and matched to the official archive. See READINESS.md and DECLARED_EXTERNAL.md for the amended scope. Remaining documentation limits are explicitly UNVERIFIED in READINESS.md. No further download or external evaluation authorization is inferred.

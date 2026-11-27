@@ -1,0 +1,9 @@
+# Round 25 implementation details
+
+This file fixes implementation details implied by the existing Round 25 declarations. It is written before any Round 25 target-mask array is decoded and does not change the arms, folds, parameters, metrics, or selection rule.
+
+- For the training-fold Hungarian confusion matrix, the sealed 28x28 integer cluster map is expanded to the original 512x512 frame by nearest-neighbour interpolation into its recorded crop box. Pixels outside that crop are assigned cluster ID 0, matching the sealed inverse-crop outside value. Every native pixel in each declared every-third row contributes to the K-by-2 confusion matrix; target columns are non-spleen then spleen. This categorical nearest-neighbour expansion avoids interpolating cluster IDs as continuous values.
+- The one-to-one rectangular assignment is `scipy.optimize.linear_sum_assignment(confusion, maximize=True)`. The row assigned to the spleen column is the only cluster mapped to spleen; all other clusters map to non-spleen. This is the binary over-cluster adaptation stated in `DECLARED.md`, not a many-clusters-to-one-class mapping.
+- For each held-out case, all three method masks for K=24 and K=32 are rendered and hashed before that case's derived target cache is decoded for scoring. The archive reader is guarded to allow CT image members from the 128 DEV cases only; no archive label member is permitted.
+- The exact squared-distance helper is extracted from the sealed Round 16 stage-A source without executing that runner. Soft cluster probabilities use the sealed fit temperature and the declared `exp(-(d-min(d))/T)` normalization. Their argmin must agree with every sealed cluster ID.
+- Integrity hashing of the pre-existing derived target caches is recorded separately from value reads. It does not decode their arrays or use mask values.

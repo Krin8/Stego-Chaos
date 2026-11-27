@@ -1,0 +1,1301 @@
+{
+  "producer": "feature_tests.py",
+  "seed": 20261031,
+  "labels": "Train16 only; patch occupancy majority after nearest 448 crop.",
+  "results": {
+    "final_tokens": {
+      "intra": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9640798977728264,
+        "average_precision": 0.8300290223002172,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471514,
+            219163,
+            208152,
+            29371
+          ],
+          "same_label": 0.8540690526603374,
+          "liver_liver": 0.010030394098763745,
+          "mixed": 0.14593094733966258,
+          "liver_target_share": 0.1236553933724313
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.8929461785397173,
+          "counts_BB_BL_LB_LL": [
+            2212449,
+            177644,
+            195262,
+            29370
+          ],
+          "same_label": 0.85738232510111,
+          "liver_liver": 0.011232538794710725,
+          "mixed": 0.14261767489888993,
+          "liver_target_share": 0.1307471776060401
+        },
+        "quantiles": [
+          0.0731294310092926,
+          0.2347536101937294,
+          0.5829660594463348,
+          0.902881509065628,
+          0.9948777085542676
+        ]
+      },
+      "knn": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9642145951793416,
+        "average_precision": 0.8277058964756436,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471799,
+            218878,
+            208472,
+            29051
+          ],
+          "same_label": 0.8540570999248686,
+          "liver_liver": 0.009921111945905335,
+          "mixed": 0.14594290007513147,
+          "liver_target_share": 0.1223081554207382
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.8879639368895568,
+          "counts_BB_BL_LB_LL": [
+            2202465,
+            173483,
+            195137,
+            29051
+          ],
+          "same_label": 0.8582304925588508,
+          "liver_liver": 0.011172877111043422,
+          "mixed": 0.14176950744114925,
+          "liver_target_share": 0.12958320695130873
+        },
+        "quantiles": [
+          0.07326057553291321,
+          0.23270627334713936,
+          0.5810936093330383,
+          0.899312651157379,
+          0.9876839578151702
+        ]
+      },
+      "random": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9542743166243698,
+        "average_precision": 0.7789368668692791,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2467132,
+            223545,
+            216406,
+            21117
+          ],
+          "same_label": 0.8497537736493409,
+          "liver_liver": 0.0072115975684720985,
+          "mixed": 0.1502462263506591,
+          "liver_target_share": 0.08890507445594742
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.0,
+          "counts_BB_BL_LB_LL": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "same_label": 0.0,
+          "liver_liver": 0.0,
+          "mixed": 0.0,
+          "liver_target_share": 0.0
+        },
+        "quantiles": [
+          0.057224697470664984,
+          0.20608376860618594,
+          0.5430627465248108,
+          0.8414795428514481,
+          0.914425564408302
+        ]
+      }
+    },
+    "keys": {
+      "intra": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9657503039806585,
+        "average_precision": 0.81388927737753,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471514,
+            219163,
+            208152,
+            29371
+          ],
+          "same_label": 0.8540690526603374,
+          "liver_liver": 0.010030394098763745,
+          "mixed": 0.14593094733966258,
+          "liver_target_share": 0.1236553933724313
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.9014076907315074,
+          "counts_BB_BL_LB_LL": [
+            2214310,
+            198414,
+            197407,
+            29371
+          ],
+          "same_label": 0.8500395150297291,
+          "liver_liver": 0.011127477834833996,
+          "mixed": 0.1499604849702709,
+          "liver_target_share": 0.12951432678654895
+        },
+        "quantiles": [
+          0.11166540950536728,
+          0.24460352957248688,
+          0.5624025464057922,
+          0.8928028136491775,
+          0.9809980410337448
+        ]
+      },
+      "knn": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9657468470071309,
+        "average_precision": 0.8095430340799552,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471799,
+            218878,
+            208472,
+            29051
+          ],
+          "same_label": 0.8540570999248686,
+          "liver_liver": 0.009921111945905335,
+          "mixed": 0.14594290007513147,
+          "liver_target_share": 0.1223081554207382
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.8960016392322929,
+          "counts_BB_BL_LB_LL": [
+            2201865,
+            195870,
+            196886,
+            29051
+          ],
+          "same_label": 0.8503029342082394,
+          "liver_liver": 0.011072649325068072,
+          "mixed": 0.14969706579176056,
+          "liver_target_share": 0.128580090910298
+        },
+        "quantiles": [
+          0.1125209328532219,
+          0.2440616674721241,
+          0.5618571937084198,
+          0.8900492668151854,
+          0.9758809983730312
+        ]
+      },
+      "random": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9561081676804575,
+        "average_precision": 0.7580682236427139,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2467132,
+            223545,
+            216406,
+            21117
+          ],
+          "same_label": 0.8497537736493409,
+          "liver_liver": 0.0072115975684720985,
+          "mixed": 0.1502462263506591,
+          "liver_target_share": 0.08890507445594742
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.0,
+          "counts_BB_BL_LB_LL": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "same_label": 0.0,
+          "liver_liver": 0.0,
+          "mixed": 0.0,
+          "liver_target_share": 0.0
+        },
+        "quantiles": [
+          0.10671540528535843,
+          0.2386606186628342,
+          0.5504846274852753,
+          0.8528891324996948,
+          0.9368797636032102
+        ]
+      }
+    },
+    "codes": {
+      "intra": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9679149004351847,
+        "average_precision": 0.840355721915302,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471514,
+            219163,
+            208152,
+            29371
+          ],
+          "same_label": 0.8540690526603374,
+          "liver_liver": 0.010030394098763745,
+          "mixed": 0.14593094733966258,
+          "liver_target_share": 0.1236553933724313
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.909499692643945,
+          "counts_BB_BL_LB_LL": [
+            2254693,
+            184369,
+            194764,
+            29371
+          ],
+          "same_label": 0.8576398967106076,
+          "liver_liver": 0.011028474423784646,
+          "mixed": 0.14236010328939241,
+          "liver_target_share": 0.1310415597742432
+        },
+        "quantiles": [
+          -0.10679460525512695,
+          -0.03179585933685303,
+          0.1952289342880249,
+          0.7426323711872099,
+          0.9227141165733337
+        ]
+      },
+      "knn": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.9669172375108909,
+        "average_precision": 0.8316034512611671,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2471799,
+            218878,
+            208472,
+            29051
+          ],
+          "same_label": 0.8540570999248686,
+          "liver_liver": 0.009921111945905335,
+          "mixed": 0.14594290007513147,
+          "liver_target_share": 0.1223081554207382
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.9065671743733351,
+          "counts_BB_BL_LB_LL": [
+            2247439,
+            182375,
+            195745,
+            29051
+          ],
+          "same_label": 0.8575609976606733,
+          "liver_liver": 0.010943603768538505,
+          "mixed": 0.1424390023393267,
+          "liver_target_share": 0.12923272656097085
+        },
+        "quantiles": [
+          -0.11016297698020935,
+          -0.03361793160438537,
+          0.18982398509979248,
+          0.7295441895723342,
+          0.9028725671768187
+        ]
+      },
+      "random": {
+        "pairs": 2928200,
+        "liver_anchor_pairs": 237523,
+        "auc": 0.7985999902847483,
+        "average_precision": 0.5315145395316813,
+        "base": {
+          "counts_BB_BL_LB_LL": [
+            2467132,
+            223545,
+            216406,
+            21117
+          ],
+          "same_label": 0.8497537736493409,
+          "liver_liver": 0.0072115975684720985,
+          "mixed": 0.1502462263506591,
+          "liver_target_share": 0.08890507445594742
+        },
+        "at_eagle_dynamic_shift": {
+          "attraction": 0.35668840926166245,
+          "counts_BB_BL_LB_LL": [
+            880193,
+            73613,
+            76158,
+            14491
+          ],
+          "same_label": 0.856603683260648,
+          "liver_liver": 0.013874221483931812,
+          "mixed": 0.1433963167393521,
+          "liver_target_share": 0.15985835475294818
+        },
+        "quantiles": [
+          -0.19320119738578795,
+          -0.12890225946903228,
+          -0.003634035587310791,
+          0.22687465548515295,
+          0.45840774118900074
+        ]
+      }
+    },
+    "neighbors": {
+      "same_patient_fraction": 0.99,
+      "k": 30,
+      "sampled_topk": 7,
+      "anchors": 200,
+      "training_liver_patch_fraction": 0.0783545918367347
+    }
+  },
+  "batches": [
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 0,
+      "shift": 0.331117182970047,
+      "mean_affinity": 0.581710696220398,
+      "attraction": 0.8905940651893616
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 0,
+      "shift": 0.31614455580711365,
+      "mean_affinity": 0.5667380690574646,
+      "attraction": 0.8951061964035034
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 0,
+      "shift": 0.0,
+      "mean_affinity": 0.25059351325035095,
+      "attraction": 0.9198270440101624
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 0,
+      "shift": 0.3362956941127777,
+      "mean_affinity": 0.579777181148529,
+      "attraction": 0.8822271227836609
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 0,
+      "shift": 0.32219401001930237,
+      "mean_affinity": 0.5656754970550537,
+      "attraction": 0.8873540163040161
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 0,
+      "shift": 1.4901161193847656e-08,
+      "mean_affinity": 0.24348147213459015,
+      "attraction": 0.9176840782165527
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 0,
+      "shift": 2.091440439224243,
+      "mean_affinity": 0.5503700375556946,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 0,
+      "shift": 2.098733901977539,
+      "mean_affinity": 0.552453875541687,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 0,
+      "shift": 0.33029040694236755,
+      "mean_affinity": 0.04718434065580368,
+      "attraction": 0.04251331835985184
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 1,
+      "shift": 0.31534677743911743,
+      "mean_affinity": 0.5848859548568726,
+      "attraction": 0.897744357585907
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 1,
+      "shift": 0.2950557470321655,
+      "mean_affinity": 0.5645949244499207,
+      "attraction": 0.9091549515724182
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 1,
+      "shift": 0.0,
+      "mean_affinity": 0.2695391774177551,
+      "attraction": 0.9065039753913879
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 1,
+      "shift": 0.3221724033355713,
+      "mean_affinity": 0.5840494632720947,
+      "attraction": 0.8940987586975098
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 1,
+      "shift": 0.3029417395591736,
+      "mean_affinity": 0.564818799495697,
+      "attraction": 0.9041006565093994
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 1,
+      "shift": 2.9802322387695312e-08,
+      "mean_affinity": 0.26187703013420105,
+      "attraction": 0.903281033039093
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 1,
+      "shift": 2.0673322677612305,
+      "mean_affinity": 0.5481023788452148,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 1,
+      "shift": 2.082852602005005,
+      "mean_affinity": 0.5525367856025696,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 1,
+      "shift": 0.29794788360595703,
+      "mean_affinity": 0.04256397858262062,
+      "attraction": 0.046474795788526535
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 2,
+      "shift": 0.29492899775505066,
+      "mean_affinity": 0.5845710635185242,
+      "attraction": 0.9104569554328918
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 2,
+      "shift": 0.27958646416664124,
+      "mean_affinity": 0.5692285299301147,
+      "attraction": 0.9237074255943298
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 2,
+      "shift": 0.0,
+      "mean_affinity": 0.2896420657634735,
+      "attraction": 0.9330177307128906
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 2,
+      "shift": 0.29643574357032776,
+      "mean_affinity": 0.5827532410621643,
+      "attraction": 0.908817708492279
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 2,
+      "shift": 0.2813780605792999,
+      "mean_affinity": 0.5676955580711365,
+      "attraction": 0.9210948944091797
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 2,
+      "shift": 0.0,
+      "mean_affinity": 0.28631749749183655,
+      "attraction": 0.9317712187767029
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 2,
+      "shift": 2.117546319961548,
+      "mean_affinity": 0.5437592267990112,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 2,
+      "shift": 2.144552707672119,
+      "mean_affinity": 0.5514752864837646,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 2,
+      "shift": 0.4287779927253723,
+      "mean_affinity": 0.06125399097800255,
+      "attraction": 0.0205885861068964
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 3,
+      "shift": 0.33414605259895325,
+      "mean_affinity": 0.5795289278030396,
+      "attraction": 0.8694761395454407
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 3,
+      "shift": 0.31718382239341736,
+      "mean_affinity": 0.5625666975975037,
+      "attraction": 0.8751109838485718
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 3,
+      "shift": 1.4901161193847656e-08,
+      "mean_affinity": 0.2453828603029251,
+      "attraction": 0.8999342322349548
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 3,
+      "shift": 0.3363617956638336,
+      "mean_affinity": 0.5779494643211365,
+      "attraction": 0.8667227029800415
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 3,
+      "shift": 0.3197789490222931,
+      "mean_affinity": 0.561366617679596,
+      "attraction": 0.8720886707305908
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 3,
+      "shift": 0.0,
+      "mean_affinity": 0.24158766865730286,
+      "attraction": 0.8981029391288757
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 3,
+      "shift": 1.8784394264221191,
+      "mean_affinity": 0.5361036062240601,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 3,
+      "shift": 1.9122923612594604,
+      "mean_affinity": 0.5457758903503418,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 3,
+      "shift": 0.004153384827077389,
+      "mean_affinity": 0.0005933385109528899,
+      "attraction": 0.38538607954978943
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 4,
+      "shift": 0.3342839479446411,
+      "mean_affinity": 0.5834531784057617,
+      "attraction": 0.8947860598564148
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 4,
+      "shift": 0.3203650116920471,
+      "mean_affinity": 0.5695342421531677,
+      "attraction": 0.9021156430244446
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 4,
+      "shift": 0.0,
+      "mean_affinity": 0.2491692155599594,
+      "attraction": 0.8973473310470581
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 4,
+      "shift": 0.33970412611961365,
+      "mean_affinity": 0.581463634967804,
+      "attraction": 0.8878875970840454
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 4,
+      "shift": 0.327114075422287,
+      "mean_affinity": 0.5688735842704773,
+      "attraction": 0.8943676948547363
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 4,
+      "shift": 0.0,
+      "mean_affinity": 0.2417595088481903,
+      "attraction": 0.8929718136787415
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 4,
+      "shift": 1.8794734477996826,
+      "mean_affinity": 0.5328711271286011,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 4,
+      "shift": 1.9303982257843018,
+      "mean_affinity": 0.5474210381507874,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 4,
+      "shift": 0.028848981484770775,
+      "mean_affinity": 0.004121280740946531,
+      "attraction": 0.2988141179084778
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 5,
+      "shift": 0.3338785171508789,
+      "mean_affinity": 0.588212788105011,
+      "attraction": 0.8826070427894592
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 5,
+      "shift": 0.31692737340927124,
+      "mean_affinity": 0.5712616443634033,
+      "attraction": 0.8925876021385193
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 5,
+      "shift": 0.0,
+      "mean_affinity": 0.2543342709541321,
+      "attraction": 0.8961520791053772
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 5,
+      "shift": 0.33437424898147583,
+      "mean_affinity": 0.5859780311584473,
+      "attraction": 0.8815825581550598
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 5,
+      "shift": 0.319108247756958,
+      "mean_affinity": 0.5707120299339294,
+      "attraction": 0.8913965821266174
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 5,
+      "shift": 0.0,
+      "mean_affinity": 0.25160378217697144,
+      "attraction": 0.8970826864242554
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 5,
+      "shift": 1.9306230545043945,
+      "mean_affinity": 0.5427539348602295,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 5,
+      "shift": 1.974106788635254,
+      "mean_affinity": 0.5551778674125671,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 5,
+      "shift": 0.061968691647052765,
+      "mean_affinity": 0.00885266624391079,
+      "attraction": 0.19965337216854095
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 6,
+      "shift": 0.31903403997421265,
+      "mean_affinity": 0.5861726999282837,
+      "attraction": 0.9137396812438965
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 6,
+      "shift": 0.3065314292907715,
+      "mean_affinity": 0.5736700892448425,
+      "attraction": 0.9201898574829102
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 6,
+      "shift": 0.0,
+      "mean_affinity": 0.26713865995407104,
+      "attraction": 0.9264394640922546
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 6,
+      "shift": 0.32189327478408813,
+      "mean_affinity": 0.584022045135498,
+      "attraction": 0.908817708492279
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 6,
+      "shift": 0.31071966886520386,
+      "mean_affinity": 0.5728484392166138,
+      "attraction": 0.915643572807312
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 6,
+      "shift": 0.0,
+      "mean_affinity": 0.2621287703514099,
+      "attraction": 0.9241129159927368
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 6,
+      "shift": 1.8279485702514648,
+      "mean_affinity": 0.5339505672454834,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 6,
+      "shift": 1.88418447971344,
+      "mean_affinity": 0.5500179529190063,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 6,
+      "shift": -0.08175664395093918,
+      "mean_affinity": -0.011679521761834621,
+      "attraction": 0.8157656788825989
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 7,
+      "shift": 0.31133192777633667,
+      "mean_affinity": 0.5800721645355225,
+      "attraction": 0.9043909311294556
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 7,
+      "shift": 0.29851508140563965,
+      "mean_affinity": 0.5672553181648254,
+      "attraction": 0.9206637144088745
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 7,
+      "shift": 2.9802322387695312e-08,
+      "mean_affinity": 0.2687402069568634,
+      "attraction": 0.9236988425254822
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 7,
+      "shift": 0.3189239203929901,
+      "mean_affinity": 0.5782392024993896,
+      "attraction": 0.897944986820221
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 7,
+      "shift": 0.30755385756492615,
+      "mean_affinity": 0.5668691396713257,
+      "attraction": 0.913568913936615
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 7,
+      "shift": 0.0,
+      "mean_affinity": 0.25931528210639954,
+      "attraction": 0.9198740124702454
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 7,
+      "shift": 1.8214313983917236,
+      "mean_affinity": 0.5313377976417542,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 7,
+      "shift": 1.8734146356582642,
+      "mean_affinity": 0.5461901426315308,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 7,
+      "shift": -0.07650183886289597,
+      "mean_affinity": -0.010928836651146412,
+      "attraction": 0.801272988319397
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 8,
+      "shift": 0.34012144804000854,
+      "mean_affinity": 0.5852986574172974,
+      "attraction": 0.8738047480583191
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 8,
+      "shift": 0.32300955057144165,
+      "mean_affinity": 0.5681867599487305,
+      "attraction": 0.8806561827659607
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 8,
+      "shift": 7.450580596923828e-08,
+      "mean_affinity": 0.24517711997032166,
+      "attraction": 0.8854116797447205
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 8,
+      "shift": 0.3428746461868286,
+      "mean_affinity": 0.5822547674179077,
+      "attraction": 0.868716299533844
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 8,
+      "shift": 0.3271757960319519,
+      "mean_affinity": 0.566555917263031,
+      "attraction": 0.8742273449897766
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 8,
+      "shift": 0.0,
+      "mean_affinity": 0.2393801063299179,
+      "attraction": 0.8829869627952576
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 8,
+      "shift": 1.8863794803619385,
+      "mean_affinity": 0.5461738705635071,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 8,
+      "shift": 1.904184103012085,
+      "mean_affinity": 0.5512608885765076,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 8,
+      "shift": -0.050457824021577835,
+      "mean_affinity": -0.007208262570202351,
+      "attraction": 0.6588988304138184
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 9,
+      "shift": 0.30142635107040405,
+      "mean_affinity": 0.581657886505127,
+      "attraction": 0.9169370532035828
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 9,
+      "shift": 0.2871251106262207,
+      "mean_affinity": 0.5673566460609436,
+      "attraction": 0.9251545071601868
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 9,
+      "shift": 0.0,
+      "mean_affinity": 0.2802315354347229,
+      "attraction": 0.9326634407043457
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 9,
+      "shift": 0.30667048692703247,
+      "mean_affinity": 0.5791761875152588,
+      "attraction": 0.9099574685096741
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 9,
+      "shift": 0.2929549813270569,
+      "mean_affinity": 0.5654606819152832,
+      "attraction": 0.9183414578437805
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 9,
+      "shift": 0.0,
+      "mean_affinity": 0.2725057005882263,
+      "attraction": 0.9264010190963745
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 9,
+      "shift": 1.9480183124542236,
+      "mean_affinity": 0.5368441939353943,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 9,
+      "shift": 1.9855844974517822,
+      "mean_affinity": 0.5475773811340332,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 9,
+      "shift": 0.13812728226184845,
+      "mean_affinity": 0.019732465967535973,
+      "attraction": 0.10612748563289642
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 10,
+      "shift": 0.34924203157424927,
+      "mean_affinity": 0.5894644856452942,
+      "attraction": 0.8742102384567261
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 10,
+      "shift": 0.3320869207382202,
+      "mean_affinity": 0.5723093748092651,
+      "attraction": 0.8772368431091309
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 10,
+      "shift": 0.0,
+      "mean_affinity": 0.24022243916988373,
+      "attraction": 0.8833626508712769
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 10,
+      "shift": 0.3548312187194824,
+      "mean_affinity": 0.5868827700614929,
+      "attraction": 0.8646950125694275
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 10,
+      "shift": 0.33906763792037964,
+      "mean_affinity": 0.5711191892623901,
+      "attraction": 0.867781400680542
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 10,
+      "shift": 0.0,
+      "mean_affinity": 0.2320515513420105,
+      "attraction": 0.8774673938751221
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 10,
+      "shift": 1.8852081298828125,
+      "mean_affinity": 0.5383234024047852,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 10,
+      "shift": 1.9349608421325684,
+      "mean_affinity": 0.5525384545326233,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 10,
+      "shift": 0.0021524825133383274,
+      "mean_affinity": 0.000307495123706758,
+      "attraction": 0.4139445722103119
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 11,
+      "shift": 0.32535579800605774,
+      "mean_affinity": 0.5873265862464905,
+      "attraction": 0.8884084224700928
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 11,
+      "shift": 0.3083442747592926,
+      "mean_affinity": 0.5703150629997253,
+      "attraction": 0.8945043087005615
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 11,
+      "shift": 0.0,
+      "mean_affinity": 0.26197078824043274,
+      "attraction": 0.9059106111526489
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 11,
+      "shift": 0.3264356553554535,
+      "mean_affinity": 0.5840437412261963,
+      "attraction": 0.8852280974388123
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 11,
+      "shift": 0.3107266128063202,
+      "mean_affinity": 0.568334698677063,
+      "attraction": 0.8904531598091125
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 11,
+      "shift": 0.0,
+      "mean_affinity": 0.2576080858707428,
+      "attraction": 0.9052233695983887
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 11,
+      "shift": 1.866689682006836,
+      "mean_affinity": 0.5392286777496338,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 11,
+      "shift": 1.9150850772857666,
+      "mean_affinity": 0.5530559420585632,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 11,
+      "shift": -0.04122128710150719,
+      "mean_affinity": -0.005888757761567831,
+      "attraction": 0.6297255754470825
+    },
+    {
+      "source": "final_tokens",
+      "pool": "intra",
+      "batch": 12,
+      "shift": 0.334246963262558,
+      "mean_affinity": 0.5945500731468201,
+      "attraction": 0.88934326171875
+    },
+    {
+      "source": "keys",
+      "pool": "intra",
+      "batch": 12,
+      "shift": 0.3170645534992218,
+      "mean_affinity": 0.5773676633834839,
+      "attraction": 0.9028156995773315
+    },
+    {
+      "source": "codes",
+      "pool": "intra",
+      "batch": 12,
+      "shift": 0.0,
+      "mean_affinity": 0.2603031098842621,
+      "attraction": 0.9169541001319885
+    },
+    {
+      "source": "final_tokens",
+      "pool": "knn",
+      "batch": 12,
+      "shift": 0.3413561284542084,
+      "mean_affinity": 0.5935436487197876,
+      "attraction": 0.8857062458992004
+    },
+    {
+      "source": "keys",
+      "pool": "knn",
+      "batch": 12,
+      "shift": 0.32587841153144836,
+      "mean_affinity": 0.5780659317970276,
+      "attraction": 0.8992043137550354
+    },
+    {
+      "source": "codes",
+      "pool": "knn",
+      "batch": 12,
+      "shift": 0.0,
+      "mean_affinity": 0.2521875202655792,
+      "attraction": 0.9102605581283569
+    },
+    {
+      "source": "final_tokens",
+      "pool": "random",
+      "batch": 12,
+      "shift": 2.0250658988952637,
+      "mean_affinity": 0.5515223145484924,
+      "attraction": 0.0
+    },
+    {
+      "source": "keys",
+      "pool": "random",
+      "batch": 12,
+      "shift": 2.0475027561187744,
+      "mean_affinity": 0.5579328536987305,
+      "attraction": 0.0
+    },
+    {
+      "source": "codes",
+      "pool": "random",
+      "batch": 12,
+      "shift": 0.18947574496269226,
+      "mean_affinity": 0.027067959308624268,
+      "attraction": 0.07887951284646988
+    }
+  ],
+  "caveat": "Same-image and kNN pools diagnose teacher selectivity; actual positive loss is partner-versus-blurred-partner, not anchor-versus-neighbor."
+}

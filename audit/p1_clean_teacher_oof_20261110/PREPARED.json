@@ -1,0 +1,182 @@
+{
+  "protocol_sha256": "f51286900827f376cdee3c9202e408b59aea2cce382a977ab20a072e5f163289",
+  "stage": "prepared; no annotations read",
+  "inputs": {
+    "audit/round9/AMENDED_FOLDS.json": "e4b0f756835b0cb6580df974a4da5921cd1131c402d4afb801583ae2b34a0878",
+    "audit/naming/image_records.json": "1568b31f8ce82759fbf8542a88a77c00794b2fd7d2e8864d6f32286bc573481e",
+    "audit/improve/metadata.json": "68ba8a9256168b37498de9309ea9c62d09a2a9d4f597b0d6cfe029179a434cb2",
+    "audit/improve/B2_448_features.npy": "2542fe4a1a09af63b6d85ffdb9c6f9475b48203ecc0b98bfc9974ecd15ff2413",
+    "src2/checkpoints/p1_seed0.pt": "1454f1bb8d2261a9a56a0fbcd6bed1d8946bf8cd7ff319d697b108ec16d28f1b",
+    "src2/configs/pipeline.yaml": "5665ad3b988d9d028884206191570c02264f7ace828c9891d661dfe825c0d4c6",
+    "src2/configs/train_config.yaml": "9a395cc0ed1a4a18f1523680fce3fd1547cf24dc3eefac0f7653e8d5a7dc843e"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "8",
+        "10",
+        "14",
+        "18",
+        "19",
+        "22",
+        "23",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "test": [
+        "16",
+        "21",
+        "24",
+        "25"
+      ]
+    },
+    {
+      "fold": 2,
+      "train": [
+        "2",
+        "5",
+        "6",
+        "8",
+        "10",
+        "14",
+        "16",
+        "18",
+        "19",
+        "21",
+        "24",
+        "25",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "test": [
+        "1",
+        "22",
+        "23",
+        "26"
+      ]
+    },
+    {
+      "fold": 3,
+      "train": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "10",
+        "14",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "28"
+      ],
+      "test": [
+        "8",
+        "27",
+        "29",
+        "30"
+      ]
+    },
+    {
+      "fold": 4,
+      "train": [
+        "1",
+        "2",
+        "5",
+        "6",
+        "8",
+        "14",
+        "16",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "29",
+        "30"
+      ],
+      "test": [
+        "10",
+        "18",
+        "19",
+        "28"
+      ]
+    },
+    {
+      "fold": 5,
+      "train": [
+        "1",
+        "8",
+        "10",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "test": [
+        "2",
+        "5",
+        "6",
+        "14"
+      ]
+    }
+  ],
+  "prepared_files": {
+    "audit/p1_clean_teacher_oof_20261110/fold1/feature_metadata.json": "e2e31214a0e1962fc60cd11e2e5abbafc00cbdc815c34385edec3e90264d817a",
+    "audit/p1_clean_teacher_oof_20261110/fold1/patients.json": "ae858fc17246db60329738527cc57fa2930040d353996d5983d97891921acdbc",
+    "audit/p1_clean_teacher_oof_20261110/fold1/records.json": "087f6f6fbc9aea1c830038fda9bd9f62ddae260c01601eead5797f119f03f590",
+    "audit/p1_clean_teacher_oof_20261110/fold1/split.json": "8c4129837574f07551c1079b4ab249379c0307213953cc8d6c7ecbb877156fb6",
+    "audit/p1_clean_teacher_oof_20261110/fold1/train_config.json": "680bb6faf616c7c33484485d83e728132601ec754092fd946b94d79d7bc72b57",
+    "audit/p1_clean_teacher_oof_20261110/fold1/train_geometry.json": "3065713799e67705313be1f7d80ad1d059ff40bc4c81bbf50f2634a98c77d689",
+    "audit/p1_clean_teacher_oof_20261110/fold2/feature_metadata.json": "ce55de42b7316553e412338fdc75f7a10fd16086a3dbf9816bf9a8d824e54b51",
+    "audit/p1_clean_teacher_oof_20261110/fold2/patients.json": "cbbeb83ae7075ab5507dec8955fd13f1d2de044068b642ca1bf202b28e433372",
+    "audit/p1_clean_teacher_oof_20261110/fold2/records.json": "74d082710278ca73f6bd0a52a7e896f7794597b9e11b43928b08974a0ab509c2",
+    "audit/p1_clean_teacher_oof_20261110/fold2/split.json": "173a7b3464fe9e5a9b6e5402b0bd1f5c4940c21d822f9b1af92f922d70579129",
+    "audit/p1_clean_teacher_oof_20261110/fold2/train_config.json": "ab4b4bb617e2b3b9634bf0d6646b55629562649adb83f73c841201ac8373d255",
+    "audit/p1_clean_teacher_oof_20261110/fold2/train_geometry.json": "976998740955ed05eb72a59101907566667109c94210d22b457c4b2ceaec80ee",
+    "audit/p1_clean_teacher_oof_20261110/fold3/feature_metadata.json": "1f0dbf72a0f43d9b1b5788f36cc3e4f6b646e2b3d323f405482948d6a746f429",
+    "audit/p1_clean_teacher_oof_20261110/fold3/patients.json": "47a2868a2280a7eb9ded96fca9d09f0a0378a7acbe12445e04703bddbf00779b",
+    "audit/p1_clean_teacher_oof_20261110/fold3/records.json": "f2f777402e20bf410608ccef84c292f2bc1a2517a12e7c4f1ab540ec1db220aa",
+    "audit/p1_clean_teacher_oof_20261110/fold3/split.json": "a14c929b8d6e54507bc8c00f0b104e4c9a009ac6d730148d6cd4169f2c589ebe",
+    "audit/p1_clean_teacher_oof_20261110/fold3/train_config.json": "11ba1c973996f75fd38825e1eff3d17bde6cb3561dc9db021e6dc99852a35c9a",
+    "audit/p1_clean_teacher_oof_20261110/fold3/train_geometry.json": "e35673151595f897a5faa4995eaf92e69d1677fa94fe37688fc05c8bed9b2a62",
+    "audit/p1_clean_teacher_oof_20261110/fold4/feature_metadata.json": "82116900bc10ec6464c0fc742f2787d563fe27996bd1ba538b58a5e0fb49b2cb",
+    "audit/p1_clean_teacher_oof_20261110/fold4/patients.json": "b953e0d0edcafceb747f7d11fa7bf981be60a476a5c24c864f44ecc4c066eab4",
+    "audit/p1_clean_teacher_oof_20261110/fold4/records.json": "2ef07b529a44b0d488502376de8db3a0f77961a7688ba5c16951bf47ca608bff",
+    "audit/p1_clean_teacher_oof_20261110/fold4/split.json": "525eab5f04085c944a4976a0537b720e9804df639ca08b6675d76accb4863b08",
+    "audit/p1_clean_teacher_oof_20261110/fold4/train_config.json": "6b2e9cd487721bb82421abe087720717cd08b3489576c550358674d885123292",
+    "audit/p1_clean_teacher_oof_20261110/fold4/train_geometry.json": "0e18eee29e7cd4ae0b4d169564388be317177edacd0f01e4cd733b81766a1403",
+    "audit/p1_clean_teacher_oof_20261110/fold5/feature_metadata.json": "7186e0cae40f838044e4edf766bf430e177ce8bfc52a02b5674db41415420abf",
+    "audit/p1_clean_teacher_oof_20261110/fold5/patients.json": "b0acc6f5f75adb0b89e4980e68b5705e962e38d324a6f72c78462998d7258d2c",
+    "audit/p1_clean_teacher_oof_20261110/fold5/records.json": "66368936c653734a1650e99318265f42ee4c3aa1526a9a16e3ddbaf61bccbc85",
+    "audit/p1_clean_teacher_oof_20261110/fold5/split.json": "32fb42834fedcbbc16e7f232bebb84a07192f0ac52a929f3a98eb5f05ad61702",
+    "audit/p1_clean_teacher_oof_20261110/fold5/train_config.json": "fa31602b6818b18bf25dfa99fbdc031fba19e829892d7860fab7fc12f0fd73c1",
+    "audit/p1_clean_teacher_oof_20261110/fold5/train_geometry.json": "c4b8c1ca2c889787d3540b3a0a34a9af30dcc112c7c77ff4a10492f49f15994c"
+  }
+}

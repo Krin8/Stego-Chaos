@@ -1,0 +1,52 @@
+Pre-declaration source inspections only (no labels or numerical experiment):
+rg -n 'majority|avg_pool|patch_label|pool2d|position|ImagePosition' audit/selectivity audit/stego_ideas audit/colocated src/preprocess.py (initial glob audit/diag* did not exist)
+sed -n '1,140p' audit/eagle_gate1h/PROTOCOL.md; sed -n '1,90p' audit/eagle_gate0/run.py
+head -65 audit/naming/image_records.json; head -70 audit/scratch/crosspatient/train_records.json; sed -n '1,150p' src/preprocess.py
+apply_patch: created PROTOCOL.md, common.py, run.py, report.py, launch.py and commands.txt in this directory only.
+Next: AST syntax check; caffeinate -i python3 -B audit/eagle_h0/launch.py
+2026-11-01T11:23:00.938429+00:00 ['/Library/Frameworks/Python.framework/Versions/3.14/bin/python3', '-B', '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/run.py']
+2026-11-01T11:43:28.185269+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:44:43.557366+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:45:49.665847+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:46:26.150168+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/check_inputs.py'
+2026-11-01T11:47:15.274952+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:48:16.561163+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:49:19.966143+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:50:23.780955+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:51:32.130930+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:52:32.966726+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:53:43.758286+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:54:45.903487+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:55:54.406119+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:56:56.212546+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:57:55.994292+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T11:59:45.756895+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:00:49.256385+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:01:57.930395+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+
+Session read-only inspection commands (recorded retrospectively; repeated progress reads are listed once here, subsequent monitor invocations are timestamped above):
+tail -n 18 audit/eagle_h0/run.py.log; cat audit/eagle_h0/status.json
+sed -n '1,220p' audit/eagle_h0/report.py; sed -n '1,200p' audit/eagle_h0/PROTOCOL.md
+sed -n '1,260p' audit/eagle_h0/run.py
+tail -n 10 audit/eagle_h0/run.py.log; sed -n '1,150p' audit/eagle_h0/launch.py; sed -n '1,130p' audit/eagle_h0/common.py
+tail -n 8 audit/eagle_h0/run.py.log; cat audit/eagle_h0/status.json
+tail -n 6 audit/eagle_h0/run.py.log
+tail -n 8 audit/eagle_h0/run.py.log; rg -n 'def (inverse_grid|resize224|counts|scores)|mode=' src2/preprocessing.py src2/metrics.py
+tail -n 12 audit/eagle_h0/run.py.log; cat audit/eagle_h0/status.json
+cat audit/eagle_h0/commands.txt; sed -n '1,160p' audit/eagle_fix/common.py; sed -n '65,95p' src2/preprocessing.py; cat src2/metrics.py
+tail -n 6 audit/eagle_h0/run.py.log; ps -axo pid,etime,%cpu,%mem,command | rg 'eagle_h0/(run|launch|report)'
+apply_patch added monitor.py, check_inputs.py and verify_complete.py (no edits to declared numerical scripts).
+python3 -B heredoc: appended this retrospective command inventory; opens commands.txt only.
+2026-11-01T12:03:21.046085+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:04:32.060995+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:05:41.959467+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:06:44.299540+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:07:47.260170+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:09:05.512782+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:10:17.273646+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:11:11.258116+00:00 ['/Library/Frameworks/Python.framework/Versions/3.14/bin/python3', '-B', '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/report.py']
+2026-11-01T12:11:25.224348+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/monitor.py'
+2026-11-01T12:11:51.119131+00:00 /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -B '/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_h0/verify_complete.py'
+
+Final report inspection: sed -n '1,26p' audit/eagle_h0/REPORT.md; tail -n 34 audit/eagle_h0/REPORT.md
+Final audit-log closure: python3 -B heredoc; record report inspection, document read-only file-handle exit warnings, update report/command hashes, verify all final-manifest file hashes; opens no labels.

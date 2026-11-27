@@ -1,0 +1,103 @@
+{
+  "declaration_hashes": {
+    "DECLARED.md": "c3f66e864851f86cfba16de48fbedd9d2ae206e16c789affcc5b574736032037",
+    "DECLARED_ADDENDUM_5.md": "29eba6f796b448c6cbf22510d3b4685e9fcd182fd6963c0f8fc61194a6498059",
+    "DECLARED_AMENDMENT_1.md": "c7ea01882e7f92d73a137d61014c65b68b3b04632940b110d080251c875d1e3b",
+    "DECLARED_AMENDMENT_2.md": "dadd9420958f8b2a23560ed75fc993289bb0a3548dd003afc8fcc2dfc7c575f7"
+  },
+  "files": {
+    "AMENDMENT_2_DIAGNOSIS_JSON": {
+      "path": "audit/round24/NDENSE_PARITY_AMENDMENT_2_DIAGNOSIS_BATCH_COMPARE.json",
+      "sha256": "bb6c85f2be49ec5a1c890f4bbed3e715fe72ae6eb5cb0f0f22ca37b077e02cf6"
+    },
+    "AMENDMENT_2_DIAGNOSIS_SCRIPT": {
+      "path": "audit/round24/diagnose_ndense_parity_amend2.py",
+      "sha256": "eb79dd4549c00d253c580d71ac1d7c8926533c2c3b990775d4393acd6ee327fa"
+    },
+    "ASSIGNMENT_HELPER": {
+      "path": "audit/round24/cluster_map_readout.py",
+      "sha256": "65f6d829de173c084c84599dcb5cea0e5162715b4f26c6f55e873eaa70c1998f"
+    },
+    "CLUSTER_MAP_PARTIAL_MANIFEST": {
+      "path": "audit/round24/CANDIDATE_CLUSTER_MAPS_PARTIAL_MANIFEST.json",
+      "sha256": "55d2a096eb8d5f2ba44ef82542de25637eb13be5642c8c9bc5343eacace7dd7a"
+    },
+    "COMMANDS": {
+      "path": "audit/round24/ROUND24_AMENDMENT_2_COMMANDS.txt",
+      "sha256": "7ba9b7e1be639bb114d0224ffab5f8b0e87a723d83450db82ef4ebc5d078f30f"
+    },
+    "DECLARED.md": {
+      "path": "audit/round24/DECLARED.md",
+      "sha256": "c3f66e864851f86cfba16de48fbedd9d2ae206e16c789affcc5b574736032037"
+    },
+    "DECLARED_ADDENDUM_5.md": {
+      "path": "audit/round24/DECLARED_ADDENDUM_5.md",
+      "sha256": "29eba6f796b448c6cbf22510d3b4685e9fcd182fd6963c0f8fc61194a6498059"
+    },
+    "DECLARED_AMENDMENT_1.md": {
+      "path": "audit/round24/DECLARED_AMENDMENT_1.md",
+      "sha256": "c7ea01882e7f92d73a137d61014c65b68b3b04632940b110d080251c875d1e3b"
+    },
+    "DECLARED_AMENDMENT_2.md": {
+      "path": "audit/round24/DECLARED_AMENDMENT_2.md",
+      "sha256": "dadd9420958f8b2a23560ed75fc993289bb0a3548dd003afc8fcc2dfc7c575f7"
+    },
+    "N1_N2_N3_NDENSE_CHOICES": {
+      "path": "audit/round24/N1_N2_N3_ND_CHOICES.json",
+      "sha256": "a720a13f0a4fb1c2e0df52e1094baff8208534898f5da4f159133500d58e9c54"
+    },
+    "N1_RANKINGS": {
+      "path": "audit/round24/N1_RANKINGS.json",
+      "sha256": "f6f3de72033c6a48cc5438f1175a0e733102c865b1c677211ce63ea6e75da460"
+    },
+    "N2_GEOMETRY_MANIFEST": {
+      "path": "audit/round24/N2_GEOMETRY_PARTIAL_MANIFEST.json",
+      "sha256": "feb33c0fae310e211cf5d75f56a12d9c6acb238448df1fbdedb275676685963b"
+    },
+    "NDENSE_SCORER": {
+      "path": "audit/round24/generate_ndense_soft_scores.py",
+      "sha256": "f75fb913b892e6b5db20339169ad66a587b064f75d36755bb4076363012f63d2"
+    },
+    "ORIGINAL_SOFT_STOP_MANIFEST": {
+      "path": "audit/round24/NDENSE_SOFT_SCORES_STOP_MANIFEST.json",
+      "sha256": "f7b1f08ee8fe7827c0ed949415d8af2e4c1672bf9a2101747ee3eac826c29997"
+    },
+    "REPORT": {
+      "path": "audit/round24/ROUND24_AMENDMENT_2_REPORT.md",
+      "sha256": "a54b3070cb65dc29f9051fae9cba36cdfde5667c5c1b15399897ef10bf54a68a"
+    },
+    "TRAINING_SEAL": {
+      "path": "audit/round24/RUN24_TRAINING_SEAL.json",
+      "sha256": "79cd8fc66aa18992adcd540dc006e2c6e9af61ff41bde4aa6f139a8807e39f3d"
+    }
+  },
+  "label_use": {
+    "DEV_labels_opened": 0,
+    "MRI_opened": 0,
+    "TEST_labels_or_features_opened": 0
+  },
+  "parity": {
+    "failing_map_patch_count": 3136,
+    "failing_map_replay_mismatches": 0,
+    "random_exact_matches": 59,
+    "random_full_maps": 64,
+    "random_map_failures": 5,
+    "sample_patch_failures": 5,
+    "stop_rule_triggered": true
+  },
+  "preserved_partial_scores": {
+    "incomplete_partial_files_preserved_and_excluded": 18,
+    "soft_scores_regenerated": 0,
+    "stageA_sealed": false,
+    "stageB_started": false,
+    "verified_complete_maps": 1224
+  },
+  "runtime": {
+    "elapsed_hours": 27.889951739443674,
+    "scratch_floor_GiB": 15,
+    "scratch_free_GiB": 43.8690185546875,
+    "start_utc": "2026-11-18T00:44:14Z",
+    "user_approved_cap_hours": 48
+  },
+  "schema": "Round24 Amendment 2 parity investigation; no Stage A resume; no Stage B"
+}

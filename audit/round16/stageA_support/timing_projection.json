@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-11-10T21:18:33.666488+00:00",
+  "sources": {
+    "20_slice_timing_sha256": "88b6536f1e1d9928aa073ff74da3b06d26cc68b6b43682b7eec4b1ba22d3b9cf",
+    "first_fit_sha256": "04e1e5e2169621065c4a4d7e3b780d68e30d3f9f4c4179ad7868da9938b1b1fb",
+    "n1_crop_timing_sha256": "4706af97b2aec49d7f9f7201d85bffc7cd9580457e57749aa3441dd1de5f09e0"
+  },
+  "inputs": {
+    "third_slice_count": 6768,
+    "all_slice_count": 20186,
+    "candidate_fold_K_assignments": 15,
+    "organ_channels": 2
+  },
+  "measured": {
+    "feature_seconds_per_slice": 0.1304274645401165,
+    "f1_seconds_per_mask_slice": 0.01717835004674271,
+    "K8_1M_fit_seconds": 26.533305666060187,
+    "N1_image_crop_seconds_per_crop": 0.023130839597433804
+  },
+  "conservative_projection_seconds": {
+    "stageA_third_features_with25pct_io": 1103.4163500093855,
+    "15_fits_with2x_cost_vs_measuredK8": 795.9991699818056,
+    "N1_36000_crops_with1_5x": 1249.0653382614255,
+    "candidate_assignments_with0_013sec_per_slice_per_foldK": 1319.76,
+    "candidate_F1_2org_with2x_measured_filter": 3487.89219349064,
+    "hashing_and_seal_allowance": 1800,
+    "stageA_total": 9756.133051743256,
+    "all_slice_streaming_features_plus_F1_with25pct": 3724.4637165629247,
+    "all_slice_hashing_and_io_allowance": 1800,
+    "all_slice_total": 5524.463716562925
+  },
+  "stageA_hours": 2.7100369588175712,
+  "all_slice_hours": 1.5345732546008124,
+  "both_within_12_hours": true,
+  "labels_opened": 0,
+  "fit_scope": "Stage A candidates only; all-slice prediction waits for authorized Stage B fold selections"
+}

@@ -1,0 +1,1298 @@
+[
+  {
+    "arm": "untrained",
+    "seed": "0",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 333475,
+        "fp": 35945,
+        "fn": 83292,
+        "iou": 0.7366162151654915,
+        "dice": 0.8483350653216092
+      },
+      {
+        "patient": "6",
+        "tp": 407092,
+        "fp": 94915,
+        "fn": 74253,
+        "iou": 0.7064380661506958,
+        "dice": 0.8279680114546978
+      },
+      {
+        "patient": "8",
+        "tp": 285734,
+        "fp": 55431,
+        "fn": 76152,
+        "iou": 0.6846929312728693,
+        "dice": 0.8128400357868775
+      },
+      {
+        "patient": "30",
+        "tp": 436924,
+        "fp": 65900,
+        "fn": 112860,
+        "iou": 0.7096562522332885,
+        "dice": 0.8301741959019882
+      }
+    ],
+    "all_patient_pooled_iou": 0.7096237438608556,
+    "all_patient_pooled_dice": 0.8301519517485259,
+    "iou": {
+      "mean": 0.7093508662055863,
+      "population_sd": 0.01843902569170339,
+      "sample_sd": 0.021291552893398756
+    },
+    "dice": {
+      "mean": 0.8298293271162931,
+      "population_sd": 0.012596445896272679,
+      "sample_sd": 0.014545122858091177
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "0",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1742365,
+        "fp": 189686,
+        "fn": 434929,
+        "iou": 0.7361131061521432,
+        "dice": 0.8480013238119457
+      },
+      {
+        "patient": "6",
+        "tp": 2125503,
+        "fp": 493872,
+        "fn": 389344,
+        "iou": 0.7064478271317461,
+        "dice": 0.827974715545997
+      },
+      {
+        "patient": "8",
+        "tp": 1496391,
+        "fp": 289867,
+        "fn": 393595,
+        "iou": 0.6864641790065661,
+        "dice": 0.8140868778024527
+      },
+      {
+        "patient": "30",
+        "tp": 2287690,
+        "fp": 345591,
+        "fn": 585746,
+        "iou": 0.7106774811146349,
+        "dice": 0.8308725507412129
+      }
+    ],
+    "all_patient_pooled_iou": 0.7101854281267045,
+    "all_patient_pooled_dice": 0.8305361704603277,
+    "iou": {
+      "mean": 0.7099256483512726,
+      "population_sd": 0.017669776334351513,
+      "sample_sd": 0.02040330024631665
+    },
+    "dice": {
+      "mean": 0.830233866975402,
+      "population_sd": 0.012061503470996875,
+      "sample_sd": 0.013927424551623302
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "0",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 335277,
+        "fp": 7977,
+        "fn": 81490,
+        "iou": 0.7893625336673384,
+        "dice": 0.8822835158502199
+      },
+      {
+        "patient": "6",
+        "tp": 402086,
+        "fp": 18554,
+        "fn": 79259,
+        "iou": 0.8043344755640639,
+        "dice": 0.8915580636041619
+      },
+      {
+        "patient": "8",
+        "tp": 281898,
+        "fp": 11719,
+        "fn": 79988,
+        "iou": 0.7545348697153411,
+        "dice": 0.86009675012929
+      },
+      {
+        "patient": "30",
+        "tp": 435133,
+        "fp": 8008,
+        "fn": 114651,
+        "iou": 0.780099033331421,
+        "dice": 0.8764670040536798
+      }
+    ],
+    "all_patient_pooled_iou": 0.7836005689532554,
+    "all_patient_pooled_dice": 0.8786727057539887,
+    "iou": {
+      "mean": 0.7820827280695412,
+      "population_sd": 0.0181035589099135,
+      "sample_sd": 0.020904189219857615
+    },
+    "dice": {
+      "mean": 0.877601333409338,
+      "population_sd": 0.011450003155415028,
+      "sample_sd": 0.013221324808001861
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "0",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1751359,
+        "fp": 41940,
+        "fn": 425935,
+        "iou": 0.7891727505977287,
+        "dice": 0.8821649562168673
+      },
+      {
+        "patient": "6",
+        "tp": 2100188,
+        "fp": 96890,
+        "fn": 414659,
+        "iou": 0.8041345663824497,
+        "dice": 0.8914352414352945
+      },
+      {
+        "patient": "8",
+        "tp": 1472572,
+        "fp": 61379,
+        "fn": 417414,
+        "iou": 0.754636882387457,
+        "dice": 0.8601630228593575
+      },
+      {
+        "patient": "30",
+        "tp": 2273955,
+        "fp": 41898,
+        "fn": 599481,
+        "iou": 0.7799981065634332,
+        "dice": 0.8764032991802924
+      }
+    ],
+    "all_patient_pooled_iou": 0.78349479823504,
+    "all_patient_pooled_dice": 0.8786062050872169,
+    "iou": {
+      "mean": 0.7819855764827671,
+      "population_sd": 0.017987039297325497,
+      "sample_sd": 0.020769643960470503
+    },
+    "dice": {
+      "mean": 0.8775416299229529,
+      "population_sd": 0.011376723685077403,
+      "sample_sd": 0.01313670896415086
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "1",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 332822,
+        "fp": 39790,
+        "fn": 83945,
+        "iou": 0.7289823614576055,
+        "dice": 0.8432502004740435
+      },
+      {
+        "patient": "6",
+        "tp": 409275,
+        "fp": 92046,
+        "fn": 72070,
+        "iou": 0.7137799512025825,
+        "dice": 0.8329890318785834
+      },
+      {
+        "patient": "8",
+        "tp": 287418,
+        "fp": 62124,
+        "fn": 74468,
+        "iou": 0.6778566543241905,
+        "dice": 0.8080030586369948
+      },
+      {
+        "patient": "30",
+        "tp": 426343,
+        "fp": 55947,
+        "fn": 123441,
+        "iou": 0.7038487381362354,
+        "dice": 0.8261868819483874
+      }
+    ],
+    "all_patient_pooled_iou": 0.7068338957968897,
+    "all_patient_pooled_dice": 0.828239815880715,
+    "iou": {
+      "mean": 0.7061169262801535,
+      "population_sd": 0.018610062636227397,
+      "sample_sd": 0.021489049345323367
+    },
+    "dice": {
+      "mean": 0.8276072932345023,
+      "population_sd": 0.012845303033734923,
+      "sample_sd": 0.014832478328698348
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "1",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1739106,
+        "fp": 209988,
+        "fn": 438188,
+        "iou": 0.7284878786837918,
+        "dice": 0.8429192795248532
+      },
+      {
+        "patient": "6",
+        "tp": 2136750,
+        "fp": 478989,
+        "fn": 378097,
+        "iou": 0.7137164493980298,
+        "dice": 0.8329457882588851
+      },
+      {
+        "patient": "8",
+        "tp": 1505504,
+        "fp": 325051,
+        "fn": 384482,
+        "iou": 0.6796744253030537,
+        "dice": 0.8092930571118555
+      },
+      {
+        "patient": "30",
+        "tp": 2231580,
+        "fp": 293810,
+        "fn": 641856,
+        "iou": 0.704580572522627,
+        "dice": 0.8266908398233246
+      }
+    ],
+    "all_patient_pooled_iou": 0.7072987432132278,
+    "all_patient_pooled_dice": 0.828558851841071,
+    "iou": {
+      "mean": 0.7066148314768755,
+      "population_sd": 0.017739693243666085,
+      "sample_sd": 0.020484033339144
+    },
+    "dice": {
+      "mean": 0.8279622411797296,
+      "population_sd": 0.012234210566245074,
+      "sample_sd": 0.014126849527488316
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "1",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 337396,
+        "fp": 8780,
+        "fn": 79371,
+        "iou": 0.7928524933791097,
+        "dice": 0.884459258424286
+      },
+      {
+        "patient": "6",
+        "tp": 406206,
+        "fp": 16862,
+        "fn": 75139,
+        "iou": 0.8153357941578501,
+        "dice": 0.8982754560140113
+      },
+      {
+        "patient": "8",
+        "tp": 281225,
+        "fp": 15483,
+        "fn": 80661,
+        "iou": 0.7452254954699512,
+        "dice": 0.8540162831729411
+      },
+      {
+        "patient": "30",
+        "tp": 418000,
+        "fp": 7084,
+        "fn": 131784,
+        "iou": 0.7506267194379996,
+        "dice": 0.8575519967831542
+      }
+    ],
+    "all_patient_pooled_iou": 0.776552200737248,
+    "all_patient_pooled_dice": 0.8742239044988243,
+    "iou": {
+      "mean": 0.7760101256112277,
+      "population_sd": 0.029249719317275748,
+      "sample_sd": 0.0337746666431003
+    },
+    "dice": {
+      "mean": 0.8735757485985981,
+      "population_sd": 0.018492293276614412,
+      "sample_sd": 0.021353061002373674
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "1",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1761821,
+        "fp": 45986,
+        "fn": 415473,
+        "iou": 0.7924422474901947,
+        "dice": 0.8842039386203763
+      },
+      {
+        "patient": "6",
+        "tp": 2121408,
+        "fp": 88188,
+        "fn": 393439,
+        "iou": 0.8149748274610215,
+        "dice": 0.8980563423032091
+      },
+      {
+        "patient": "8",
+        "tp": 1468969,
+        "fp": 80751,
+        "fn": 421017,
+        "iou": 0.7453906837898715,
+        "dice": 0.8541247420564432
+      },
+      {
+        "patient": "30",
+        "tp": 2184285,
+        "fp": 37047,
+        "fn": 689151,
+        "iou": 0.7504888363890118,
+        "dice": 0.857462008083587
+      }
+    ],
+    "all_patient_pooled_iou": 0.7763539353708228,
+    "all_patient_pooled_dice": 0.8740982525070433,
+    "iou": {
+      "mean": 0.7758241487825248,
+      "population_sd": 0.02905602644538952,
+      "sample_sd": 0.033551009379653045
+    },
+    "dice": {
+      "mean": 0.8734617577659038,
+      "population_sd": 0.018372535239574144,
+      "sample_sd": 0.021214776332528038
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "2",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 328560,
+        "fp": 36175,
+        "fn": 88207,
+        "iou": 0.7253908888996825,
+        "dice": 0.8408423778825902
+      },
+      {
+        "patient": "6",
+        "tp": 399845,
+        "fp": 85320,
+        "fn": 81500,
+        "iou": 0.7056108988555849,
+        "dice": 0.8273996130407342
+      },
+      {
+        "patient": "8",
+        "tp": 277828,
+        "fp": 55557,
+        "fn": 84058,
+        "iou": 0.6655471525453774,
+        "dice": 0.7991934080380169
+      },
+      {
+        "patient": "30",
+        "tp": 427693,
+        "fp": 63468,
+        "fn": 122091,
+        "iou": 0.6974180271731686,
+        "dice": 0.8217398613759612
+      }
+    ],
+    "all_patient_pooled_iou": 0.6993730679675482,
+    "all_patient_pooled_dice": 0.8230953887059056,
+    "iou": {
+      "mean": 0.6984917418684533,
+      "population_sd": 0.02156817873701965,
+      "sample_sd": 0.024904787599496516
+    },
+    "dice": {
+      "mean": 0.8222938150843256,
+      "population_sd": 0.015033745583428241,
+      "sample_sd": 0.017359474119041284
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "2",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1716801,
+        "fp": 190724,
+        "fn": 460493,
+        "iou": 0.7249949113562482,
+        "dice": 0.8405762899163953
+      },
+      {
+        "patient": "6",
+        "tp": 2088025,
+        "fp": 443825,
+        "fn": 426822,
+        "iou": 0.7057304763758876,
+        "dice": 0.8274818163246178
+      },
+      {
+        "patient": "8",
+        "tp": 1455314,
+        "fp": 290763,
+        "fn": 434672,
+        "iou": 0.6673459439853004,
+        "dice": 0.8004888804181886
+      },
+      {
+        "patient": "30",
+        "tp": 2239592,
+        "fp": 332065,
+        "fn": 633844,
+        "iou": 0.6986714401274559,
+        "dice": 0.8226092740748413
+      }
+    ],
+    "all_patient_pooled_iou": 0.7000629145687365,
+    "all_patient_pooled_dice": 0.8235729496473664,
+    "iou": {
+      "mean": 0.699185692961223,
+      "population_sd": 0.020754421305674682,
+      "sample_sd": 0.023965141455412363
+    },
+    "dice": {
+      "mean": 0.8227890651835108,
+      "population_sd": 0.014454565389356811,
+      "sample_sd": 0.016690694437128405
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "2",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 322473,
+        "fp": 6065,
+        "fn": 94294,
+        "iou": 0.7626504143489613,
+        "dice": 0.8653450600760763
+      },
+      {
+        "patient": "6",
+        "tp": 379668,
+        "fp": 12689,
+        "fn": 101677,
+        "iou": 0.7685058113409199,
+        "dice": 0.8691018219026625
+      },
+      {
+        "patient": "8",
+        "tp": 256816,
+        "fp": 9065,
+        "fn": 105070,
+        "iou": 0.6923178533013794,
+        "dice": 0.8181889140397631
+      },
+      {
+        "patient": "30",
+        "tp": 408324,
+        "fp": 4819,
+        "fn": 141460,
+        "iou": 0.7362455666485757,
+        "dice": 0.8480892113317001
+      }
+    ],
+    "all_patient_pooled_iou": 0.7421114620987614,
+    "all_patient_pooled_dice": 0.851967831271511,
+    "iou": {
+      "mean": 0.7399299114099591,
+      "population_sd": 0.030055306454605465,
+      "sample_sd": 0.03470487854428632
+    },
+    "dice": {
+      "mean": 0.8501812518375504,
+      "population_sd": 0.020098602955985815,
+      "sample_sd": 0.02320786765394764
+    }
+  },
+  {
+    "arm": "untrained",
+    "seed": "2",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/untrained_results.json",
+    "source_sha256": "92d4a14ab49f01beea3bd4799f33014f8b9a27ab1dab2cd201e411b9959b951e",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1685449,
+        "fp": 31843,
+        "fn": 491845,
+        "iou": 0.7629445344494252,
+        "dice": 0.8655343597496628
+      },
+      {
+        "patient": "6",
+        "tp": 1982829,
+        "fp": 66526,
+        "fn": 532018,
+        "iou": 0.7681295961490261,
+        "dice": 0.8688611941364558
+      },
+      {
+        "patient": "8",
+        "tp": 1341952,
+        "fp": 47552,
+        "fn": 548034,
+        "iou": 0.6926068030665721,
+        "dice": 0.818390664402087
+      },
+      {
+        "patient": "30",
+        "tp": 2133334,
+        "fp": 25228,
+        "fn": 740102,
+        "iou": 0.7359714682350214,
+        "dice": 0.8479073322366185
+      }
+    ],
+    "all_patient_pooled_iou": 0.7420564778503813,
+    "all_patient_pooled_dice": 0.8519315961168439,
+    "iou": {
+      "mean": 0.7399131004750112,
+      "population_sd": 0.02991671697500628,
+      "sample_sd": 0.03454484919757945
+    },
+    "dice": {
+      "mean": 0.850173387631206,
+      "population_sd": 0.020002937779934876,
+      "sample_sd": 0.02309740302365747
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "0",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 331564,
+        "fp": 35554,
+        "fn": 85203,
+        "iou": 0.7330280928809407,
+        "dice": 0.8459506177564311
+      },
+      {
+        "patient": "6",
+        "tp": 403178,
+        "fp": 85242,
+        "fn": 78167,
+        "iou": 0.7115906295061483,
+        "dice": 0.8314962903383809
+      },
+      {
+        "patient": "8",
+        "tp": 284906,
+        "fp": 52466,
+        "fn": 76980,
+        "iou": 0.6875941228713751,
+        "dice": 0.8148809166287694
+      },
+      {
+        "patient": "30",
+        "tp": 430461,
+        "fp": 64267,
+        "fn": 119323,
+        "iou": 0.7010183193252678,
+        "dice": 0.8242337091388131
+      }
+    ],
+    "all_patient_pooled_iou": 0.7082993253101263,
+    "all_patient_pooled_dice": 0.82924498630419,
+    "iou": {
+      "mean": 0.708307791145933,
+      "population_sd": 0.016613720221415076,
+      "sample_sd": 0.019183871684150245
+    },
+    "dice": {
+      "mean": 0.8291403834655986,
+      "population_sd": 0.011352776329225286,
+      "sample_sd": 0.013109056939455662
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "0",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1732787,
+        "fp": 186878,
+        "fn": 444507,
+        "iou": 0.7329360977120108,
+        "dice": 0.845889353542469
+      },
+      {
+        "patient": "6",
+        "tp": 2105217,
+        "fp": 443396,
+        "fn": 409630,
+        "iou": 0.7116443780987566,
+        "dice": 0.8315329833750045
+      },
+      {
+        "patient": "8",
+        "tp": 1492253,
+        "fp": 274977,
+        "fn": 397733,
+        "iou": 0.6892741354009283,
+        "dice": 0.8160595381842363
+      },
+      {
+        "patient": "30",
+        "tp": 2253442,
+        "fp": 336474,
+        "fn": 619994,
+        "iou": 0.7020265365695612,
+        "dice": 0.8249301893782425
+      }
+    ],
+    "all_patient_pooled_iou": 0.7089366015012403,
+    "all_patient_pooled_dice": 0.8296815702565731,
+    "iou": {
+      "mean": 0.7089702869453143,
+      "population_sd": 0.015950430277442498,
+      "sample_sd": 0.018417970428743567
+    },
+    "dice": {
+      "mean": 0.8296030161199881,
+      "population_sd": 0.010888418900360443,
+      "sample_sd": 0.012572863166345021
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "0",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 335538,
+        "fp": 7743,
+        "fn": 81229,
+        "iou": 0.7904124755600574,
+        "dice": 0.8829389722754353
+      },
+      {
+        "patient": "6",
+        "tp": 397620,
+        "fp": 14531,
+        "fn": 83725,
+        "iou": 0.8018536892287588,
+        "dice": 0.8900319643288834
+      },
+      {
+        "patient": "8",
+        "tp": 281782,
+        "fp": 11264,
+        "fn": 80104,
+        "iou": 0.7551440439501541,
+        "dice": 0.8604923869959019
+      },
+      {
+        "patient": "30",
+        "tp": 429131,
+        "fp": 6743,
+        "fn": 120653,
+        "iou": 0.7710874764386992,
+        "dice": 0.8707503008142784
+      }
+    ],
+    "all_patient_pooled_iou": 0.7805523379474104,
+    "all_patient_pooled_dice": 0.8767530404045494,
+    "iou": {
+      "mean": 0.7796244212944174,
+      "population_sd": 0.017907336276804433,
+      "sample_sd": 0.02067761083976438
+    },
+    "dice": {
+      "mean": 0.8760534061036248,
+      "population_sd": 0.0113256274985554,
+      "sample_sd": 0.013077708170064775
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "0",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1752271,
+        "fp": 40586,
+        "fn": 425023,
+        "iou": 0.790065738452937,
+        "dice": 0.8827225966972037
+      },
+      {
+        "patient": "6",
+        "tp": 2076558,
+        "fp": 75946,
+        "fn": 438289,
+        "iou": 0.8015144397873547,
+        "dice": 0.8898229423928048
+      },
+      {
+        "patient": "8",
+        "tp": 1472042,
+        "fp": 59081,
+        "fn": 417944,
+        "iou": 0.7552546936559903,
+        "dice": 0.8605642205495353
+      },
+      {
+        "patient": "30",
+        "tp": 2242370,
+        "fp": 35453,
+        "fn": 631066,
+        "iou": 0.7708681905703517,
+        "dice": 0.8706104662957153
+      }
+    ],
+    "all_patient_pooled_iou": 0.7803383164906815,
+    "all_patient_pooled_dice": 0.8766180104788706,
+    "iou": {
+      "mean": 0.7794257656166584,
+      "population_sd": 0.017738315583623633,
+      "sample_sd": 0.020482442554351277
+    },
+    "dice": {
+      "mean": 0.8759300564838148,
+      "population_sd": 0.011220047183047378,
+      "sample_sd": 0.012955794522905411
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "1",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 331564,
+        "fp": 35554,
+        "fn": 85203,
+        "iou": 0.7330280928809407,
+        "dice": 0.8459506177564311
+      },
+      {
+        "patient": "6",
+        "tp": 403178,
+        "fp": 85242,
+        "fn": 78167,
+        "iou": 0.7115906295061483,
+        "dice": 0.8314962903383809
+      },
+      {
+        "patient": "8",
+        "tp": 284906,
+        "fp": 52466,
+        "fn": 76980,
+        "iou": 0.6875941228713751,
+        "dice": 0.8148809166287694
+      },
+      {
+        "patient": "30",
+        "tp": 430461,
+        "fp": 64267,
+        "fn": 119323,
+        "iou": 0.7010183193252678,
+        "dice": 0.8242337091388131
+      }
+    ],
+    "all_patient_pooled_iou": 0.7082993253101263,
+    "all_patient_pooled_dice": 0.82924498630419,
+    "iou": {
+      "mean": 0.708307791145933,
+      "population_sd": 0.016613720221415076,
+      "sample_sd": 0.019183871684150245
+    },
+    "dice": {
+      "mean": 0.8291403834655986,
+      "population_sd": 0.011352776329225286,
+      "sample_sd": 0.013109056939455662
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "1",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1732787,
+        "fp": 186878,
+        "fn": 444507,
+        "iou": 0.7329360977120108,
+        "dice": 0.845889353542469
+      },
+      {
+        "patient": "6",
+        "tp": 2105217,
+        "fp": 443396,
+        "fn": 409630,
+        "iou": 0.7116443780987566,
+        "dice": 0.8315329833750045
+      },
+      {
+        "patient": "8",
+        "tp": 1492253,
+        "fp": 274977,
+        "fn": 397733,
+        "iou": 0.6892741354009283,
+        "dice": 0.8160595381842363
+      },
+      {
+        "patient": "30",
+        "tp": 2253442,
+        "fp": 336474,
+        "fn": 619994,
+        "iou": 0.7020265365695612,
+        "dice": 0.8249301893782425
+      }
+    ],
+    "all_patient_pooled_iou": 0.7089366015012403,
+    "all_patient_pooled_dice": 0.8296815702565731,
+    "iou": {
+      "mean": 0.7089702869453143,
+      "population_sd": 0.015950430277442498,
+      "sample_sd": 0.018417970428743567
+    },
+    "dice": {
+      "mean": 0.8296030161199881,
+      "population_sd": 0.010888418900360443,
+      "sample_sd": 0.012572863166345021
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "1",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 335539,
+        "fp": 7743,
+        "fn": 81228,
+        "iou": 0.790414831217168,
+        "dice": 0.8829404419978185
+      },
+      {
+        "patient": "6",
+        "tp": 397620,
+        "fp": 14531,
+        "fn": 83725,
+        "iou": 0.8018536892287588,
+        "dice": 0.8900319643288834
+      },
+      {
+        "patient": "8",
+        "tp": 281782,
+        "fp": 11264,
+        "fn": 80104,
+        "iou": 0.7551440439501541,
+        "dice": 0.8604923869959019
+      },
+      {
+        "patient": "30",
+        "tp": 429131,
+        "fp": 6743,
+        "fn": 120653,
+        "iou": 0.7710874764386992,
+        "dice": 0.8707503008142784
+      }
+    ],
+    "all_patient_pooled_iou": 0.780552878469544,
+    "all_patient_pooled_dice": 0.8767533813884373,
+    "iou": {
+      "mean": 0.779625010208695,
+      "population_sd": 0.0179076910864965,
+      "sample_sd": 0.020678020538706834
+    },
+    "dice": {
+      "mean": 0.8760537735342205,
+      "population_sd": 0.011325850898559982,
+      "sample_sd": 0.013077966130170341
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "1",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1752275,
+        "fp": 40587,
+        "fn": 425019,
+        "iou": 0.7900671857507233,
+        "dice": 0.8827235000337518
+      },
+      {
+        "patient": "6",
+        "tp": 2076556,
+        "fp": 75946,
+        "fn": 438291,
+        "iou": 0.8015136678229406,
+        "dice": 0.8898224666721944
+      },
+      {
+        "patient": "8",
+        "tp": 1472040,
+        "fp": 59081,
+        "fn": 417946,
+        "iou": 0.7552536675239999,
+        "dice": 0.860563554428435
+      },
+      {
+        "patient": "30",
+        "tp": 2242366,
+        "fp": 35453,
+        "fn": 631070,
+        "iou": 0.7708668154749115,
+        "dice": 0.870609589313672
+      }
+    ],
+    "all_patient_pooled_iou": 0.7803378219710488,
+    "all_patient_pooled_dice": 0.8766176984400867,
+    "iou": {
+      "mean": 0.7794253341431439,
+      "population_sd": 0.017738807734239817,
+      "sample_sd": 0.020483010840932746
+    },
+    "dice": {
+      "mean": 0.8759297776120133,
+      "population_sd": 0.011220368667337258,
+      "sample_sd": 0.012956165740988018
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "2",
+    "method": "hard",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 331564,
+        "fp": 35554,
+        "fn": 85203,
+        "iou": 0.7330280928809407,
+        "dice": 0.8459506177564311
+      },
+      {
+        "patient": "6",
+        "tp": 403178,
+        "fp": 85242,
+        "fn": 78167,
+        "iou": 0.7115906295061483,
+        "dice": 0.8314962903383809
+      },
+      {
+        "patient": "8",
+        "tp": 284906,
+        "fp": 52466,
+        "fn": 76980,
+        "iou": 0.6875941228713751,
+        "dice": 0.8148809166287694
+      },
+      {
+        "patient": "30",
+        "tp": 430461,
+        "fp": 64267,
+        "fn": 119323,
+        "iou": 0.7010183193252678,
+        "dice": 0.8242337091388131
+      }
+    ],
+    "all_patient_pooled_iou": 0.7082993253101263,
+    "all_patient_pooled_dice": 0.82924498630419,
+    "iou": {
+      "mean": 0.708307791145933,
+      "population_sd": 0.016613720221415076,
+      "sample_sd": 0.019183871684150245
+    },
+    "dice": {
+      "mean": 0.8291403834655986,
+      "population_sd": 0.011352776329225286,
+      "sample_sd": 0.013109056939455662
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "2",
+    "method": "hard",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1732787,
+        "fp": 186878,
+        "fn": 444507,
+        "iou": 0.7329360977120108,
+        "dice": 0.845889353542469
+      },
+      {
+        "patient": "6",
+        "tp": 2105217,
+        "fp": 443396,
+        "fn": 409630,
+        "iou": 0.7116443780987566,
+        "dice": 0.8315329833750045
+      },
+      {
+        "patient": "8",
+        "tp": 1492253,
+        "fp": 274977,
+        "fn": 397733,
+        "iou": 0.6892741354009283,
+        "dice": 0.8160595381842363
+      },
+      {
+        "patient": "30",
+        "tp": 2253442,
+        "fp": 336474,
+        "fn": 619994,
+        "iou": 0.7020265365695612,
+        "dice": 0.8249301893782425
+      }
+    ],
+    "all_patient_pooled_iou": 0.7089366015012403,
+    "all_patient_pooled_dice": 0.8296815702565731,
+    "iou": {
+      "mean": 0.7089702869453143,
+      "population_sd": 0.015950430277442498,
+      "sample_sd": 0.018417970428743567
+    },
+    "dice": {
+      "mean": 0.8296030161199881,
+      "population_sd": 0.010888418900360443,
+      "sample_sd": 0.012572863166345021
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "2",
+    "method": "F1",
+    "resolution": "224",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 335540,
+        "fp": 7743,
+        "fn": 81227,
+        "iou": 0.7904171868742785,
+        "dice": 0.8829419117163344
+      },
+      {
+        "patient": "6",
+        "tp": 397620,
+        "fp": 14531,
+        "fn": 83725,
+        "iou": 0.8018536892287588,
+        "dice": 0.8900319643288834
+      },
+      {
+        "patient": "8",
+        "tp": 281782,
+        "fp": 11264,
+        "fn": 80104,
+        "iou": 0.7551440439501541,
+        "dice": 0.8604923869959019
+      },
+      {
+        "patient": "30",
+        "tp": 429131,
+        "fp": 6743,
+        "fn": 120653,
+        "iou": 0.7710874764386992,
+        "dice": 0.8707503008142784
+      }
+    ],
+    "all_patient_pooled_iou": 0.7805534189916776,
+    "all_patient_pooled_dice": 0.8767537223721182,
+    "iou": {
+      "mean": 0.7796255991229727,
+      "population_sd": 0.017908045947258908,
+      "sample_sd": 0.020678430296620233
+    },
+    "dice": {
+      "mean": 0.8760541409638496,
+      "population_sd": 0.011326074329329753,
+      "sample_sd": 0.013078224125800486
+    }
+  },
+  {
+    "arm": "frozen",
+    "seed": "2",
+    "method": "F1",
+    "resolution": "512",
+    "source": "audit/colocated/verify2/frozen_results.json",
+    "source_sha256": "cb0ceb37f2844d3f64681c900d5b01588d9a5b1dae1e08012cfe93c15fddbca2",
+    "patients": [
+      {
+        "patient": "5",
+        "tp": 1752276,
+        "fp": 40587,
+        "fn": 425018,
+        "iou": 0.7900676366315416,
+        "dice": 0.8827237814524715
+      },
+      {
+        "patient": "6",
+        "tp": 2076555,
+        "fp": 75946,
+        "fn": 438292,
+        "iou": 0.8015132818407337,
+        "dice": 0.8898222288117363
+      },
+      {
+        "patient": "8",
+        "tp": 1472040,
+        "fp": 59081,
+        "fn": 417946,
+        "iou": 0.7552536675239999,
+        "dice": 0.860563554428435
+      },
+      {
+        "patient": "30",
+        "tp": 2242366,
+        "fp": 35453,
+        "fn": 631070,
+        "iou": 0.7708668154749115,
+        "dice": 0.870609589313672
+      }
+    ],
+    "all_patient_pooled_iou": 0.7803378219710488,
+    "all_patient_pooled_dice": 0.8766176984400867,
+    "iou": {
+      "mean": 0.7794253503677966,
+      "population_sd": 0.0177387552035542,
+      "sample_sd": 0.020482950183721784
+    },
+    "dice": {
+      "mean": 0.8759297885015788,
+      "population_sd": 0.011220337639502196,
+      "sample_sd": 0.012956129913130167
+    }
+  }
+]

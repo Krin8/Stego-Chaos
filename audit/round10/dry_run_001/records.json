@@ -1,0 +1,182 @@
+[
+  {
+    "sample_id": "CT/1/1.3.6.1.4.1.9590.100.1.2.405493159911658411515822770371320186331",
+    "patient": "1",
+    "sequence": "CT",
+    "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/CT/1/DICOM_anon/i0095,0000b.dcm",
+    "series_uid": "1.3.46.670589.10.1.1.2163374719.1137684481.588647",
+    "physical_position": [
+      -167.7859,
+      -176.0438,
+      -226.5
+    ],
+    "sop_uid": "1.3.6.1.4.1.9590.100.1.2.405493159911658411515822770371320186331",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "geometry": {
+      "box": [
+        -59,
+        -26,
+        556
+      ],
+      "shape": [
+        512,
+        512
+      ],
+      "flags": {
+        "empty_body": false,
+        "constant": false
+      }
+    },
+    "input_sha256": "9feea6e4877bb0475a2dcfbdd3d804d31938d8be680ffa02b34697da8651fb61",
+    "outputs": {
+      "base": "000_base.npy",
+      "shift": "000_shift.npy"
+    },
+    "probability_unit": "000_probability_unit.npy",
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  },
+  {
+    "sample_id": "T1DUAL/1/1.3.6.1.4.1.9590.100.1.2.260616927513309992437009908581804340445",
+    "patient": "1",
+    "sequence": "T1DUAL",
+    "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T1DUAL/DICOM_anon/InPhase/IMG-0004-00022.dcm",
+    "series_uid": "1.3.46.670589.11.20182.5.0.7188.2013072408504492575",
+    "physical_position": [
+      -232.99694347381,
+      -238.76329636573,
+      15.760795593262
+    ],
+    "sop_uid": "1.3.6.1.4.1.9590.100.1.2.260616927513309992437009908581804340445",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "geometry": {
+      "box": [
+        36,
+        29,
+        192
+      ],
+      "shape": [
+        256,
+        256
+      ],
+      "body_bbox": [
+        82,
+        38,
+        181,
+        211
+      ],
+      "flags": {
+        "constant": false,
+        "empty_body": false,
+        "low": 213.94,
+        "high": 1024.6960000000254,
+        "otsu": 249.8359375
+      }
+    },
+    "input_sha256": "c546d54e597815667991b29aa8764afbb08a022cbb0c3982d98098be464560cb",
+    "outputs": {
+      "base": "001_base.npy",
+      "shift": "001_shift.npy"
+    },
+    "probability_unit": "001_probability_unit.npy",
+    "setting": {
+      "scale_multiplier": 1.0,
+      "threshold": 0.5,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": false
+    }
+  },
+  {
+    "sample_id": "T2SPIR/1/1.3.6.1.4.1.9590.100.1.2.289534365311878034319949595311149638181",
+    "patient": "1",
+    "sequence": "T2SPIR",
+    "dicom": "/Users/navneetbavineni/STEGO/src/pytorch_data_dir/archive/CHAOS_Train_Sets/Train_Sets/MR/1/T2SPIR/DICOM_anon/IMG-0002-00013.dcm",
+    "series_uid": "1.3.46.670589.11.20182.5.0.7188.2013072408455492442",
+    "physical_position": [
+      -192.65368556976,
+      -192.7957458496,
+      15.307838439941
+    ],
+    "sop_uid": "1.3.6.1.4.1.9590.100.1.2.289534365311878034319949595311149638181",
+    "orientation": {
+      "transpose": false,
+      "flip_x": false,
+      "flip_y": false,
+      "iop": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "geometry": {
+      "box": [
+        0,
+        0,
+        256
+      ],
+      "shape": [
+        256,
+        256
+      ],
+      "body_bbox": [
+        69,
+        22,
+        193,
+        235
+      ],
+      "flags": {
+        "constant": false,
+        "empty_body": false,
+        "low": 12.0,
+        "high": 1386.0840000000026,
+        "otsu": 250.115234375
+      }
+    },
+    "input_sha256": "d9429da19daafc827b393bc51ed3a291b77e10d5182c7328fb5c7dea21ba5cb1",
+    "outputs": {
+      "base": "002_base.npy",
+      "shift": "002_shift.npy"
+    },
+    "probability_unit": "002_probability_unit.npy",
+    "setting": {
+      "scale_multiplier": 0.5,
+      "threshold": 0.4,
+      "input": 448,
+      "mode": "base",
+      "adopted_tuning": true
+    }
+  }
+]

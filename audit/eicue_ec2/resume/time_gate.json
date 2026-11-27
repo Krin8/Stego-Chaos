@@ -1,0 +1,51 @@
+{
+  "training_benchmarks": {
+    "C0": {
+      "n": 20,
+      "sum_seconds": 67.3651494589867,
+      "mean_seconds": 3.3682574729493355,
+      "median_seconds": 3.3382141455076635,
+      "projected_1000_updates_seconds": 3368.2574729493354
+    },
+    "C1": {
+      "n": 20,
+      "sum_seconds": 127.91729604301509,
+      "mean_seconds": 6.395864802150754,
+      "median_seconds": 5.934915104007814,
+      "projected_1000_updates_seconds": 6395.864802150754
+    },
+    "C2": {
+      "n": 20,
+      "sum_seconds": 124.22647466696799,
+      "mean_seconds": 6.211323733348399,
+      "median_seconds": 5.7978833334636874,
+      "projected_1000_updates_seconds": 6211.323733348399
+    }
+  },
+  "prior_readout_records": [
+    {
+      "path": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_e2/E1b_seed0/readout0300/seal.json",
+      "seconds": 614.255829458998
+    },
+    {
+      "path": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_e2/E1b_seed1/readout0500/seal.json",
+      "seconds": 631.066442875017
+    },
+    {
+      "path": "/Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My Drive/STEGO/audit/eagle_e2/E0_seed0/readout0000/seal.json",
+      "seconds": 629.8628603339894
+    }
+  ],
+  "prior_readout_mean_seconds": 625.0617108893348,
+  "readout_fit_count": 70,
+  "readout_estimate_seconds": 43754.319762253435,
+  "backward_only_training_estimate_seconds": 15975.446008448489,
+  "total_lower_bound_seconds": 59729.765770701924,
+  "total_lower_bound_hours": 16.591601602972755,
+  "budget_hours": 8,
+  "above_budget": true,
+  "optimizer_steps": 0,
+  "label_opens": 0,
+  "readout_reuse_assumption": "Identical batch-zero predictions across arms/seeds reused as frozen baseline",
+  "readout_count_assumption": "5 frozen baseline KMeans seeds + 5 shared batch-zero S seeds + 3 arms x 2 training seeds x 2 trained snapshots x 5 KMeans seeds; batch-zero shared between arms/seeds because initialization is identical and label-free"
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "Round24 StageB runtime reassessment after measured training-only selection",
+  "utc": "2026-11-19T18:04:50Z",
+  "stageA_seal_sha256": "c858a453ba0b80b7edfad0c3e138468ee3d97166add1ad8b4fe1fd11f29ffeae",
+  "stageB_addendum_sha256": "da9ed9b24dd1d5c3c4ba2f9548ac23345590a578bcba4146a9d3a0c5fee61d08",
+  "approved_total_cap_hours": 72,
+  "session_start_utc": "2026-11-18T00:44:14Z",
+  "elapsed_hours": 41.343333333333334,
+  "remaining_approved_hours": 30.656666666666666,
+  "scratch_free_GiB": 35.41338348388672,
+  "completed_selection_units": ["fold_0/amos_0006_W", "fold_0/amos_0006_R"],
+  "partial_selection_unit_excluded": "fold_0/amos_0009; no sealed per-arm result files",
+  "training_rows_total": 27072,
+  "training_rows_sealed_complete": 33,
+  "training_rows_remaining": 27039,
+  "measured_rate_basis": {
+    "case_id": "amos_0006",
+    "every_third_rows": 33,
+    "elapsed_seconds_from_training_label_open_to_next_case_start": 199.093839,
+    "seconds_per_sampled_slice_for_all_declared_selection_configs": 6.033146636363637,
+    "partial_case_cross_check": "amos_0009 was interrupted without sealed outputs and is excluded from completed work"
+  },
+  "remaining_projection_hours": {
+    "training_selection": 45.31395886128789,
+    "all_slice_F1_trajectories": 7.14424678276549,
+    "all_slice_forward_compute_proxy": 0.6972703221207623,
+    "label_decode_and_selection_io_allowance": 1.5,
+    "sealing_scoring_bootstrap_and_report_allowance": 1.0,
+    "subtotal": 55.655475966174144,
+    "with_25_percent_uncertainty_buffer": 69.56934495771768,
+    "projected_total_from_session_start": 110.91267829105101
+  },
+  "projection_method": "Measured seconds per every-third training slice from the one fully sealed case, multiplied by remaining 27,039 training rows; retain prior all-slice and overhead projections, then apply 25 percent uncertainty buffer.",
+  "labels": {
+    "DEV_training_label_decode_events_logged": 5,
+    "case_ids_logged": ["amos_0006", "amos_0009"],
+    "heldout_TEST_MRI_label_opens": 0
+  },
+  "decision": "STOP: projected total 110.91 hours exceeds approved 72-hour cap. No further selection or all-slice work until the user approves a higher cap.",
+  "unverified": ["Round14 historical manifest comparison remains UNVERIFIED as recorded in StageB preflight."]
+}

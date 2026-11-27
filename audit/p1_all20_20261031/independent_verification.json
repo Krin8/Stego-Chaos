@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verified_output_files": 12,
+  "sources_unchanged": true,
+  "stage_a_label_opens": 0,
+  "labels_after_seal": true,
+  "patients": 20,
+  "slices": 2341,
+  "independently_recomputed": {
+    "all20": {
+      "liver_iou": {
+        "mean_percent": 83.98183033062502,
+        "sample_sd_percent": 2.765220451150624
+      },
+      "liver_dice": {
+        "mean_percent": 91.27023689800706,
+        "sample_sd_percent": 1.6373604003580164
+      }
+    },
+    "train16": {
+      "liver_iou": {
+        "mean_percent": 84.04264294259936,
+        "sample_sd_percent": 2.8715664401627343
+      },
+      "liver_dice": {
+        "mean_percent": 91.3046950778796,
+        "sample_sd_percent": 1.6981871148511258
+      }
+    },
+    "val4": {
+      "liver_iou": {
+        "mean_percent": 83.73857988272768,
+        "sample_sd_percent": 2.664468522346567
+      },
+      "liver_dice": {
+        "mean_percent": 91.13240417851686,
+        "sample_sd_percent": 1.5901206541270763
+      }
+    }
+  },
+  "final_manifest_sha256": "2cfda456850d4952f6b2d8beb306f364e2b44c578154d054d74fccc6c14b2c72"
+}

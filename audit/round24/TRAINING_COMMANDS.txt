@@ -1,0 +1,16 @@
+Round24 post-prelaunch user-authorized partial run commands
+
+- `python3 -m py_compile audit/round24/train.py` — checked the local seed-0 trainer after creation and after the local-archive image fallback; no labels opened.
+- `python3 -u audit/round24/train.py --arm W --fold 0 --seed 0 --batches 20` — first launch stopped before optimizer step because an extracted DEVELOPMENT image was online-only; partial window-cache files were retained.
+- `python3 -u audit/round24/train.py --arm W --fold 0 --seed 0 --batches 20` — resumed but stopped before optimizer step because the local archive stores gzipped NIfTI members; partial window-cache files were retained.
+- `python3 -m py_compile audit/round24/train.py` — checked the corrected local archive fallback, which now decompresses the verified image member bytes in memory; no label member is permitted.
+- `python3 -u audit/round24/train.py --arm W --fold 0 --seed 0 --batches 20` — stopped before optimizer step on a DEVELOPMENT image whose archive member is in imagesVa; no label access. Expanded the image-only allowlist to the exact DEV case member under imagesTr or imagesVa (still excludes all label paths).
+- `python3 -u audit/round24/train.py --arm W --fold 0 --seed 0 --batches 20` — completed 20 real seed-0 optimizer updates for the declared timing gate; label opens = 0; checkpoint SHA256 `7fc0787f3ac20fa920a6a24a0b0cf5d6c4baf7d980644590bc9459e88c3a5a10`.
+- `python3 -u audit/round24/train.py --arm R --fold 0 --seed 0 --batches 20` — completed 20 real seed-0 optimizer updates for the declared timing gate; label opens = 0; checkpoint SHA256 `6ec219de22c7e92ea57327b214ad56188d2b5ac552dce9fb9c870404a613caef`.
+- `python3 -u audit/round24/time_readout.py` — initial sandbox run used CPU (MPS unavailable in sandbox); its timings are not used for the MPS projection.
+- `python3 -m py_compile audit/round24/time_readout.py && python3 -u audit/round24/time_readout.py` — batch-16 inference timing attempt stopped at a syntax error caused by one-line module alias syntax; no data or labels read in that failed attempt.
+- `python3 -m py_compile audit/round24/time_readout.py && python3 -u audit/round24/time_readout.py` — after fixing the import/syntax attempts, MPS batch-16 key-extraction+head timing completed: W 64 images/3.1757s; R 64 images/3.2684s; no labels.
+- `python3 - <<'PY' ...` — hashed fold-0 W/R feature and metadata inputs plus 102 windowed image caches; no labels.
+- `python3 - <<'PY' ...` — verified all 21 prelaunch manifest artifacts still match their original hashes after moving run logs to separate files.
+- `python3 - <<'PY' ...` — wrote the lower-bound runtime projection, partial-run status/label ledger, verified all sealed prelaunch artifacts, and generated the partial-run hash manifest. No further optimizer steps or labels.
+- Recorded the successful MPS inference timing in `INFERENCE_TIMING.json` for reproducible projection review.

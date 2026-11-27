@@ -1,0 +1,1 @@
+Round19: v1 calibration stopped due to empty-empty metric mismatch. BUG_RECORD_1.json records it. Candidate generation and scoring will rerun in v2; declarations unchanged; no v1 scores used. No selection, teacher generation or all-slice scoring yet.

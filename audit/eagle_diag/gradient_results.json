@@ -1,0 +1,43 @@
+{
+  "producer": "mechanisms.py",
+  "labels_used": false,
+  "dropout": false,
+  "train_indices": [
+    1206,
+    236,
+    29,
+    1521
+  ],
+  "partner_indices": [
+    1211,
+    234,
+    30,
+    1525
+  ],
+  "batch_units": 5000,
+  "blur_sigma": 1.0,
+  "head_gradients": {
+    "correspondence": {
+      "weighted_loss": 0.0030860917177051306,
+      "semantic_head_grad_norm": 0.03919219225645065,
+      "nonzero_tensors": 6
+    },
+    "object_nce": {
+      "weighted_loss": 0.044784173369407654,
+      "semantic_head_grad_norm": 0.045591581612825394,
+      "nonzero_tensors": 6
+    },
+    "eigen": {
+      "weighted_loss": -0.32229411602020264,
+      "semantic_head_grad_norm": 0.0,
+      "nonzero_tensors": 0
+    },
+    "cluster_probe": {
+      "weighted_loss": -0.3641754388809204,
+      "semantic_head_grad_norm": 0.0,
+      "nonzero_tensors": 0
+    }
+  },
+  "correspondence_object_gradient_cosine": 0.25489726662635803,
+  "caveat": "One deterministic train batch at final state. A magnitude comparison is not a proof of historical causation."
+}

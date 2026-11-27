@@ -1,0 +1,1 @@
+The first feature-parity process stopped during torch import, before image/model computation: no usable temporary directory under the output-only write guard. TMPDIR now points to the authorized round16_v2 scratch directory. The original log is retained as parity_features.log; no method parameter changed and no parity outcome existed.

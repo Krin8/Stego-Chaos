@@ -1,0 +1,664 @@
+Bootstrap reads before this directory/logger existed (2026-10-31; exact commands):
+pwd
+sed -n '1,280p' audit/eagle_diag/DIAGNOSIS.md
+rg --files -g 'AGENTS.md' -g '*config*.yaml' -g '*config*.json' src_eagle
+
+ls -d audit/eagle_fix 2>/dev/null
+for p in AGENTS.md audit/AGENTS.md src_eagle/AGENTS.md ../AGENTS.md; do if test -f "$p"; then cat "$p"; fi; done
+ls src_eagle/vendor
+cat src_eagle/vendor/PROVENANCE.json
+sed -n '1,100p' audit/eagle_diag/run_logged.py
+rg --files --hidden --no-ignore -g '*train*config*.yaml' -g '*train*config*.yml' -g 'train_segmentation_eigen.py' -g 'eigen_modules.py' -g 'dino.py' -g 'AGENTS.md' -g '!**/.git/**' -g '!**/site-packages/**' -g '!**/datasets/**' -g '!**/pytorch_data_dir/**' . | head -65
+
+2026-10-31T10:48:54.262004+00:00
+cat src_eagle/vendor/train_config_cocostuff.yml; rg -n "def |255|color|sigma|eigen|normalize|momentum|self.m|global_step|img_pos|transform|optimizer|lr|scheduler|Resiz|Crop" src_eagle/vendor/train_segmentation_eigen.py src_eagle/vendor/eigen_modules.py src_eagle/vendor/modules.py | head -180; ls audit/eagle*
+
+2026-10-31T10:49:11.888493+00:00
+sed -n "24,142p" src_eagle/vendor/modules.py; sed -n "146,300p" src_eagle/vendor/eigen_modules.py; sed -n "63,112p" src_eagle/vendor/train_segmentation_eigen.py; sed -n "133,279p" src_eagle/vendor/train_segmentation_eigen.py; sed -n "388,540p" src_eagle/vendor/train_segmentation_eigen.py; ls -d /tmp/*EAGLE* /tmp/*eagle* /Users/navneetbavineni/*EAGLE* /Users/navneetbavineni/*Eagle* 2>/dev/null
+
+2026-10-31T14:55:04.215225+00:00
+pwd; ls audit/eagle_fix; sed -n "1,180p" src_eagle/README.md
+
+2026-10-31T14:55:15.519569+00:00
+sed -n "1,240p" audit/eagle_diag/h2_ablation.py; sed -n "1,210p" audit/eagle_diag/train_representations.py; sed -n "1,180p" audit/eagle_diag/common.py; cat src_eagle/configs/ct_seed0_full.json
+
+2026-10-31T14:55:26.219532+00:00
+sed -n "1,240p" src_eagle/loss.py; sed -n "1,240p" src_eagle/train_segmentation.py; sed -n "1,170p" audit/eagle_diag/affinity_recheck.py; rg --files /private/tmp /Users/navneetbavineni/Documents /Users/navneetbavineni/Downloads -g "*train_segmentation_eigen*" -g "*train_config_cocostuff*" -g "AGENTS.md" 2>/dev/null
+
+2026-10-31T14:55:39.336736+00:00
+rg -n "def get_transform|Normalize|img_pos_aug|aug_geometric|knns|num_neighbors|get_intermediate_feat|image_size|mean|std" /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/{utils.py,data.py,vision_transformer.py,precompute_knns.py}; diff -q src_eagle/vendor/modules.py /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/modules.py; diff -q src_eagle/vendor/eigen_modules.py /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/eigen_modules.py; diff -q src_eagle/vendor/train_segmentation_eigen.py /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/train_segmentation_eigen.py; sed -n "1,150p" src_eagle/reference.py; sed -n "1,150p" src_eagle/data.py
+
+2026-10-31T14:55:51.512199+00:00
+sed -n "140,211p" /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/utils.py; sed -n "426,550p" /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/data.py; rg --files /Users/navneetbavineni/Downloads/EAGLE-main | rg "(vision_transformer|knn|requirements|environment|config)"; sed -n "245,358p" src_eagle/vendor/modules.py; sed -n "1,180p" audit/eagle_diag/feature_plan.json; sed -n "1,100p" audit/eagle_fix/run_logged.py
+
+2026-10-31T14:56:08.088341+00:00
+sed -n "1,220p" src_eagle/backbone.py; sed -n "1,150p" src_eagle/modules.py; rg -n "get_intermediate_feat|qkv|range\(" /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/dino/vision_transformer.py; sed -n "270,350p" /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/dino/vision_transformer.py; sed -n "350,470p" src_eagle/vendor/modules.py; sed -n "200,300p" src_eagle/vendor/train_segmentation_eigen.py; cat /Users/navneetbavineni/Downloads/EAGLE-main/environment.yml; sed -n "1,140p" src_eagle/utils.py
+
+2026-10-31T14:56:20.880798+00:00
+python3 - <<'PY'
+from pathlib import Path
+p=Path("audit/eagle_fix/common.py")
+assert not p.exists()
+s=Path("audit/eagle_diag/common.py").read_text().replace("audit/eagle_diag", "audit/eagle_fix")
+p.write_text(s)
+PY
+
+2026-10-31T14:57:39.060499+00:00
+shasum -a 256 audit/eagle_fix/CALIBRATION_RULES.md audit/eagle_fix/phase_a.py; python3 audit/eagle_fix/phase_a.py
+
+2026-10-31T14:57:52.072949+00:00
+nl -ba /Users/navneetbavineni/Downloads/EAGLE-main/src_EAGLE/dino/vision_transformer.py | sed -n "215,242p"; nl -ba src_eagle/vendor/modules.py | sed -n "24,145p"; nl -ba src_eagle/vendor/modules.py | sed -n "458,590p"; nl -ba src_eagle/vendor/train_segmentation_eigen.py | sed -n "50,150p"; nl -ba src_eagle/vendor/train_segmentation_eigen.py | sed -n "400,450p"; sed -n "1,180p" src2/correspondence.py; sed -n "1,120p" src2/utils.py; sed -n "1,120p" src2/train_segmentation.py
+
+2026-10-31T14:58:26.395985+00:00
+python3 audit/eagle_fix/phase_a.py
+
+2026-10-31T14:58:47.371690+00:00
+sed -n "1,180p" src2/preprocessing.py; sed -n "1,130p" src2/data.py; sed -n "1,130p" audit/eagle_diag/feature_tests.py; sed -n "1,70p" audit/naming/image_records.json; sed -n "1,130p" audit/eagle_diag/TRAIN_DIAGNOSTICS.md; rg -n "norm|eigh|color|sigma|lalign" src_eagle/vendor/eigen_modules.py; nl -ba src_eagle/vendor/train_config_cocostuff.yml | head -125
+
+2026-10-31T14:59:16.207601+00:00
+rg -n "scoring_masks_native|mask|Ground" audit/improve/{common.py,prepare.py,run.py} audit/improve/*.py | head -70; rg --files src/pytorch_data_dir/preprocessed_v2/train | head -12; sed -n "1,130p" audit/scratch/forensics/common.py; sed -n "1,130p" src2/metrics.py; ps -axo pid,ppid,state,etime,command | rg "python|caffeinate" | head -35
+
+2026-10-31T14:59:38.771931+00:00
+rg -n "def _load_mask" src/data.py; sed -n "1,55p" audit/improve/ceiling.py; sed -n "1,100p" audit/improve/common.py; python3 - <<'PY'
+import json
+from pathlib import Path
+m=json.loads(Path("audit/eagle_fix/phase_a_measurements.json").read_text())
+for r in m["color_train8"]:
+ print(r["index"],r["normalized_image"]["min"],r["normalized_image"]["max"],r["pairwise_distance"]["mean"],r["color_affinity"]["mean"])
+print("shift range",min(m["prior_final_code_dynamic_shift_per_batch"]),max(m["prior_final_code_dynamic_shift_per_batch"]))
+print("attraction",m["prior_final_code_dynamic_attraction_per_batch"])
+r=json.loads(Path("audit/improve/metadata.json").read_text())["records"][m["sample_indices"][0]]
+print(r)
+PY
+
+2026-10-31T15:01:40.344667+00:00
+sed -n "168,205p" src/data.py; python3 audit/eagle_fix/baseline_spread.py
+
+2026-10-31T15:01:57.968839+00:00
+rg -n "_CT_PIXEL_TO_CLASS|_MRI_PIXEL_TO_CLASS" src/data.py; python3 - <<'PY'
+import json
+from pathlib import Path
+m=json.loads(Path("audit/eagle_fix/phase_a_measurements.json").read_text())
+print(m["local_upstream_comparison"])
+PY
+
+2026-10-31T15:05:21.477329+00:00
+rg -n "CT_PIXEL|mixed label" audit/eagle_fix/{readout,common}.py
+
+2026-10-31T15:05:44.813319+00:00
+python3 - <<'PY'
+from pathlib import Path
+p=Path("audit/eagle_fix/DEVIATIONS.md")
+s=p.read_text().replace("`phase_a_measurements.json:4` (JSON key `local_upstream_comparison`; actual line numbers may differ)","`phase_a_measurements.json` (JSON key `local_upstream_comparison`)")
+p.write_text(s)
+PY
+python3 audit/eagle_fix/baseline_spread.py
+
+2026-10-31T15:10:19.261224+00:00
+python3 audit/eagle_fix/verify_adapters.py
+
+2026-10-31T15:11:39.634117+00:00
+ps -axo pid,ppid,state,etime,%cpu,command | rg "baseline_spread|Python" | head -12; ls -lh audit/eagle_fix/baseline*; df -h .; date -u
+
+2026-10-31T15:11:52.239763+00:00
+sample 17058 1 1 -file audit/eagle_fix/baseline_wait_stack.txt; lsof -p 17058 -Fn | tail -18
+
+2026-10-31T15:12:27.708231+00:00
+rg -n "open|read|wait|fileprovider" audit/eagle_fix/baseline_wait_stack.txt | head -25
+
+2026-10-31T15:13:07.432509+00:00
+ps -p 17058 -o pid,ppid,state,command; kill -TERM 17058; ls -lO audit/improve/scoring_masks_native.npy src/pytorch_data_dir/preprocessed_v2/train/labels/CT_14_0079.png
+
+2026-10-31T15:13:53.076884+00:00
+python3 audit/eagle_fix/baseline_spread.py
+
+2026-10-31T15:15:40.870857+00:00
+python3 audit/eagle_fix/verify_readout.py; python3 audit/eagle_fix/preflight_inputs.py
+
+2026-10-31T15:17:53.479816+00:00
+python3 - <<'PY'
+from pathlib import Path
+import json
+for f in ["audit/eagle_diag/affinity_results.json","audit/eagle_fix/baseline_spread.json","audit/eagle_fix/input_preflight.json"]:
+ j=json.loads(Path(f).read_text());print(f,list(j))
+ if f.endswith("affinity_results.json"):print({k:list(v)[:8] for k,v in j.items() if isinstance(v,dict)})
+ else:print(j)
+PY
+
+2026-10-31T15:18:24.159055+00:00
+python3 audit/eagle_fix/verify_readout.py
+
+2026-10-31T15:19:53.285612+00:00
+python3 audit/eagle_fix/seal_protocol.py && python3 audit/eagle_fix/report.py
+
+INTERNAL READ-ONLY COMMAND: git rev-parse HEAD
+
+2026-10-31T15:20:08.890452+00:00
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 audit/eagle_fix/bounded_suite.py
+
+2026-10-31T15:20:09.498340+00:00
+python3 audit/eagle_fix/train_bounded.py --arm control --seed 0
+
+2026-10-31T15:28:21.668134+00:00
+cat audit/eagle_fix/control_seed0/control_replay_check.json; cat audit/eagle_fix/control_seed0/timing.json; sed -n "1,140p" src2/backbone.py; cat audit/eagle_fix/suite_status.json
+
+2026-10-31T15:28:48.492128+00:00
+sed -n "1,240p" src_eagle/fit_clusters.py; sed -n "1,250p" src_eagle/eval_segmentation.py; sed -n "1,180p" src2/naming.py; sed -n "1,180p" src2/postprocessing.py
+
+2026-10-31T15:29:27.908114+00:00
+python3 - <<'PY'
+from pathlib import Path
+import json
+out=Path("audit/eagle_fix")
+s=json.loads((out/"protocol_seal.json").read_text())
+import hashlib
+bad=[]
+for p,h in s["files"].items():
+ if hashlib.sha256(Path(p).read_bytes()).hexdigest()!=h:bad.append(p)
+print("sealed files changed:",bad)
+p=out/"control_seed0/train.jsonl"
+lines=p.read_text().splitlines()
+print("latest batch",json.loads(lines[-1])["batch"])
+mon=[json.loads(x) for x in lines if "code_std" in x]
+print("latest monitor",mon[-1] if mon else None)
+print("control timing",json.loads((out/"control_seed0/timing.json").read_text()))
+PY
+
+2026-10-31T15:31:30.067498+00:00
+python3 - <<'PY'
+from pathlib import Path
+import json,hashlib,datetime
+p=Path("audit/eagle_fix")
+names=["final_validation.py","finish_when_ready.py"]
+for name in names:compile((p/name).read_text(),str(p/name),"exec")
+r={"timestamp_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"purpose":"Execute only the already-sealed final gate/validation and finish the report; no new arms, parameters or training.","files":{name:hashlib.sha256((p/name).read_bytes()).hexdigest() for name in names},"validation_run":False,"compile_check":"passed"}
+(p/"FINISH_TOOLING.json").write_text(json.dumps(r,indent=2)+"\n")
+print(r)
+PY
+python3 audit/eagle_fix/finish_when_ready.py
+
+2026-10-31T15:43:34.929409+00:00
+ps -axo pid,ppid,state,etime,%cpu,command | rg "train_bounded|bounded_suite|snapshot_readout|finish_when_ready"; sysctl -n hw.physicalcpu hw.logicalcpu hw.memsize; memory_pressure | tail -5; pmset -g therm; python3 - <<'PY'
+from pathlib import Path
+import json
+p=Path("audit/eagle_fix")
+print("suite",(p/"suite_status.json").read_text())
+for f in p.glob("*_seed*/train.jsonl"):
+ rows=f.read_text().splitlines()
+ if rows:
+  print(str(f),"latest",json.loads(rows[-1])["batch"])
+  ms=[json.loads(s) for s in rows if "code_std" in s]
+  if ms:print("monitor",ms[-1])
+PY
+
+2026-10-31T15:43:49.675904+00:00
+sample 18449 3 10 -file audit/eagle_fix/utilization_sample.txt; rg -n "MPS|Metal|synchronize|eigh|linalg|waitUntilCompleted|readinto|semaphore|cdist" audit/eagle_fix/utilization_sample.txt | head -35
+
+2026-10-31T15:44:14.505811+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 250
+
+2026-10-31T15:44:16.648661+00:00
+head -65 audit/eagle_fix/utilization_sample.txt; python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_fix/control_seed0/train.jsonl")
+r=[json.loads(s) for s in p.read_text().splitlines()]
+print("latest",r[-1]["batch"])
+print("last monitor",next((v for v in reversed(r) if "code_std" in v),None))
+PY
+
+2026-10-31T15:44:25.678097+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T15:44:40.801243+00:00
+sysctl vm.swapusage; python3 - <<'PY'
+from pathlib import Path
+import datetime,json,hashlib
+p=Path("audit/eagle_fix")
+r={"timestamp_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"request":"Use maximum extent of hardware", "training_pid":18449,"screenshot_python_gpu_percent":92.9,"physical_cpu_cores":14,"memory_bytes":25769803776,"thermal_warning_recorded":False,"stack_sample_main_thread_samples":188,"stack_sample_metal_copy_sync_wait_samples":148,"sampling_duration_requested_seconds":3,"interpretation":"Short sample supports GPU synchronization/transfer bottleneck, not lack of CPU thread utilization. Does not prove global GPU efficiency or exclude CPU bottlenecks at other stages.","action":"Kept sealed training running, unchanged; no additional training or GPU benchmark started.","source":"utilization_sample.txt and command_outputs.txt","stack_sha256":hashlib.sha256((p/"utilization_sample.txt").read_bytes()).hexdigest()}
+(p/"UTILIZATION_CHECK.json").write_text(json.dumps(r,indent=2)+"\n")
+print("Saved UTILIZATION_CHECK.json")
+PY
+
+2026-10-31T16:04:19.388685+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 500
+
+2026-10-31T16:04:29.419774+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T16:23:25.223027+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 750
+
+2026-10-31T16:23:35.317457+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T16:41:15.381657+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 1000
+
+2026-10-31T16:41:25.163883+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T17:17:10.022512+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 1500
+
+2026-10-31T17:17:23.055743+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T17:51:34.485002+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run control_seed0 --batch 2000
+
+2026-10-31T17:51:44.505183+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T17:52:41.274120+00:00
+python3 audit/eagle_fix/train_bounded.py --arm color --seed 0
+
+2026-10-31T18:16:23.274940+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0 --batch 250
+
+2026-10-31T18:16:34.009532+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T18:30:11.517538+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for n in ["suite_status.json","completion_status.json","decision.json"]:
+ f=p/n
+ if f.exists():print(n,f.read_text())
+for d in sorted(p.glob("*_seed*")):
+ if not d.is_dir():continue
+ f=d/"train.jsonl"
+ if f.exists():
+  lines=f.read_text().splitlines();rs=[]
+  for line in lines:
+   try:rs.append(json.loads(line))
+   except json.JSONDecodeError:pass
+  print("RUN",d.name,"latest",rs[-1] if rs else None)
+  print("MONITOR",next((r for r in reversed(rs) if "code_std" in r),None))
+ for f in sorted(d.glob("batch*_readout.json")):
+  r=json.loads(f.read_text());print("READOUT",d.name,r["batch"],"IoU",100*r["per_patient"]["optimal"]["patient_summary"]["pooled"]["liver_iou"]["mean"],"metrics",r["code_metrics"],"active",r["active_clusters_ge_1pct"])
+print("RECENT LOG")
+f=p/"command_outputs.txt"
+with f.open("rb") as s:
+ s.seek(max(0,f.stat().st_size-5500));print(s.read().decode(errors="replace"))
+PY
+ps -axo pid,ppid,state,etime,%cpu,command | rg "(train_bounded.py --arm|snapshot_readout.py --run|bounded_suite.py$|finish_when_ready.py$)"
+
+2026-10-31T18:39:25.534068+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0 --batch 500
+
+2026-10-31T18:39:36.164819+00:00
+python3 audit/eagle_fix/report.py
+
+2026-10-31T18:41:25.098695+00:00
+python3 - <<'PY'
+import json,subprocess
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for n in ["suite_status.json","completion_status.json","decision.json"]:
+ f=p/n
+ if f.exists():print(n,f.read_text())
+for d in sorted(p.glob("*_seed*")):
+ if not d.is_dir():continue
+ f=d/"train.jsonl"
+ if f.exists():
+  rs=[]
+  for s in f.read_text().splitlines():
+   try:rs.append(json.loads(s))
+   except json.JSONDecodeError:pass
+  print("RUN",d.name,"latest_batch",rs[-1]["batch"] if rs else None,"complete",(d/"complete.json").exists())
+  print("MONITOR",next((r for r in reversed(rs) if "code_std" in r),None))
+ for f in sorted(d.glob("batch*_readout.json")):
+  r=json.loads(f.read_text()); print("SCORE",d.name,r["batch"],"iou_percent",100*r["per_patient"]["optimal"]["patient_summary"]["pooled"]["liver_iou"]["mean"],"random_auc",r["code_metrics"]["random"],"active",r["active_clusters_ge_1pct"])
+ps=subprocess.check_output(["ps","-axo","pid,ppid,state,etime,command"],text=True)
+for s in ps.splitlines():
+ parts=s.strip().split(None,4)
+ if len(parts)==5 and "python" in Path(parts[4].split()[0]).name.lower() and any(x in parts[4] for x in ["train_bounded.py --arm","snapshot_readout.py --run"]):print("PROCESS",s)
+PY
+
+2026-10-31T18:41:35.147816+00:00
+ps -p 18442,19740,27198 -o pid,ppid,state,etime,command; python3 - <<'PY'
+from pathlib import Path
+import datetime
+p=Path("audit/eagle_fix")
+for name in ["suite_status.json","color_seed0/train.jsonl"]:
+ f=p/name;print(name,"modified",datetime.datetime.fromtimestamp(f.stat().st_mtime,datetime.timezone.utc).isoformat())
+f=p/"command_outputs.txt"
+with f.open("rb") as s:
+ s.seek(max(0,f.stat().st_size-15000)); t=s.read().decode(errors="replace")
+for line in t.splitlines():
+ if any(x in line for x in ["Traceback","Error:","EXIT:","Killed","Terminated"]):print(line)
+print("UTC",datetime.datetime.now(datetime.timezone.utc).isoformat())
+PY
+
+2026-10-31T18:41:49.751760+00:00
+python3 - <<'PY'
+from pathlib import Path
+import datetime,json,hashlib
+p=Path("audit/eagle_fix")
+r={"checked_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"state":"interrupted_process_missing","last_run":"color_seed0","last_batch":507,"missing_pids":{"suite":18442,"trainer":27198,"completion_watcher":19740},"cause":"UNVERIFIED: no recorded training traceback or completion marker","automatic_restart":False,"validation_scored":False,"saved_checkpoints":[str(f.relative_to(p)) for f in sorted((p/"color_seed0").glob("batch*.pt"))]}
+f=p/"interruption_20261101.json"
+if not f.exists():f.write_text(json.dumps(r,indent=2)+"\n")
+with (p/"REPORT.md").open("a") as out:out.write("\n## Live-status correction — 2026-11-01 IST\n\nThe suite, color trainer and completion watcher no longer exist. The saved running status is stale. Control completed2000; color stopped after507 batches, with the batch500 snapshot/readout saved. Cause UNVERIFIED; no automatic restart. Validation remains closed. Evidence: interruption_20261101.json and commands.txt.\n")
+print(json.dumps(r,indent=2))
+PY
+
+2026-10-31T18:42:38.517543+00:00
+cat audit/eagle_fix/protocol_seal.json | head -12; sed -n "1,220p" audit/eagle_fix/bounded_suite.py; sed -n "1,130p" audit/eagle_fix/finish_when_ready.py; sed -n "1,100p" audit/eagle_fix/train_bounded.py; ps -axo pid,ppid,state,etime,command | rg "python.*(bounded_suite|train_bounded|snapshot_readout|train_segmentation|finish_when_ready)"
+
+2026-10-31T18:43:07.294685+00:00
+python3 - <<'PY'
+import ast
+from pathlib import Path
+for n in ["train_bounded.py","bounded_suite.py","report.py","final_validation.py","finish_when_ready.py"]:
+ print(n)
+ t=ast.parse((Path("audit/eagle_fix")/n).read_text())
+ for a in ast.walk(t):
+  if isinstance(a,ast.JoinedStr) and "seed" in ast.unparse(a):print(ast.unparse(a))
+PY
+
+2026-10-31T18:44:16.111295+00:00
+python3 audit/eagle_fix/restart.py --mode verify
+
+2026-10-31T18:44:40.092159+00:00
+python3 - <<'PY'
+from pathlib import Path
+import hashlib,json,datetime,os,subprocess,sys
+p=Path("audit/eagle_fix").resolve()
+assert not (p/"restart_seal.json").exists()
+sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+files={n:sha(p/n) for n in ["restart.py","RESTART_20261101.md"]}
+old={str(f.relative_to(p)):sha(f) for f in (p/"color_seed0").rglob("*") if f.is_file()}
+seal={"timestamp_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"files":files,"original_protocol_sha256":sha(p/"PROTOCOL.md"),"preserved_interrupted_files":old,"restart_from_batch":0,"resume_checkpoint":None}
+(p/"restart_seal.json").write_text(json.dumps(seal,indent=2)+"\n")
+command="HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 audit/eagle_fix/restart.py --mode suite"
+log=(p/"restart_driver.log").open("xb")
+proc=subprocess.Popen([sys.executable,str(p/"run_logged.py"),command],cwd=p.parents[1],stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True,close_fds=True)
+log.close()
+(p/"restart_launch.json").write_text(json.dumps({"pid":proc.pid,"command":command,"log":str(p/"restart_driver.log"),"timestamp_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"restart_seal_sha256":sha(p/"restart_seal.json")},indent=2)+"\n")
+print("Launched detached suite PID",proc.pid)
+PY
+
+2026-10-31T18:44:40.234234+00:00
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=2 caffeinate -i python3 audit/eagle_fix/restart.py --mode suite
+
+2026-10-31T18:44:42.394855+00:00
+python3 audit/eagle_fix/restart.py --mode train --arm color --seed 0
+
+2026-10-31T18:44:47.082714+00:00
+tail -12 audit/eagle_fix/restart_driver.log; cat audit/eagle_fix/suite_status.json; ps -axo pid,ppid,state,etime,command | rg "restart.py --mode (suite|train)$|restart.py --mode train --arm"
+
+2026-10-31T18:45:00.862387+00:00
+python3 - <<'PY'
+from pathlib import Path
+import time,json,hashlib
+p=Path("audit/eagle_fix")
+deadline=time.monotonic()+45
+while time.monotonic()<deadline:
+ f=p/"color_seed0_retry1/train.jsonl"
+ if f.exists() and f.stat().st_size:
+  rows=[json.loads(s) for s in f.read_text().splitlines()]
+  print("fresh retry latest batch",rows[-1]["batch"])
+  break
+ status=json.loads((p/"suite_status.json").read_text())
+ if status["state"]=="stopped_on_error":print(status);break
+ time.sleep(3)
+else:print("Still initializing; see restart_driver.log")
+seal=json.loads((p/"restart_seal.json").read_text())
+assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==h for n,h in seal["preserved_interrupted_files"].items())
+print("Interrupted attempt artifacts verified unchanged")
+PY
+
+2026-10-31T19:08:40.277489+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 250
+
+2026-10-31T19:08:51.621609+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T19:31:32.373433+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 500
+
+2026-10-31T19:31:42.273869+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T19:54:32.738323+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 750
+
+2026-10-31T19:54:43.172301+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T20:17:12.286008+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 1000
+
+2026-10-31T20:17:25.067714+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T21:00:01.952500+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 1500
+
+2026-10-31T21:00:12.344462+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T21:21:33.386296+00:00
+python3 - <<'PY'
+import json, subprocess
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for n in ["suite_status.json","decision.json","completion_status.json"]:
+ f=p/n
+ if f.exists(): print(n, f.read_text())
+for d in sorted(p.glob("color_seed0_retry1")):
+ f=d/"train.jsonl"
+ if f.exists():
+  rows=[]
+  for s in f.read_text().splitlines():
+   try: rows.append(json.loads(s))
+   except: pass
+  print("retry latest", rows[-1].get("batch") if rows else None)
+  print("retry monitor", next((x for x in reversed(rows) if "code_std" in x), None))
+for f in sorted((p/"color_seed0_retry1").glob("batch*_readout.json")):
+ r=json.loads(f.read_text());print("readout",f.name,100*r["per_patient"]["optimal"]["patient_summary"]["pooled"]["liver_iou"]["mean"],r["code_metrics"])
+ps=subprocess.check_output(["ps","-axo","pid,ppid,state,etime,%cpu,command"],text=True)
+for line in ps.splitlines():
+ if "restart.py --mode" in line or "restart_driver" in line: print(line)
+PY
+
+2026-10-31T21:21:39.504157+00:00
+python3 - <<'PY'
+import time,json,subprocess
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for _ in range(12):
+ f=p/"color_seed0_retry1/train.jsonl"
+ if f.exists():
+  rows=[]
+  for s in f.read_text().splitlines():
+   try: rows.append(json.loads(s))
+   except: pass
+  print("batch",rows[-1].get("batch") if rows else None)
+ if (p/"suite_status.json").exists():print((p/"suite_status.json").read_text().strip())
+ if (p/"color_seed0_retry1/complete.json").exists():break
+ time.sleep(5)
+print("decision",(p/"decision.json").read_text() if (p/"decision.json").exists() else "pending")
+PY
+
+2026-10-31T21:22:14.922450+00:00
+python3 - <<'PY'
+import json
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for n in ["suite_status.json","decision.json","completion_status.json"]:
+ f=p/n
+ if f.exists():print(n,f.read_text())
+f=p/"color_seed0_retry1/train.jsonl"
+if f.exists():
+ rows=[]
+ for s in f.read_text().splitlines():
+  try:rows.append(json.loads(s))
+  except:pass
+ print("latest",rows[-1].get("batch"),"monitor",next((x for x in reversed(rows) if "code_std" in x),None))
+for f in sorted((p/"color_seed0_retry1").glob("batch*_readout.json")):
+ r=json.loads(f.read_text());print(f.name,100*r["per_patient"]["optimal"]["patient_summary"]["pooled"]["liver_iou"]["mean"],r["code_metrics"]["random"])
+PY
+
+2026-10-31T21:22:23.589209+00:00
+ps -axo pid,ppid,state,etime,%cpu,command | rg -i "amos|download|wget|aria2|gdown"; find /Users/navneetbavineni/Library/CloudStorage/GoogleDrive-navneetbavineni@gmail.com/My\ Drive/STEGO -maxdepth 4 -iname "*amos*" -o -iname "*download*" 2>/dev/null | head -40; find /Users/navneetbavineni/STEGO -maxdepth 4 -iname "*amos*" -o -iname "*download*" 2>/dev/null | head -40
+
+2026-10-31T21:22:29.387292+00:00
+python3 - <<'PY'
+from pathlib import Path
+import json,datetime
+p=Path("external_data/amos22")
+for n in ["download_status.json","DOWNLOAD_REQUEST.json"]:
+ f=p/n
+ if f.exists():print(n, f.read_text())
+for n in ["amos22.zip.part","amos22.zip"]:
+ f=p/n
+ if f.exists():print(n,"bytes",f.stat().st_size,"modified",datetime.datetime.fromtimestamp(f.stat().st_mtime,datetime.timezone.utc).isoformat())
+log=p/"download.log"
+if log.exists():
+ print("LOG TAIL")
+ print("\n".join(log.read_text(errors="replace").splitlines()[-20:]))
+print("lock",(p/"download.lock").exists())
+PY
+
+2026-10-31T21:23:28.529759+00:00
+sed -n "1,180p" external_data/amos22/download_amos.py; ps -axo pid,ppid,state,etime,command | rg -i "download_amos|amos22.zip|zenodo.org/api/records/7262581"; ls -lh external_data/amos22/amos22.zip.part external_data/amos22/download_status.json
+
+2026-10-31T21:23:33.553694+00:00
+if [ -d external_data/amos22/download.lock ]; then printf "lock pid: "; cat external_data/amos22/download.lock/pid 2>/dev/null || true; fi
+
+2026-10-31T21:23:39.138175+00:00
+rm external_data/amos22/download.lock/pid; rmdir external_data/amos22/download.lock; nohup caffeinate -i python3 external_data/amos22/download_amos.py > external_data/amos22/resume_download.log 2>&1 & echo $!
+
+2026-10-31T21:23:43.888666+00:00
+sleep 3; cat external_data/amos22/download_status.json; ps -p 40084 -o pid,ppid,state,etime,command; tail -8 external_data/amos22/resume_download.log; ls -lh external_data/amos22/amos22.zip.part
+
+2026-10-31T21:23:51.162783+00:00
+ls -l external_data/amos22/resume_download.log; cat external_data/amos22/resume_download.log; ps -axo pid,ppid,state,etime,command | rg -i "download_amos|zenodo.org/api/records/7262581|caffeinate -i python3 external_data"; if [ -d external_data/amos22/download.lock ]; then echo LOCK; cat external_data/amos22/download.lock/pid 2>/dev/null; fi
+
+2026-10-31T21:39:54.096621+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed0_retry1 --batch 2000
+
+2026-10-31T21:40:06.157601+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T21:42:05.656809+00:00
+python3 audit/eagle_fix/restart.py --mode train --arm negative --seed 0
+
+2026-10-31T21:50:39.517407+00:00
+python3 - <<'PY'
+import json,subprocess
+from pathlib import Path
+p=Path("audit/eagle_fix")
+for n in ["suite_status.json","decision.json","completion_status.json","interruption_20261101.json"]:
+ f=p/n
+ if f.exists():print("---",n,"---\n",f.read_text())
+for d in sorted([p/"control_seed0",p/"color_seed0",p/"color_seed0_retry1",p/"negative_seed0",p/"color_seed1",p/"negative_seed1"]):
+ if not d.exists():continue
+ f=d/"train.jsonl"
+ if f.exists():
+  rows=[]
+  for s in f.read_text().splitlines():
+   try:rows.append(json.loads(s))
+   except:pass
+  print("RUN",d.name,"batch",rows[-1].get("batch") if rows else None,"complete",(d/"complete.json").exists())
+  print("MON",next((x for x in reversed(rows) if "code_std" in x),None))
+ for f in sorted(d.glob("batch*_readout.json")):
+  r=json.loads(f.read_text());print("READOUT",d.name,f.name,"iou",100*r["per_patient"]["optimal"]["patient_summary"]["pooled"]["liver_iou"]["mean"],"auc",r["code_metrics"]["random"])
+ps=subprocess.check_output(["ps","-axo","pid,ppid,state,etime,%cpu,command"],text=True)
+for line in ps.splitlines():
+ if any(x in line for x in ["restart.py --mode", "train_bounded.py", "bounded_suite.py", "final_validation.py"]): print("PROCESS",line)
+PY
+
+2026-10-31T21:51:31.641324+00:00
+ps -p 41345 -o pid,state,etime,%cpu,command; sysctl -n hw.logicalcpu; sysctl vm.swapusage; python3 - <<'PY'
+from pathlib import Path
+import json
+p=Path("audit/eagle_fix/negative_seed0/train.jsonl")
+rows=[]
+for s in p.read_text().splitlines():
+ try:rows.append(json.loads(s))
+ except:pass
+print("latest",rows[-1])
+PY
+
+2026-10-31T22:03:20.105561+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 250
+
+2026-10-31T22:03:31.310087+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T22:22:36.297380+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 500
+
+2026-10-31T22:22:47.769281+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T22:41:41.629695+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 750
+
+2026-10-31T22:41:53.111616+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T23:00:08.883896+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 1000
+
+2026-10-31T23:00:19.503688+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-10-31T23:35:02.876110+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 1500
+
+2026-10-31T23:35:14.530541+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T00:09:37.730956+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run negative_seed0 --batch 2000
+
+2026-11-01T00:09:50.233157+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T00:10:27.798996+00:00
+python3 audit/eagle_fix/restart.py --mode train --arm color --seed 1
+
+2026-11-01T00:34:07.332438+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 250
+
+2026-11-01T00:34:17.425189+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T00:58:15.957978+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 500
+
+2026-11-01T00:58:26.676753+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T01:21:17.138968+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 750
+
+2026-11-01T01:21:28.219191+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T01:42:44.865308+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 1000
+
+2026-11-01T01:42:56.062326+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T02:23:24.302435+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 1500
+
+2026-11-01T02:23:35.000909+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T03:01:31.238881+00:00
+python3 audit/eagle_fix/snapshot_readout.py --run color_seed1 --batch 2000
+
+2026-11-01T03:01:42.081033+00:00
+python3 audit/eagle_fix/restart.py --mode report
+
+2026-11-01T03:03:25.923619+00:00
+python3 audit/eagle_fix/restart.py --mode report

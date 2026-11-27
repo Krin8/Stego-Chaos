@@ -1,0 +1,28 @@
+Round 13 relevant commands (read-only inspection unless explicitly creating Round13 files)
+Initial read-only workspace/development-document inspections are in the conversation tool record.
+python3 audit/round13/declare.py
+Directory/stat inventory of external_data and Dataset -> LOCAL_COHORT_PATH_INVENTORY.json
+Read local AMOS README, DOWNLOAD_REQUEST.json, DOWNLOAD_VERIFIED.json, download_status.json, RESUME_20261031.md, zenodo_record_7262581.json; CSV header/first rows.
+Read extracted dataset.json documentation (not image/label content).
+rg --files audit external_data -g '*.json' -g '*.md' -g '*.py' -g '*.log' -g '*.txt' | rg -i '(amos|extract|handoff)' | head -65
+python3 -u audit/round13/metadata_census.py
+python3 audit/round13/finish_readiness.py
+No external entry point, inference, training, download or scoring command was executed.
+
+Resumed readiness commands
+python3 audit/round13/amend_20261104.py
+python3 -u audit/round13/verify_amos.py
+python3 -u audit/round13/header_census.py
+python3 audit/round13/test_geometry.py
+python3 audit/round13/test_label_mapping.py
+python3 -u audit/round13/build_chaos_assets.py
+python3 -u audit/round13/external_eval_v32.py --development-check --sequence T1DUAL
+python3 -u audit/round13/external_eval_v32.py --development-check --sequence T2SPIR
+python3 -u audit/round13/hydrate_chaos.py
+python3 -u audit/round13/external_eval_v32.py --development-check --sequence CT
+python3 audit/round13/select_ct_runtime.py
+python3 -u audit/round13/mri_orientation_montage.py
+python3 -u audit/round13/ct_intensity_and_orientation.py
+python3 -u audit/round13/conversion_regression.py (initial failed irregular-spacing fixture preserved, corrected rerun passed)
+python3 audit/round13/regression_saved.py
+python3 audit/round13/finalize_round13.py
